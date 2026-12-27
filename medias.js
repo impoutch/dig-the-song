@@ -1,5 +1,13 @@
 // Images libres (Wikimedia Commons)
 const IMAGES={
+ "renaissance": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg/960px-%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg",
+  "leg": "L’École d’Athènes : un peintre de la Renaissance imagine les philosophes grecs",
+  "par": "Raphaël",
+  "lic": "domaine public",
+  "licurl": ""
+ },
  "bresil1500": {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Desembarque_de_Pedro_%C3%81lvares_Cabral_em_Porto_Seguro_em_1500_by_Oscar_Pereira_da_Silva_%281865%E2%80%931939%29.jpg/960px-Desembarque_de_Pedro_%C3%81lvares_Cabral_em_Porto_Seguro_em_1500_by_Oscar_Pereira_da_Silva_%281865%E2%80%931939%29.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Desembarque_de_Pedro_%C3%81lvares_Cabral_em_Porto_Seguro_em_1500_by_Oscar_Pereira_da_Silva_(1865%E2%80%931939).jpg",

@@ -1474,19 +1474,19 @@ const DATA={
    "titre": "« O Crux ave »",
    "genre": "Musique",
    "info": "Palestrina · 16e siècle",
-   "texte": "Une prière à la Croix, mise en musique pour chœur par un grand compositeur de la Renaissance.",
+   "texte": "Une prière du Moyen Âge, mise en musique au 16e siècle par un grand compositeur italien.",
    "sources": [
     "cru1",
     "cru2"
    ],
    "sections": [
     {
-     "t": "Le compositeur",
-     "x": "Giovanni Pierluigi da Palestrina, né vers 1525 près de Rome et mort en 1594, a écrit surtout de la musique d’église. Plusieurs voix y chantent en même temps des mélodies différentes."
+     "t": "D’abord, les paroles",
+     "x": "« O Crux ave » veut dire « Salut, ô Croix ». C’est un couplet d’un chant d’église en latin, Vexilla Regis, qui célèbre la croix de Jésus. Le chant est attribué à Venance Fortunat, un poète du 6e siècle. Ce couplet a été ajouté plus tard, toujours au Moyen Âge, par un auteur inconnu."
     },
     {
-     "t": "Le texte",
-     "x": "C’est une strophe d’un chant latin très ancien, Vexilla Regis. Selon la tradition, Venance Fortunat l’a écrit en 569, pour l’arrivée à Poitiers d’un morceau de bois présenté comme venant de la croix de Jésus. Cette strophe-ci n’est pas de lui : elle a été ajoutée vers le 10e ou le 11e siècle."
+     "t": "Ensuite, la musique",
+     "x": "Au 16e siècle, Giovanni Pierluigi da Palestrina reprend ces paroles déjà anciennes et leur compose une nouvelle musique pour chœur. Né vers 1525 près de Rome et mort en 1594, il a surtout écrit de la musique d’église. Plusieurs voix y chantent en même temps des mélodies différentes."
     }
    ],
    "mots": [
@@ -1516,6 +1516,76 @@ const DATA={
      "titre": "La partition, CPDL",
      "url": "https://cpdl.org/wiki/index.php/Vexilla_Regis_I_(Giovanni_Pierluigi_da_Palestrina)",
      "note": "Partition gratuite, page en anglais"
+    }
+   ]
+  },
+  "renaissance": {
+   "titre": "La Renaissance",
+   "genre": "Événements",
+   "info": "14e au 16e siècle · Italie, puis Europe",
+   "texte": "Une époque où l’Europe se passionne à nouveau pour l’Antiquité et où les arts changent complètement.",
+   "sources": [
+    "ren1"
+   ],
+   "sections": [
+    {
+     "t": "Ce qui se passe",
+     "x": "Tout commence en Italie, au 14e siècle, avec des écrivains et des artistes qui prennent pour modèles les Grecs et les Romains de l’Antiquité. Le mouvement gagne ensuite presque toute l’Europe au 16e siècle. C’est l’époque de Léonard de Vinci, de Michel-Ange et de Raphaël."
+    },
+    {
+     "t": "Le lien avec les grands voyages",
+     "x": "C’est au même moment que les Portugais et les Espagnols partent sur les océans. Colomb traverse l’Atlantique en 1492 et Cabral arrive au Brésil en 1500."
+    },
+    {
+     "t": "Le mot",
+     "x": "Au 16e siècle, l’Italien Giorgio Vasari parle déjà de « renaissance » des arts. Le mot ne désigne toute une époque que depuis le 19e siècle."
+    }
+   ],
+   "mots": [
+    [
+     "L’Antiquité",
+     "L’époque des Grecs et des Romains, avant le Moyen Âge.",
+     "https://fr.wikipedia.org/wiki/Antiquité"
+    ],
+    [
+     "L’humanisme",
+     "Le mouvement de pensée de la Renaissance, qui place l’être humain et l’étude des textes anciens au centre.",
+     "https://fr.wikipedia.org/wiki/Humanisme"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Renaissance, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Renaissance",
+     "note": "En français"
+    }
+   ]
+  },
+  "omni": {
+   "titre": "ØMNI",
+   "genre": "Musique",
+   "info": "Angra · 2018",
+   "texte": "Un album-concept d’Angra, lié à Z.I.T.O. par un drôle de rêve.",
+   "sources": [
+    "hlrv",
+    "hlom",
+    "hlow"
+   ],
+   "sections": [
+    {
+     "t": "Le rêve",
+     "x": "Pendant la préparation de Holy Land, le guitariste Rafael Bittencourt rêve qu’un extraterrestre emmène tout le groupe en balade et lui parle de l’esprit humain. Il dit que ce rêve a nourri Z.I.T.O., puis, plus de vingt ans après, l’idée d’ØMNI."
+    },
+    {
+     "t": "L’album",
+     "x": "ØMNI sort en février 2018. Au chant, on entend l’Italien Fabio Lione, qui a rejoint Angra après le départ d’Edu Falaschi. Une nouvelle version de Z.I.T.O. est ajoutée en bonus sur certaines éditions, dont la japonaise."
+    }
+   ],
+   "liens": [
+    {
+     "titre": "ØMNI, Wikipédia",
+     "url": "https://en.wikipedia.org/wiki/Omni_(Angra_album)",
+     "note": "En anglais"
     }
    ]
   },
@@ -2052,11 +2122,39 @@ const DATA={
    "role": "Ceux qui ne sont pas revenus",
    "reference": "navigations"
   },
+  "hlnavig": {
+   "nom": "Les grandes navigations",
+   "type": "époque",
+   "groupe": "Thème",
+   "role": "Quitter la terre pour l’océan",
+   "reference": "navigations"
+  },
+  "hlrenais": {
+   "nom": "La Renaissance",
+   "type": "époque",
+   "groupe": "Époque",
+   "role": "Une époque qui se termine",
+   "reference": "renaissance"
+  },
+  "hlreve": {
+   "nom": "Le rêve de l’extraterrestre",
+   "type": "rêve du parolier",
+   "groupe": "Musique",
+   "role": "À l’origine de Z.I.T.O. et d’ØMNI",
+   "reference": "omni"
+  },
+  "hlzito18": {
+   "nom": "La version de 2018",
+   "type": "nouvel enregistrement",
+   "groupe": "Musique",
+   "role": "Avec Fabio Lione au chant",
+   "reference": "omni"
+  },
   "hlcrux": {
    "nom": "« O Crux ave » de Palestrina",
    "type": "chant sacré",
    "groupe": "Musique",
-   "role": "Une prière à la Croix, du 16e siècle",
+   "role": "Une prière ancienne, mise en musique au 16e siècle",
    "reference": "cruxave"
   },
   "hliemanja": {
@@ -2119,9 +2217,9 @@ const DATA={
      "element": "hlcrux",
      "statut": "k",
      "vers": "O crux ave, spes unica",
-     "ref": "Vexilla Regis, strophe ajoutée vers le 10e ou le 11e siècle",
+     "ref": "Le début de la prière, en latin",
      "trad": "Salut, ô Croix, unique espérance",
-     "note": "Un vrai chœur chante cette musique de Palestrina, dirigé par Naomi Munakata.",
+     "note": "Les paroles sont une prière latine du Moyen Âge. Plusieurs siècles plus tard, le compositeur italien Palestrina les a mises en musique pour chœur. C’est sa musique qu’on entend ici, chantée par un vrai chœur que dirige Naomi Munakata.",
      "sources": [
       "hldc",
       "hlwp",
@@ -2164,12 +2262,20 @@ const DATA={
    "paroles": "Paroles : Andre Matos",
    "duree": "5:35",
    "bref": "Un départ en mer",
-   "texte": "Un départ en mer et une séparation.",
+   "texte": "Quelqu’un veut reprendre la mer et doit quitter la personne qu’il aime. Il hésite entre la solitude à terre et la peur des vagues.",
    "video": "q6xMHroLqi4",
    "video_type": "piste",
-   "liens": [],
-   "sources": [
-    "hlsd"
+   "liens": [
+    {
+     "element": "hlnavig",
+     "statut": "a",
+     "note": "Matos a construit l’album autour des grands voyages en mer. Ici, il ne nomme ni lieu ni date : il montre ce que ressent celui qui part.",
+     "sources": [
+      "hlrc",
+      "hlsd",
+      "hluf"
+     ]
+    }
    ]
   },
   {
@@ -2285,12 +2391,13 @@ const DATA={
    "paroles": "Paroles : Rafael Bittencourt",
    "duree": "5:55",
    "bref": "Faire semblant",
-   "texte": "Une chanson sur la solitude et le faux-semblant.",
+   "texte": "Un homme seul repense à un amour perdu et n’arrive plus à faire comme si tout allait bien. Le clip a été nommé aux MTV Video Music Awards de 1997, dans la catégorie du public brésilien.",
    "video": "j1kNmgaIY7M",
    "video_type": "clip",
    "liens": [],
    "sources": [
-    "hlmb"
+    "hlmb",
+    "hlmtv"
    ]
   },
   {
@@ -2300,11 +2407,30 @@ const DATA={
    "no": 8,
    "paroles": "Paroles : Rafael Bittencourt",
    "duree": "6:06",
-   "bref": "Un faux sigle",
-   "texte": "Des fans ont longtemps cherché ce que cachaient ces lettres. Ce n’est pas un sigle : Zito est le nom d’une vraie personne, et le titre vient d’une blague interne du groupe. Bittencourt a ensuite relié la chanson à l’envie de découvrir le monde.",
+   "bref": "Un titre mystère",
+   "texte": "Que veut dire ce titre ? Bittencourt entretient le mystère. En 2018, il parle d’un rêve étrange. En 2023, il raconte plutôt une blague interne du groupe autour d’un certain Zito, et relie les paroles à l’envie de découvrir le monde.",
    "video": "0zmgElzt_kw",
    "video_type": "piste",
-   "liens": [],
+   "liens": [
+    {
+     "element": "hlreve",
+     "statut": "g",
+     "note": "Dans la ferme où le groupe préparait l’album, Bittencourt rêve qu’un extraterrestre emmène tout le monde en balade. Au réveil, il est le seul à s’en souvenir. Il dit que ce rêve l’a inspiré, et que « Z.I.T.O. » lui revenait sans cesse en tête.",
+     "ok": "Raconté par le parolier",
+     "sources": [
+      "hlrv"
+     ]
+    },
+    {
+     "element": "hlzito18",
+     "statut": "k",
+     "note": "Angra a réenregistré la chanson avec Fabio Lione, son chanteur de l’époque. Cette version est un bonus de l’album ØMNI.",
+     "ok": "Crédité sur l’album ØMNI",
+     "sources": [
+      "hlom"
+     ]
+    }
+   ],
    "sources": [
     "hlrh",
     "hlmz"
@@ -2318,12 +2444,18 @@ const DATA={
    "paroles": "Paroles : Andre Matos",
    "duree": "5:50",
    "bref": "L’océan et le doute",
-   "texte": "L’océan, le ciel et le doute, portés par un orgue et un chœur.",
+   "texte": "Dans un paysage de falaises, quelqu’un attend le jour où la mer et le ciel recouvriront la terre de bleu. Il se demande s’il restera toujours le même. L’orgue et le chœur donnent à la chanson un air d’église.",
    "video": "oGRfqF0Ck_8",
    "video_type": "piste",
-   "liens": [],
-   "sources": [
-    "hldb"
+   "liens": [
+    {
+     "element": "hlrenais",
+     "statut": "n",
+     "note": "Le refrain dit que la Renaissance est finie. C’est l’époque des grands voyages racontés par l’album.",
+     "sources": [
+      "hldb"
+     ]
+    }
    ]
   },
   {
@@ -2341,11 +2473,11 @@ const DATA={
     {
      "element": "hllucifer",
      "statut": "n",
-     "note": "Le nom n’est que dans le titre, pas dans les paroles. Nous n’avons pas trouvé d’explication du groupe.",
+     "note": "Le nom n’est que dans le titre, pas dans les paroles. Bittencourt raconte un rêve où un extraterrestre lui parlait de mots religieux qui font peur, comme « Lucifer ». Ce rêve l’a aidé à écrire certaines paroles de l’album, mais il ne dit pas si cette chanson en fait partie.",
      "ok": "Nommé dans le titre",
      "sources": [
       "hllu",
-      "hlwd"
+      "hlrv"
      ]
     }
    ]
@@ -4288,6 +4420,36 @@ const DATA={
    "titre": "L’origine du nom Shaman (Whiplash, en portugais)",
    "url": "https://whiplash.net/materias/curiosidades/250456-shaman.html",
    "album": "holyland"
+  },
+  "hlrv": {
+   "court": "Bittencourt (2018)",
+   "titre": "Rafael Bittencourt sur le rêve lié à Z.I.T.O. et à ØMNI (Whiplash, 2018, en portugais)",
+   "url": "https://whiplash.net/materias/news_768/280992-angra.html",
+   "album": "holyland"
+  },
+  "hlom": {
+   "court": "crédits d’ØMNI",
+   "titre": "Crédits d’ØMNI, avec Z.I.T.O. (2018 Version) (Discogs)",
+   "url": "https://www.discogs.com/release/11585876-Angra-%C3%98MNI",
+   "album": "holyland"
+  },
+  "hlow": {
+   "court": "Wikipédia",
+   "titre": "ØMNI, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Omni_(Angra_album)",
+   "album": ""
+  },
+  "hlmtv": {
+   "court": "MTV",
+   "titre": "MTV Video Music Awards, prix du public international, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/MTV_Video_Music_Award_for_International_Viewer%27s_Choice",
+   "album": "holyland"
+  },
+  "ren1": {
+   "court": "Wikipédia",
+   "titre": "Renaissance, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Renaissance",
+   "album": ""
   },
   "hlsd": {
    "court": "paroles",
