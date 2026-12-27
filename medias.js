@@ -1,0 +1,201 @@
+// Images libres (Wikimedia Commons)
+const IMAGES={
+ "bloodysunday": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Free_Derry_Corner%2C_06-07-2025.jpg/960px-Free_Derry_Corner%2C_06-07-2025.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Free_Derry_Corner,_06-07-2025.jpg",
+  "leg": "Le mur de Free Derry, dans le quartier du Bogside",
+  "par": "Cutlass",
+  "lic": "CC0",
+  "licurl": "https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "tempete": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Miranda_-_The_Tempest_JWW.jpg/960px-Miranda_-_The_Tempest_JWW.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Miranda_-_The_Tempest_JWW.jpg",
+  "leg": "Miranda face à la tempête",
+  "par": "John William Waterhouse",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "cesar": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Vincenzo_Camuccini_-_La_morte_di_Cesare.jpg/960px-Vincenzo_Camuccini_-_La_morte_di_Cesare.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vincenzo_Camuccini_-_La_morte_di_Cesare.jpg",
+  "leg": "La mort de César",
+  "par": "Vincenzo Camuccini",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "commeilvousplaira": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Orlando_Pins_Poems_on_the_Trees.jpg/960px-Orlando_Pins_Poems_on_the_Trees.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Orlando_Pins_Poems_on_the_Trees.jpg",
+  "leg": "Orlando accroche ses poèmes aux arbres",
+  "par": "Hugh Thomson",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "romeo": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Frank_Bernard_Dicksee_-_Romeo_and_Juliet%2C_1884.jpg/960px-Frank_Bernard_Dicksee_-_Romeo_and_Juliet%2C_1884.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Frank_Bernard_Dicksee_-_Romeo_and_Juliet,_1884.jpg",
+  "leg": "Roméo et Juliette, 1884",
+  "par": "Frank Dicksee",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "psaume77": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Getty_center_psalter_Ms66_-_f108_Initial_D.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Getty_center_psalter_Ms66_-_f108_Initial_D.jpg",
+  "leg": "Un psautier (recueil de psaumes) du Moyen Âge",
+  "par": "Maître du psautier d’Ingeburge",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "psaume40": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/9/91/King_David_Playing_the_Harp%2C_The_Luttrell_Psalter%2C_1325-1340_%2835647561753%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:King_David_Playing_the_Harp,_The_Luttrell_Psalter,_1325-1340_(35647561753).jpg",
+  "leg": "Le roi David à la harpe, psautier de Luttrell, 14e siècle",
+  "par": "auteur inconnu",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "paques": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Piero_della_Francesca_-_Resurrection_-_WGA17609.jpg/960px-Piero_della_Francesca_-_Resurrection_-_WGA17609.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Piero_della_Francesca_-_Resurrection_-_WGA17609.jpg",
+  "leg": "La Résurrection",
+  "par": "Piero della Francesca",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "westsidestory": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Harlem_Fire_Escape_%284593626520%29.jpg/960px-Harlem_Fire_Escape_%284593626520%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Harlem_Fire_Escape_(4593626520).jpg",
+  "leg": "Des escaliers de secours à New York",
+  "par": "Paul Sableman",
+  "lic": "CC BY 2.0",
+  "licurl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "solidarnosc": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Gdansk_Stocznia_Gdanska_brama_nr_2_2024.jpg/960px-Gdansk_Stocznia_Gdanska_brama_nr_2_2024.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gdansk_Stocznia_Gdanska_brama_nr_2_2024.jpg",
+  "leg": "L’entrée des chantiers navals de Gdańsk en 2024",
+  "par": "Adrian Tync",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "attica": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Attica%2C_New_York_%28Correctional_Facility%29.jpg/960px-Attica%2C_New_York_%28Correctional_Facility%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Attica,_New_York_(Correctional_Facility).jpg",
+  "leg": "La prison d’Attica",
+  "par": "Jayu",
+  "lic": "CC BY-SA 2.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "isaie40": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Great_Isaiah_Scroll_Ch53.jpg/960px-Great_Isaiah_Scroll_Ch53.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll_Ch53.jpg",
+  "leg": "Le grand rouleau d’Isaïe, un manuscrit antique (ici, le chapitre 53)",
+  "par": "photo d’Ardon Bar-Hama",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "tomsawyer": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Tom_Sawyer_1876_frontispiece.jpg/960px-Tom_Sawyer_1876_frontispiece.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tom_Sawyer_1876_frontispiece.jpg",
+  "leg": "Tom Sawyer dans l’édition de 1876",
+  "par": "True Williams",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "nicemorning": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/1950_Ferrari_166_MM_Touring_Barchetta_Goodwood%2C_2009_%2801%29.jpg/960px-1950_Ferrari_166_MM_Touring_Barchetta_Goodwood%2C_2009_%2801%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1950_Ferrari_166_MM_Touring_Barchetta_Goodwood,_2009_(01).jpg",
+  "leg": "Une Ferrari 166 MM Barchetta, la voiture de la chanson",
+  "par": "Bahnfrend",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "usa": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Whelan%27s_Drug_Store%2C_44th_Street_and_Eighth_Avenue%2C_Manhattan_%28NYPL_b13668355-482744%29.jpg/960px-Whelan%27s_Drug_Store%2C_44th_Street_and_Eighth_Avenue%2C_Manhattan_%28NYPL_b13668355-482744%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Whelan%27s_Drug_Store,_44th_Street_and_Eighth_Avenue,_Manhattan_(NYPL_b13668355-482744).jpg",
+  "leg": "Un commerce de New York dans les années 1930",
+  "par": "Berenice Abbott",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "moonchild": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Caspar_David_Friedrich_-_Mondaufgang_%C3%BCber_dem_Meer.jpg/960px-Caspar_David_Friedrich_-_Mondaufgang_%C3%BCber_dem_Meer.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Mondaufgang_%C3%BCber_dem_Meer.jpg",
+  "leg": "Lever de lune sur la mer (image d’ambiance)",
+  "par": "Caspar David Friedrich",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "carousel": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Antique_carousel_horse.jpg/960px-Antique_carousel_horse.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Antique_carousel_horse.jpg",
+  "leg": "Un ancien cheval de manège",
+  "par": "EWilson",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "yyz": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/YYZ_Aerial.jpg/960px-YYZ_Aerial.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:YYZ_Aerial.jpg",
+  "leg": "L’aéroport de Toronto vu du ciel",
+  "par": "Buffyjossdollhouse",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "spanishcity": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Spanish_City%2C_Whitley_Bay_%28geograph_7492725%29.jpg/960px-Spanish_City%2C_Whitley_Bay_%28geograph_7492725%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Spanish_City,_Whitley_Bay_(geograph_7492725).jpg",
+  "leg": "La Spanish City aujourd’hui",
+  "par": "Geoff Holland",
+  "lic": "CC BY-SA 2.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "watertalk": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Drop-of-water-condensation-pattern-backgrounds-textures.jpg/960px-Drop-of-water-condensation-pattern-backgrounds-textures.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Drop-of-water-condensation-pattern-backgrounds-textures.jpg",
+  "leg": "Des gouttes d’eau (image d’ambiance)",
+  "par": "Rupert Kittinger-Sereinig",
+  "lic": "CC0",
+  "licurl": "https://creativecommons.org/publicdomain/zero/1.0/"
+ }
+};
+// Vidéo officielle de l’album et image de la référence principale
+const YT={
+ "aqua": [
+  "rzguy0yAmIo",
+  "tempete",
+  "L’album complet, remixé en 2020, sur la chaîne officielle du groupe."
+ ],
+ "war": [
+  "nGWZYA4gwFc",
+  "bloodysunday",
+  "Le lecteur joue « Seconds »."
+ ],
+ "nyc": [
+  "GlwuwEx2zLA",
+  "attica",
+  "Le lecteur joue « New York City »."
+ ],
+ "ireland": [
+  "P_O3cCs9qmM",
+  "bloodysunday",
+  "L’image du lecteur est celle de l’album Wild Life, réédité en 2018 avec ce titre en plus."
+ ],
+ "seventhson": [
+  "ZjphaXXEU9o",
+  "moonchild",
+  "Le lecteur joue « Seventh Son of a Seventh Son »."
+ ],
+ "moving": [
+  "QJ4-9tAf9UQ",
+  "tomsawyer",
+  "Le lecteur joue « Tom Sawyer »."
+ ],
+ "movies": [
+  "67bIRyqCcrM",
+  "romeo",
+  "Le lecteur joue « Solid Rock »."
+ ]
+};

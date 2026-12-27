@@ -1,0 +1,3546 @@
+// Tout le contenu de l’appli. Pour ajouter un album : une entrée dans albums, ses morceaux dans chansons,
+// et au besoin un artiste, une référence et ses éléments. Une référence peut être un livre, un événement, un film,
+// un mythe, un lieu, une personne… : son champ genre décide où elle se range (auteur est facultatif).
+const DATA={
+ "artistes": {
+  "angra": {
+   "nom": "Angra",
+   "info": "Power métal progressif · Brésil",
+   "texte": "Groupe brésilien formé en 1991. Il mêle métal, musique classique et rythmes brésiliens, et aime les albums qui racontent une histoire.",
+   "liens": [
+    {
+     "titre": "Angra, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Angra_(groupe)",
+     "note": "En français"
+    }
+   ]
+  },
+  "u2": {
+   "nom": "U2",
+   "info": "Rock · Irlande",
+   "texte": "Groupe formé à Dublin en 1976 par des élèves d’une même école. La foi, la politique et l’Irlande traversent leurs premiers albums.",
+   "liens": [
+    {
+     "titre": "Site officiel de U2",
+     "url": "https://www.u2.com/",
+     "note": "En anglais"
+    },
+    {
+     "titre": "U2, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/U2",
+     "note": "En français"
+    }
+   ]
+  },
+  "lennon": {
+   "nom": "John Lennon et Yoko Ono",
+   "info": "Rock · Royaume-Uni, Japon, États-Unis",
+   "texte": "Installé à New York après les Beatles, le couple écrit au début des années 1970 des chansons aussi directes que des tracts.",
+   "liens": [
+    {
+     "titre": "Site officiel de John Lennon",
+     "url": "https://www.johnlennon.com/",
+     "note": "En anglais"
+    },
+    {
+     "titre": "John Lennon, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/John_Lennon",
+     "note": "En français"
+    },
+    {
+     "titre": "Yoko Ono, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Yoko_Ono",
+     "note": "En français"
+    }
+   ]
+  },
+  "wings": {
+   "nom": "Wings",
+   "info": "Rock · Royaume-Uni",
+   "texte": "Le groupe que Paul McCartney forme avec sa femme Linda après les Beatles.",
+   "liens": [
+    {
+     "titre": "Site officiel de Paul McCartney",
+     "url": "https://www.paulmccartney.com/",
+     "note": "En anglais"
+    },
+    {
+     "titre": "Wings, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Wings_(groupe)",
+     "note": "En français"
+    }
+   ]
+  },
+  "maiden": {
+   "nom": "Iron Maiden",
+   "info": "Heavy métal · Angleterre",
+   "texte": "Formé par Steve Harris en 1975. Histoire, littérature et mythologie nourrissent une grande partie de leurs chansons.",
+   "liens": [
+    {
+     "titre": "Site officiel d’Iron Maiden",
+     "url": "https://www.ironmaiden.com/",
+     "note": "En anglais"
+    },
+    {
+     "titre": "Iron Maiden, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Iron_Maiden",
+     "note": "En français"
+    }
+   ]
+  },
+  "rush": {
+   "nom": "Rush",
+   "info": "Rock progressif · Canada",
+   "texte": "Trio de Toronto. Le batteur Neil Peart, grand lecteur, écrivait presque toutes les paroles.",
+   "liens": [
+    {
+     "titre": "Site officiel de Rush",
+     "url": "https://www.rush.com/",
+     "note": "En anglais"
+    },
+    {
+     "titre": "Rush, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Rush_(groupe)",
+     "note": "En français"
+    }
+   ]
+  },
+  "direstraits": {
+   "nom": "Dire Straits",
+   "info": "Rock · Royaume-Uni",
+   "texte": "Le groupe de Mark Knopfler, guitariste, chanteur et parolier.",
+   "liens": [
+    {
+     "titre": "Site officiel de Mark Knopfler",
+     "url": "https://www.markknopfler.com/",
+     "note": "En anglais"
+    },
+    {
+     "titre": "Dire Straits, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Dire_Straits",
+     "note": "En français"
+    }
+   ]
+  }
+ },
+ "albums": {
+  "aqua": {
+   "titre": "Aqua",
+   "artiste": "angra",
+   "annee": 2010,
+   "info": "Septième album studio",
+   "texte": "Un ami du groupe voulait tirer une bande dessinée de La Tempête et leur a raconté la pièce. Fascinés, les musiciens l’ont lue, en ont discuté, puis ont écrit les paroles à plusieurs.",
+   "sources": [
+    "sot",
+    "bl"
+   ],
+   "couleur": "#ff8a70"
+  },
+  "war": {
+   "titre": "War",
+   "artiste": "u2",
+   "annee": 1983,
+   "info": "Troisième album studio",
+   "couleur": "#e0554a"
+  },
+  "nyc": {
+   "titre": "Some Time in New York City",
+   "artiste": "lennon",
+   "annee": 1972,
+   "info": "Double album ; ici, le disque studio",
+   "couleur": "#e8d9a8"
+  },
+  "ireland": {
+   "titre": "Give Ireland Back to the Irish",
+   "artiste": "wings",
+   "annee": 1972,
+   "info": "Single",
+   "couleur": "#7fc08a"
+  },
+  "seventhson": {
+   "titre": "Seventh Son of a Seventh Son",
+   "artiste": "maiden",
+   "annee": 1988,
+   "info": "Septième album studio",
+   "couleur": "#8fd0ea",
+   "texte": "Un album-concept, au fil assez libre. Steve Harris lit un roman sur le septième fils d’un septième fils, à qui le folklore prête des pouvoirs. Il en parle à Bruce Dickinson, qui propose d’en tirer tout un disque.",
+   "sources": [
+    "wss7",
+    "lou"
+   ]
+  },
+  "moving": {
+   "titre": "Moving Pictures",
+   "artiste": "rush",
+   "annee": 1981,
+   "info": "Huitième album studio",
+   "couleur": "#d9573c"
+  },
+  "movies": {
+   "titre": "Making Movies",
+   "artiste": "direstraits",
+   "annee": 1980,
+   "info": "Troisième album studio",
+   "couleur": "#e6a4b8"
+  }
+ },
+ "references": {
+  "bloodysunday": {
+   "titre": "Le Bloody Sunday de Derry",
+   "genre": "Événements",
+   "info": "30 janvier 1972 · Irlande du Nord",
+   "texte": "Des soldats britanniques tirent sur des civils pendant une marche pour les droits civiques en Irlande du Nord. Treize personnes meurent.",
+   "sources": [
+    "sav",
+    "sv2",
+    "jud",
+    "cain",
+    "wbs"
+   ],
+   "sections": [
+    {
+     "t": "Avant",
+     "x": "L’Irlande du Nord fait partie du Royaume-Uni. Une partie de la population veut y rester, l’autre veut rejoindre la République d’Irlande. À la fin des années 1960, la minorité catholique proteste contre des discriminations, par exemple dans le découpage électoral et l’attribution des logements publics. La violence monte et l’armée britannique est déployée en 1969. L’Irlande du Nord a alors son propre gouvernement, dominé par les unionistes. En août 1971, il commence à faire emprisonner des gens sans procès."
+    },
+    {
+     "t": "Ce jour-là",
+     "x": "Le dimanche 30 janvier 1972, des milliers de personnes marchent à Derry contre ces emprisonnements, malgré l’interdiction de manifester. Des parachutistes entrent dans le Bogside, un quartier catholique, et ouvrent le feu. Treize personnes sont tuées et au moins quinze autres sont blessées."
+    },
+    {
+     "t": "Après",
+     "x": "La colère est immense et l’IRA gagne des appuis. En mars, Londres suspend le gouvernement nord-irlandais et dirige directement la région. Une première enquête donne surtout raison aux soldats. La seconde, publiée en 2010 après douze ans de travail, conclut l’inverse : aucune des personnes touchées ne menaçait la vie des soldats. Elle relève quelques tirs de républicains, mais juge qu’ils ne justifiaient pas ceux de l’armée. Le premier ministre britannique, David Cameron, s’excuse au nom du gouvernement et du pays."
+    },
+    {
+     "t": "Le procès de 2025",
+     "x": "Un ancien parachutiste, appelé « Soldat F », est jugé à Belfast pour deux meurtres et cinq tentatives de meurtre. Il est acquitté le 23 octobre 2025. Le juge estime que les preuves contre lui ne sont pas assez fiables, tout en constatant que des soldats ont tiré sans justification sur des civils non armés."
+    }
+   ],
+   "mots": [
+    [
+     "Unionistes",
+     "Ceux qui veulent que l’Irlande du Nord reste dans le Royaume-Uni. Ce sont surtout des protestants.",
+     "https://fr.wikipedia.org/wiki/Unionisme_en_Irlande"
+    ],
+    [
+     "Nationalistes",
+     "Ceux qui veulent que toute l’île d’Irlande forme un seul pays. Ce sont surtout des catholiques.",
+     "https://fr.wikipedia.org/wiki/Nationalisme_irlandais"
+    ],
+    [
+     "Républicains",
+     "Les nationalistes les plus radicaux. Ils veulent le départ des Britanniques et une république sur toute l’île. Une partie d’entre eux a pris les armes.",
+     "https://fr.wikipedia.org/wiki/Républicanisme_irlandais"
+    ],
+    [
+     "Loyalistes",
+     "Les unionistes les plus radicaux. Une partie d’entre eux a aussi pris les armes.",
+     "https://fr.wikipedia.org/wiki/Loyalisme_d%27Ulster"
+    ],
+    [
+     "L’IRA",
+     "Groupe armé républicain et clandestin. Il a posé des bombes et tué des soldats, des policiers et aussi des civils. En face, des groupes armés loyalistes ont également tué des civils.",
+     "https://fr.wikipedia.org/wiki/Armée_républicaine_irlandaise_provisoire"
+    ],
+    [
+     "Les Troubles",
+     "Le nom donné à ce conflit, qui va de la fin des années 1960 jusqu’à l’accord de paix de 1998.",
+     "https://fr.wikipedia.org/wiki/Conflit_nord-irlandais"
+    ],
+    [
+     "Prison sans procès",
+     "À partir d’août 1971, des suspects sont enfermés sans passer devant un juge. On appelle cela l’internement. C’est contre cela que les gens marchaient.",
+     "https://fr.wikipedia.org/wiki/Opération_Demetrius"
+    ],
+    [
+     "Derry ou Londonderry",
+     "Deux noms pour la même ville. Les nationalistes disent plutôt Derry, les unionistes plutôt Londonderry.",
+     "https://fr.wikipedia.org/wiki/Londonderry"
+    ],
+    [
+     "Treize ou quatorze morts ?",
+     "Un blessé, John Johnston, meurt en juin 1972. Sa famille y voit une conséquence de cette journée, et beaucoup le comptent comme la quatorzième victime. L’enquête de 2010 conclut plutôt qu’il est mort d’une tumeur au cerveau, sans lien avec ses blessures.",
+     "https://fr.wikipedia.org/wiki/Bloody_Sunday_(1972)"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Bloody Sunday (1972), Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Bloody_Sunday_(1972)",
+     "note": "Le plus complet, en français"
+    },
+    {
+     "titre": "Museum of Free Derry",
+     "url": "https://museumoffreederry.org/learn?slide=4",
+     "note": "Le musée local, géré par une association dont font partie des proches des victimes ; en anglais"
+    },
+    {
+     "titre": "Conclusions de l’enquête de 2010",
+     "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/279167/0030.pdf",
+     "note": "Document officiel britannique, en anglais"
+    },
+    {
+     "titre": "Discours de David Cameron, 2010",
+     "url": "https://www.gov.uk/government/news/pm-statement-on-saville-inquiry",
+     "note": "Les excuses officielles, en anglais"
+    },
+    {
+     "titre": "Bloody Sunday, film de Paul Greengrass, 2002",
+     "url": "https://www.imdb.com/title/tt0280491/",
+     "note": "Reconstitution de la journée"
+    }
+   ]
+  },
+  "tempete": {
+   "titre": "La Tempête",
+   "genre": "Théâtre",
+   "auteur": "shakespeare",
+   "info": "Pièce · vers 1611",
+   "texte": "Un magicien exilé sur une île tient enfin ses ennemis à sa merci. Va-t-il se venger ou pardonner ?",
+   "sections": [
+    {
+     "t": "Avant la pièce",
+     "x": "Prospero était duc de Milan. Plongé dans ses livres, il laisse son frère Antonio gouverner, et celui-ci lui vole sa place avec l’aide du roi de Naples. Prospero et sa fille Miranda, encore toute petite, sont abandonnés en mer. Ils arrivent sur une île où vivent l’esprit Ariel et Caliban."
+    },
+    {
+     "t": "L’histoire",
+     "x": "Douze ans plus tard, le navire de ses ennemis passe au large. Prospero demande à Ariel de déclencher une tempête. Les naufragés se croient seuls survivants et errent sur l’île. Ferdinand, le fils du roi, tombe amoureux de Miranda. Pendant ce temps, Caliban prépare un complot contre son maître avec deux ivrognes."
+    },
+    {
+     "t": "La fin",
+     "x": "Prospero a tous ses ennemis entre les mains et choisit de pardonner. Il approuve les fiançailles de Miranda et de Ferdinand, libère Ariel, renonce à la magie et se prépare à rentrer à Milan. Dans les derniers vers, il demande au public de le libérer à son tour par ses applaudissements.",
+     "fin": 1
+    }
+   ],
+   "mots": [
+    [
+     "Un duc",
+     "Un noble de très haut rang. Dans la pièce, il dirige Milan, qui est alors un petit État à part entière.",
+     "https://fr.wikipedia.org/wiki/Duché_de_Milan"
+    ],
+    [
+     "L’épilogue",
+     "Un petit discours au public, une fois l’histoire finie.",
+     "https://fr.wikipedia.org/wiki/Épilogue"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "La Tempête, Wikisource",
+     "url": "https://fr.wikisource.org/wiki/La_Temp%C3%AAte_(Shakespeare,_trad._Hugo)",
+     "note": "Texte complet en français, gratuit (traduction du 19e siècle)"
+    },
+    {
+     "titre": "La Tempête, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/La_Tempête_(Shakespeare)",
+     "note": "Résumé détaillé, en français"
+    },
+    {
+     "titre": "The Tempest, MIT",
+     "url": "http://shakespeare.mit.edu/tempest/full.html",
+     "note": "Texte original en anglais"
+    }
+   ]
+  },
+  "cesar": {
+   "titre": "Jules César",
+   "genre": "Théâtre",
+   "auteur": "shakespeare",
+   "info": "Pièce · vers 1599",
+   "texte": "Pour sauver la République, des sénateurs assassinent César. Un discours suffit à retourner tout Rome contre eux.",
+   "sections": [
+    {
+     "t": "L’histoire",
+     "x": "César rentre à Rome en vainqueur. Des sénateurs craignent qu’il devienne roi. Cassius convainc Brutus, pourtant ami de César, de se joindre au complot. César est poignardé au Sénat le jour des ides de mars."
+    },
+    {
+     "t": "Le discours",
+     "x": "Brutus explique son geste à la foule, qui l’approuve. Il laisse ensuite Marc Antoine parler à son tour. Antoine répète que Brutus est « un homme honorable », avec de plus en plus d’ironie, montre le corps et lit le testament de César. La foule se soulève. La phrase qu’Iron Maiden a prise comme titre vient du début de ce discours."
+    },
+    {
+     "t": "La fin",
+     "x": "La guerre civile éclate. Brutus et Cassius sont vaincus à Philippes et meurent. Devant le corps de Brutus, Antoine reconnaît qu’il était le plus noble de tous.",
+     "fin": 1
+    }
+   ],
+   "mots": [
+    [
+     "Les ides de mars",
+     "Le 15 mars, chez les Romains. Le vrai César a été assassiné ce jour-là, en 44 avant notre ère.",
+     "https://fr.wikipedia.org/wiki/Ides_de_mars"
+    ],
+    [
+     "La République romaine",
+     "L’époque où Rome n’avait plus de roi. Des élus et le Sénat dirigeaient.",
+     "https://fr.wikipedia.org/wiki/République_romaine"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Jules César, Projet Gutenberg",
+     "url": "https://www.gutenberg.org/ebooks/15847",
+     "note": "Texte complet en français, gratuit (traduction de François Guizot)"
+    },
+    {
+     "titre": "Jules César, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Jules_César_(Shakespeare)",
+     "note": "Résumé, en français"
+    },
+    {
+     "titre": "Julius Caesar, MIT",
+     "url": "http://shakespeare.mit.edu/julius_caesar/full.html",
+     "note": "Texte original en anglais"
+    }
+   ]
+  },
+  "commeilvousplaira": {
+   "titre": "Comme il vous plaira",
+   "genre": "Théâtre",
+   "auteur": "shakespeare",
+   "info": "Pièce · vers 1599",
+   "texte": "Chassés de la cour, des exilés se réfugient en forêt, où l’on se déguise, on philosophe et on tombe amoureux.",
+   "sections": [
+    {
+     "t": "L’histoire",
+     "x": "Un duc a été chassé par son frère et vit dans la forêt d’Arden avec quelques fidèles. Sa fille Rosalinde est bannie à son tour. Elle s’enfuit déguisée en garçon avec sa cousine Célia. En forêt, elle retrouve Orlando, qui l’aime et accroche des poèmes aux arbres. Sans se dévoiler, elle lui propose de s’entraîner à lui faire la cour."
+    },
+    {
+     "t": "La tirade",
+     "x": "Jaques, un compagnon du duc, observe tout ce monde avec mélancolie. Il compare la vie à une pièce en sept actes, du nourrisson au vieillard. C’est ce passage que Rush paraphrase."
+    },
+    {
+     "t": "La fin",
+     "x": "Rosalinde révèle son identité et quatre couples se marient. Le frère usurpateur se repent et rend le duché. Jaques, lui, refuse la fête et s’en va.",
+     "fin": 1
+    }
+   ],
+   "mots": [
+    [
+     "Une pastorale",
+     "Une histoire qui se passe à la campagne, dans une nature de rêve, loin de la ville et de la cour.",
+     "https://fr.wikipedia.org/wiki/Poésie_pastorale"
+    ],
+    [
+     "Une tirade",
+     "Un long passage dit d’un trait par un seul personnage.",
+     "https://fr.wikipedia.org/wiki/Tirade"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Comme il vous plaira, Wikisource",
+     "url": "https://fr.wikisource.org/wiki/Comme_il_vous_plaira_(trad._Hugo)",
+     "note": "Texte complet en français, gratuit (traduction du 19e siècle)"
+    },
+    {
+     "titre": "Comme il vous plaira, World History Encyclopedia",
+     "url": "https://www.worldhistory.org/trans/fr/1-24451/comme-il-vous-plaira/",
+     "note": "Article clair, en français"
+    },
+    {
+     "titre": "As You Like It, MIT",
+     "url": "http://shakespeare.mit.edu/asyoulikeit/full.html",
+     "note": "Texte original en anglais"
+    }
+   ]
+  },
+  "romeo": {
+   "titre": "Roméo et Juliette",
+   "genre": "Théâtre",
+   "auteur": "shakespeare",
+   "info": "Pièce · vers 1595",
+   "texte": "À Vérone, deux jeunes gens de familles ennemies s’aiment et se marient en secret.",
+   "sections": [
+    {
+     "t": "L’histoire",
+     "x": "Roméo Montaigu se glisse à un bal chez les Capulet, la famille ennemie, et tombe amoureux de Juliette. Ils se marient en secret dès le lendemain. Mais une bagarre éclate : Tybalt, cousin de Juliette, tue Mercutio, l’ami de Roméo, et Roméo tue Tybalt. Il est banni de la ville."
+    },
+    {
+     "t": "La fin",
+     "x": "Pour échapper à un mariage forcé, Juliette se fait passer pour morte. Le message qui devait prévenir Roméo n’arrive jamais. Il la croit perdue, et les deux amants meurent. Leurs familles se réconcilient, trop tard.",
+     "fin": 1
+    }
+   ],
+   "mots": [
+    [
+     "« Wherefore art thou Romeo? »",
+     "Juliette ne demande pas où est Roméo. « Wherefore » veut dire « pourquoi » : pourquoi faut-il qu’il soit un Montaigu ?"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Roméo et Juliette, Wikisource",
+     "url": "https://fr.wikisource.org/wiki/Roméo_et_Juliette_(trad._Hugo)",
+     "note": "Texte complet en français, gratuit (traduction du 19e siècle)"
+    },
+    {
+     "titre": "Roméo et Juliette, World History Encyclopedia",
+     "url": "https://www.worldhistory.org/trans/fr/1-24216/romeo-et-juliette/",
+     "note": "Article clair, en français"
+    },
+    {
+     "titre": "Romeo and Juliet, MIT",
+     "url": "http://shakespeare.mit.edu/romeo_juliet/full.html",
+     "note": "Texte original en anglais"
+    }
+   ]
+  },
+  "psaume77": {
+   "titre": "Le psaume 77",
+   "genre": "Textes sacrés",
+   "auteur": "bible",
+   "info": "Poème biblique",
+   "texte": "Un homme en détresse doute de Dieu, puis reprend confiance.",
+   "sections": [
+    {
+     "t": "Ce qu’il dit",
+     "x": "La nuit, un homme n’arrive ni à dormir ni à se consoler. Il se demande si Dieu l’a oublié. Puis il se rappelle les prodiges du passé, et sa plainte devient un chant d’admiration."
+    },
+    {
+     "t": "L’image des eaux",
+     "x": "À la fin, les eaux voient Dieu et se mettent à trembler, au milieu du tonnerre et des éclairs. Le texte évoque la traversée de la mer par le peuple de Moïse. Le verset sur les eaux, en latin, donne son titre à l’ouverture d’Aqua."
+    }
+   ],
+   "mots": [
+    [
+     "Un psaume",
+     "Un poème religieux, fait pour être chanté ou prié. La Bible en contient 150.",
+     "https://fr.wikipedia.org/wiki/Psaume"
+    ],
+    [
+     "La Vulgate",
+     "La Bible traduite en latin, à la fin de l’Antiquité. Ce psaume y porte le numéro 76.",
+     "https://fr.wikipedia.org/wiki/Vulgate"
+    ],
+    [
+     "Pourquoi le numéro change",
+     "Selon les Bibles, le même psaume peut avoir un numéro de plus ou de moins.",
+     "https://fr.wikipedia.org/wiki/Livre_des_Psaumes"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Psaume 77, Lueur",
+     "url": "https://lueur.org/bible/psaumes77",
+     "note": "Texte en français (traduction Segond)"
+    }
+   ]
+  },
+  "psaume40": {
+   "titre": "Le psaume 40",
+   "genre": "Textes sacrés",
+   "auteur": "bible",
+   "info": "Poème biblique",
+   "texte": "Quelqu’un remercie Dieu de l’avoir sorti d’un mauvais pas, puis l’appelle encore à l’aide.",
+   "sections": [
+    {
+     "t": "Ce qu’il dit",
+     "x": "Celui qui parle a attendu avec patience, et Dieu l’a tiré d’une fosse boueuse pour le poser sur un rocher. Il a maintenant un « chant nouveau » à chanter. Mais la fin est plus inquiète : ses malheurs continuent et il demande à Dieu de se hâter."
+    }
+   ],
+   "mots": [
+    [
+     "Un psaume",
+     "Un poème religieux, fait pour être chanté ou prié. La Bible en contient 150.",
+     "https://fr.wikipedia.org/wiki/Psaume"
+    ],
+    [
+     "Pourquoi le numéro change",
+     "Selon les Bibles, le même psaume peut avoir un numéro de plus ou de moins.",
+     "https://fr.wikipedia.org/wiki/Livre_des_Psaumes"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Psaume 40, Lueur",
+     "url": "https://lueur.org/bible/psaumes40",
+     "note": "Texte en français (traduction Segond)"
+    },
+    {
+     "titre": "Bono sur les psaumes, PBS",
+     "url": "https://www.pbs.org/wnet/religionandethics/2002/03/01/web-exclusive-bono/18979",
+     "note": "Extrait de son introduction, en anglais"
+    }
+   ]
+  },
+  "paques": {
+   "titre": "Le dimanche de Pâques",
+   "genre": "Textes sacrés",
+   "auteur": "bible",
+   "info": "Récit des Évangiles",
+   "texte": "Les chrétiens y célèbrent la résurrection de Jésus, au centre de leur foi.",
+   "sections": [
+    {
+     "t": "Le récit",
+     "x": "Selon les Évangiles, Jésus est crucifié à Jérusalem. Le troisième jour, des femmes trouvent son tombeau vide, puis il apparaît à ses proches. Pour les chrétiens, c’est la victoire de la vie sur la mort."
+    },
+    {
+     "t": "Pourquoi U2 y pense",
+     "x": "En Irlande du Nord, le conflit portait sur l’appartenance au Royaume-Uni, mais un camp était surtout protestant et l’autre surtout catholique. Or tous célèbrent Pâques. Bono voulait donc opposer un dimanche de mort à un dimanche de vie."
+    }
+   ],
+   "mots": [
+    [
+     "Les Évangiles",
+     "Les quatre livres de la Bible qui racontent la vie de Jésus.",
+     "https://fr.wikipedia.org/wiki/Évangile"
+    ],
+    [
+     "Catholiques",
+     "Les chrétiens qui reconnaissent l’autorité du pape.",
+     "https://fr.wikipedia.org/wiki/Catholicisme"
+    ],
+    [
+     "Protestants",
+     "Les chrétiens dont les Églises se sont séparées du pape au 16e siècle.",
+     "https://fr.wikipedia.org/wiki/Protestantisme"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Pâques au Canada, L’Encyclopédie canadienne",
+     "url": "https://www.thecanadianencyclopedia.ca/fr/article/paques-au-canada",
+     "note": "Sens de la fête et coutumes au Canada, en français"
+    },
+    {
+     "titre": "Pâques, World History Encyclopedia",
+     "url": "https://www.worldhistory.org/trans/fr/1-12554/paques/",
+     "note": "Plus complet, en français"
+    }
+   ]
+  },
+  "westsidestory": {
+   "titre": "West Side Story",
+   "genre": "Comédies musicales",
+   "info": "Comédie musicale · 1957",
+   "texte": "Roméo et Juliette, transposé dans le New York des années 1950.",
+   "sections": [
+    {
+     "t": "Qui l’a créée",
+     "x": "L’idée vient du chorégraphe Jerome Robbins. Leonard Bernstein signe la musique, Stephen Sondheim les paroles et Arthur Laurents le livret."
+    },
+    {
+     "t": "L’histoire",
+     "x": "Deux bandes de jeunes se disputent un quartier : les Jets, de jeunes Blancs nés aux États-Unis, et les Sharks, venus de Porto Rico. Tony, un ancien Jet, tombe amoureux de Maria, la sœur du chef des Sharks. « Somewhere » exprime l’espoir d’un endroit où s’aimer en paix."
+    },
+    {
+     "t": "La fin",
+     "x": "Tony est tué. Contrairement à Juliette, Maria survit, et c’est elle qui met les deux bandes devant leur haine.",
+     "fin": 1
+    }
+   ],
+   "mots": [
+    [
+     "Le livret",
+     "Ici, l’histoire et les dialogues parlés. Les paroles des chansons sont écrites à part, par Stephen Sondheim.",
+     "https://fr.wikipedia.org/wiki/Livret_(musique)"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "West Side Story, Larousse",
+     "url": "https://www.larousse.fr/encyclopedie/film/West_Side_Story/10750",
+     "note": "Sur le film de 1961, en français"
+    },
+    {
+     "titre": "West Side Story, site officiel",
+     "url": "https://www.westsidestory.com/timeline",
+     "note": "Chronologie, en anglais"
+    }
+   ]
+  },
+  "solidarnosc": {
+   "titre": "Solidarność et la loi martiale en Pologne",
+   "genre": "Événements",
+   "info": "1980-1983 · Pologne",
+   "texte": "Un syndicat ouvrier tient tête au pouvoir communiste. Le régime répond en envoyant l’armée dans les rues.",
+   "sources": [
+    "wmlp"
+   ],
+   "sections": [
+    {
+     "t": "Avant",
+     "x": "La Pologne est alors un pays communiste, sous l’influence de l’Union soviétique. Aucun syndicat indépendant du pouvoir n’y est permis. En août 1980, les ouvriers des chantiers navals de Gdańsk se mettent en grève. De cette grève naît Solidarność, « Solidarité », mené par l’électricien Lech Wałęsa. Le syndicat comptera jusqu’à dix millions de membres."
+    },
+    {
+     "t": "La loi martiale",
+     "x": "Le 13 décembre 1981, le général Jaruzelski met le pays sous le contrôle de l’armée. Couvre-feu, censure, téléphones sur écoute : des milliers d’opposants sont enfermés sans procès, dont Wałęsa. La loi martiale est levée en juillet 1983."
+    },
+    {
+     "t": "Après",
+     "x": "Wałęsa reçoit le prix Nobel de la paix en 1983. En 1989, des élections en partie libres mènent Solidarność au gouvernement. Wałęsa devient président l’année suivante."
+    }
+   ],
+   "mots": [
+    [
+     "La loi martiale",
+     "Une situation d’exception où l’armée remplace la police et où des libertés sont suspendues.",
+     "https://fr.wikipedia.org/wiki/Loi_martiale"
+    ],
+    [
+     "Un syndicat",
+     "Un groupe de travailleurs qui s’unissent pour défendre leurs droits.",
+     "https://fr.wikipedia.org/wiki/Syndicat"
+    ],
+    [
+     "Le bloc de l’Est",
+     "Les pays communistes d’Europe, liés à l’Union soviétique pendant la guerre froide.",
+     "https://fr.wikipedia.org/wiki/Guerre_froide"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Solidarność, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Solidarność",
+     "note": "En français"
+    },
+    {
+     "titre": "La loi martiale en Pologne, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/État_de_siège_en_Pologne_de_1981_à_1983",
+     "note": "En français"
+    },
+    {
+     "titre": "Lech Wałęsa, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Lech_Wałęsa",
+     "note": "En français"
+    }
+   ]
+  },
+  "attica": {
+   "titre": "La mutinerie de la prison d’Attica",
+   "genre": "Événements",
+   "info": "9 au 13 septembre 1971 · État de New York",
+   "texte": "Des prisonniers se révoltent contre leurs conditions de vie. La reprise de la prison par la force fait des dizaines de morts.",
+   "sources": [
+    "wari"
+   ],
+   "sections": [
+    {
+     "t": "Avant",
+     "x": "La prison d’Attica est surpeuplée. Les détenus passent 14 à 16 heures par jour en cellule. Ils dénoncent aussi le racisme des gardiens. Plus de la moitié d’entre eux sont noirs."
+    },
+    {
+     "t": "La mutinerie",
+     "x": "Le 9 septembre 1971, plus de mille détenus prennent le contrôle de la prison et retiennent 42 employés en otage. Un gardien, William Quinn, est mortellement blessé. Pendant quatre jours, on négocie. Les autorités acceptent une bonne partie des demandes, mais refusent l’amnistie."
+    },
+    {
+     "t": "L’assaut",
+     "x": "Le 13 septembre, le gouverneur Nelson Rockefeller fait donner l’assaut. Au total, 43 personnes meurent, des détenus et des employés de la prison. Presque toutes ont été tuées par les balles des forces de l’ordre."
+    }
+   ],
+   "mots": [
+    [
+     "Une mutinerie",
+     "Une révolte collective contre l’autorité, ici celle de la prison.",
+     "https://fr.wikipedia.org/wiki/Mutinerie"
+    ],
+    [
+     "L’amnistie",
+     "La promesse de ne pas poursuivre les gens en justice pour ce qu’ils ont fait.",
+     "https://fr.wikipedia.org/wiki/Amnistie"
+    ],
+    [
+     "Nelson Rockefeller",
+     "Le gouverneur de l’État de New York, donc le responsable politique de la prison.",
+     "https://fr.wikipedia.org/wiki/Nelson_Rockefeller"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "La mutinerie d’Attica, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Mutinerie_de_la_prison_d%27Attica",
+     "note": "En français"
+    },
+    {
+     "titre": "Attica Prison riot, Wikipédia",
+     "url": "https://en.wikipedia.org/wiki/Attica_Prison_riot",
+     "note": "Plus complet, en anglais"
+    }
+   ]
+  },
+  "soldiergirls": {
+   "titre": "Soldier Girls",
+   "genre": "Films",
+   "info": "Documentaire · 1981 · États-Unis",
+   "texte": "Une caméra suit de jeunes recrues américaines pendant leur formation militaire.",
+   "sources": [
+    "wsg"
+   ],
+   "sections": [
+    {
+     "t": "Le film",
+     "x": "Nick Broomfield et Joan Churchill filment pendant quatorze semaines des femmes qui font leurs classes à Fort Gordon, en Géorgie. L’entraînement est dur, et l’on voit plusieurs d’entre elles s’endurcir peu à peu."
+    }
+   ],
+   "mots": [
+    [
+     "Faire ses classes",
+     "Suivre la formation de base que reçoit tout nouveau soldat."
+    ],
+    [
+     "Un documentaire",
+     "Un film qui montre des faits et des gens réels, et non une histoire inventée.",
+     "https://fr.wikipedia.org/wiki/Documentaire"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Soldier Girls, Wikipédia",
+     "url": "https://en.wikipedia.org/wiki/Soldier_Girls",
+     "note": "En anglais"
+    },
+    {
+     "titre": "Soldier Girls, Film at Lincoln Center",
+     "url": "https://www.filmlinc.org/nyff2019/films/soldier-girls/",
+     "note": "En anglais"
+    }
+   ]
+  },
+  "isaie40": {
+   "titre": "Livre d’Isaïe, chapitre 40",
+   "genre": "Textes sacrés",
+   "info": "Ancien Testament · Bible",
+   "texte": "Un message de réconfort : ceux qui font confiance à Dieu retrouveront des forces.",
+   "auteur": "bible",
+   "sections": [
+    {
+     "t": "Ce qu’il dit",
+     "x": "Le chapitre s’adresse à un peuple épuisé. Même les jeunes se fatiguent et tombent, dit le texte, mais ceux qui espèrent en Dieu s’envoleront comme des aigles et courront sans se lasser."
+    }
+   ],
+   "mots": [
+    [
+     "Isaïe",
+     "Un prophète de la Bible, c’est-à-dire quelqu’un qui parle au nom de Dieu.",
+     "https://fr.wikipedia.org/wiki/Isaïe"
+    ],
+    [
+     "L’Ancien Testament",
+     "La première partie de la Bible chrétienne, celle d’avant Jésus.",
+     "https://fr.wikipedia.org/wiki/Ancien_Testament"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Isaïe 40, Lueur",
+     "url": "https://lueur.org/bible/esaie40",
+     "note": "Texte en français (traduction Segond)"
+    },
+    {
+     "titre": "Livre d’Isaïe, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Livre_d%27Isaïe",
+     "note": "En français"
+    }
+   ]
+  },
+  "tomsawyer": {
+   "titre": "Les Aventures de Tom Sawyer",
+   "genre": "Romans et nouvelles",
+   "info": "Mark Twain · Roman · 1876",
+   "texte": "Un garçon malin et rebelle fait les quatre cents coups au bord du Mississippi.",
+   "sections": [
+    {
+     "t": "L’histoire",
+     "x": "Vers 1844, dans une petite ville du Missouri, l’orphelin Tom Sawyer vit chez sa tante Polly. Il sèche l’école, joue des tours et rêve d’aventure avec son ami Huckleberry Finn. Une nuit, au cimetière, les deux garçons sont témoins d’un meurtre."
+    },
+    {
+     "t": "La fin",
+     "x": "Tom finit par dire la vérité au procès et sauve un innocent. Plus tard, Huck et lui découvrent un trésor.",
+     "fin": 1
+    }
+   ],
+   "mots": [
+    [
+     "Mark Twain",
+     "Écrivain américain, de son vrai nom Samuel Clemens. Il s’est inspiré de sa propre enfance.",
+     "https://fr.wikipedia.org/wiki/Mark_Twain"
+    ],
+    [
+     "Le Mississippi",
+     "Le grand fleuve qui traverse les États-Unis du nord au sud.",
+     "https://fr.wikipedia.org/wiki/Mississippi_(fleuve)"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Les Aventures de Tom Sawyer, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Aventures_de_Tom_Sawyer",
+     "note": "En français"
+    }
+   ]
+  },
+  "nicemorning": {
+   "titre": "A Nice Morning Drive",
+   "genre": "Romans et nouvelles",
+   "info": "Richard Foster · Nouvelle · 1973",
+   "texte": "Dans un futur obsédé par la sécurité, un homme sort sa vieille voiture de sport et se fait prendre en chasse.",
+   "sources": [
+    "nmd"
+   ],
+   "sections": [
+    {
+     "t": "L’histoire",
+     "x": "La nouvelle paraît dans un magazine automobile américain, Road & Track. Les lois ont imposé d’énormes voitures presque indestructibles. Leurs conducteurs s’amusent à percuter les vieux modèles. Un matin, Buzz sort sa petite MG décapotable, et deux de ces mastodontes le poursuivent."
+    },
+    {
+     "t": "La fin",
+     "x": "Buzz leur échappe de justesse, et les deux grosses voitures se percutent. Il répare la sienne, mais renonce à la conduire quand une nouvelle règle encore plus stricte s’annonce.",
+     "fin": 1
+    }
+   ],
+   "mots": [
+    [
+     "Une nouvelle",
+     "Une histoire courte, bien plus brève qu’un roman.",
+     "https://fr.wikipedia.org/wiki/Nouvelle"
+    ],
+    [
+     "Une barchetta",
+     "« Petit bateau » en italien. C’est une voiture de sport à deux places, sans toit. Neil Peart pensait à la Ferrari 166 MM.",
+     "https://fr.wikipedia.org/wiki/Barchetta"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "A Nice Morning Drive",
+     "url": "https://pwrwindows.2112.net/transcripts/19731100roadandtrack.htm",
+     "note": "La nouvelle, en anglais"
+    },
+    {
+     "titre": "La rencontre de Foster et de Peart, 2007",
+     "url": "https://www.rushisaband.com/blog/2007/07/13/1121/A-Nice-Morning-Drive-author-recounts-cycle-ride-with-Neil-Peart/",
+     "note": "En anglais"
+    }
+   ]
+  },
+  "usa": {
+   "titre": "La trilogie U.S.A.",
+   "genre": "Romans et nouvelles",
+   "info": "John Dos Passos · Trois romans · 1930-1936",
+   "texte": "Le portrait d’un pays entier, raconté comme un montage de cinéma.",
+   "sources": [
+    "wusa"
+   ],
+   "sections": [
+    {
+     "t": "Le livre",
+     "x": "Trois romans suivent douze personnages dans l’Amérique du début du 20e siècle. Dos Passos coupe leurs histoires avec des titres de journaux, des paroles de chansons et de courtes biographies de gens célèbres."
+    },
+    {
+     "t": "« L’Œil de la caméra »",
+     "x": "D’autres passages s’appellent « The Camera Eye ». L’auteur y livre ses propres souvenirs et impressions, comme s’il filmait ce qui lui passe par la tête."
+    }
+   ],
+   "mots": [
+    [
+     "Une trilogie",
+     "Une œuvre en trois parties.",
+     "https://fr.wikipedia.org/wiki/Trilogie"
+    ],
+    [
+     "Le courant de conscience",
+     "Une façon d’écrire qui suit les pensées comme elles viennent, sans les ranger.",
+     "https://fr.wikipedia.org/wiki/Courant_de_conscience"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "U.S.A., Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/U.S.A._(trilogie)",
+     "note": "En français"
+    },
+    {
+     "titre": "John Dos Passos, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/John_Dos_Passos",
+     "note": "En français"
+    }
+   ]
+  },
+  "septiemefils": {
+   "titre": "Le Septième Fils",
+   "genre": "Romans et nouvelles",
+   "info": "Orson Scott Card · Roman · 1987",
+   "texte": "Un enfant naît avec de grands pouvoirs, et une force obscure veut sa mort.",
+   "sections": [
+    {
+     "t": "L’histoire",
+     "x": "Dans une Amérique imaginaire du 19e siècle, la magie existe. Alvin est le septième fils d’un homme qui était lui-même un septième fils, ce qui lui promet des pouvoirs immenses. Une force mystérieuse, le Défaiseur, tente de le tuer dès sa naissance."
+    },
+    {
+     "t": "La légende",
+     "x": "Card reprend une vieille croyance, présente dans plusieurs pays. Selon les régions, le septième fils d’un septième fils est un guérisseur, un voyant ou un enfant maudit."
+    }
+   ],
+   "mots": [
+    [
+     "Le folklore",
+     "Les légendes et les croyances qu’un peuple se transmet.",
+     "https://fr.wikipedia.org/wiki/Folklore"
+    ],
+    [
+     "La fantasy",
+     "Un genre d’histoires où la magie fait partie du monde.",
+     "https://fr.wikipedia.org/wiki/Fantasy"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Le Septième Fils, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Septième_Fils",
+     "note": "En français"
+    },
+    {
+     "titre": "La légende du septième fils, Wikipédia",
+     "url": "https://en.wikipedia.org/wiki/Seventh_son_of_a_seventh_son",
+     "note": "En anglais"
+    }
+   ]
+  },
+  "moonchild": {
+   "titre": "Moonchild",
+   "genre": "Romans et nouvelles",
+   "info": "Aleister Crowley · Roman · écrit en 1917, publié en 1929",
+   "texte": "Deux camps de magiciens se font la guerre pour un enfant à naître.",
+   "sources": [
+    "wmoo"
+   ],
+   "sections": [
+    {
+     "t": "L’histoire",
+     "x": "Peu avant la Première Guerre mondiale, un magicien persuade une jeune femme de porter un enfant hors du commun, habité par un être surnaturel. Pour y arriver, il multiplie les rituels. Un groupe rival, voué à la magie noire, veut l’en empêcher."
+    },
+    {
+     "t": "L’auteur",
+     "x": "L’Anglais Aleister Crowley était écrivain et occultiste. Très controversé de son vivant, il a ensuite fasciné beaucoup de musiciens."
+    }
+   ],
+   "mots": [
+    [
+     "Un occultiste",
+     "Quelqu’un qui étudie ou pratique la magie et les sciences dites cachées.",
+     "https://fr.wikipedia.org/wiki/Occultisme"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Moonchild, Wikipédia",
+     "url": "https://en.wikipedia.org/wiki/Moonchild_(novel)",
+     "note": "En anglais"
+    },
+    {
+     "titre": "Aleister Crowley, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Aleister_Crowley",
+     "note": "En français"
+    }
+   ]
+  },
+  "carousel": {
+   "titre": "Carousel",
+   "genre": "Comédies musicales",
+   "info": "Comédie musicale · 1945",
+   "texte": "Une histoire d’amour qui commence sur un manège et finit mal.",
+   "sections": [
+    {
+     "t": "Qui l’a créée",
+     "x": "Richard Rodgers signe la musique, Oscar Hammerstein II le texte et les paroles. Le spectacle s’ouvre sur une valse de manège, « The Carousel Waltz »."
+    },
+    {
+     "t": "L’histoire",
+     "x": "En 1873, sur la côte est des États-Unis, l’ouvrière Julie tombe amoureuse de Billy, qui travaille dans une fête foraine. Ils perdent tous deux leur emploi. Quand Julie attend un enfant, Billy se laisse entraîner dans un vol."
+    },
+    {
+     "t": "La fin",
+     "x": "Le vol échoue et Billy meurt. Des années plus tard, il obtient de revenir une journée sur terre pour aider sa fille.",
+     "fin": 1
+    }
+   ],
+   "mots": [
+    [
+     "Une valse",
+     "Une danse à trois temps, celle qu’on entend souvent sur les manèges.",
+     "https://fr.wikipedia.org/wiki/Valse"
+    ],
+    [
+     "Broadway",
+     "Le quartier des grands théâtres de New York.",
+     "https://fr.wikipedia.org/wiki/Broadway_(théâtres)"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Carousel, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Carousel_(comédie_musicale)",
+     "note": "En français"
+    },
+    {
+     "titre": "Carousel, Wikipédia",
+     "url": "https://en.wikipedia.org/wiki/Carousel_(musical)",
+     "note": "Plus complet, en anglais"
+    }
+   ]
+  },
+  "yyz": {
+   "titre": "L’aéroport Pearson de Toronto",
+   "genre": "Lieux",
+   "info": "Toronto · Canada",
+   "texte": "L’aéroport de la ville de Rush. Son code, sur les étiquettes de bagages, est YYZ.",
+   "sections": [
+    {
+     "t": "Le code",
+     "x": "Chaque aéroport a un code de trois lettres. Celui de Toronto est YYZ. Une balise le diffuse en morse pour guider les avions : Y se dit « trait, point, trait, trait », et Z « trait, trait, point, point ». C’est ce rythme que Rush a mis en musique."
+    }
+   ],
+   "mots": [
+    [
+     "Le morse",
+     "Un code qui remplace les lettres par des sons courts et des sons longs.",
+     "https://fr.wikipedia.org/wiki/Code_Morse_international"
+    ],
+    [
+     "Le code IATA",
+     "Le code de trois lettres qui désigne un aéroport.",
+     "https://fr.wikipedia.org/wiki/Code_IATA_des_aéroports"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Aéroport Pearson, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Aéroport_international_Pearson_de_Toronto",
+     "note": "En français"
+    }
+   ]
+  },
+  "spanishcity": {
+   "titre": "Spanish City",
+   "genre": "Lieux",
+   "info": "Whitley Bay · Angleterre",
+   "texte": "Une ancienne fête foraine au bord de la mer, dans le nord-est de l’Angleterre. Mark Knopfler a grandi tout près.",
+   "sources": [
+    "wspc",
+    "sftol"
+   ],
+   "sections": [
+    {
+     "t": "Le lieu",
+     "x": "Le bâtiment, reconnaissable à son grand dôme, ouvre en 1910 près de Newcastle. On y trouve une salle de concert, puis une salle de bal et une fête foraine."
+    },
+    {
+     "t": "Knopfler et la fête",
+     "x": "Knopfler a raconté que c’est là qu’il a entendu pour la première fois du rock joué très fort. Après la sortie de la chanson, on la passait chaque matin à l’ouverture."
+    },
+    {
+     "t": "Aujourd’hui",
+     "x": "La fête foraine a fermé à la fin des années 1990, puis le bâtiment au début des années 2000. Restauré, il a rouvert en 2018, avec des restaurants."
+    }
+   ],
+   "mots": [
+    [
+     "Une fête foraine",
+     "Un ensemble de manèges, de jeux et de stands.",
+     "https://fr.wikipedia.org/wiki/Fête_foraine"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Spanish City, Wikipédia",
+     "url": "https://en.wikipedia.org/wiki/Spanish_City",
+     "note": "En anglais"
+    }
+   ]
+  },
+  "connolly": {
+   "titre": "James Connolly",
+   "genre": "Personnes",
+   "info": "1868-1916 · Irlande",
+   "texte": "Un syndicaliste et révolutionnaire irlandais qui défendait à la fois les ouvriers, l’indépendance et les femmes.",
+   "sections": [
+    {
+     "t": "Sa vie",
+     "x": "Né à Édimbourg, en Écosse, il défend les ouvriers en Écosse, en Irlande et aux États-Unis. En 1916, il est l’un des chefs de l’insurrection de Pâques, à Dublin, contre le pouvoir britannique. Il est fusillé la même année."
+    },
+    {
+     "t": "L’idée reprise",
+     "x": "En 1915, il écrit que l’ouvrier est l’esclave de la société capitaliste, et l’ouvrière l’esclave de cet esclave."
+    }
+   ],
+   "mots": [
+    [
+     "L’insurrection de Pâques",
+     "Un soulèvement armé à Dublin, en 1916, pour l’indépendance de l’Irlande. Il a échoué.",
+     "https://fr.wikipedia.org/wiki/Insurrection_de_P%C3%A2ques_1916"
+    ],
+    [
+     "Le capitalisme",
+     "Un système où les entreprises appartiennent à des particuliers et cherchent le profit.",
+     "https://fr.wikipedia.org/wiki/Capitalisme"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "James Connolly, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/James_Connolly_(Irlande)",
+     "note": "En français"
+    }
+   ],
+   "sources": [
+    "wwom"
+   ]
+  },
+  "sinclair": {
+   "titre": "John Sinclair",
+   "genre": "Personnes",
+   "info": "1941-2024 · États-Unis",
+   "texte": "Un poète militant condamné à dix ans de prison pour deux joints.",
+   "sources": [
+    "wjsp",
+    "wsin"
+   ],
+   "sections": [
+    {
+     "t": "Qui est-ce ?",
+     "x": "Poète du Michigan, il a été le gérant du groupe de rock MC5. En 1968, il participe à la fondation du White Panther Party, un groupe antiraciste de militants blancs qui soutient les Black Panthers."
+    },
+    {
+     "t": "L’affaire",
+     "x": "En 1969, il est condamné à dix ans de prison pour avoir donné deux joints à une policière infiltrée. Beaucoup y voient une façon de faire taire un opposant."
+    },
+    {
+     "t": "Le concert",
+     "x": "Le 10 décembre 1971, environ 15 000 personnes se réunissent à Ann Arbor pour réclamer sa libération. Lennon et Ono y chantent, avec Stevie Wonder et d’autres. Sinclair sort de prison trois jours plus tard."
+    }
+   ],
+   "mots": [
+    [
+     "Les Black Panthers",
+     "Un mouvement révolutionnaire noir américain, fondé en 1966.",
+     "https://fr.wikipedia.org/wiki/Black_Panther_Party"
+    ],
+    [
+     "La contre-culture",
+     "Dans les années 1960, un mouvement de jeunes qui rejetaient les règles de la société.",
+     "https://fr.wikipedia.org/wiki/Contre-culture"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "John Sinclair, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/John_Sinclair_(poète)",
+     "note": "En français"
+    },
+    {
+     "titre": "John Sinclair, Wikipédia",
+     "url": "https://en.wikipedia.org/wiki/John_Sinclair_(poet)",
+     "note": "Plus complet, en anglais"
+    }
+   ]
+  },
+  "davis": {
+   "titre": "Angela Davis",
+   "genre": "Personnes",
+   "info": "Née en 1944 · États-Unis",
+   "texte": "Une philosophe et militante noire américaine, emprisonnée puis acquittée.",
+   "sources": [
+    "wdav"
+   ],
+   "sections": [
+    {
+     "t": "Qui est-ce ?",
+     "x": "Professeure de philosophie, elle milite contre le racisme et au Parti communiste américain."
+    },
+    {
+     "t": "L’affaire",
+     "x": "En août 1970, un jeune homme armé prend des otages dans un tribunal de Californie. Quatre personnes meurent, dont le juge. Certaines des armes appartenaient à Angela Davis. Accusée d’enlèvement, de meurtre et de complot, elle devient l’une des personnes les plus recherchées par le FBI."
+    },
+    {
+     "t": "Le procès",
+     "x": "Elle passe environ seize mois en prison. Partout dans le monde, des comités réclament sa libération. En 1972, un jury l’acquitte de toutes les accusations. Elle a ensuite enseigné à l’université."
+    }
+   ],
+   "mots": [
+    [
+     "Être acquitté",
+     "Être déclaré non coupable par un tribunal."
+    ],
+    [
+     "Le FBI",
+     "La police fédérale des États-Unis.",
+     "https://fr.wikipedia.org/wiki/Federal_Bureau_of_Investigation"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Angela Davis, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Angela_Davis",
+     "note": "En français"
+    }
+   ]
+  },
+  "watertalk": {
+   "titre": "Water Talk",
+   "genre": "Poèmes",
+   "info": "Yoko Ono · Poème · 1967",
+   "texte": "Un court poème de Yoko Ono : les gens sont tous de l’eau, dans des récipients différents.",
+   "sources": [
+    "wwat"
+   ],
+   "sections": [
+    {
+     "t": "L’idée",
+     "x": "Yoko Ono était déjà une artiste reconnue avant de rencontrer Lennon. L’eau revient souvent dans son œuvre. Ici, elle s’en sert pour dire que nos différences ne tiennent qu’à l’enveloppe."
+    }
+   ],
+   "mots": [
+    [
+     "L’art conceptuel",
+     "Un art où l’idée compte plus que l’objet.",
+     "https://fr.wikipedia.org/wiki/Art_conceptuel"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Yoko Ono, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Yoko_Ono",
+     "note": "En français"
+    }
+   ]
+  },
+  "stokes": {
+   "titre": "Doris Stokes",
+   "genre": "Personnes",
+   "info": "1920-1987 · Angleterre",
+   "texte": "Une médium très célèbre au Royaume-Uni dans les années 1980.",
+   "sources": [
+    "wsto"
+   ],
+   "sections": [
+    {
+     "t": "Sa carrière",
+     "x": "Elle affirmait entendre les morts. Ses spectacles remplissaient de grandes salles, comme le Palladium de Londres, et ses livres se sont vendus à plus de deux millions d’exemplaires."
+    },
+    {
+     "t": "Les doutes",
+     "x": "De son vivant déjà, des policiers ont démenti l’aide qu’elle disait leur avoir apportée. En 1987, l’auteur Ian Wilson l’a accusée de tricher : selon lui, elle invitait elle-même certains spectateurs et se renseignait sur eux à l’avance."
+    }
+   ],
+   "mots": [
+    [
+     "Une médium",
+     "Une personne qui dit pouvoir communiquer avec les morts. Rien ne prouve que ce soit possible.",
+     "https://fr.wikipedia.org/wiki/M%C3%A9dium_(spiritisme)"
+    ],
+    [
+     "La voyance",
+     "Le fait de prétendre voir l’avenir ou des choses cachées.",
+     "https://fr.wikipedia.org/wiki/Voyance"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Doris Stokes, Wikipédia",
+     "url": "https://en.wikipedia.org/wiki/Doris_Stokes",
+     "note": "En anglais"
+    }
+   ]
+  }
+ },
+ "elements": {
+  "pro": {
+   "nom": "Prospero",
+   "type": "personnage",
+   "groupe": "Personnages",
+   "role": "Duc déchu et magicien",
+   "texte": "Le personnage principal. Il était duc de Milan, mais il préférait ses livres au pouvoir, et son frère Antonio en a profité pour lui voler sa place. Il vit en exil sur l’île depuis douze ans avec sa fille Miranda. Grâce aux livres qu’il étudiait déjà à Milan, il y est devenu un puissant magicien. Quand ses ennemis passent au large, il tient sa vengeance. Il finira pourtant par leur pardonner, renoncer à la magie et rentrer chez lui.",
+   "reference": "tempete"
+  },
+  "mir": {
+   "nom": "Miranda",
+   "type": "personnage",
+   "groupe": "Personnages",
+   "role": "Fille de Prospero",
+   "texte": "Arrivée sur l’île avant ses trois ans, elle en a environ quinze et n’a presque aucun souvenir d’ailleurs. Hormis son père et Caliban, elle n’a jamais vu d’homme avant Ferdinand, dont elle tombe aussitôt amoureuse.",
+   "reference": "tempete"
+  },
+  "fer": {
+   "nom": "Ferdinand",
+   "type": "personnage",
+   "groupe": "Personnages",
+   "role": "Prince naufragé",
+   "texte": "Le fils du roi de Naples. Séparé des autres par le naufrage, il croit son père noyé. La musique d’Ariel le guide jusqu’à Miranda : c’est le coup de foudre. Prospero le met à l’épreuve avant d’accepter leur mariage.",
+   "reference": "tempete"
+  },
+  "ari": {
+   "nom": "Ariel",
+   "type": "personnage",
+   "groupe": "Personnages",
+   "role": "Esprit de l’air",
+   "texte": "Un esprit que la sorcière Sycorax avait enfermé dans un pin. Prospero l’a délivré, mais l’a pris à son service. C’est Ariel qui exécute ses tours : la tempête, les chants, les illusions. Il réclame la liberté promise et finit par l’obtenir.",
+   "reference": "tempete"
+  },
+  "cal": {
+   "nom": "Caliban",
+   "type": "personnage",
+   "groupe": "Personnages",
+   "role": "Habitant de l’île, asservi",
+   "texte": "Le fils de la sorcière Sycorax. Il vivait sur l’île avant Prospero, qui l’a d’abord bien traité, puis en a fait son esclave après qu’il a tenté de violer Miranda. Caliban ne le nie pas, mais il soutient que l’île est à lui et complote pour la reprendre. Les autres l’appellent « monstre ».",
+   "reference": "tempete"
+  },
+  "ant": {
+   "nom": "Antonio",
+   "type": "personnage",
+   "groupe": "Personnages",
+   "role": "Frère de Prospero, le traître",
+   "texte": "Il a volé le duché de Milan avec l’aide d’Alonso, le roi de Naples, puis a fait abandonner son frère et sa nièce en mer. Il est à bord du navire pris dans la tempête.",
+   "reference": "tempete"
+  },
+  "gon": {
+   "nom": "Gonzalo",
+   "type": "personnage",
+   "groupe": "Personnages",
+   "role": "Vieux conseiller loyal",
+   "texte": "Conseiller du roi de Naples. Chargé d’exécuter l’exil de Prospero, il lui a donné par bonté de l’eau, des vivres, des vêtements et ses précieux livres. Prospero lui doit la vie.",
+   "reference": "tempete"
+  },
+  "tri": {
+   "nom": "Trinculo et Stephano",
+   "type": "personnages",
+   "groupe": "Personnages",
+   "role": "Bouffon et sommelier",
+   "texte": "Deux domestiques du roi de Naples, rescapés du naufrage et vite ivres. Caliban prend Stephano pour un dieu à cause de son vin et lui propose de tuer Prospero. Trinculo suit. C’est le duo comique de la pièce, et leur complot échoue.",
+   "reference": "tempete"
+  },
+  "ile": {
+   "nom": "L’île enchantée",
+   "type": "lieu",
+   "groupe": "Lieu",
+   "role": "Où se passe presque toute la pièce",
+   "texte": "Une île sans nom, quelque part en Méditerranée. Prospero y règne, Caliban la réclame et des esprits l’habitent. Elle est pleine de musiques et de voix dont on ne voit pas la source.",
+   "reference": "tempete"
+  },
+  "tem": {
+   "nom": "La tempête",
+   "type": "événement",
+   "groupe": "Événement",
+   "role": "Le naufrage du début",
+   "texte": "La première scène. Prospero, aidé d’Ariel, soulève un orage magique contre le navire de ses ennemis. Tout le monde croit mourir, mais personne n’est blessé : il voulait seulement les amener sur l’île.",
+   "reference": "tempete"
+  },
+  "par": {
+   "nom": "Vengeance et pardon",
+   "type": "thème",
+   "groupe": "Thèmes",
+   "role": "Le choix de Prospero",
+   "texte": "La grande question de la pièce : que faire quand on tient enfin ceux qui nous ont trahis ? Prospero prépare sa revanche, puis choisit le pardon.",
+   "reference": "tempete"
+  },
+  "liv": {
+   "nom": "Livres et magie",
+   "type": "thème",
+   "groupe": "Thèmes",
+   "role": "Le pouvoir de Prospero",
+   "texte": "Prospero tire sa magie de ses livres. Ils lui ont coûté son duché, puis donné le pouvoir sur l’île. À la fin, il promet de briser son bâton et de noyer son livre.",
+   "reference": "tempete"
+  },
+  "mer": {
+   "nom": "La mer",
+   "type": "thème",
+   "groupe": "Thèmes",
+   "role": "De la colère au calme",
+   "texte": "Elle emporte Prospero en exil, fait échouer ses ennemis, puis s’apaise pour le retour. Angra en a fait le centre de l’album : « aqua » veut dire « eau » en latin.",
+   "reference": "tempete"
+  },
+  "psa": {
+   "nom": "Le psaume 77",
+   "type": "texte biblique",
+   "groupe": "Texte biblique",
+   "role": "Le texte biblique de l’ouverture",
+   "texte": "Un poème de la Bible. Un homme en détresse doute de Dieu, puis reprend confiance en se rappelant sa puissance sur les eaux.",
+   "reference": "psaume77"
+  },
+  "fusillade": {
+   "nom": "Le Bloody Sunday de Derry",
+   "type": "événement",
+   "groupe": "Événement",
+   "role": "30 janvier 1972",
+   "texte": "",
+   "reference": "bloodysunday"
+  },
+  "marcantoine": {
+   "nom": "Marc Antoine",
+   "type": "personnage",
+   "groupe": "Personnages",
+   "role": "L’ami fidèle de César",
+   "texte": "Il promet de ne pas accuser les assassins, puis son discours, tout en ironie, soulève Rome contre eux.",
+   "reference": "cesar"
+  },
+  "jaques": {
+   "nom": "Jaques",
+   "type": "personnage",
+   "groupe": "Personnages",
+   "role": "Un seigneur mélancolique",
+   "texte": "Il observe les autres sans jamais vraiment se mêler à eux. Sa grande tirade compare la vie à une pièce de théâtre en sept âges.",
+   "reference": "commeilvousplaira"
+  },
+  "amants": {
+   "nom": "Roméo et Juliette",
+   "type": "personnages",
+   "groupe": "Personnages",
+   "role": "Les amants maudits",
+   "texte": "",
+   "reference": "romeo"
+  },
+  "psaume40": {
+   "nom": "Le psaume 40",
+   "type": "texte biblique",
+   "groupe": "Texte biblique",
+   "role": "Un chant de délivrance",
+   "texte": "",
+   "reference": "psaume40"
+  },
+  "paques": {
+   "nom": "Le dimanche de Pâques",
+   "type": "récit biblique",
+   "groupe": "Texte biblique",
+   "role": "La résurrection de Jésus",
+   "texte": "",
+   "reference": "paques"
+  },
+  "wss": {
+   "nom": "West Side Story",
+   "type": "comédie musicale",
+   "groupe": "Comédie musicale",
+   "role": "Roméo et Juliette à New York",
+   "texte": "",
+   "reference": "westsidestory"
+  },
+  "solidarnosc": {
+   "nom": "Solidarność",
+   "type": "événement",
+   "groupe": "Événement",
+   "role": "La Pologne se soulève contre le régime",
+   "reference": "solidarnosc"
+  },
+  "attica": {
+   "nom": "La mutinerie de la prison d’Attica",
+   "type": "événement",
+   "groupe": "Événement",
+   "role": "Une révolte de prisonniers, 43 morts",
+   "reference": "attica"
+  },
+  "soldiergirls": {
+   "nom": "Soldier Girls",
+   "type": "film",
+   "groupe": "Film",
+   "role": "Des recrues américaines à l’entraînement",
+   "reference": "soldiergirls"
+  },
+  "isaie40": {
+   "nom": "Isaïe 40",
+   "type": "texte biblique",
+   "groupe": "Texte biblique",
+   "role": "Courir sans se lasser, comme des aigles",
+   "reference": "isaie40"
+  },
+  "tomsawyer": {
+   "nom": "Tom Sawyer",
+   "type": "personnage de roman",
+   "groupe": "Roman ou nouvelle",
+   "role": "Le garçon libre et rebelle de Mark Twain",
+   "reference": "tomsawyer"
+  },
+  "nicemorning": {
+   "nom": "A Nice Morning Drive",
+   "type": "nouvelle",
+   "groupe": "Roman ou nouvelle",
+   "role": "Une course-poursuite dans un futur trop prudent",
+   "reference": "nicemorning"
+  },
+  "usa": {
+   "nom": "« The Camera Eye » (trilogie U.S.A.)",
+   "type": "passages d’un roman",
+   "groupe": "Roman ou nouvelle",
+   "role": "Regarder une ville comme une caméra",
+   "reference": "usa"
+  },
+  "septiemefils": {
+   "nom": "Le Septième Fils",
+   "type": "roman",
+   "groupe": "Roman ou nouvelle",
+   "role": "L’enfant aux pouvoirs surnaturels",
+   "reference": "septiemefils"
+  },
+  "moonchild": {
+   "nom": "Moonchild",
+   "type": "roman",
+   "groupe": "Roman ou nouvelle",
+   "role": "Une guerre de magiciens pour un enfant",
+   "reference": "moonchild"
+  },
+  "carousel": {
+   "nom": "Carousel",
+   "type": "comédie musicale",
+   "groupe": "Comédie musicale",
+   "role": "Un amour né dans une fête foraine",
+   "reference": "carousel"
+  },
+  "yyz": {
+   "nom": "L’aéroport de Toronto (YYZ)",
+   "type": "lieu",
+   "groupe": "Lieu",
+   "role": "Trois lettres en morse",
+   "reference": "yyz"
+  },
+  "spanishcity": {
+   "nom": "Spanish City",
+   "type": "lieu",
+   "groupe": "Lieu",
+   "role": "La fête foraine de l’enfance de Knopfler",
+   "reference": "spanishcity"
+  },
+  "connolly": {
+   "nom": "James Connolly",
+   "type": "personne",
+   "groupe": "Personne",
+   "role": "« L’esclave de l’esclave »",
+   "reference": "connolly"
+  },
+  "sinclair": {
+   "nom": "John Sinclair",
+   "type": "personne",
+   "groupe": "Personne",
+   "role": "Dix ans de prison pour deux joints",
+   "reference": "sinclair"
+  },
+  "davis": {
+   "nom": "Angela Davis",
+   "type": "personne",
+   "groupe": "Personne",
+   "role": "La militante emprisonnée puis acquittée",
+   "reference": "davis"
+  },
+  "watertalk": {
+   "nom": "Water Talk",
+   "type": "poème",
+   "groupe": "Poème",
+   "role": "Nous sommes tous de l’eau",
+   "reference": "watertalk"
+  },
+  "stokes": {
+   "nom": "Doris Stokes",
+   "type": "personne",
+   "groupe": "Personne",
+   "role": "La médium morte en 1987",
+   "reference": "stokes"
+  }
+ },
+ "chansons": [
+  {
+   "id": "viderunt-te-aquae",
+   "titre": "Viderunt Te Aquæ",
+   "album": "aqua",
+   "no": 1,
+   "paroles": "Paroles : psaume 77, en latin",
+   "duree": "1:00",
+   "bref": "Ouverture chorale",
+   "texte": "L’ouverture chorale. Le chœur chante un psaume en latin, et non du Shakespeare. Selon Faria (2016), on entend juste avant les cris des marins, tirés des premières répliques de la pièce.",
+   "video": "QRTkTKgeKgE",
+   "commentaire": "https://angrafrancefrenchblog.blogspot.com/2010/08/rafael-bittencourt-tells-about-viderunt.html",
+   "liens": [
+    {
+     "element": "psa",
+     "statut": "c",
+     "vers": "Viderunt te aquæ, Deus",
+     "ref": "Psaume 77, verset 17 (76 dans la Vulgate)",
+     "trad": "Les eaux t’ont vu, ô Dieu",
+     "note": "Bittencourt dit que les paroles viennent de ce psaume, où un homme perd puis retrouve la foi. L’eau y reflète ses changements d’humeur, qu’il compare à ceux de Prospero.",
+     "sources": [
+      "bl"
+     ],
+     "exact": 1
+    }
+   ]
+  },
+  {
+   "id": "arising-thunder",
+   "titre": "Arising Thunder",
+   "album": "aqua",
+   "no": 2,
+   "paroles": "Paroles : Edu Falaschi",
+   "duree": "4:52",
+   "bref": "Prospero déchaîne l’orage",
+   "texte": "La colère de Prospero : il tient enfin son frère à sa merci et déchaîne l’orage.",
+   "video": "vNLTNISe62Q",
+   "commentaire": "https://angrafrancefrenchblog.blogspot.com/2010/08/edu-falaschi-tells-about-arising.html",
+   "liens": [
+    {
+     "element": "tem",
+     "statut": "g",
+     "vers": "If by your art, my dearest father, you have\nPut the wild waters in this roar, allay them.",
+     "ref": "Miranda, acte 1, scène 2, v. 1-2",
+     "trad": "Si c’est par votre art, père bien-aimé, que vous avez fait rugir ces eaux sauvages, apaisez-les.",
+     "note": "Falaschi dit que les paroles correspondent à la tempête d’ouverture, née de la colère et du désir de vengeance.",
+     "sources": [
+      "bl",
+      "fa",
+      "gm"
+     ]
+    },
+    {
+     "element": "ant",
+     "statut": "g",
+     "vers": "i' the dead of darkness,\nThe ministers for the purpose hurried thence\nMe and thy crying self.",
+     "ref": "Prospero, acte 1, scène 2, v. 150-152",
+     "trad": "Au plus noir de la nuit, les hommes chargés de l’affaire nous emmenèrent en hâte, moi et toi qui pleurais.",
+     "note": "La trahison que la chanson veut faire payer. Falaschi nomme Antonio et Alonso, le roi de Naples, parmi les naufragés.",
+     "sources": [
+      "bl",
+      "fa"
+     ]
+    },
+    {
+     "element": "pro",
+     "statut": "g",
+     "vers": "I did say so,\nWhen first I raised the tempest.",
+     "ref": "Prospero, acte 5, scène 1, v. 6-7",
+     "trad": "Je l’ai dit, en effet, quand j’ai soulevé la tempête.",
+     "note": "Falaschi confirme que l’orage est l’œuvre de Prospero.",
+     "sources": [
+      "bl",
+      "tx"
+     ]
+    }
+   ],
+   "transcription": "https://www.metalkingdom.net/lyrics-song/angra-arising-thunder-3783"
+  },
+  {
+   "id": "awake-from-darkness",
+   "titre": "Awake from Darkness",
+   "album": "aqua",
+   "no": 3,
+   "paroles": "Paroles : Felipe Andreoli",
+   "duree": "5:54",
+   "bref": "Prospero et sa fille à la dérive",
+   "texte": "Un retour en arrière : Prospero et Miranda, abandonnés en mer dans une barque.",
+   "video": "Ood7fU0quzs",
+   "commentaire": "https://angrafrancefrenchblog.blogspot.com/2010/08/felipe-andreoli-tells-about-awake-from.html",
+   "liens": [
+    {
+     "element": "pro",
+     "statut": "g",
+     "vers": "there they hoist us,\nTo cry to the sea that roar'd to us",
+     "ref": "Prospero, acte 1, scène 2, v. 172-173",
+     "trad": "Ils nous y hissèrent, à crier vers la mer qui nous rugissait en réponse.",
+     "note": "Andreoli décrit cette dérive dans le noir, puis l’espoir qui renaît grâce aux provisions et aux livres, et l’arrivée sur l’île.",
+     "sources": [
+      "bl",
+      "fa",
+      "gm"
+     ]
+    },
+    {
+     "element": "mir",
+     "statut": "g",
+     "vers": "O, a cherubim\nThou wast that did preserve me.",
+     "ref": "Prospero, acte 1, scène 2, v. 178-179",
+     "trad": "Oh, tu fus le chérubin qui m’a sauvé.",
+     "note": "Miranda est dans la barque selon Andreoli, mais elle n’apparaît pas dans les paroles. Dans la pièce, c’est elle qui donne à son père la force de tenir.",
+     "sources": [
+      "bl",
+      "fa"
+     ]
+    },
+    {
+     "element": "gon",
+     "statut": "g",
+     "vers": "Some food we had and some fresh water that\nA noble Neapolitan, Gonzalo,",
+     "ref": "Prospero, acte 1, scène 2, v. 187-188",
+     "trad": "Nous avions quelques vivres et un peu d’eau douce, qu’un noble Napolitain, Gonzalo…",
+     "note": "Andreoli nomme Gonzalo, l’ami fidèle qui a laissé la nourriture, les vêtements et les livres de magie.",
+     "sources": [
+      "bl"
+     ]
+    },
+    {
+     "element": "liv",
+     "statut": "g",
+     "vers": "Knowing I loved my books, he furnish'd me\nFrom mine own library with volumes that\nI prize above my dukedom.",
+     "ref": "Prospero, acte 1, scène 2, v. 193-195",
+     "trad": "Sachant que j’aimais mes livres, il me fournit, de ma propre bibliothèque, des volumes que je prise plus que mon duché.",
+     "note": "Dans la chanson aussi, c’est dans les livres que le narrateur trouve l’espoir et la liberté.",
+     "sources": [
+      "bl",
+      "fa",
+      "mk"
+     ]
+    }
+   ],
+   "transcription": "https://www.metalkingdom.net/lyrics-song/angra-awake-from-darkness-3784"
+  },
+  {
+   "id": "lease-of-life",
+   "titre": "Lease of Life",
+   "album": "aqua",
+   "no": 4,
+   "paroles": "Paroles : Edu Falaschi",
+   "duree": "4:34",
+   "bref": "Ferdinand tombe amoureux",
+   "texte": "La ballade amoureuse. Un naufragé suit un chant mystérieux et tombe amoureux.",
+   "video": "K3D_ENwGXrI",
+   "commentaire": "https://angrafrancefrenchblog.blogspot.com/2010/08/edu-falaschi-tells-about-lease-of-life.html",
+   "liens": [
+    {
+     "element": "fer",
+     "statut": "g",
+     "vers": "This music crept by me upon the waters,\nAllaying both their fury and my passion",
+     "ref": "Ferdinand, acte 1, scène 2, v. 456-457",
+     "trad": "Cette musique s’est glissée vers moi sur les eaux, apaisant leur fureur et ma peine.",
+     "note": "Falaschi confirme l’histoire d’amour. Comme dans la chanson, le naufragé entend un chant mystérieux après l’orage. Dans la pièce, c’est Ariel, invisible, qui chante.",
+     "sources": [
+      "bl",
+      "fa",
+      "me",
+      "gm"
+     ]
+    },
+    {
+     "element": "mir",
+     "statut": "g",
+     "vers": "At the first sight\nThey have changed eyes.",
+     "ref": "Prospero, acte 1, scène 2, v. 513-514",
+     "trad": "Au premier regard, ils ont échangé leurs yeux.",
+     "note": "Le coup de foudre, commun à la scène et à la chanson.",
+     "sources": [
+      "bl",
+      "fa",
+      "me",
+      "gm"
+     ]
+    }
+   ],
+   "video_type": "clip",
+   "transcription": "https://www.metalkingdom.net/lyrics-song/angra-lease-of-life-3785"
+  },
+  {
+   "id": "the-rage-of-the-waters",
+   "titre": "The Rage of the Waters",
+   "album": "aqua",
+   "no": 5,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "5:34",
+   "bref": "La mer, entre colère et calme",
+   "texte": "Le morceau le moins littéral. L’eau y devient presque un personnage, tantôt furieuse, tantôt apaisée.",
+   "video": "p0d358ConWA",
+   "liens": [
+    {
+     "element": "mer",
+     "statut": "a",
+     "note": "Bittencourt, qui signe ces paroles, dit que l’eau est l’élément central de l’album : déchaînée, elle porte la colère ; calme, le pardon. La chanson oppose elle aussi la tourmente et le calme.",
+     "sources": [
+      "bm",
+      "mk"
+     ]
+    }
+   ],
+   "transcription": "https://www.metalkingdom.net/lyrics-song/angra-the-rage-of-the-waters-3786"
+  },
+  {
+   "id": "spirit-of-the-air",
+   "titre": "Spirit of the Air",
+   "album": "aqua",
+   "no": 6,
+   "paroles": "Paroles : Edu Falaschi",
+   "duree": "5:23",
+   "bref": "Ariel réclame sa liberté",
+   "texte": "Ariel s’adresse à son maître : obéissant, mais impatient d’être libre. C’est ici que les emprunts à la pièce sont les plus nets.",
+   "video": "OSPYh5bibys",
+   "liens": [
+    {
+     "element": "ari",
+     "statut": "t",
+     "vers": "Into a cloven pine; within which rift\nImprison'd thou didst painfully remain\nA dozen years;",
+     "ref": "Prospero, acte 1, scène 2, v. 325-327",
+     "trad": "Dans un pin fendu ; et dans cette fente, emprisonné, tu souffris une douzaine d’années.",
+     "note": "Ariel est nommé dans la chanson, et l’expression « cloven pine » y est reprise telle quelle.",
+     "sources": [
+      "mk",
+      "fa",
+      "me"
+     ]
+    },
+    {
+     "element": "liv",
+     "statut": "t",
+     "vers": "Ye elves of hills, brooks, standing lakes and groves,",
+     "ref": "Prospero, acte 5, scène 1, v. 38",
+     "trad": "Vous, elfes des collines, des ruisseaux, des lacs dormants et des bosquets,",
+     "note": "Les elfes des collines, les lacs dormants et les bosquets reviennent tous dans la chanson. C’est le discours où Prospero renonce à sa magie.",
+     "sources": [
+      "mk",
+      "fa"
+     ]
+    },
+    {
+     "element": "pro",
+     "statut": "t",
+     "vers": "Before you can say 'come' and 'go,'\nAnd breathe twice and cry 'so, so,'\nEach one, tripping on his toe,",
+     "ref": "Ariel, acte 4, scène 1, v. 48-50",
+     "trad": "Avant que vous disiez « viens » et « va », que vous respiriez deux fois et criiez « bien, bien », chacun, sur la pointe du pied…",
+     "note": "La chanson fait écho à la promesse de vitesse d’Ariel : on y retrouve le va-et-vient et même l’orteil.",
+     "sources": [
+      "mk",
+      "fa",
+      "me"
+     ]
+    }
+   ],
+   "transcription": "https://www.metalkingdom.net/lyrics-song/angra-spirit-of-the-air-3787"
+  },
+  {
+   "id": "hollow",
+   "titre": "Hollow",
+   "album": "aqua",
+   "no": 7,
+   "paroles": "Paroles : Felipe Andreoli",
+   "duree": "5:30",
+   "bref": "Caliban veut se venger",
+   "texte": "Le ressentiment de Caliban et son complot raté contre Prospero.",
+   "video": "2RO7meqGbe4",
+   "commentaire": "https://angrafrancefrenchblog.blogspot.com/2010/08/felipe-andreoli-tells-about-hollow.html",
+   "liens": [
+    {
+     "element": "cal",
+     "statut": "g",
+     "vers": "For I am all the subjects that you have,\nWhich first was mine own king:",
+     "ref": "Caliban, acte 1, scène 2, v. 400-401",
+     "trad": "Car je suis tout ce que vous avez de sujets, moi qui étais d’abord mon propre roi.",
+     "note": "Andreoli parle d’un Caliban vidé par la perte de son île et avide de vengeance.",
+     "sources": [
+      "bl",
+      "fa"
+     ]
+    },
+    {
+     "element": "tri",
+     "statut": "g",
+     "vers": "When Prospero is destroyed.",
+     "ref": "Caliban, acte 3, scène 2, v. 145",
+     "trad": "Quand Prospero sera anéanti.",
+     "note": "Le complot avec Trinculo et Stephano, qu’Andreoli raconte en détail.",
+     "sources": [
+      "bl",
+      "fa"
+     ]
+    },
+    {
+     "element": "ari",
+     "statut": "g",
+     "vers": "The sound is going away; let's follow it,",
+     "ref": "Trinculo, acte 3, scène 2, v. 147",
+     "trad": "Le son s’éloigne ; suivons-le.",
+     "note": "Ariel avertit Prospero, puis des sons et des illusions déjouent le plan.",
+     "sources": [
+      "bl",
+      "fa"
+     ]
+    }
+   ],
+   "transcription": "https://www.metalkingdom.net/lyrics-song/angra-hollow-3788"
+  },
+  {
+   "id": "a-monster-in-her-eyes",
+   "titre": "A Monster in Her Eyes",
+   "album": "aqua",
+   "no": 8,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "5:15",
+   "bref": "Caliban refuse d’être un monstre",
+   "texte": "Caliban prend la parole et demande à être vu autrement que comme un monstre.",
+   "video": "Jp6PymwZwWc",
+   "commentaire": "https://angrafrancefrenchblog.blogspot.com/2010/08/rafael-bittencourt-tells-about-monster.html",
+   "liens": [
+    {
+     "element": "cal",
+     "statut": "g",
+     "vers": "This island's mine, by Sycorax my mother,\nWhich thou takest from me.",
+     "ref": "Caliban, acte 1, scène 2, v. 390-391",
+     "trad": "Cette île est à moi, par Sycorax ma mère, et tu me la prends.",
+     "note": "Bittencourt veut l’humaniser : il était là avant Prospero et pense pouvoir être le roi de l’île.",
+     "sources": [
+      "bl",
+      "fa",
+      "me"
+     ]
+    },
+    {
+     "element": "mir",
+     "statut": "g",
+     "vers": "till thou didst seek to violate\nThe honour of my child.",
+     "ref": "Prospero, acte 1, scène 2, v. 407-408",
+     "trad": "Jusqu’à ce que tu cherches à violer l’honneur de mon enfant.",
+     "note": "Le grand écart avec la pièce. Chez Bittencourt, l’attention de Miranda, nommée dans la chanson, libère Caliban. Chez Shakespeare, il a tenté de la violer, et il ne le nie pas.",
+     "sources": [
+      "bl",
+      "mk"
+     ]
+    },
+    {
+     "element": "pro",
+     "statut": "m",
+     "vers": "You taught me language; and my profit on't\nIs, I know how to curse.",
+     "ref": "Caliban, acte 1, scène 2, v. 425-426",
+     "trad": "Vous m’avez appris à parler ; et ce que j’y gagne, c’est de savoir maudire.",
+     "note": "Dans la chanson aussi, le serviteur a dû apprendre la langue de son maître.",
+     "sources": [
+      "fa",
+      "me",
+      "mk"
+     ]
+    },
+    {
+     "element": "ile",
+     "statut": "t",
+     "vers": "Be not afeard; the isle is full of noises,\nSounds and sweet airs, that give delight and hurt not.",
+     "ref": "Caliban, acte 3, scène 2, v. 134-135",
+     "trad": "N’aie pas peur ; l’île est pleine de bruits, de sons et d’airs doux qui charment sans blesser.",
+     "note": "« Afeard », les bruits de l’île, le réveil après un long sommeil et les nuages rêvés : toute la tirade affleure.",
+     "sources": [
+      "mk",
+      "fa"
+     ]
+    }
+   ],
+   "transcription": "https://www.metalkingdom.net/lyrics-song/angra-a-monster-in-her-eyes-3789"
+  },
+  {
+   "id": "weakness-of-a-man",
+   "titre": "Weakness of a Man",
+   "album": "aqua",
+   "no": 9,
+   "paroles": "Paroles : Bittencourt et Loureiro",
+   "duree": "6:12",
+   "bref": "Prospero face à lui-même",
+   "texte": "Prospero face à lui-même, tiraillé entre la rage et la compassion.",
+   "video": "T7RdoW0xgl0",
+   "commentaire": "https://angrafrancefrenchblog.blogspot.com/2010/08/kiko-loureiro-tells-about-weakness-of.html",
+   "liens": [
+    {
+     "element": "par",
+     "statut": "g",
+     "vers": "the rarer action is\nIn virtue than in vengeance:",
+     "ref": "Prospero, acte 5, scène 1, v. 31-32",
+     "trad": "L’acte le plus rare est dans la vertu plutôt que dans la vengeance.",
+     "note": "Loureiro décrit ce conflit entre colère et compassion. C’est ici que Prospero tranche.",
+     "sources": [
+      "bl",
+      "fa"
+     ]
+    },
+    {
+     "element": "ant",
+     "statut": "g",
+     "vers": "I pray thee, mark me--that a brother should\nBe so perfidious!",
+     "ref": "Prospero, acte 1, scène 2, v. 81-82",
+     "trad": "Écoute-moi bien, je te prie : qu’un frère puisse être aussi perfide !",
+     "note": "Selon Loureiro, la trahison du frère est le point de départ des paroles.",
+     "sources": [
+      "bl"
+     ]
+    },
+    {
+     "element": "pro",
+     "statut": "g",
+     "vers": "In the dark backward and abysm of time?",
+     "ref": "Prospero, acte 1, scène 2, v. 59",
+     "trad": "Dans le sombre arrière-fond, dans l’abîme du temps ?",
+     "note": "Loureiro confirme que la chanson parle de Prospero. L’image très particulière d’un passé sombre et abyssal s’y retrouve aussi.",
+     "sources": [
+      "bl",
+      "mk",
+      "fa",
+      "tx"
+     ]
+    }
+   ],
+   "transcription": "https://www.metalkingdom.net/lyrics-song/angra-weakness-of-a-man-3790"
+  },
+  {
+   "id": "ashes",
+   "titre": "Ashes",
+   "album": "aqua",
+   "no": 10,
+   "paroles": "Paroles : Kiko Loureiro",
+   "duree": "5:11",
+   "bref": "Prospero pardonne et s’en va",
+   "texte": "L’adieu. Prospero pardonne, abandonne sa magie et quitte l’île.",
+   "video": "_EyijOv2bdE",
+   "commentaire": "https://angrafrancefrenchblog.blogspot.com/2010/08/kiko-loureiro-tells-about-ashes.html",
+   "liens": [
+    {
+     "element": "pro",
+     "statut": "g",
+     "vers": "We are such stuff\nAs dreams are made on, and our little life\nIs rounded with a sleep.",
+     "ref": "Prospero, acte 4, scène 1, v. 171-173",
+     "trad": "Nous sommes de l’étoffe dont les rêves sont faits, et notre petite vie est entourée d’un sommeil.",
+     "note": "Loureiro dit que les paroles s’achèvent sur cette phrase célèbre de la pièce. La chanson n’en reprend que le début.",
+     "sources": [
+      "bl",
+      "fa",
+      "mk"
+     ],
+     "exact": 1
+    },
+    {
+     "element": "liv",
+     "statut": "g",
+     "vers": "But this rough magic\nI here abjure,",
+     "ref": "Prospero, acte 5, scène 1, v. 55-56",
+     "trad": "Mais cette rude magie, ici je l’abjure.",
+     "note": "Loureiro évoque un Prospero qui renonce à ses pouvoirs pour commencer une nouvelle vie.",
+     "sources": [
+      "bl"
+     ]
+    },
+    {
+     "element": "par",
+     "statut": "g",
+     "vers": "As you from crimes would pardon'd be,\nLet your indulgence set me free.",
+     "ref": "Prospero, épilogue",
+     "trad": "Comme vous voudriez être pardonnés de vos fautes, que votre indulgence me libère.",
+     "note": "Le pardon est confirmé par Loureiro. De Melo (2025) et Faria (2016) relient le morceau à l’épilogue, où Prospero demande à son tour l’indulgence du public.",
+     "sources": [
+      "bl",
+      "me",
+      "fa"
+     ]
+    },
+    {
+     "element": "ari",
+     "statut": "t",
+     "vers": "These our actors,\nAs I foretold you, were all spirits and\nAre melted into air, into thin air:",
+     "ref": "Prospero, acte 4, scène 1, v. 163-165",
+     "trad": "Nos acteurs, je vous l’avais dit, étaient tous des esprits, et se sont dissous dans l’air, dans l’air léger.",
+     "note": "Les acteurs, les esprits et l’air ouvrent la chanson. Dans la pièce, ce sont Ariel et les siens qui jouaient ce spectacle.",
+     "sources": [
+      "mk",
+      "fa"
+     ]
+    }
+   ],
+   "transcription": "https://www.metalkingdom.net/lyrics-song/angra-ashes-3791"
+  },
+  {
+   "id": "sunday-bloody-sunday-u2",
+   "titre": "Sunday Bloody Sunday",
+   "album": "war",
+   "no": 1,
+   "paroles": "Paroles : The Edge, puis Bono",
+   "duree": "4:39",
+   "bref": "Combien de temps encore ?",
+   "texte": "The Edge commence les paroles pendant le voyage de noces de Bono ; sa version est très politique. Bono la reprend pour dénoncer la violence sans choisir de camp. Sur scène, il précise que ce n’est pas une « rebel song », une chanson à la gloire des rebelles irlandais.",
+   "video": "zhMD7nt1LIg",
+   "video_type": "video",
+   "liens": [
+    {
+     "element": "fusillade",
+     "statut": "g",
+     "note": "Bono relie lui-même le titre au jour où treize personnes ont été abattues à Derry. Il précise ailleurs que la chanson n’est pas le récit de cette journée : il en a surtout emprunté le nom et la force.",
+     "sources": [
+      "u2i"
+     ]
+    },
+    {
+     "element": "paques",
+     "statut": "g",
+     "note": "Bono voulait opposer ce dimanche sanglant à celui de Pâques, que catholiques et protestants célèbrent tous. Il doutait d’y être arrivé avec les paroles, mais pensait que la musique, elle, y parvenait.",
+     "sources": [
+      "u2i"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "seconds",
+   "titre": "Seconds",
+   "album": "war",
+   "no": 2,
+   "paroles": "Paroles : U2",
+   "duree": "3:12",
+   "bref": "Une seconde suffit",
+   "texte": "Une chanson sur la bombe atomique, et sur le peu de temps qu’il faudrait pour que tout disparaisse. C’est la première chanson de U2 que Bono ne chante pas seul : The Edge en chante le début.",
+   "video": "nGWZYA4gwFc",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "soldiergirls",
+     "statut": "s",
+     "note": "Au milieu du morceau, on entend un extrait du film. Bono regardait ce documentaire au studio, en attendant son tour, et l’a enregistré.",
+     "sources": [
+      "wsec",
+      "sfsec"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "new-years-day",
+   "titre": "New Year’s Day",
+   "album": "war",
+   "no": 3,
+   "paroles": "Paroles : U2",
+   "duree": "4:15",
+   "bref": "De l’amour à la Pologne",
+   "texte": "Au départ, Bono écrit une chanson d’amour pour sa femme, Ali. Le texte change ensuite de sens et rejoint l’actualité polonaise.",
+   "video": "jeYCyCaK_5k",
+   "video_type": "clip",
+   "liens": [
+    {
+     "element": "solidarnosc",
+     "statut": "s",
+     "note": "La chanson s’inspire du mouvement Solidarność. Son chef, Lech Wałęsa, a été détenu onze mois, jusqu’en novembre 1982, pendant que U2 enregistrait l’album.",
+     "sources": [
+      "wnyd",
+      "sfnyd",
+      "wwal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "like-a-song",
+   "titre": "Like a Song…",
+   "album": "war",
+   "no": 4,
+   "paroles": "Paroles : U2",
+   "duree": "4:48",
+   "bref": "La révolte n’est pas un costume",
+   "texte": "Une réponse à ceux qui trouvaient U2 trop sincère et pas assez punk. Pour Bono, le punk de l’époque était devenu une affaire de vêtements.",
+   "video": "32R-9oCXWRU",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "wwar"
+   ]
+  },
+  {
+   "id": "drowning-man",
+   "titre": "Drowning Man",
+   "album": "war",
+   "no": 5,
+   "paroles": "Paroles : U2",
+   "duree": "4:15",
+   "bref": "Une main tendue",
+   "texte": "Une chanson très douce au milieu d’un album de combat. Steve Wickham y joue du violon.",
+   "video": "NV1dLOiyvvk",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "isaie40",
+     "statut": "t",
+     "vers": "they shall mount up with wings as eagles; they shall run, and not be weary;",
+     "ref": "Isaïe 40, verset 31 (King James, 1611)",
+     "trad": "Ils s’envoleront avec des ailes comme les aigles ; ils courront et ne se lasseront pas.",
+     "note": "Vers la fin, Bono reprend l’image de ce verset, avec les aigles et la course sans fatigue.",
+     "sources": [
+      "sfdro",
+      "kjv40"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "the-refugee",
+   "titre": "The Refugee",
+   "album": "war",
+   "no": 6,
+   "paroles": "Paroles : U2",
+   "duree": "3:41",
+   "bref": "Rêver de l’Amérique",
+   "texte": "Une réfugiée attend un bateau. Son père est parti à la guerre, et sa mère lui a dit qu’un jour, elle vivrait en Amérique.",
+   "video": "Bpr_wd0Yw38",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "sfref"
+   ]
+  },
+  {
+   "id": "two-hearts-beat-as-one",
+   "titre": "Two Hearts Beat as One",
+   "album": "war",
+   "no": 7,
+   "paroles": "Paroles : U2",
+   "duree": "4:01",
+   "bref": "Une chanson d’amour",
+   "texte": "L’une des rares chansons d’amour de l’album. Le clip a été tourné à Paris, devant la basilique du Sacré-Cœur.",
+   "video": "8Iaz-wtKYpo",
+   "video_type": "clip",
+   "liens": [],
+   "sources": [
+    "w2h",
+    "wwar"
+   ]
+  },
+  {
+   "id": "red-light",
+   "titre": "Red Light",
+   "album": "war",
+   "no": 8,
+   "paroles": "Paroles : U2",
+   "duree": "3:47",
+   "bref": "Des invitées de passage",
+   "texte": "Les Coconuts, les choristes de Kid Creole, étaient de passage à Dublin. U2 les a invitées en studio, avec le trompettiste du groupe.",
+   "video": "k3s7HqsM0Zw",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "wred"
+   ]
+  },
+  {
+   "id": "surrender",
+   "titre": "Surrender",
+   "album": "war",
+   "no": 9,
+   "paroles": "Paroles : U2",
+   "duree": "5:34",
+   "bref": "Lâcher prise",
+   "texte": "Le titre veut dire « se rendre ». On y entend encore les Coconuts dans les chœurs.",
+   "video": "UyugbMf_Qls",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "wwar"
+   ]
+  },
+  {
+   "id": "40",
+   "titre": "40",
+   "album": "war",
+   "no": 10,
+   "paroles": "Paroles : Bono, d’après le psaume 40",
+   "duree": "2:38",
+   "bref": "Un psaume pour finir",
+   "texte": "Il restait une quarantaine de minutes de studio et il manquait une chanson. Le groupe voulait quelque chose de spirituel, pour équilibrer un album très politique.",
+   "video": "rt0TTa9R09k",
+   "video_type": "video",
+   "liens": [
+    {
+     "element": "psaume40",
+     "statut": "g",
+     "vers": "He brought me up also out of an horrible pit, out of the miry clay,\nand set my feet upon a rock,",
+     "ref": "Psaume 40, verset 2 (King James, 1611)",
+     "trad": "Il m’a tiré d’une fosse horrible, de l’argile boueuse, et a posé mes pieds sur un rocher.",
+     "note": "Bono raconte que le groupe s’est tourné vers les psaumes et a choisi le 40, d’où le titre. Le refrain, lui, vient du psaume 6.",
+     "sources": [
+      "pbs",
+      "u2i",
+      "w40"
+     ],
+     "exact": 1
+    }
+   ]
+  },
+  {
+   "id": "woman-is",
+   "titre": "Woman Is the N****r of the World",
+   "album": "nyc",
+   "no": 1,
+   "paroles": "Paroles : John Lennon et Yoko Ono",
+   "duree": "5:19",
+   "bref": "Les femmes, opprimées partout",
+   "texte": "La phrase est de Yoko Ono, en 1968. Elle veut dire que les femmes sont opprimées partout, même chez les opprimés. Le titre contient une insulte raciste très violente, masquée ici comme sur YouTube. Lennon et Ono disaient l’employer pour dénoncer, mais elle a choqué et beaucoup de radios ont refusé de passer la chanson.",
+   "video": "j5RuCEhHcG4",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "connolly",
+     "statut": "s",
+     "note": "À la télévision, en 1972, Lennon a cité Connolly pour expliquer la chanson : la femme est « l’esclave des esclaves ».",
+     "sources": [
+      "wwom"
+     ]
+    }
+   ],
+   "recherche": "John Lennon Woman Is the World 1972"
+  },
+  {
+   "id": "sisters-o-sisters",
+   "titre": "Sisters, O Sisters",
+   "album": "nyc",
+   "no": 2,
+   "paroles": "Paroles : Yoko Ono",
+   "duree": "3:50",
+   "bref": "Un appel aux femmes",
+   "texte": "Yoko Ono invite les femmes à se servir de leur force pour bâtir un monde meilleur. Lennon voulait en faire un reggae, mais raconte que les musiciens new-yorkais ne connaissaient pas ce style.",
+   "video": "lAOWhoNwAHU",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "wsis"
+   ]
+  },
+  {
+   "id": "attica-state",
+   "titre": "Attica State",
+   "album": "nyc",
+   "no": 3,
+   "paroles": "Paroles : John Lennon et Yoko Ono",
+   "duree": "2:57",
+   "bref": "Une prison en colère",
+   "texte": "Née le jour des 31 ans de Lennon, quelques semaines après les faits, pendant une fête où tout le monde chantait. Le texte prend le parti des prisonniers tout en pleurant tous les morts.",
+   "video": "h_vFMU8HiZc",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "attica",
+     "statut": "n",
+     "note": "Le titre et les paroles nomment la prison. Lennon l’a chantée à un concert pour les familles des victimes, en décembre 1971.",
+     "sources": [
+      "watt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "born-in-a-prison",
+   "titre": "Born in a Prison",
+   "album": "nyc",
+   "no": 4,
+   "paroles": "Paroles : Yoko Ono",
+   "duree": "4:08",
+   "bref": "La société comme prison",
+   "texte": "Ici, la prison est une image. La chanson décrit une société dont les règles nous enferment dès la naissance.",
+   "video": "ABpkoWzwXSA",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "wbor"
+   ]
+  },
+  {
+   "id": "new-york-city",
+   "titre": "New York City",
+   "album": "nyc",
+   "no": 5,
+   "paroles": "Paroles : John Lennon",
+   "duree": "4:35",
+   "bref": "Le journal d’un nouveau New-Yorkais",
+   "texte": "Lennon raconte son arrivée à New York : ses rencontres, ses concerts et les efforts du gouvernement américain pour l’expulser.",
+   "video": "GlwuwEx2zLA",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "wnyq"
+   ]
+  },
+  {
+   "id": "sunday-bloody-sunday-lennon",
+   "titre": "Sunday Bloody Sunday",
+   "album": "nyc",
+   "no": 6,
+   "paroles": "Paroles : John Lennon et Yoko Ono",
+   "duree": "5:04",
+   "bref": "La colère, tout de suite",
+   "texte": "Onze ans avant U2, le même titre et un tout autre ton. Lennon prend parti pour les républicains irlandais, le courant le plus radical des partisans d’une Irlande réunie, dans des mots très durs qui lui ont valu de vives critiques. Le couple a cédé ses redevances sur la chanson au mouvement pour les droits civiques.",
+   "video": "uftIGkxe4Ys",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "fusillade",
+     "statut": "g",
+     "note": "Lennon a expliqué qu’il avait appris à New York la mort de treize personnes en Irlande et qu’il avait réagi aussitôt, en chanson.",
+     "sources": [
+      "jl",
+      "wjl"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "the-luck-of-the-irish",
+   "titre": "The Luck of the Irish",
+   "album": "nyc",
+   "no": 7,
+   "paroles": "Paroles : John Lennon et Yoko Ono",
+   "duree": "3:00",
+   "bref": "Une chance bien ironique",
+   "texte": "« La chance des Irlandais » est une expression courante en anglais. Lennon la retourne : sur un air doux, il décrit des siècles de souffrance sous la domination britannique. La chanson a été écrite fin 1971, avant le Bloody Sunday de Derry.",
+   "video": "p4cPoaXRRrg",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "wluc"
+   ]
+  },
+  {
+   "id": "john-sinclair",
+   "titre": "John Sinclair",
+   "album": "nyc",
+   "no": 8,
+   "paroles": "Paroles : John Lennon",
+   "duree": "3:32",
+   "bref": "Dix ans pour deux joints",
+   "texte": "Une chanson écrite pour une cause précise : faire sortir un homme de prison.",
+   "video": "Qx1og_HqyBk",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "sinclair",
+     "statut": "n",
+     "note": "Lennon raconte l’affaire et réclame sa libération. Il l’a chantée au grand concert de soutien de décembre 1971.",
+     "sources": [
+      "wsin",
+      "jl"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "angela",
+   "titre": "Angela",
+   "album": "nyc",
+   "no": 9,
+   "paroles": "Paroles : John Lennon et Yoko Ono",
+   "duree": "4:10",
+   "bref": "Une lettre à une prisonnière",
+   "texte": "Lennon et Ono s’adressent à une militante emprisonnée pour lui dire qu’elle n’est pas seule.",
+   "video": "MBpcm-DtN0Q",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "davis",
+     "statut": "n",
+     "note": "La chanson porte son prénom et a été écrite pour la soutenir. Quand l’album sort, en juin 1972, elle vient d’être acquittée. Sa photo apparaît aussi sur la pochette.",
+     "sources": [
+      "wdav",
+      "jl"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "were-all-water",
+   "titre": "We’re All Water",
+   "album": "nyc",
+   "no": 10,
+   "paroles": "Paroles : Yoko Ono",
+   "duree": "7:15",
+   "bref": "Tous pareils, au fond",
+   "texte": "Yoko Ono s’amuse à rapprocher des gens que tout oppose, comme le président américain Nixon et le dirigeant chinois Mao. Déshabillés, dit-elle, ils ne seraient pas si différents.",
+   "video": "ckCVBPf3-DQ",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "watertalk",
+     "statut": "t",
+     "note": "La chanson reprend une partie de ce poème et son idée centrale.",
+     "sources": [
+      "wwat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "give-ireland-back",
+   "titre": "Give Ireland Back to the Irish",
+   "album": "ireland",
+   "no": 1,
+   "paroles": "Paroles : Paul et Linda McCartney",
+   "duree": "3:42",
+   "bref": "Interdite d’antenne",
+   "texte": "Le tout premier single de Wings, sorti le 25 février 1972, moins d’un mois après le Bloody Sunday de Derry. McCartney, qui a des racines irlandaises par sa mère, demande au Royaume-Uni de quitter l’Irlande du Nord. Il raconte que le patron d’EMI, sa maison de disques, a d’abord refusé de la sortir et qu’il a insisté. La BBC l’a ensuite interdite d’antenne.",
+   "video": "f8Ev442p04Q",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "fusillade",
+     "statut": "g",
+     "note": "McCartney dit l’avoir écrite sous le choc, à un moment où, pour la première fois, les gens remettaient en question ce que les Britanniques faisaient en Irlande.",
+     "sources": [
+      "fo",
+      "pmp"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "moonchild",
+   "titre": "Moonchild",
+   "album": "seventhson",
+   "no": 1,
+   "paroles": "Paroles : Smith et Dickinson",
+   "duree": "5:41",
+   "bref": "Une voix venue de l’enfer",
+   "texte": "L’album s’ouvre sur une menace : une voix diabolique s’adresse à une mère et veut s’emparer de son fils.",
+   "video": "kvh-aU7KCFY",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "moonchild",
+     "statut": "t",
+     "note": "Le titre est celui du roman de Crowley, où des magiciens se disputent un enfant à naître. Selon le magazine Metal Hammer, la chanson s’en inspire librement.",
+     "sources": [
+      "wss7",
+      "wmoo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "infinite-dreams",
+   "titre": "Infinite Dreams",
+   "album": "seventhson",
+   "no": 2,
+   "paroles": "Paroles : Steve Harris",
+   "duree": "6:10",
+   "bref": "La peur de s’endormir",
+   "texte": "Un homme fait des rêves si troublants qu’il craint de ne plus se réveiller. Steve Harris dit que lui-même fait des cauchemars quand il écrit un album.",
+   "video": "HAGdPQPD7p8",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "winf"
+   ]
+  },
+  {
+   "id": "can-i-play-with-madness",
+   "titre": "Can I Play with Madness",
+   "album": "seventhson",
+   "no": 3,
+   "paroles": "Paroles : Smith, Dickinson et Harris",
+   "duree": "3:38",
+   "bref": "Un prophète peu commode",
+   "texte": "Un jeune homme hanté par des visions consulte un vieux prophète et sa boule de cristal, mais refuse d’écouter sa réponse. Dans le clip, le professeur est joué par Graham Chapman, des Monty Python.",
+   "video": "Kvqr366Op3k",
+   "video_type": "clip",
+   "liens": [],
+   "sources": [
+    "wcip"
+   ]
+  },
+  {
+   "id": "the-evil-that-men-do",
+   "titre": "The Evil That Men Do",
+   "album": "seventhson",
+   "no": 4,
+   "paroles": "Paroles : Smith, Dickinson et Harris",
+   "duree": "4:34",
+   "bref": "Un titre signé Shakespeare",
+   "texte": "Le reste des paroles n’a pas de rapport avec la pièce. Mais le titre vient tout droit d’une des tirades les plus connues du théâtre.",
+   "video": "M6JpxDebokM",
+   "video_type": "clip",
+   "liens": [
+    {
+     "element": "marcantoine",
+     "statut": "t",
+     "vers": "The evil that men do lives after them;\nThe good is oft interred with their bones;",
+     "ref": "Marc Antoine, acte 3, scène 2, v. 84-85",
+     "trad": "Le mal que font les hommes leur survit ; le bien est souvent enterré avec leurs os.",
+     "note": "Le titre reprend mot pour mot le début du vers. Bruce Dickinson, coauteur des paroles, cite parfois ce passage sur scène avant de la chanter, en inversant les deux parties.",
+     "sources": [
+      "wev",
+      "txc"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "seventh-son",
+   "titre": "Seventh Son of a Seventh Son",
+   "album": "seventhson",
+   "no": 5,
+   "paroles": "Paroles : Steve Harris",
+   "duree": "9:55",
+   "bref": "La naissance de l’élu",
+   "texte": "Le cœur de l’album : l’enfant annoncé naît enfin, et le bien et le mal veulent chacun l’avoir de leur côté.",
+   "video": "ZjphaXXEU9o",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "septiemefils",
+     "statut": "s",
+     "note": "Steve Harris raconte qu’il cherchait un titre pour le septième album du groupe quand il a lu cette histoire. L’idée a ensuite gagné tout le disque.",
+     "sources": [
+      "wss7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "the-prophecy",
+   "titre": "The Prophecy",
+   "album": "seventhson",
+   "no": 6,
+   "paroles": "Paroles : Murray et Harris",
+   "duree": "5:06",
+   "bref": "Personne ne le croit",
+   "texte": "Le septième fils prévoit un malheur et prévient les gens. Personne ne l’écoute, puis on l’accuse.",
+   "video": "xwmB_bIJUHw",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "mkpro"
+   ]
+  },
+  {
+   "id": "the-clairvoyant",
+   "titre": "The Clairvoyant",
+   "album": "seventhson",
+   "no": 7,
+   "paroles": "Paroles : Steve Harris",
+   "duree": "4:55",
+   "bref": "Voir l’avenir, sauf sa mort",
+   "texte": "La première chanson écrite pour l’album. Un voyant sent ses pouvoirs grandir et craint de ne plus les maîtriser. Il voit l’avenir, mais pas sa propre fin.",
+   "video": "s5Q_rbs9ul8",
+   "video_type": "video",
+   "liens": [
+    {
+     "element": "stokes",
+     "statut": "s",
+     "note": "Steve Harris l’a écrite après la mort de Doris Stokes. Il s’est demandé si une vraie voyante aurait pu prévoir sa propre fin.",
+     "sources": [
+      "sfcl",
+      "wss7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "only-the-good-die-young",
+   "titre": "Only the Good Die Young",
+   "album": "seventhson",
+   "no": 8,
+   "paroles": "Paroles : Harris et Dickinson",
+   "duree": "4:43",
+   "bref": "La boucle est bouclée",
+   "texte": "Le titre est un proverbe anglais : « Seuls les bons meurent jeunes. » L’album se referme sur le court passage à la guitare acoustique qui l’avait ouvert.",
+   "video": "9oGV86YXTfU",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "wss7"
+   ]
+  },
+  {
+   "id": "tom-sawyer",
+   "titre": "Tom Sawyer",
+   "album": "moving",
+   "no": 1,
+   "paroles": "Paroles : Neil Peart et Pye Dubois",
+   "duree": "4:34",
+   "bref": "Un rebelle d’aujourd’hui",
+   "texte": "Pye Dubois, parolier du groupe Max Webster, apporte le portrait d’un rebelle moderne. Neil Peart y ajoute ses propres thèmes : l’enfant et l’homme en lui, et l’écart entre ce qu’on est et ce que les autres voient.",
+   "video": "auLBLk4ibAk",
+   "video_type": "video",
+   "liens": [
+    {
+     "element": "tomsawyer",
+     "statut": "n",
+     "note": "Le titre est le nom du héros de Mark Twain. La chanson ne raconte pas le roman : elle imagine un esprit libre du même genre, à notre époque.",
+     "sources": [
+      "sfts"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "red-barchetta",
+   "titre": "Red Barchetta",
+   "album": "moving",
+   "no": 2,
+   "paroles": "Paroles : Neil Peart",
+   "duree": "6:11",
+   "bref": "Un crime chaque dimanche",
+   "texte": "Dans un futur où les voitures d’autrefois sont interdites, un jeune homme conduit en cachette celle que son oncle a gardée. Deux véhicules le prennent en chasse.",
+   "video": "_LXKZq0fYDw",
+   "video_type": "video",
+   "liens": [
+    {
+     "element": "nicemorning",
+     "statut": "s",
+     "note": "Le livret de l’album dit que la chanson s’inspire de cette nouvelle. Peart a remplacé la MG par une Ferrari. Peart a cherché l’auteur en vain ; les deux hommes ne se sont rencontrés qu’en 2007.",
+     "sources": [
+      "wrb",
+      "nmd",
+      "wmp"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yyz",
+   "titre": "YYZ",
+   "album": "moving",
+   "no": 3,
+   "paroles": "Instrumental",
+   "duree": "4:55",
+   "bref": "Trois lettres en morse",
+   "texte": "Un morceau sans paroles, composé par Geddy Lee et Neil Peart. Le groupe l’a pensé autour de l’aéroport, un lieu de départs, de retours et de retrouvailles.",
+   "video": "ftVTWDrtrlc",
+   "video_type": "video",
+   "liens": [
+    {
+     "element": "yyz",
+     "statut": "s",
+     "note": "Peart l’explique lui-même : le titre est le code de l’aéroport de Toronto, et l’introduction joue ces trois lettres en morse.",
+     "sources": [
+      "pmd",
+      "wyyz"
+     ]
+    }
+   ],
+   "no_paroles": 1
+  },
+  {
+   "id": "limelight",
+   "titre": "Limelight",
+   "album": "moving",
+   "no": 4,
+   "paroles": "Paroles : Neil Peart",
+   "duree": "4:20",
+   "bref": "Le malaise d’être célèbre",
+   "texte": "Neil Peart, qui se décrit comme introverti, y explique sa gêne face à la célébrité et aux inconnus qui croient le connaître.",
+   "video": "ZiRuj2_czzw",
+   "video_type": "clip",
+   "liens": [
+    {
+     "element": "jaques",
+     "statut": "t",
+     "vers": "All the world's a stage,\nAnd all the men and women merely players:",
+     "ref": "Jaques, acte 2, scène 7, v. 142-143",
+     "trad": "Le monde entier est une scène, et tous, hommes et femmes, n’y sont que des acteurs.",
+     "note": "La chanson paraphrase ces deux vers. Rush avait déjà intitulé un album en concert « All the World’s a Stage », en 1976.",
+     "sources": [
+      "pea",
+      "sfl",
+      "txa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "the-camera-eye",
+   "titre": "The Camera Eye",
+   "album": "moving",
+   "no": 5,
+   "paroles": "Paroles : Neil Peart",
+   "duree": "11:00",
+   "bref": "New York, puis Londres",
+   "texte": "Un long morceau en deux parties, une pour chaque ville. Peart l’a écrit après s’être promené dans les deux.",
+   "video": "9o4AQe4BJr0",
+   "video_type": "video",
+   "liens": [
+    {
+     "element": "usa",
+     "statut": "t",
+     "note": "Le titre est celui des passages « The Camera Eye » de la trilogie de Dos Passos, un écrivain que Peart admirait.",
+     "sources": [
+      "wmp",
+      "wusa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "witch-hunt",
+   "titre": "Witch Hunt",
+   "album": "moving",
+   "no": 6,
+   "paroles": "Paroles : Neil Peart",
+   "duree": "4:45",
+   "bref": "La peur de l’autre",
+   "texte": "Une foule en colère s’en prend aux étrangers, aux livres et aux idées. La « chasse aux sorcières » est ici une image de l’intolérance. Les cris du début sont ceux du groupe, enregistrés dehors en plein hiver. Le morceau appartient à une série de chansons sur la peur.",
+   "video": "wavKzXX-Vek",
+   "video_type": "video",
+   "liens": [],
+   "sources": [
+    "wwh",
+    "sfwh"
+   ]
+  },
+  {
+   "id": "vital-signs",
+   "titre": "Vital Signs",
+   "album": "moving",
+   "no": 7,
+   "paroles": "Paroles : Neil Peart",
+   "duree": "4:38",
+   "bref": "L’humain et la machine",
+   "texte": "Peart s’amuse avec le vocabulaire de l’électronique et des ordinateurs, qui lui semble souvent décrire aussi les humains.",
+   "video": "Yh5RSv52g6U",
+   "video_type": "video",
+   "liens": [],
+   "sources": [
+    "sfvs"
+   ]
+  },
+  {
+   "id": "tunnel-of-love",
+   "titre": "Tunnel of Love",
+   "album": "movies",
+   "no": 1,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "8:12",
+   "bref": "Un amour de fête foraine",
+   "texte": "Un homme rencontre une femme à la fête foraine. Elle s’en va, il la laisse partir, puis il la cherche partout. Knopfler y glisse ses souvenirs d’enfance.",
+   "video": "gAirINwjaxE",
+   "video_type": "clip",
+   "liens": [
+    {
+     "element": "carousel",
+     "statut": "s",
+     "note": "Le morceau s’ouvre sur un extrait de « The Carousel Waltz », la valse de cette comédie musicale. Rodgers et Hammerstein sont crédités.",
+     "sources": [
+      "wtol",
+      "sftol"
+     ]
+    },
+    {
+     "element": "spanishcity",
+     "statut": "n",
+     "note": "Knopfler nomme le lieu dans les paroles.",
+     "sources": [
+      "wtol",
+      "sftol"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "romeo-and-juliet",
+   "titre": "Romeo and Juliet",
+   "album": "movies",
+   "no": 2,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "6:01",
+   "bref": "Juliette est partie",
+   "texte": "Ici, personne ne meurt : Juliette semble avoir connu le succès et a quitté Roméo, qui ne s’en remet pas. Selon plusieurs sources, Knopfler l’a écrite après sa rupture avec la chanteuse Holly Vincent.",
+   "video": "rC95MEenIxA",
+   "video_type": "clip",
+   "liens": [
+    {
+     "element": "amants",
+     "statut": "t",
+     "note": "Le titre et les deux personnages viennent de la pièce, mais transportés dans un quartier d’aujourd’hui, avec une rupture à la place de la tragédie.",
+     "sources": [
+      "wrj",
+      "sfr",
+      "txr"
+     ]
+    },
+    {
+     "element": "wss",
+     "statut": "t",
+     "note": "La chanson reprend aussi des mots de « Somewhere », la chanson d’amour de West Side Story, elle-même tirée de Roméo et Juliette.",
+     "sources": [
+      "wrj"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "skateaway",
+   "titre": "Skateaway",
+   "album": "movies",
+   "no": 3,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "6:37",
+   "bref": "La fille aux patins",
+   "texte": "Une jeune femme file en patins à roulettes au milieu des voitures, la musique dans les oreilles. Le titre de l’album, « faire des films », vient de cette chanson.",
+   "video": "vcwl-Q7pAtY",
+   "video_type": "clip",
+   "liens": [],
+   "sources": [
+    "sfsk"
+   ]
+  },
+  {
+   "id": "expresso-love",
+   "titre": "Expresso Love",
+   "album": "movies",
+   "no": 4,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "5:12",
+   "bref": "Un amour bien serré",
+   "texte": "Une chanson d’amour nerveuse. Au passage, Knopfler y cite « Wild West End », une chanson du premier album du groupe.",
+   "video": "0_RLLNRWur4",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "wexp"
+   ]
+  },
+  {
+   "id": "hand-in-hand",
+   "titre": "Hand in Hand",
+   "album": "movies",
+   "no": 5,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "4:48",
+   "bref": "Une ballade au piano",
+   "texte": "Une chanson lente, portée par le piano.",
+   "video": "7N1a9W5D_EI",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "hcr"
+   ]
+  },
+  {
+   "id": "solid-rock",
+   "titre": "Solid Rock",
+   "album": "movies",
+   "no": 6,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "3:26",
+   "bref": "Du solide",
+   "texte": "Un rock rapide sur l’envie de tenir bon. Le groupe l’a souvent joué en concert.",
+   "video": "67bIRyqCcrM",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "hcr"
+   ]
+  },
+  {
+   "id": "les-boys",
+   "titre": "Les Boys",
+   "album": "movies",
+   "no": 7,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "4:09",
+   "bref": "Un soir au cabaret",
+   "texte": "Le portrait ironique d’une troupe de cabaret gay, dans une boîte de nuit en Allemagne.",
+   "video": "eJqAwJCsKA0",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "hcr",
+    "gay"
+   ]
+  }
+ ],
+ "sources": {
+  "bl": {
+   "court": "le parolier",
+   "titre": "Commentaires du groupe, morceau par morceau (Angra France French Blog, août 2010)",
+   "url": "https://angrafrancefrenchblog.blogspot.com/2010/08/",
+   "album": "aqua"
+  },
+  "bm": {
+   "court": "Blabbermouth",
+   "titre": "Rafael Bittencourt sur le concept (Blabbermouth, 2010)",
+   "url": "https://blabbermouth.net/news/angra-more-aqua-details-revealed",
+   "album": "aqua"
+  },
+  "sot": {
+   "court": "Sea of Tranquility",
+   "titre": "Entrevue de Felipe Andreoli (Sea of Tranquility, 2010)",
+   "url": "https://www.seaoftranquility.org/article.php?sid=1683",
+   "album": "aqua"
+  },
+  "fa": {
+   "court": "Faria (2016)",
+   "titre": "Fabio Coura de Faria, Shakespeare Meets Rock, mémoire de maîtrise, UFSC, 2016",
+   "url": "https://repositorio.ufsc.br/handle/123456789/174689?show=full",
+   "album": "aqua"
+  },
+  "me": {
+   "court": "de Melo (2025)",
+   "titre": "Tiago de Melo, article sur Ariel et Caliban dans Aqua, Em Tese, vol. 31, no 1, 2025, p. 83-100",
+   "url": "https://periodicos.ufmg.br/index.php/emt/article/view/61780/52097",
+   "album": "aqua"
+  },
+  "gm": {
+   "court": "Galeria Musical",
+   "titre": "Critique de Galeria Musical (Brésil)",
+   "url": "http://www.galeriamusical.com.br/resenhas.php?url=225-angra-aqua",
+   "album": "aqua"
+  },
+  "mk": {
+   "court": "paroles",
+   "titre": "Transcription des paroles (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-album/Angra-Aqua-28323",
+   "album": "aqua"
+  },
+  "tx": {
+   "court": "la pièce",
+   "titre": "The Tempest, texte intégral (édition en ligne du MIT, dont la numérotation des vers est suivie ici)",
+   "url": "http://shakespeare.mit.edu/tempest/full.html",
+   "album": "aqua"
+  },
+  "wbs": {
+   "court": "Wikipédia",
+   "titre": "Bloody Sunday (1972), Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Bloody_Sunday_(Northern_Ireland_1972)",
+   "album": ""
+  },
+  "u2i": {
+   "court": "entrevues de Bono (1983-1999)",
+   "titre": "Entrevues de Bono et de The Edge, réunies par U2 Interference (site de fans)",
+   "url": "https://www.u2interference.com/threads/i-heart-the-album-war.196681/",
+   "album": "war"
+  },
+  "pbs": {
+   "court": "Bono (1999)",
+   "titre": "Bono, introduction aux Psaumes, 1999 (extrait, PBS)",
+   "url": "https://www.pbs.org/wnet/religionandethics/2002/03/01/web-exclusive-bono/18979",
+   "album": "war"
+  },
+  "w40": {
+   "court": "Wikipédia",
+   "titre": "40, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/40_(song)",
+   "album": "war"
+  },
+  "jl": {
+   "court": "site officiel de John Lennon",
+   "titre": "Some Time in New York City, site officiel de John Lennon",
+   "url": "https://www.johnlennon.com/music/albums/sometime-in-new-york-city-2/",
+   "album": "nyc"
+  },
+  "wjl": {
+   "court": "Wikipédia",
+   "titre": "Sunday Bloody Sunday (Lennon et Ono), Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Sunday_Bloody_Sunday_(John_Lennon_and_Yoko_Ono_song)",
+   "album": "nyc"
+  },
+  "fo": {
+   "court": "Paul McCartney, cité par Far Out",
+   "titre": "Paul McCartney, cité par Far Out Magazine",
+   "url": "https://faroutmagazine.co.uk/paul-mccartney-song-support-for-northern-ireland/",
+   "album": "ireland"
+  },
+  "pmp": {
+   "court": "The Paul McCartney Project",
+   "titre": "The Paul McCartney Project",
+   "url": "https://www.the-paulmccartney-project.com/song/give-ireland-back-to-the-irish/",
+   "album": "ireland"
+  },
+  "wev": {
+   "court": "Wikipédia",
+   "titre": "The Evil That Men Do, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/The_Evil_That_Men_Do_(song)",
+   "album": "seventhson"
+  },
+  "txc": {
+   "court": "la pièce",
+   "titre": "Julius Caesar, texte intégral (MIT)",
+   "url": "http://shakespeare.mit.edu/julius_caesar/full.html",
+   "album": "seventhson"
+  },
+  "sfl": {
+   "court": "Songfacts",
+   "titre": "Limelight, Songfacts",
+   "url": "https://www.songfacts.com/facts/rush/limelight",
+   "album": "moving"
+  },
+  "txa": {
+   "court": "la pièce",
+   "titre": "As You Like It, texte intégral (MIT)",
+   "url": "http://shakespeare.mit.edu/asyoulikeit/full.html",
+   "album": "moving"
+  },
+  "wrj": {
+   "court": "Wikipédia",
+   "titre": "Romeo and Juliet (Dire Straits), Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Romeo_and_Juliet_(Dire_Straits_song)",
+   "album": "movies"
+  },
+  "sfr": {
+   "court": "Songfacts",
+   "titre": "Romeo and Juliet, Songfacts",
+   "url": "https://www.songfacts.com/facts/dire-straits/romeo-and-juliet",
+   "album": "movies"
+  },
+  "txr": {
+   "court": "la pièce",
+   "titre": "Romeo and Juliet, texte intégral (MIT)",
+   "url": "http://shakespeare.mit.edu/romeo_juliet/full.html",
+   "album": "movies"
+  },
+  "sav": {
+   "court": "Enquête Saville (2010)",
+   "titre": "Principal Conclusions and Overall Assessment of the Bloody Sunday Inquiry, 2010",
+   "url": "https://www.gov.uk/government/news/pm-statement-on-saville-inquiry",
+   "album": ""
+  },
+  "jud": {
+   "court": "Tribunal de Belfast (2025)",
+   "titre": "Résumé du jugement R v Soldier F, 23 octobre 2025",
+   "url": "https://www.judiciaryni.uk/files/judiciaryni/2025-10/Summary%20of%20judgment%20-%20R%20v%20Soldier%20F%20%28Crown%20Court%29%20-%20231025_0.pdf",
+   "album": ""
+  },
+  "sv2": {
+   "court": "Enquête Saville, vol. II",
+   "titre": "Report of the Bloody Sunday Inquiry, volume II, paragraphe 18.7",
+   "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/279136/0029_ii.pdf",
+   "album": ""
+  },
+  "cain": {
+   "court": "CAIN, Université d’Ulster",
+   "titre": "CAIN : liste des morts et des blessés",
+   "url": "https://cain.ulster.ac.uk/events/bsunday/deadinj.htm",
+   "album": ""
+  },
+  "pea": {
+   "court": "Neil Peart, cité par Far Out",
+   "titre": "Neil Peart, cité par Far Out Magazine",
+   "url": "https://faroutmagazine.co.uk/neil-peart-explains-his-introverted-nature-through-rush-song-limelight/",
+   "album": "moving"
+  },
+  "cr": {
+   "court": "crédits",
+   "titre": "Crédits des paroles : Aqua, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Aqua_(Angra_album)",
+   "album": "aqua"
+  },
+  "wwar": {
+   "court": "Wikipédia (War)",
+   "titre": "War, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/War_(U2_album)",
+   "album": "war"
+  },
+  "wsec": {
+   "court": "Wikipédia (Seconds)",
+   "titre": "Seconds, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Seconds_(song)",
+   "album": "war"
+  },
+  "sfsec": {
+   "court": "Songfacts (Seconds)",
+   "titre": "Seconds, Songfacts",
+   "url": "https://www.songfacts.com/facts/u2/seconds",
+   "album": "war"
+  },
+  "wnyd": {
+   "court": "Wikipédia (New Year’s Day)",
+   "titre": "New Year’s Day, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/New_Year%27s_Day_(U2_song)",
+   "album": "war"
+  },
+  "sfnyd": {
+   "court": "Songfacts (New Year’s Day)",
+   "titre": "New Year’s Day, Songfacts",
+   "url": "https://www.songfacts.com/facts/u2/new-years-day",
+   "album": "war"
+  },
+  "sfdro": {
+   "court": "Songfacts (Drowning Man)",
+   "titre": "Drowning Man, Songfacts",
+   "url": "https://www.songfacts.com/facts/u2/drowning-man",
+   "album": "war"
+  },
+  "kjv40": {
+   "court": "Isaïe 40, 31",
+   "titre": "Isaïe 40, 31, traduction King James (Bible Gateway)",
+   "url": "https://www.biblegateway.com/passage/?search=Isaiah%2040%3A31&version=KJV",
+   "album": "war"
+  },
+  "wred": {
+   "court": "Wikipédia (Red Light)",
+   "titre": "Red Light, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Red_Light_(U2_song)",
+   "album": "war"
+  },
+  "w2h": {
+   "court": "Wikipédia (Two Hearts Beat as One)",
+   "titre": "Two Hearts Beat as One, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Two_Hearts_Beat_as_One",
+   "album": "war"
+  },
+  "wmp": {
+   "court": "Wikipédia (Moving Pictures)",
+   "titre": "Moving Pictures, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Moving_Pictures_(Rush_album)",
+   "album": "moving"
+  },
+  "sfts": {
+   "court": "Songfacts (Tom Sawyer)",
+   "titre": "Tom Sawyer, Songfacts, avec les mots de Neil Peart",
+   "url": "https://www.songfacts.com/facts/rush/tom-sawyer",
+   "album": "moving"
+  },
+  "wrb": {
+   "court": "Wikipédia (Red Barchetta)",
+   "titre": "Red Barchetta, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Red_Barchetta",
+   "album": "moving"
+  },
+  "wyyz": {
+   "court": "Wikipédia (YYZ)",
+   "titre": "YYZ, Wikipédia, avec les mots de Neil Peart (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/YYZ_(song)",
+   "album": "moving"
+  },
+  "wwal": {
+   "court": "Wikipédia (Lech Wałęsa)",
+   "titre": "Lech Wałęsa, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Lech_Wałęsa",
+   "album": "war"
+  },
+  "sfref": {
+   "court": "les paroles, sur Songfacts",
+   "titre": "The Refugee, paroles sur Songfacts",
+   "url": "https://www.songfacts.com/lyrics/u2/the-refugee",
+   "album": "war"
+  },
+  "mkpro": {
+   "court": "les paroles, sur Metal Kingdom",
+   "titre": "The Prophecy, paroles sur Metal Kingdom",
+   "url": "https://www.metalkingdom.net/lyrics-song/iron-maiden-the-prophecy-9183",
+   "album": "seventhson"
+  },
+  "lou": {
+   "court": "Louder",
+   "titre": "L’histoire de l’album, Louder (en anglais)",
+   "url": "https://www.loudersound.com/bands-artists/iron-maiden-seventh-son-of-a-seventh-son-story-behind-album",
+   "album": "seventhson"
+  },
+  "gay": {
+   "court": "Gay in the 80s",
+   "titre": "Les Boys, Gay in the 80s (en anglais)",
+   "url": "https://www.gayinthe80s.com/2014/02/1980-music-dire-straits-les-boys/",
+   "album": "movies"
+  },
+  "sfrb": {
+   "court": "Songfacts (Red Barchetta)",
+   "titre": "Red Barchetta, Songfacts",
+   "url": "https://www.songfacts.com/facts/rush/red-barchetta",
+   "album": "moving"
+  },
+  "nmd": {
+   "court": "la nouvelle de Foster",
+   "titre": "A Nice Morning Drive, Richard Foster, Road & Track, 1973",
+   "url": "https://pwrwindows.2112.net/transcripts/19731100roadandtrack.htm",
+   "album": "moving"
+  },
+  "pmd": {
+   "court": "Neil Peart, Modern Drummer",
+   "titre": "Neil Peart sur l’enregistrement de Moving Pictures, Modern Drummer, 1982-1983",
+   "url": "https://www.2112.net/powerwindows/transcripts/19821200moderndrummer.htm",
+   "album": "moving"
+  },
+  "wwh": {
+   "court": "Wikipédia (Witch Hunt)",
+   "titre": "Witch Hunt, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Witch_Hunt_(song)",
+   "album": "moving"
+  },
+  "sfwh": {
+   "court": "Songfacts (Witch Hunt)",
+   "titre": "Witch Hunt, Songfacts",
+   "url": "https://www.songfacts.com/facts/rush/witch-hunt",
+   "album": "moving"
+  },
+  "sfvs": {
+   "court": "Songfacts (Vital Signs)",
+   "titre": "Vital Signs, Songfacts, avec les mots de Neil Peart",
+   "url": "https://www.songfacts.com/facts/rush/vital-signs",
+   "album": "moving"
+  },
+  "wusa": {
+   "court": "Wikipédia (trilogie U.S.A.)",
+   "titre": "U.S.A. (trilogie), Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/U.S.A._(trilogie)",
+   "album": "moving"
+  },
+  "wss7": {
+   "court": "Wikipédia (l’album)",
+   "titre": "Seventh Son of a Seventh Son, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Seventh_Son_of_a_Seventh_Son",
+   "album": "seventhson"
+  },
+  "winf": {
+   "court": "Wikipédia (Infinite Dreams)",
+   "titre": "Infinite Dreams, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Infinite_Dreams",
+   "album": "seventhson"
+  },
+  "wcip": {
+   "court": "Wikipédia (Can I Play with Madness)",
+   "titre": "Can I Play with Madness, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Can_I_Play_with_Madness",
+   "album": "seventhson"
+  },
+  "sfcl": {
+   "court": "Songfacts (The Clairvoyant)",
+   "titre": "The Clairvoyant, Songfacts, avec les mots de Steve Harris",
+   "url": "https://www.songfacts.com/facts/iron-maiden/the-clairvoyant",
+   "album": "seventhson"
+  },
+  "wmoo": {
+   "court": "Wikipédia (Moonchild)",
+   "titre": "Moonchild, le roman, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Moonchild_(novel)",
+   "album": "seventhson"
+  },
+  "wtol": {
+   "court": "Wikipédia (Tunnel of Love)",
+   "titre": "Tunnel of Love, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Tunnel_of_Love_(Dire_Straits_song)",
+   "album": "movies"
+  },
+  "sftol": {
+   "court": "Songfacts (Tunnel of Love)",
+   "titre": "Tunnel of Love, Songfacts",
+   "url": "https://www.songfacts.com/facts/dire-straits/tunnel-of-love",
+   "album": "movies"
+  },
+  "sfsk": {
+   "court": "Songfacts (Skateaway)",
+   "titre": "Skateaway, Songfacts",
+   "url": "https://www.songfacts.com/facts/dire-straits/skateaway",
+   "album": "movies"
+  },
+  "wexp": {
+   "court": "Wikipédia (Expresso Love)",
+   "titre": "Expresso Love, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Expresso_Love",
+   "album": "movies"
+  },
+  "hcr": {
+   "court": "Holy Church of Rock",
+   "titre": "Making Movies, titre par titre, Holy Church of Rock",
+   "url": "https://holychurchofrock.org/bands/dire-straits/making-movies/",
+   "album": "movies"
+  },
+  "wspc": {
+   "court": "Wikipédia (Spanish City)",
+   "titre": "Spanish City, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Spanish_City",
+   "album": "movies"
+  },
+  "wnyc": {
+   "court": "Wikipédia (l’album)",
+   "titre": "Some Time in New York City, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Some_Time_in_New_York_City",
+   "album": "nyc"
+  },
+  "wwom": {
+   "court": "Wikipédia (la chanson)",
+   "titre": "Woman Is the N****r of the World, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Woman_Is_the_Nigger_of_the_World",
+   "album": "nyc"
+  },
+  "wsis": {
+   "court": "Wikipédia (Sisters, O Sisters)",
+   "titre": "Sisters, O Sisters, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Sisters,_O_Sisters",
+   "album": "nyc"
+  },
+  "watt": {
+   "court": "Wikipédia (Attica State)",
+   "titre": "Attica State, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Attica_State_(song)",
+   "album": "nyc"
+  },
+  "wbor": {
+   "court": "Wikipédia (Born in a Prison)",
+   "titre": "Born in a Prison, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Born_in_a_Prison",
+   "album": "nyc"
+  },
+  "wnyq": {
+   "court": "Wikipédia (New York City)",
+   "titre": "New York City, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/New_York_City_(John_Lennon_and_Yoko_Ono_song)",
+   "album": "nyc"
+  },
+  "wluc": {
+   "court": "Wikipédia (The Luck of the Irish)",
+   "titre": "The Luck of the Irish, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/The_Luck_of_the_Irish_(song)",
+   "album": "nyc"
+  },
+  "wsin": {
+   "court": "Wikipédia (John Sinclair)",
+   "titre": "John Sinclair, la chanson, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/John_Sinclair_(song)",
+   "album": "nyc"
+  },
+  "wdav": {
+   "court": "Wikipédia (Angela Davis)",
+   "titre": "Angela Davis, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Angela_Davis",
+   "album": "nyc"
+  },
+  "wwat": {
+   "court": "Wikipédia (We’re All Water)",
+   "titre": "We’re All Water, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/We%27re_All_Water",
+   "album": "nyc"
+  },
+  "wari": {
+   "court": "Wikipédia (en anglais)",
+   "titre": "Attica Prison riot, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Attica_Prison_riot",
+   "album": ""
+  },
+  "wjsp": {
+   "court": "Wikipédia (en anglais)",
+   "titre": "John Sinclair, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/John_Sinclair_(poet)",
+   "album": ""
+  },
+  "wsto": {
+   "court": "Wikipédia (en anglais)",
+   "titre": "Doris Stokes, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Doris_Stokes",
+   "album": ""
+  },
+  "wsg": {
+   "court": "Wikipédia (en anglais)",
+   "titre": "Soldier Girls, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Soldier_Girls",
+   "album": ""
+  },
+  "wmlp": {
+   "court": "Wikipédia (en anglais)",
+   "titre": "Martial law in Poland, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Martial_law_in_Poland",
+   "album": ""
+  }
+ },
+ "auteurs": {
+  "shakespeare": {
+   "nom": "William Shakespeare",
+   "info": "Dramaturge anglais · 1564-1616",
+   "texte": "Ses pièces reviennent sans cesse dans la musique, parfois pour un album entier, parfois pour une seule phrase.",
+   "liens": [
+    {
+     "titre": "William Shakespeare, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/William_Shakespeare",
+     "note": "En français"
+    },
+    {
+     "titre": "Œuvres complètes, Wikisource",
+     "url": "https://fr.wikisource.org/wiki/%C5%92uvres_compl%C3%A8tes_de_Shakespeare/Hugo,_1865-1872",
+     "note": "Texte complet en français, gratuit (traduction du 19e siècle)"
+    }
+   ]
+  },
+  "bible": {
+   "nom": "La Bible",
+   "info": "Recueil de textes sacrés",
+   "texte": "Les psaumes, en particulier, sont eux-mêmes des poèmes faits pour être chantés."
+  }
+ },
+ "vedettes": [
+  {
+   "lien": "reference-bloodysunday",
+   "titre": "Un dimanche, trois chansons",
+   "sous": "U2, Lennon, McCartney",
+   "texte": "Le Bloody Sunday de Derry, vu par trois artistes",
+   "art": "evenement"
+  },
+  {
+   "lien": "auteur-shakespeare",
+   "titre": "Shakespeare en musique",
+   "sous": "Quatre pièces, quatre groupes",
+   "texte": "D’Iron Maiden à Dire Straits",
+   "art": "livre"
+  },
+  {
+   "lien": "reference-tempete","titre": "La Tempête","sous": "Shakespeare, vers 1611","texte": "La pièce derrière l’album Aqua d’Angra","art": "tempete"
+  }
+ ]
+};
