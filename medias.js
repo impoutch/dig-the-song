@@ -1,5 +1,45 @@
 // Images libres (Wikimedia Commons)
 const IMAGES={
+ "bresil1500": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Desembarque_de_Pedro_%C3%81lvares_Cabral_em_Porto_Seguro_em_1500_by_Oscar_Pereira_da_Silva_%281865%E2%80%931939%29.jpg/960px-Desembarque_de_Pedro_%C3%81lvares_Cabral_em_Porto_Seguro_em_1500_by_Oscar_Pereira_da_Silva_%281865%E2%80%931939%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Desembarque_de_Pedro_%C3%81lvares_Cabral_em_Porto_Seguro_em_1500_by_Oscar_Pereira_da_Silva_(1865%E2%80%931939).jpg",
+  "leg": "Le débarquement de Cabral, imaginé quatre siècles plus tard par un peintre brésilien",
+  "par": "Oscar Pereira da Silva",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "navigations": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Pedro_Alvares_Cabral_fleet_%28Aires_Gomes_da_Silva%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pedro_Alvares_Cabral_fleet_(Aires_Gomes_da_Silva).jpg",
+  "leg": "Un navire de la flotte de Cabral perdu dans la tempête, dessiné dans un manuscrit portugais du 16e siècle",
+  "par": "auteur inconnu",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "cruxave": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Giovanni_Pierluigi_da_Palestrina_-_btv1b84233633.jpg/960px-Giovanni_Pierluigi_da_Palestrina_-_btv1b84233633.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Giovanni_Pierluigi_da_Palestrina_-_btv1b84233633.jpg",
+  "leg": "Palestrina, sur une gravure ancienne",
+  "par": "Bibliothèque nationale de France",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "iemanja": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Mimos_para_Iemanj%C3%A1.jpg/960px-Mimos_para_Iemanj%C3%A1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mimos_para_Iemanj%C3%A1.jpg",
+  "leg": "Des offrandes portées en mer pour Iemanjá, à Salvador",
+  "par": "Jonas Feitosa",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "ondekoza": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Namahage_Sedo_Festival_taiko_performance.jpg/960px-Namahage_Sedo_Festival_taiko_performance.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Namahage_Sedo_Festival_taiko_performance.jpg",
+  "leg": "Des tambours taiko lors d’une fête au Japon (image d’ambiance)",
+  "par": "KQuhen",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
  "bloodysunday": {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Free_Derry_Corner%2C_06-07-2025.jpg/960px-Free_Derry_Corner%2C_06-07-2025.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Free_Derry_Corner,_06-07-2025.jpg",
@@ -163,6 +203,11 @@ const IMAGES={
 };
 // Vidéo officielle de l’album et image de la référence principale
 const YT={
+ "holyland": [
+  "GW-F6Ri3feg?list=OLAK5uy_m0w-TaUa4Dpc-zR8-0oMd885Ke5mN8nzk",
+  "bresil1500",
+  "L’album complet, sur la chaîne officielle du groupe."
+ ],
  "aqua": [
   "rzguy0yAmIo",
   "tempete",

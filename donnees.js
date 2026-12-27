@@ -6,7 +6,6 @@ const DATA={
   "angra": {
    "nom": "Angra",
    "info": "Power métal progressif · Brésil",
-   "texte": "Groupe brésilien formé en 1991. Il mêle métal, musique classique et rythmes brésiliens, et aime les albums qui racontent une histoire.",
    "liens": [
     {
      "titre": "Angra, Wikipédia",
@@ -18,7 +17,6 @@ const DATA={
   "u2": {
    "nom": "U2",
    "info": "Rock · Irlande",
-   "texte": "Groupe formé à Dublin en 1976 par des élèves d’une même école. La foi, la politique et l’Irlande traversent leurs premiers albums.",
    "liens": [
     {
      "titre": "Site officiel de U2",
@@ -35,7 +33,6 @@ const DATA={
   "lennon": {
    "nom": "John Lennon et Yoko Ono",
    "info": "Rock · Royaume-Uni, Japon, États-Unis",
-   "texte": "Installé à New York après les Beatles, le couple écrit au début des années 1970 des chansons aussi directes que des tracts.",
    "liens": [
     {
      "titre": "Site officiel de John Lennon",
@@ -57,7 +54,6 @@ const DATA={
   "wings": {
    "nom": "Wings",
    "info": "Rock · Royaume-Uni",
-   "texte": "Le groupe que Paul McCartney forme avec sa femme Linda après les Beatles.",
    "liens": [
     {
      "titre": "Site officiel de Paul McCartney",
@@ -74,7 +70,6 @@ const DATA={
   "maiden": {
    "nom": "Iron Maiden",
    "info": "Heavy métal · Angleterre",
-   "texte": "Formé par Steve Harris en 1975. Histoire, littérature et mythologie nourrissent une grande partie de leurs chansons.",
    "liens": [
     {
      "titre": "Site officiel d’Iron Maiden",
@@ -91,7 +86,6 @@ const DATA={
   "rush": {
    "nom": "Rush",
    "info": "Rock progressif · Canada",
-   "texte": "Trio de Toronto. Le batteur Neil Peart, grand lecteur, écrivait presque toutes les paroles.",
    "liens": [
     {
      "titre": "Site officiel de Rush",
@@ -108,7 +102,6 @@ const DATA={
   "direstraits": {
    "nom": "Dire Straits",
    "info": "Rock · Royaume-Uni",
-   "texte": "Le groupe de Mark Knopfler, guitariste, chanteur et parolier.",
    "liens": [
     {
      "titre": "Site officiel de Mark Knopfler",
@@ -124,6 +117,19 @@ const DATA={
   }
  },
  "albums": {
+  "holyland": {
+   "titre": "Holy Land",
+   "artiste": "angra",
+   "annee": 1996,
+   "info": "Deuxième album studio",
+   "couleur": "#e3b35c",
+   "texte": "Un album sur l’arrivée des Européens au Brésil. Pour l’écrire, Andre Matos s’est plongé dans de vieilles encyclopédies et des livres, puis le groupe a imaginé la rencontre avec les peuples autochtones et la nature sauvage. Le livret cite deux vers de « <a href=\"https://en.wikipedia.org/wiki/Mar_Português\">Mar Português</a> », de Fernando Pessoa : la mer porte le danger, mais le ciel s’y reflète.",
+   "sources": [
+    "hlrc",
+    "hlrh",
+    "hldc"
+   ]
+  },
   "aqua": {
    "titre": "Aqua",
    "artiste": "angra",
@@ -1340,6 +1346,407 @@ const DATA={
      "note": "En anglais"
     }
    ]
+  },
+  "bresil1500": {
+   "titre": "L’arrivée des Portugais au Brésil",
+   "genre": "Événements",
+   "info": "Avril 1500 · Brésil",
+   "texte": "Une flotte portugaise en route vers l’Inde touche la côte du Brésil. Des peuples y vivent depuis des milliers d’années.",
+   "sources": [
+    "cab1",
+    "cab2",
+    "cab3",
+    "cab4",
+    "cab6",
+    "cab5",
+    "cab7"
+   ],
+   "sections": [
+    {
+     "t": "Avant",
+     "x": "L’Espagne et le Portugal cherchent des routes par la mer. En 1494, par le traité de Tordesillas, ils se partagent les terres déjà trouvées et celles à trouver, sans consulter leurs habitants. L’est du Brésil tombe du côté portugais."
+    },
+    {
+     "t": "Avril 1500",
+     "x": "La flotte de Pedro Álvares Cabral quitte Lisbonne en mars. Le 22 avril, elle aperçoit la côte, au sud de l’actuel État de Bahia. Sur place vivent les Tupiniquim, un peuple tupi. Les Portugais restent une dizaine de jours, font dire deux messes et plantent une grande croix. Pero Vaz de Caminha raconte tout dans une lettre au roi."
+    },
+    {
+     "t": "Après",
+     "x": "Les maladies, les guerres et l’esclavage tuent une très grande partie des peuples autochtones. Puis les colons font venir de force des Africains : environ 4,8 millions arrivent vivants au Brésil. L’esclavage n’y est aboli qu’en 1888, plus tard que partout ailleurs en Amérique."
+    },
+    {
+     "t": "Le nom du pays",
+     "x": "Les Portugais l’appellent d’abord « île de la Vraie Croix », puis « Terre de la Sainte Croix ». « Brésil » vient sans doute d’un arbre au bois rouge comme la braise, le bois-brésil, dont on tirait une teinture."
+    }
+   ],
+   "mots": [
+    [
+     "« Découverte »",
+     "C’est le mot des Européens. Les peuples qui vivaient déjà là ont vu arriver des inconnus, puis des envahisseurs.",
+     "https://fr.wikipedia.org/wiki/Grandes_découvertes"
+    ],
+    [
+     "Tupiniquim",
+     "Le peuple que Cabral rencontre. Il existe toujours aujourd’hui.",
+     "https://fr.wikipedia.org/wiki/Tupiniquim"
+    ],
+    [
+     "Le traité de Tordesillas",
+     "L’accord de 1494 qui partage les nouvelles terres entre l’Espagne et le Portugal.",
+     "https://fr.wikipedia.org/wiki/Traité_de_Tordesillas"
+    ],
+    [
+     "Le bois-brésil",
+     "L’arbre à teinture rouge qui a donné son nom au pays.",
+     "https://fr.wikipedia.org/wiki/Paubrasilia_echinata"
+    ],
+    [
+     "L’esclavage au Brésil",
+     "Il a d’abord touché les autochtones, puis surtout les Africains et leurs descendants. Il n’est aboli qu’en 1888.",
+     "https://fr.wikipedia.org/wiki/Esclavage_au_Brésil"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Pedro Álvares Cabral, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Pedro_Álvares_Cabral",
+     "note": "En français"
+    },
+    {
+     "titre": "Pero Vaz de Caminha, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Pero_Vaz_de_Caminha",
+     "note": "L’auteur de la lettre au roi ; en français"
+    },
+    {
+     "titre": "La lettre de Caminha",
+     "url": "https://eada.lib.umd.edu/text-entries/pero-vaz-de-caminhas-letter-to-king-dom-manuel",
+     "note": "Extraits, en anglais"
+    }
+   ]
+  },
+  "navigations": {
+   "titre": "Les grandes navigations",
+   "genre": "Événements",
+   "info": "15e et 16e siècles · Atlantique",
+   "texte": "Des équipages partent vers des mers mal connues. Beaucoup ne reviennent pas.",
+   "sources": [
+    "nav1",
+    "nav2",
+    "nav3",
+    "cab1"
+   ],
+   "sections": [
+    {
+     "t": "Les bateaux",
+     "x": "Les Portugais explorent les côtes avec la caravelle, petite et maniable, qui sait remonter le vent. Pour les longs voyages, ils utilisent plutôt la nef, plus grosse, qui porte plus d’hommes et de marchandises."
+    },
+    {
+     "t": "Les dangers",
+     "x": "Tempêtes, naufrages, maladies. La flotte de Cabral compte treize navires au départ. L’un disparaît dès le début du voyage et quatre coulent dans une tempête de l’Atlantique Sud, après l’escale au Brésil. Le scorbut, causé par le manque de vitamine C, aurait tué à lui seul environ deux millions de marins entre l’époque de Colomb et le milieu du 19e siècle."
+    }
+   ],
+   "mots": [
+    [
+     "Une caravelle",
+     "Un voilier portugais du 15e siècle, léger et fait pour explorer.",
+     "https://fr.wikipedia.org/wiki/Caravelle_(navire)"
+    ],
+    [
+     "Une nef, ou caraque",
+     "Un gros navire rond à haute coque, pour les longs voyages.",
+     "https://fr.wikipedia.org/wiki/Caraque"
+    ],
+    [
+     "Le scorbut",
+     "Une maladie due au manque de vitamine C. Les gencives saignent, les dents tombent, et on en meurt sans traitement.",
+     "https://fr.wikipedia.org/wiki/Scorbut"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Grandes découvertes, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Grandes_découvertes",
+     "note": "En français"
+    }
+   ]
+  },
+  "cruxave": {
+   "titre": "« O Crux ave »",
+   "genre": "Musique",
+   "info": "Palestrina · 16e siècle",
+   "texte": "Une prière à la Croix, mise en musique pour chœur par un grand compositeur de la Renaissance.",
+   "sources": [
+    "cru1",
+    "cru2"
+   ],
+   "sections": [
+    {
+     "t": "Le compositeur",
+     "x": "Giovanni Pierluigi da Palestrina, né vers 1525 près de Rome et mort en 1594, a écrit surtout de la musique d’église. Plusieurs voix y chantent en même temps des mélodies différentes."
+    },
+    {
+     "t": "Le texte",
+     "x": "C’est une strophe d’un chant latin très ancien, Vexilla Regis. Selon la tradition, Venance Fortunat l’a écrit en 569, pour l’arrivée à Poitiers d’un morceau de bois présenté comme venant de la croix de Jésus. Cette strophe-ci n’est pas de lui : elle a été ajoutée vers le 10e ou le 11e siècle."
+    }
+   ],
+   "mots": [
+    [
+     "La polyphonie",
+     "Plusieurs mélodies chantées ou jouées en même temps.",
+     "https://fr.wikipedia.org/wiki/Polyphonie"
+    ],
+    [
+     "Vexilla Regis",
+     "« Les étendards du Roi » : un chant latin en l’honneur de la Croix.",
+     "https://fr.wikipedia.org/wiki/Vexilla_Regis"
+    ],
+    [
+     "Venance Fortunat",
+     "Un poète du 6e siècle, devenu évêque de Poitiers.",
+     "https://fr.wikipedia.org/wiki/Venance_Fortunat"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Palestrina, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Giovanni_Pierluigi_da_Palestrina",
+     "note": "En français"
+    },
+    {
+     "titre": "La partition, CPDL",
+     "url": "https://cpdl.org/wiki/index.php/Vexilla_Regis_I_(Giovanni_Pierluigi_da_Palestrina)",
+     "note": "Partition gratuite, page en anglais"
+    }
+   ]
+  },
+  "iemanja": {
+   "titre": "Iemanjá",
+   "genre": "Croyances",
+   "info": "Divinité de la mer · Brésil",
+   "texte": "La reine de la mer dans les religions afro-brésiliennes.",
+   "sources": [
+    "iem1",
+    "iem2",
+    "iem3",
+    "iem4"
+   ],
+   "sections": [
+    {
+     "t": "D’où elle vient",
+     "x": "Iemanjá est une divinité des Yorubas, un peuple d’Afrique de l’Ouest. Là-bas, elle est surtout liée à un fleuve. Des Africains réduits en esclavage ont apporté son culte au Brésil, où elle est devenue la reine de la mer."
+    },
+    {
+     "t": "La fête",
+     "x": "Chaque 2 février, à Salvador, la foule lui offre des fleurs et des cadeaux, que des pêcheurs emportent au large. Leur offrande remonte aux années 1920, et la date s’est fixée plus tard."
+    },
+    {
+     "t": "Un culte longtemps réprimé",
+     "x": "Pendant des décennies, la police a fait des descentes dans les lieux de culte afro-brésiliens et saisi des objets sacrés. Dans l’État de Bahia, ces lieux ont dû s’enregistrer auprès de la police jusqu’en 1976."
+    }
+   ],
+   "mots": [
+    [
+     "Un orixá",
+     "Une divinité venue des Yorubas, liée à une force de la nature.",
+     "https://fr.wikipedia.org/wiki/Orisha"
+    ],
+    [
+     "Le candomblé",
+     "Une religion afro-brésilienne, centrée sur des divinités venues d’Afrique.",
+     "https://fr.wikipedia.org/wiki/Candomblé"
+    ],
+    [
+     "L’umbanda",
+     "Une autre religion brésilienne, qui mêle héritages africains, catholicisme et spiritisme.",
+     "https://fr.wikipedia.org/wiki/Umbanda"
+    ],
+    [
+     "Le syncrétisme",
+     "Le mélange de plusieurs croyances. Iemanjá est ainsi souvent rapprochée de la Vierge Marie.",
+     "https://fr.wikipedia.org/wiki/Syncrétisme"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Iemanja, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Iemanja",
+     "note": "En français"
+    },
+    {
+     "titre": "Candomblé et umbanda, Université Duke",
+     "url": "https://sacredart.caaar.duke.edu/religions/brazilian-candomble-and-umbanda/",
+     "note": "En anglais"
+    }
+   ]
+  },
+  "bebe": {
+   "titre": "« Bebê »",
+   "genre": "Musique",
+   "info": "Hermeto Pascoal · 1973",
+   "texte": "Un morceau instrumental d’un des musiciens les plus inventifs du Brésil.",
+   "sources": [
+    "hlhp",
+    "hlhm"
+   ],
+   "sections": [
+    {
+     "t": "Le musicien",
+     "x": "Hermeto Pascoal (1936-2025) jouait de presque tout, du piano à la flûte, et mêlait jazz, musiques du Nordeste et objets du quotidien. « Bebê » ouvre son album A Música Livre de Hermeto Pascoal."
+    }
+   ],
+   "mots": [
+    [
+     "Le Nordeste",
+     "La région nord-est du Brésil, très riche en musiques populaires.",
+     "https://fr.wikipedia.org/wiki/Région_Nord-Est_(Brésil)"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Hermeto Pascoal, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Hermeto_Pascoal",
+     "note": "En français"
+    }
+   ]
+  },
+  "ondekoza": {
+   "titre": "Les tambours d’Ondekoza",
+   "genre": "Musique",
+   "info": "Tambours taiko · Japon",
+   "texte": "Un groupe japonais connu pour ses grands tambours traditionnels, les taiko.",
+   "sources": [
+    "ond1"
+   ],
+   "sections": [
+    {
+     "t": "Le groupe",
+     "x": "Ondekoza est né sur l’île de Sado, au Japon, autour de 1970. Il a beaucoup contribué à faire connaître à l’étranger le jeu de tambours en groupe."
+    }
+   ],
+   "mots": [
+    [
+     "Un taiko",
+     "Un tambour japonais, parfois énorme, frappé avec des baguettes de bois.",
+     "https://fr.wikipedia.org/wiki/Taiko"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Ondekoza, Wikipédia",
+     "url": "https://en.wikipedia.org/wiki/Ondekoza",
+     "note": "En anglais"
+    }
+   ]
+  },
+  "paje": {
+   "titre": "Le chaman, ou pajé",
+   "genre": "Croyances",
+   "info": "Peuples autochtones du Brésil",
+   "texte": "Celui qui soigne et qui parle avec les esprits, dans de nombreux peuples autochtones du Brésil.",
+   "sources": [
+    "paj1",
+    "paj2"
+   ],
+   "sections": [
+    {
+     "t": "Son rôle",
+     "x": "Le pajé fait le lien entre les vivants, les morts et les esprits, un peu comme un traducteur. Il peut soigner, ou rapporter des chants. Son rôle change d’un peuple à l’autre. Chez certains, personne n’a ce rôle en particulier."
+    },
+    {
+     "t": "Deux mots",
+     "x": "« Pajé » vient des langues tupi-guarani. « Chaman » vient de Sibérie et s’est répandu ensuite. Des chercheurs jugent ce mot trop général."
+    },
+    {
+     "t": "Aujourd’hui",
+     "x": "Des missionnaires ont cherché à faire disparaître ces pratiques, mais elles sont toujours vivantes. Au recensement brésilien de 2022, les autochtones ont déclaré 391 peuples et 295 langues."
+    }
+   ],
+   "mots": [
+    [
+     "Le chamanisme",
+     "Un mot général pour des pratiques où une personne communique avec les esprits.",
+     "https://fr.wikipedia.org/wiki/Chamanisme"
+    ],
+    [
+     "Les Tupi",
+     "Des peuples aux langues parentes, dont ceux de la côte à l’arrivée des Portugais.",
+     "https://fr.wikipedia.org/wiki/Tupi_(peuple)"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Le chamanisme, Instituto Socioambiental",
+     "url": "https://pib.socioambiental.org/en/Shamanism",
+     "note": "La référence sur les peuples autochtones du Brésil ; en anglais"
+    },
+    {
+     "titre": "Peuples indigènes du Brésil, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Peuples_indigènes_du_Brésil",
+     "note": "En français"
+    }
+   ]
+  },
+  "musiquenorte": {
+   "titre": "Música Popular do Norte n° 4",
+   "genre": "Musique",
+   "info": "Disque · Brésil, 1976",
+   "texte": "Un disque de musiques traditionnelles, surtout du nord du Brésil.",
+   "sources": [
+    "hlno",
+    "mpn1"
+   ],
+   "sections": [
+    {
+     "t": "Le disque",
+     "x": "Dans les années 1970, le label Discos Marcus Pereira publie des séries de disques sur les musiques populaires, région par région. Celui-ci contient notamment un chant de pajé du peuple Kamayurá et une « séance de guérison » du Pará."
+    }
+   ],
+   "liens": [
+    {
+     "titre": "La liste des morceaux, Discogs",
+     "url": "https://www.discogs.com/release/3297181-Various-M%C3%BAsica-Popular-Do-Norte-4",
+     "note": "En anglais et en portugais"
+    }
+   ]
+  },
+  "lucifer": {
+   "titre": "Lucifer",
+   "genre": "Croyances",
+   "info": "Du latin, « porteur de lumière »",
+   "texte": "Le nom de l’étoile du matin, devenu peu à peu celui du diable.",
+   "sources": [
+    "luc1",
+    "luc2"
+   ],
+   "sections": [
+    {
+     "t": "Le sens d’origine",
+     "x": "En latin, « lucifer » veut dire « porteur de lumière ». C’est d’abord le nom de l’étoile du matin, la planète Vénus."
+    },
+    {
+     "t": "Comment il devient le diable",
+     "x": "Dans la Bible, le livre d’Isaïe se moque d’un roi de Babylone, comparé à un astre tombé du ciel. La traduction latine emploie le mot « lucifer ». Des auteurs chrétiens y ont lu ensuite la chute d’un ange révolté, et le mot est devenu peu à peu un nom du diable."
+    }
+   ],
+   "mots": [
+    [
+     "La Vulgate",
+     "La Bible traduite en latin, à la fin de l’Antiquité.",
+     "https://fr.wikipedia.org/wiki/Vulgate"
+    ],
+    [
+     "Un ange déchu",
+     "Un ange chassé du ciel pour s’être révolté contre Dieu.",
+     "https://fr.wikipedia.org/wiki/Ange_déchu"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Lucifer, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Lucifer",
+     "note": "En français"
+    }
+   ]
   }
  },
  "elements": {
@@ -1629,9 +2036,320 @@ const DATA={
    "groupe": "Personne",
    "role": "La médium morte en 1987",
    "reference": "stokes"
+  },
+  "hlbresil": {
+   "nom": "L’arrivée des Portugais au Brésil",
+   "type": "événement",
+   "groupe": "Événement",
+   "role": "Avril 1500",
+   "texte": "",
+   "reference": "bresil1500"
+  },
+  "hlmarins": {
+   "nom": "Les marins disparus",
+   "type": "thème historique",
+   "groupe": "Thème",
+   "role": "Ceux qui ne sont pas revenus",
+   "reference": "navigations"
+  },
+  "hlcrux": {
+   "nom": "« O Crux ave » de Palestrina",
+   "type": "chant sacré",
+   "groupe": "Musique",
+   "role": "Une prière à la Croix, du 16e siècle",
+   "reference": "cruxave"
+  },
+  "hliemanja": {
+   "nom": "Iemanjá",
+   "type": "divinité",
+   "groupe": "Divinité",
+   "role": "Reine de la mer",
+   "reference": "iemanja"
+  },
+  "hlbebe": {
+   "nom": "« Bebê » de Hermeto Pascoal",
+   "type": "morceau instrumental",
+   "groupe": "Musique",
+   "role": "Le solo de flûte",
+   "reference": "bebe"
+  },
+  "hlonde": {
+   "nom": "Les tambours d’Ondekoza",
+   "type": "tambours japonais",
+   "groupe": "Musique",
+   "role": "Des taiko dans un album brésilien",
+   "reference": "ondekoza"
+  },
+  "hlpaje": {
+   "nom": "Le chaman, ou pajé",
+   "type": "rôle spirituel",
+   "groupe": "Croyance",
+   "role": "Celui qui parle avec les esprits",
+   "reference": "paje"
+  },
+  "hlnorte": {
+   "nom": "Música Popular do Norte n° 4",
+   "type": "disque",
+   "groupe": "Musique",
+   "role": "Des voix et des sons enregistrés",
+   "reference": "musiquenorte"
+  },
+  "hllucifer": {
+   "nom": "Lucifer",
+   "type": "figure religieuse",
+   "groupe": "Croyance",
+   "role": "« Porteur de lumière », puis nom du diable",
+   "reference": "lucifer"
   }
  },
  "chansons": [
+  {
+   "id": "crossing",
+   "titre": "Crossing",
+   "album": "holyland",
+   "no": 1,
+   "paroles": "Musique : Palestrina",
+   "duree": "1:57",
+   "bref": "Ouverture chorale",
+   "texte": "L’ouverture. Un chœur chante une prière latine au milieu des bruits de la nature : oiseaux, vagues, tonnerre.",
+   "video": "GW-F6Ri3feg",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "hlcrux",
+     "statut": "k",
+     "vers": "O crux ave, spes unica",
+     "ref": "Vexilla Regis, strophe ajoutée vers le 10e ou le 11e siècle",
+     "trad": "Salut, ô Croix, unique espérance",
+     "note": "Un vrai chœur chante cette musique de Palestrina, dirigé par Naomi Munakata.",
+     "sources": [
+      "hldc",
+      "hlwp",
+      "hlrh"
+     ],
+     "exact": 1
+    }
+   ],
+   "no_paroles": 1
+  },
+  {
+   "id": "nothing-to-say",
+   "titre": "Nothing to Say",
+   "album": "holyland",
+   "no": 2,
+   "paroles": "Paroles : Andre Matos",
+   "duree": "6:24",
+   "bref": "La conquête et la mauvaise conscience",
+   "texte": "La conquête, l’or et le sang, vus par quelqu’un que sa conscience rattrape. Selon Bittencourt, le riff suit un rythme de samba trouvé par le batteur, Ricardo Confessori.",
+   "video": "GcdFH6pAUPs",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "hlbresil",
+     "statut": "a",
+     "note": "Matos explique que l’album imagine l’arrivée des Européens et leur rencontre avec les peuples autochtones. Cette chanson en montre la violence, sans nommer de lieu ni de date.",
+     "sources": [
+      "hlrc",
+      "hlmk",
+      "hlrh"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "silence-and-distance",
+   "titre": "Silence and Distance",
+   "album": "holyland",
+   "no": 3,
+   "paroles": "Paroles : Andre Matos",
+   "duree": "5:35",
+   "bref": "Un départ en mer",
+   "texte": "Un départ en mer et une séparation.",
+   "video": "q6xMHroLqi4",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "hlsd"
+   ]
+  },
+  {
+   "id": "carolina-iv",
+   "titre": "Carolina IV",
+   "album": "holyland",
+   "no": 4,
+   "paroles": "Paroles : Andre Matos et Rafael Bittencourt",
+   "duree": "10:37",
+   "bref": "Un bateau qui était un autobus",
+   "texte": "L’histoire inventée d’un bateau qui disparaît en mer. Bittencourt explique que ses marins ne savent pas qu’ils sont morts et suivent une rivière jusqu’au ciel. « Carolina IV », raconte-t-il aussi, était en fait le nom d’un autobus : loué pour aller faire une photo en montagne, il est resté coincé au bord du vide.",
+   "video": "eVHNVyVyPKU",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "hlmarins",
+     "statut": "g",
+     "note": "Bittencourt a voulu parler de ceux qui ont pris la mer avant Colomb sans rien trouver, et dont certains ont disparu. Le bateau de la chanson est imaginaire.",
+     "sources": [
+      "hlrh",
+      "hlab"
+     ]
+    },
+    {
+     "element": "hliemanja",
+     "statut": "n",
+     "note": "L’introduction, en portugais, salue cette divinité, à qui on lance des fleurs. Mariutti raconte que l’idée vient de Bittencourt, et que lui a composé la mélodie.",
+     "sources": [
+      "hlvg",
+      "hlmi"
+     ]
+    },
+    {
+     "element": "hlbebe",
+     "statut": "k",
+     "note": "Dans la partie instrumentale, la flûte reprend et transforme ce thème, avec l’autorisation de l’éditeur.",
+     "sources": [
+      "hldc"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "holy-land",
+   "titre": "Holy Land",
+   "album": "holyland",
+   "no": 5,
+   "paroles": "Paroles : Andre Matos",
+   "duree": "6:28",
+   "bref": "La terre qu’on croyait sacrée",
+   "texte": "Une carte, des vents, une terre sacrée, mais aussi du sang versé. On y entend un berimbau, l’instrument de la capoeira, et des extraits de tambours japonais.",
+   "video": "-bVZQwIm7Kk",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "hlbresil",
+     "statut": "a",
+     "note": "Matos raconte que Colomb et les Espagnols croyaient avoir trouvé le paradis, une « terre sacrée », et que la même chose est arrivée plus tard au Brésil.",
+     "sources": [
+      "hlrc",
+      "hlhl"
+     ]
+    },
+    {
+     "element": "hlonde",
+     "statut": "k",
+     "note": "On entend des extraits de leur disque Ondekoza New, utilisés avec l’accord de leur label japonais.",
+     "sources": [
+      "hldc"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "the-shaman",
+   "titre": "The Shaman",
+   "album": "holyland",
+   "no": 6,
+   "paroles": "Paroles : Andre Matos",
+   "duree": "5:25",
+   "bref": "Un rite et ses esprits",
+   "texte": "Un vieil homme mène un rite, entre herbes, serpents et esprits, et réveille les morts. Shaman, le groupe que Matos, Mariutti et Confessori ont formé après Angra, porte le nom de cette chanson.",
+   "video": "iaehX9nWJ0Q",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "hlpaje",
+     "statut": "n",
+     "note": "Le mot est dans le titre. Les paroles ne disent pas de quel peuple il s’agit. Au Brésil, on parle souvent de pajé.",
+     "ok": "Nommé dans le titre",
+     "sources": [
+      "hlsh",
+      "hlsn",
+      "hluf"
+     ]
+    },
+    {
+     "element": "hlnorte",
+     "statut": "k",
+     "note": "Au milieu du morceau, on entend des voix et des sons tirés de ce disque. Le livret crédite Bittencourt pour cette recherche.",
+     "sources": [
+      "hldc",
+      "hlwd"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "make-believe",
+   "titre": "Make Believe",
+   "album": "holyland",
+   "no": 7,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "5:55",
+   "bref": "Faire semblant",
+   "texte": "Une chanson sur la solitude et le faux-semblant.",
+   "video": "j1kNmgaIY7M",
+   "video_type": "clip",
+   "liens": [],
+   "sources": [
+    "hlmb"
+   ]
+  },
+  {
+   "id": "zito",
+   "titre": "Z.I.T.O.",
+   "album": "holyland",
+   "no": 8,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "6:06",
+   "bref": "Un faux sigle",
+   "texte": "Des fans ont longtemps cherché ce que cachaient ces lettres. Ce n’est pas un sigle : Zito est le nom d’une vraie personne, et le titre vient d’une blague interne du groupe. Bittencourt a ensuite relié la chanson à l’envie de découvrir le monde.",
+   "video": "0zmgElzt_kw",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "hlrh",
+    "hlmz"
+   ]
+  },
+  {
+   "id": "deep-blue",
+   "titre": "Deep Blue",
+   "album": "holyland",
+   "no": 9,
+   "paroles": "Paroles : Andre Matos",
+   "duree": "5:50",
+   "bref": "L’océan et le doute",
+   "texte": "L’océan, le ciel et le doute, portés par un orgue et un chœur.",
+   "video": "oGRfqF0Ck_8",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "hldb"
+   ]
+  },
+  {
+   "id": "lullaby-for-lucifer",
+   "titre": "Lullaby for Lucifer",
+   "album": "holyland",
+   "no": 10,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "2:42",
+   "bref": "Une berceuse pour finir",
+   "texte": "Une courte ballade à la guitare, écrite à la ferme où le groupe préparait l’album. On y retrouve les vagues et les oiseaux du début de l’album.",
+   "video": "BU3_LUb2LbE",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "hllucifer",
+     "statut": "n",
+     "note": "Le nom n’est que dans le titre, pas dans les paroles. Nous n’avons pas trouvé d’explication du groupe.",
+     "ok": "Nommé dans le titre",
+     "sources": [
+      "hllu",
+      "hlwd"
+     ]
+    }
+   ]
+  },
   {
    "id": "viderunt-te-aquae",
    "titre": "Viderunt Te Aquæ",
@@ -3497,6 +4215,264 @@ const DATA={
    "court": "Wikipédia (en anglais)",
    "titre": "Martial law in Poland, Wikipédia (en anglais)",
    "url": "https://en.wikipedia.org/wiki/Martial_law_in_Poland",
+   "album": ""
+  },
+  "hlrh": {
+   "court": "Bittencourt (2023)",
+   "titre": "Rafael Bittencourt raconte Holy Land (Rock Hard Grèce, entrevue de 2023, en grec)",
+   "url": "https://rockhard.gr/angra-the-story-behind-holy-land-rafael-bittencourt/",
+   "album": "holyland"
+  },
+  "hlrc": {
+   "court": "Matos (2016)",
+   "titre": "Andre Matos et Luis Mariutti sur Holy Land (Roadie Crew, 2016, en portugais)",
+   "url": "https://roadiecrew.com/angra-especial-holy-land/",
+   "album": "holyland"
+  },
+  "hldc": {
+   "court": "crédits du disque",
+   "titre": "Crédits du livret, relevés par Discogs",
+   "url": "https://www.discogs.com/release/595403-Angra-Holy-Land",
+   "album": "holyland"
+  },
+  "hlwp": {
+   "court": "Wikipédia",
+   "titre": "Holy Land, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Holy_Land_(album)",
+   "album": "holyland"
+  },
+  "hlmi": {
+   "court": "Mariutti",
+   "titre": "Luis Mariutti sur Iemanjá dans Carolina IV (Whiplash, 2026, en portugais)",
+   "url": "https://whiplash.net/materias/news_664/386074-angra.html",
+   "album": "holyland"
+  },
+  "hlmz": {
+   "court": "Mariutti (2016)",
+   "titre": "Luis Mariutti sur le titre Z.I.T.O. (Whiplash, 2016, en portugais)",
+   "url": "https://whiplash.net/materias/news_788/248038-angra.html",
+   "album": "holyland"
+  },
+  "hlab": {
+   "court": "Bittencourt (2022)",
+   "titre": "Rafael Bittencourt sur l’autobus Carolina IV (Whiplash, 2022, en portugais)",
+   "url": "https://whiplash.net/materias/news_712/347554-angra.html",
+   "album": "holyland"
+  },
+  "hluf": {
+   "court": "Bento (2020)",
+   "titre": "Suellen Bento, Música, memória e identidade nacional, mémoire de fin d’études, UFSC, 2020",
+   "url": "https://repositorio.ufsc.br/handle/123456789/212535",
+   "album": "holyland"
+  },
+  "hlmk": {
+   "court": "paroles",
+   "titre": "Transcription des paroles (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/angra-nothing-to-say-3594",
+   "album": "holyland"
+  },
+  "hlvg": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Carolina IV (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/carolina-iv.html",
+   "album": "holyland"
+  },
+  "hlwd": {
+   "court": "Whiplash",
+   "titre": "Critique de Holy Land (Whiplash, en portugais)",
+   "url": "https://whiplash.net/materias/cds/003328-angra.html",
+   "album": "holyland"
+  },
+  "hlsn": {
+   "court": "Whiplash",
+   "titre": "L’origine du nom Shaman (Whiplash, en portugais)",
+   "url": "https://whiplash.net/materias/curiosidades/250456-shaman.html",
+   "album": "holyland"
+  },
+  "hlsd": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Silence and Distance (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/angra-silence-and-distance-3595",
+   "album": "holyland"
+  },
+  "hlsh": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de The Shaman (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/angra-the-shaman-3598",
+   "album": "holyland"
+  },
+  "hlmb": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Make Believe (Letras)",
+   "url": "https://www.letras.mus.br/angra/98449/",
+   "album": "holyland"
+  },
+  "hldb": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Deep Blue (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/angra-deep-blue-3601",
+   "album": "holyland"
+  },
+  "hlhl": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Holy Land (Cifras)",
+   "url": "https://www.cifras.com.br/cifra/angra/holy-land",
+   "album": "holyland"
+  },
+  "hllu": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Lullaby for Lucifer (eLyrics)",
+   "url": "https://www.elyrics.net/read/a/angra-lyrics/lullaby-for-lucifer-lyrics.html",
+   "album": "holyland"
+  },
+  "hlno": {
+   "court": "liste des morceaux",
+   "titre": "Música Popular do Norte 4, liste des morceaux (Discogs)",
+   "url": "https://www.discogs.com/release/3297181-Various-M%C3%BAsica-Popular-Do-Norte-4",
+   "album": "holyland"
+  },
+  "hlhm": {
+   "court": "Correio (2025)",
+   "titre": "Hermeto Pascoal, le « sorcier » de la musique (Correio, 2025, en portugais)",
+   "url": "https://www.correio24horas.com.br/asteriscao/bruxo-genial-hermeto-pascoal-deixa-musica-experimental-orfa-0925",
+   "album": "holyland"
+  },
+  "hlhp": {
+   "court": "Jazz Music Archives",
+   "titre": "A Música Livre de Hermeto Pascoal (Jazz Music Archives)",
+   "url": "https://jazzmusicarchives.com/album/hermeto-pascoal/a-musica-livre-de-hermeto-pascoal",
+   "album": "holyland"
+  },
+  "cab1": {
+   "court": "Wikipédia",
+   "titre": "Pedro Álvares Cabral, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Pedro_Álvares_Cabral",
+   "album": ""
+  },
+  "cab2": {
+   "court": "USP",
+   "titre": "Population autochtone du Brésil (Jornal da USP)",
+   "url": "https://jornal.usp.br/?p=477394",
+   "album": ""
+  },
+  "cab3": {
+   "court": "Klein et Luna",
+   "titre": "Slavery in Brazil (Cambridge University Press)",
+   "url": "https://www.cambridge.org/core/books/slavery-in-brazil/life-death-and-migration-in-afrobrazilian-slave-society/7BFE3E993E6A878E980D22B1CC6C7865",
+   "album": ""
+  },
+  "cab4": {
+   "court": "lettre de Caminha",
+   "titre": "Lettre de Pero Vaz de Caminha au roi, 1500, extraits (Université du Maryland, en anglais)",
+   "url": "https://eada.lib.umd.edu/text-entries/pero-vaz-de-caminhas-letter-to-king-dom-manuel",
+   "album": ""
+  },
+  "cab6": {
+   "court": "texte de la lettre",
+   "titre": "Lettre de Pero Vaz de Caminha, texte complet (Migalhas, en portugais)",
+   "url": "https://www.migalhas.com.br/quentes/25678/a-zona-cinzenta-entre-o-publico-e-privado-nasce-com-a-chegada-de-cabral",
+   "album": ""
+  },
+  "cab7": {
+   "court": "abolition",
+   "titre": "Slavery in Brazil, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Slavery_in_Brazil",
+   "album": ""
+  },
+  "cab5": {
+   "court": "nom du Brésil",
+   "titre": "Name of Brazil, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Name_of_Brazil",
+   "album": ""
+  },
+  "nav1": {
+   "court": "World History Encyclopedia",
+   "titre": "La caravelle (World History Encyclopedia, en anglais)",
+   "url": "https://worldhistory.org/Caravel",
+   "album": ""
+  },
+  "nav2": {
+   "court": "Science History Institute",
+   "titre": "The Age of Scurvy (Science History Institute, en anglais)",
+   "url": "https://sciencehistory.org/stories/magazine/the-age-of-scurvy",
+   "album": ""
+  },
+  "nav3": {
+   "court": "flotte de Cabral",
+   "titre": "2nd Portuguese India Armada, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/2nd_Portuguese_India_Armada",
+   "album": ""
+  },
+  "iem4": {
+   "court": "Congresso em Foco",
+   "titre": "Les descentes de police dans les terreiros de Bahia (Congresso em Foco, en portugais)",
+   "url": "https://congressoemfoco.com.br/coluna/21083/o-racismo-religioso-e-o-estado-brasileiro-as-operacoes-policiais-nos-terreiros-de-candomble-da-bahia-e-as-reacoes-do-povo-de-terreiro",
+   "album": ""
+  },
+  "iem1": {
+   "court": "Correio",
+   "titre": "Les visages de Iemanjá (Correio, Salvador, en portugais)",
+   "url": "https://www.correio24horas.com.br/noticia/nid/as-mil-faces-de-iemanja-conheca-origem-e-formas-da-orixa-celebrada-domingo",
+   "album": ""
+  },
+  "iem2": {
+   "court": "Université Duke",
+   "titre": "Candomblé et umbanda (Université Duke, en anglais)",
+   "url": "https://sacredart.caaar.duke.edu/religions/brazilian-candomble-and-umbanda/",
+   "album": ""
+  },
+  "iem3": {
+   "court": "histoire de la fête",
+   "titre": "Chronologie de la fête de Iemanjá (Correio, en portugais)",
+   "url": "https://www.correio24horas.com.br/asteriscao/como-comecou-entenda-a-cronologia-da-festa-de-iemanja-no-rio-vermelho-0225",
+   "album": ""
+  },
+  "cru1": {
+   "court": "CPDL",
+   "titre": "Vexilla Regis de Palestrina (Choral Public Domain Library, en anglais)",
+   "url": "https://cpdl.org/wiki/index.php/Vexilla_Regis_I_(Giovanni_Pierluigi_da_Palestrina)",
+   "album": ""
+  },
+  "cru2": {
+   "court": "Catholic Encyclopedia",
+   "titre": "Vexilla Regis Prodeunt (Catholic Encyclopedia, en anglais)",
+   "url": "https://www.newadvent.org/cathen/15396a.htm",
+   "album": ""
+  },
+  "paj1": {
+   "court": "Instituto Socioambiental",
+   "titre": "Shamanism (Instituto Socioambiental, en anglais)",
+   "url": "https://pib.socioambiental.org/en/Shamanism",
+   "album": ""
+  },
+  "paj2": {
+   "court": "recensement de 2022",
+   "titre": "Recensement brésilien de 2022 : 391 peuples, 295 langues (Agência Gov, en portugais)",
+   "url": "https://agenciagov.ebc.com.br/noticias/202510/censo-2022-brasil-tem-391-etnias-e-295-linguas-indigenas",
+   "album": ""
+  },
+  "ond1": {
+   "court": "Japan Times",
+   "titre": "Ondekoza et Kodō (Japan Times, 2006, en anglais)",
+   "url": "https://japantimes.co.jp/culture/2006/12/15/concert-previews/kodo-2",
+   "album": ""
+  },
+  "mpn1": {
+   "court": "Picolotto (2016)",
+   "titre": "André Picolotto, mémoire sur les Discos Marcus Pereira, UFSC, 2016 (en portugais)",
+   "url": "https://core.ac.uk/download/78552834.pdf",
+   "album": ""
+  },
+  "luc1": {
+   "court": "Wikipédia",
+   "titre": "Lucifer, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Lucifer",
+   "album": ""
+  },
+  "luc2": {
+   "court": "Catholic Encyclopedia",
+   "titre": "Lucifer (Catholic Encyclopedia, en anglais)",
+   "url": "https://www.newadvent.org/cathen/09410a.htm",
    "album": ""
   }
  },
