@@ -117,6 +117,19 @@ const DATA={
   }
  },
  "albums": {
+  "templeofshadows": {
+   "titre": "Temple of Shadows",
+   "artiste": "angra",
+   "annee": 2004,
+   "info": "Cinquième album studio",
+   "couleur": "#b8433a",
+   "texte": "L’histoire inventée d’un croisé, le Chasseur d’ombres, qui se met à douter de l’Église. Rafael Bittencourt s’en sert pour parler du fanatisme religieux et des guerres de son époque, comme celle d’Irak. Le livret raconte l’histoire entre les chansons, avec des retours en arrière et des sauts dans le temps.",
+   "sources": [
+    "tsli",
+    "tscr",
+    "tsim"
+   ]
+  },
   "holyland": {
    "titre": "Holy Land",
    "artiste": "angra",
@@ -1471,22 +1484,27 @@ const DATA={
    ]
   },
   "cruxave": {
-   "titre": "« O Crux ave »",
+   "titre": "Vexilla Regis",
    "genre": "Musique",
-   "info": "Palestrina · 16e siècle",
-   "texte": "Une prière du Moyen Âge, mise en musique au 16e siècle par un grand compositeur italien.",
+   "info": "Chant latin · 6e siècle",
+   "texte": "Un très vieux chant d’église sur la croix de Jésus. Angra s’en est servi dans deux albums.",
    "sources": [
     "cru1",
-    "cru2"
+    "cru2",
+    "vex1"
    ],
    "sections": [
     {
-     "t": "D’abord, les paroles",
-     "x": "« O Crux ave » veut dire « Salut, ô Croix ». C’est un couplet d’un chant d’église en latin, Vexilla Regis, qui célèbre la croix de Jésus. Le chant est attribué à Venance Fortunat, un poète du 6e siècle. Ce couplet a été ajouté plus tard, toujours au Moyen Âge, par un auteur inconnu."
+     "t": "Le chant",
+     "x": "« Vexilla Regis » veut dire « Les étendards du Roi ». Il est attribué à Venance Fortunat, un poète du 6e siècle. Des couplets ont été retirés et d’autres ajoutés au fil des siècles."
     },
     {
-     "t": "Ensuite, la musique",
-     "x": "Au 16e siècle, Giovanni Pierluigi da Palestrina reprend ces paroles déjà anciennes et leur compose une nouvelle musique pour chœur. Né vers 1525 près de Rome et mort en 1594, il a surtout écrit de la musique d’église. Plusieurs voix y chantent en même temps des mélodies différentes."
+     "t": "« Salve ara »",
+     "x": "« Salut, autel ». Ce couplet fait partie du chant d’origine, mais il a longtemps été remplacé par d’autres. Angra le chante en latin dans Spread Your Fire."
+    },
+    {
+     "t": "« O Crux ave »",
+     "x": "« Salut, ô Croix ». Ce couplet a été ajouté plus tard, au Moyen Âge. Au 16e siècle, le compositeur italien Palestrina lui a donné une nouvelle musique pour chœur. C’est elle qu’on entend au début de Holy Land."
     }
    ],
    "mots": [
@@ -1496,17 +1514,17 @@ const DATA={
      "https://fr.wikipedia.org/wiki/Polyphonie"
     ],
     [
-     "Vexilla Regis",
-     "« Les étendards du Roi » : un chant latin en l’honneur de la Croix.",
-     "https://fr.wikipedia.org/wiki/Vexilla_Regis"
-    ],
-    [
      "Venance Fortunat",
      "Un poète du 6e siècle, devenu évêque de Poitiers.",
      "https://fr.wikipedia.org/wiki/Venance_Fortunat"
     ]
    ],
    "liens": [
+    {
+     "titre": "Vexilla Regis, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Vexilla_Regis",
+     "note": "En français"
+    },
     {
      "titre": "Palestrina, Wikipédia",
      "url": "https://fr.wikipedia.org/wiki/Giovanni_Pierluigi_da_Palestrina",
@@ -1814,6 +1832,404 @@ const DATA={
     {
      "titre": "Lucifer, Wikipédia",
      "url": "https://fr.wikipedia.org/wiki/Lucifer",
+     "note": "En français"
+    }
+   ]
+  },
+  "dieuleveut": {
+   "titre": "« Dieu le veut »",
+   "genre": "Événements",
+   "info": "Clermont · 1095",
+   "texte": "Le cri des croisés, lancé, dit-on, quand le pape a appelé à la première croisade.",
+   "sources": [
+    "dlv1",
+    "dlv2",
+    "dlv3"
+   ],
+   "sections": [
+    {
+     "t": "L’appel du pape",
+     "x": "En novembre 1095, à Clermont, le pape Urbain II appelle les chevaliers à partir vers Jérusalem, pour aider les chrétiens d’Orient et prendre la ville. On ne connaît pas ses mots exacts : les récits ont été écrits plus tard."
+    },
+    {
+     "t": "Le cri",
+     "x": "Selon un moine qui écrit des années plus tard, la foule aurait répondu « Dieu le veut ! ». On trouve plusieurs formes, comme « Deus vult » en latin ou « Deus lo volt ». Les croisés en font leur cri de ralliement."
+    }
+   ],
+   "mots": [
+    [
+     "Une croisade",
+     "Au Moyen Âge, une expédition militaire soutenue par le pape. Les premières visaient Jérusalem.",
+     "https://fr.wikipedia.org/wiki/Croisades"
+    ],
+    [
+     "Urbain II",
+     "Le pape qui a lancé la première croisade.",
+     "https://fr.wikipedia.org/wiki/Urbain_II"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Dieu le veut, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Dieu_le_veut",
+     "note": "En français"
+    }
+   ]
+  },
+  "jerusalem1099": {
+   "titre": "La prise de Jérusalem",
+   "genre": "Événements",
+   "info": "Juillet 1099",
+   "texte": "Les croisés prennent la ville et massacrent une grande partie de ses habitants.",
+   "sources": [
+    "jer1",
+    "jer2",
+    "jer3"
+   ],
+   "sections": [
+    {
+     "t": "Le siège",
+     "x": "Les croisés arrivent devant Jérusalem en juin 1099. La ville est tenue par les Fatimides, qui règnent en Égypte. Elle tombe le 15 juillet."
+    },
+    {
+     "t": "Le massacre",
+     "x": "Des musulmans et des juifs sont tués en masse. Selon un chroniqueur musulman, des juifs sont brûlés dans leur synagogue. Il y a des survivants : certains peuvent partir, d’autres sont libérés contre une rançon. Le livret d’Angra parle de 70 000 morts, mais ce chiffre est jugé très exagéré : la ville comptait sans doute environ 30 000 habitants. Des historiens parlent plutôt de 3 000 à 10 000 morts, sans certitude."
+    },
+    {
+     "t": "Après",
+     "x": "Les croisés fondent le royaume de Jérusalem. Saladin reprend la ville en 1187."
+    }
+   ],
+   "mots": [
+    [
+     "Les Fatimides",
+     "Une dynastie musulmane chiite qui régnait en Égypte.",
+     "https://fr.wikipedia.org/wiki/Fatimides"
+    ],
+    [
+     "Saladin",
+     "Le souverain musulman d’Égypte et de Syrie qui a repris Jérusalem.",
+     "https://fr.wikipedia.org/wiki/Saladin"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Siège de Jérusalem (1099), Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Siège_de_Jérusalem_(1099)",
+     "note": "En français"
+    }
+   ]
+  },
+  "templiers": {
+   "titre": "Les Templiers",
+   "genre": "Événements",
+   "info": "D’environ 1119 à 1312",
+   "texte": "Des moines qui étaient aussi des soldats, installés à Jérusalem après la première croisade.",
+   "sources": [
+    "tem1",
+    "tem2"
+   ],
+   "sections": [
+    {
+     "t": "Qui étaient-ils ?",
+     "x": "Vers 1119, quelques chevaliers promettent de protéger les pèlerins sur les routes de Jérusalem. Le roi les loge là où l’on situait l’ancien Temple de Salomon : c’est de là que vient leur nom."
+    },
+    {
+     "t": "La fin",
+     "x": "L’ordre devient riche et puissant. En 1307, le roi de France Philippe le Bel fait arrêter ses membres. Le pape supprime l’ordre en 1312, et son dernier chef, Jacques de Molay, est brûlé en 1314."
+    },
+    {
+     "t": "Et dans l’album ?",
+     "x": "Le livret imagine neuf chevaliers qui trouvent, en 1123, des manuscrits secrets sous les ruines du Temple. Les récits anciens parlent bien d’environ neuf fondateurs, mais rien ne prouve que des manuscrits secrets aient existé."
+    }
+   ],
+   "mots": [
+    [
+     "Un pèlerin",
+     "Une personne qui voyage vers un lieu saint.",
+     "https://fr.wikipedia.org/wiki/Pèlerinage"
+    ],
+    [
+     "Jacques de Molay",
+     "Le dernier chef des Templiers.",
+     "https://fr.wikipedia.org/wiki/Jacques_de_Molay"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Ordre du Temple, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Ordre_du_Temple",
+     "note": "En français"
+    }
+   ]
+  },
+  "salomon": {
+   "titre": "Le Temple de Salomon",
+   "genre": "Lieux",
+   "info": "Jérusalem",
+   "texte": "Selon la Bible, le premier grand temple des Hébreux.",
+   "sources": [
+    "sal1"
+   ],
+   "sections": [
+    {
+     "t": "Dans la Bible",
+     "x": "Le roi Salomon fait bâtir ce temple pour y garder l’Arche d’alliance, le coffre des Dix Commandements. Le roi de Babylone, Nabuchodonosor II, le détruit au 6e siècle avant notre ère."
+    },
+    {
+     "t": "Ce qu’on en sait",
+     "x": "On n’en a retrouvé aucun vestige certain. Le lieu où on le situe est sacré pour les juifs et pour les musulmans, et les archéologues ne peuvent pas y fouiller librement."
+    }
+   ],
+   "mots": [
+    [
+     "Salomon",
+     "Un roi d’Israël célèbre pour sa sagesse, selon la Bible.",
+     "https://fr.wikipedia.org/wiki/Salomon_(roi_d%27Isra%C3%ABl)"
+    ],
+    [
+     "L’Arche d’alliance",
+     "Le coffre où étaient rangées les Tables de la Loi, selon la Bible.",
+     "https://fr.wikipedia.org/wiki/Arche_d%27alliance"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Temple de Salomon, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Temple_de_Salomon",
+     "note": "En français"
+    }
+   ]
+  },
+  "xerigordon": {
+   "titre": "La défaite de Xérigordon",
+   "genre": "Événements",
+   "info": "1096 · Turquie actuelle",
+   "texte": "Une forteresse prise par des croisés, puis reprise par les Turcs.",
+   "sources": [
+    "xer1",
+    "xer3",
+    "xer2"
+   ],
+   "sections": [
+    {
+     "t": "La croisade populaire",
+     "x": "Avant l’armée des chevaliers, une foule mal préparée part vers Jérusalem. Au printemps 1096, dans la vallée du Rhin, certains groupes massacrent des juifs, par exemple à Worms et à Mayence."
+    },
+    {
+     "t": "Le piège",
+     "x": "En septembre 1096, environ 6 000 croisés prennent la forteresse de Xérigordon, dans l’actuelle Turquie. L’armée du sultan Kilij Arslan les encercle et leur coupe l’eau. Après huit jours de soif, leur chef se rend. Beaucoup sont tués ou réduits en esclavage."
+    }
+   ],
+   "mots": [
+    [
+     "Kilij Arslan",
+     "Le jeune sultan turc qui régnait sur une partie de l’actuelle Turquie.",
+     "https://fr.wikipedia.org/wiki/K%C4%B1l%C4%B1%C3%A7_Arslan_Ier"
+    ],
+    [
+     "Les Seldjoukides",
+     "Une dynastie turque musulmane, puissante au 11e siècle.",
+     "https://fr.wikipedia.org/wiki/Seldjoukides"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Croisade populaire, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Croisade_populaire",
+     "note": "En français"
+    }
+   ]
+  },
+  "mermorte": {
+   "titre": "Les manuscrits de la mer Morte",
+   "genre": "Textes sacrés",
+   "info": "Découverts à partir de 1947",
+   "texte": "De très vieux textes juifs, restés cachés dans des grottes pendant près de deux mille ans.",
+   "sources": [
+    "mer1"
+   ],
+   "sections": [
+    {
+     "t": "La découverte",
+     "x": "À partir de 1947, on trouve dans des grottes, près de Qumrân, des centaines de manuscrits. Les plus anciens ont été copiés vers le 3e siècle avant notre ère. Parmi eux, il y a de très vieilles copies de livres de la Bible."
+    },
+    {
+     "t": "Et dans l’album ?",
+     "x": "Au temps des croisades, ces manuscrits dormaient encore dans leurs grottes. Le héros les voit en rêve, bien avant leur découverte."
+    }
+   ],
+   "mots": [
+    [
+     "Qumrân",
+     "Le site près de la mer Morte où se trouvent les grottes.",
+     "https://fr.wikipedia.org/wiki/Qumrân"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Manuscrits de la mer Morte, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Manuscrits_de_la_mer_Morte",
+     "note": "En français"
+    }
+   ]
+  },
+  "ecclesiaste": {
+   "titre": "L’Ecclésiaste",
+   "genre": "Textes sacrés",
+   "info": "Bible",
+   "texte": "Un livre de la Bible qui se demande à quoi servent tous nos efforts.",
+   "sources": [
+    "ecc1",
+    "ecc2"
+   ],
+   "sections": [
+    {
+     "t": "De quoi ça parle ?",
+     "x": "Un sage regarde le travail, la richesse, le plaisir et même la sagesse, et conclut que tout passe. Sa phrase la plus connue est « vanité des vanités, tout est vanité »."
+    },
+    {
+     "t": "Qui l’a écrit ?",
+     "x": "La tradition dit que c’est le roi Salomon. La plupart des spécialistes pensent que le livre a été écrit plusieurs siècles après lui."
+    }
+   ],
+   "mots": [
+    [
+     "La vanité",
+     "Ici, ce qui est vide et ne dure pas, comme un souffle.",
+     "https://fr.wikipedia.org/wiki/Vanitas_vanitatum_et_omnia_vanitas"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "L’Ecclésiaste, texte complet",
+     "url": "https://fr.wikisource.org/wiki/Bible_Segond_1910/Eccl%C3%A9siaste",
+     "note": "Traduction de 1910"
+    }
+   ]
+  },
+  "graal": {
+   "titre": "Le Graal",
+   "genre": "Romans et nouvelles",
+   "info": "À partir du 12e siècle",
+   "texte": "L’objet mystérieux que cherchent les chevaliers du roi Arthur.",
+   "sources": [
+    "gra1",
+    "gra2"
+   ],
+   "sections": [
+    {
+     "t": "D’où vient-il ?",
+     "x": "Il apparaît à la fin du 12e siècle dans Perceval, un roman de Chrétien de Troyes resté inachevé. C’est alors un plat précieux et mystérieux, qui sert à nourrir un vieux roi. Un peu plus tard, Robert de Boron en fait la coupe utilisée par Jésus lors de son dernier repas."
+    },
+    {
+     "t": "Aujourd’hui",
+     "x": "« Chercher le Graal » veut dire poursuivre un but presque impossible à atteindre."
+    }
+   ],
+   "mots": [
+    [
+     "Chrétien de Troyes",
+     "Un écrivain français du 12e siècle, auteur de romans sur les chevaliers.",
+     "https://fr.wikipedia.org/wiki/Chrétien_de_Troyes"
+    ],
+    [
+     "Le roi Arthur",
+     "Un roi de légende entouré des chevaliers de la Table ronde.",
+     "https://fr.wikipedia.org/wiki/Roi_Arthur"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Graal, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Graal",
+     "note": "En français"
+    }
+   ]
+  },
+  "apocalypse": {
+   "titre": "L’Apocalypse",
+   "genre": "Textes sacrés",
+   "info": "Bible · 1er siècle",
+   "texte": "Le dernier livre de la Bible chrétienne.",
+   "sources": [
+    "apo1",
+    "apo2"
+   ],
+   "sections": [
+    {
+     "t": "De quoi ça parle ?",
+     "x": "Un homme appelé Jean raconte ses visions : des catastrophes, des monstres, puis la victoire de Dieu sur le mal. Le mot « apocalypse » vient du grec et veut dire « révélation ». C’est pour ça que le livre s’appelle « Revelation » en anglais."
+    },
+    {
+     "t": "Le chapitre 11",
+     "x": "On y mesure le Temple de Dieu, et la ville sainte est piétinée par des étrangers pendant 42 mois."
+    }
+   ],
+   "liens": [
+    {
+     "titre": "Apocalypse, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Apocalypse",
+     "note": "En français"
+    }
+   ]
+  },
+  "angedelamort": {
+   "titre": "L’Ange de la mort",
+   "genre": "Croyances",
+   "info": "Judaïsme, islam",
+   "texte": "L’ange qui vient chercher les mourants.",
+   "sources": [
+    "azr1",
+    "azr2"
+   ],
+   "sections": [
+    {
+     "t": "Qui est-ce ?",
+     "x": "On le trouve dans les traditions juives et musulmanes. Le Coran parle d’un « ange de la mort » sans lui donner de nom. Des traditions musulmanes plus tardives l’appellent Azraël, ou Izraïl."
+    },
+    {
+     "t": "Est-il méchant ?",
+     "x": "Cela dépend des traditions. En islam, il obéit à Dieu et sépare l’âme du corps. Dans la Bible, c’est un messager de Dieu. Plus tard, des textes juifs comme le Talmud en font une figure inquiétante, parfois confondue avec Satan."
+    }
+   ],
+   "liens": [
+    {
+     "titre": "Azraël, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Azra%C3%ABl",
+     "note": "En français"
+    }
+   ]
+  },
+  "ouroboros": {
+   "titre": "L’ouroboros",
+   "genre": "Croyances",
+   "info": "Depuis l’Égypte ancienne",
+   "texte": "Un serpent qui se mord la queue.",
+   "sources": [
+    "our1"
+   ],
+   "sections": [
+    {
+     "t": "Ce qu’il veut dire",
+     "x": "Ce dessin forme un cercle sans début ni fin. Il représente ce qui recommence sans cesse : la vie, la mort, le temps."
+    },
+    {
+     "t": "D’où vient-il ?",
+     "x": "On le voit déjà dans l’Égypte ancienne. Son nom vient du grec et veut dire « qui dévore sa queue ». Dès l’Antiquité, puis au Moyen Âge, on le retrouve dans des textes d’alchimie."
+    }
+   ],
+   "mots": [
+    [
+     "L’alchimie",
+     "L’ancêtre de la chimie, qui cherchait notamment à changer les métaux en or.",
+     "https://fr.wikipedia.org/wiki/Alchimie"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Ouroboros, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Ouroboros",
      "note": "En français"
     }
    ]
@@ -2198,9 +2614,469 @@ const DATA={
    "groupe": "Croyance",
    "role": "« Porteur de lumière », puis nom du diable",
    "reference": "lucifer"
+  },
+  "tscri": {
+   "nom": "« Dieu le veut »",
+   "type": "cri des croisés",
+   "groupe": "Événement",
+   "role": "Le cri de la première croisade",
+   "reference": "dieuleveut"
+  },
+  "tssalve": {
+   "nom": "« Salve ara »",
+   "type": "chant sacré",
+   "groupe": "Musique",
+   "role": "Un couplet en latin du 6e siècle",
+   "reference": "cruxave"
+  },
+  "tsordre": {
+   "nom": "L’ordre du Temple",
+   "type": "ordre de chevaliers",
+   "groupe": "Événement",
+   "role": "Le héros en ferait partie",
+   "reference": "templiers"
+  },
+  "tsjer": {
+   "nom": "La prise de Jérusalem",
+   "type": "événement",
+   "groupe": "Événement",
+   "role": "Juillet 1099",
+   "reference": "jerusalem1099"
+  },
+  "tsapo": {
+   "nom": "L’Apocalypse",
+   "type": "livre de la Bible",
+   "groupe": "Texte",
+   "role": "« Revelation » en anglais",
+   "reference": "apocalypse"
+  },
+  "tsxer": {
+   "nom": "Xérigordon",
+   "type": "bataille",
+   "groupe": "Événement",
+   "role": "Là où le héros est blessé",
+   "reference": "xerigordon"
+  },
+  "tsmer": {
+   "nom": "Les manuscrits de la mer Morte",
+   "type": "textes anciens",
+   "groupe": "Texte",
+   "role": "Cachés dans des grottes",
+   "reference": "mermorte"
+  },
+  "tsecc": {
+   "nom": "L’Ecclésiaste",
+   "type": "livre de la Bible",
+   "groupe": "Texte",
+   "role": "Tout est vanité",
+   "reference": "ecclesiaste"
+  },
+  "tsgraal": {
+   "nom": "Le Graal",
+   "type": "objet de légende",
+   "groupe": "Légende",
+   "role": "Ce que cherche le héros",
+   "reference": "graal"
+  },
+  "tssalomon": {
+   "nom": "Le Temple de Salomon",
+   "type": "lieu",
+   "groupe": "Lieu",
+   "role": "Des ruines pleines de secrets",
+   "reference": "salomon"
+  },
+  "tstempliers": {
+   "nom": "Les neuf chevaliers",
+   "type": "ordre de chevaliers",
+   "groupe": "Événement",
+   "role": "Ils gardent les ruines du Temple",
+   "reference": "templiers"
+  },
+  "tsange": {
+   "nom": "L’Ange de la mort",
+   "type": "figure religieuse",
+   "groupe": "Croyance",
+   "role": "Celui qui vient chercher les mourants",
+   "reference": "angedelamort"
+  },
+  "tsetoile": {
+   "nom": "L’étoile du matin",
+   "type": "étoile",
+   "groupe": "Croyance",
+   "role": "Le signe annoncé au héros",
+   "reference": "lucifer"
+  },
+  "tsserpent": {
+   "nom": "Le serpent qui se mord la queue",
+   "type": "symbole",
+   "groupe": "Croyance",
+   "role": "La fin est un début",
+   "reference": "ouroboros"
   }
  },
  "chansons": [
+  {
+   "id": "deus-le-volt",
+   "titre": "Deus le Volt!",
+   "album": "templeofshadows",
+   "no": 1,
+   "paroles": "Musique : Kiko Loureiro",
+   "duree": "0:52",
+   "bref": "Le cri des croisés",
+   "texte": "Une courte ouverture sans paroles. Dans le livret, le pape lève une armée pour prendre Jérusalem et la foule pousse un cri.",
+   "video": "eQJv9xW9Bf8",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "tscri",
+     "statut": "k",
+     "ok": "Nommé dans le livret",
+     "note": "Le titre est une des formes de ce cri. On l’associe à l’appel du pape Urbain II, qui a lancé la première croisade en 1095.",
+     "sources": [
+      "tsli",
+      "dlv1"
+     ]
+    }
+   ],
+   "no_paroles": 1
+  },
+  {
+   "id": "spread-your-fire",
+   "titre": "Spread Your Fire",
+   "album": "templeofshadows",
+   "no": 2,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "4:25",
+   "bref": "L’élu",
+   "texte": "Un vieux rabbin aveugle annonce au croisé qu’il a été choisi. Il lui donne un livre aux pages blanches et lui demande de répandre son feu. On entend aussi Sabine Edelsbacher, du groupe Edenbridge.",
+   "video": "1kcvj1BW9p8",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "tssalve",
+     "statut": "t",
+     "vers": "Salve ara, salve victima",
+     "ref": "Vexilla Regis, dernier couplet du texte d’origine",
+     "trad": "Salut, autel ! Salut, victime !",
+     "note": "Les phrases en latin du refrain sont un couplet du Vexilla Regis, un chant d’église du 6e siècle. L’autel, c’est la croix ; la victime, c’est Jésus. Un autre couplet du même chant ouvre l’album Holy Land.",
+     "sources": [
+      "tssf",
+      "vex1"
+     ],
+     "exact": 1
+    },
+    {
+     "element": "hllucifer",
+     "statut": "n",
+     "note": "Dans la chanson, Lucifer n’est qu’un nom et Satan aussi est un enfant de Dieu. Ce sont les humains qui sont responsables du mal qu’ils font.",
+     "sources": [
+      "tsli",
+      "tssf"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "angels-and-demons",
+   "titre": "Angels and Demons",
+   "album": "templeofshadows",
+   "no": 3,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "4:11",
+   "bref": "Le procès",
+   "texte": "Le croisé dérange l’Église. On l’accuse de se prendre pour un nouveau Jésus. Il est arrêté, torturé et condamné à mort, mais il défend ses idées devant les cardinaux.",
+   "video": "tk0kFrVaSSM",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "tsordre",
+     "statut": "k",
+     "ok": "Nommé dans le livret",
+     "note": "Une rumeur parle d’un chevalier de l’ordre du Temple devenu fou. C’est du héros qu’il s’agit.",
+     "sources": [
+      "tsli"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "waiting-silence",
+   "titre": "Waiting Silence",
+   "album": "templeofshadows",
+   "no": 4,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "4:55",
+   "bref": "Entre l’amour et la quête",
+   "texte": "Le croisé aime une jeune musulmane, avec qui il a deux fils. Il hésite entre cette vie simple et sa soif de comprendre. Dans le livret, ce silence rappelle celui qui précède une attaque.",
+   "video": "9eNwZlvY04Y",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "tsli"
+   ]
+  },
+  {
+   "id": "wishing-well",
+   "titre": "Wishing Well",
+   "album": "templeofshadows",
+   "no": 5,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "4:00",
+   "bref": "La foi sans les pièces d’or",
+   "texte": "Le rabbin revient en rêve. Jeter une pièce dans un puits à souhaits ou prier dans une église dorée, c’est pareil, dit-il : ce qui compte, c’est la foi qu’on a en soi.",
+   "video": "6b0Dn2mBaTs",
+   "video_type": "clip",
+   "liens": [],
+   "sources": [
+    "tsli"
+   ]
+  },
+  {
+   "id": "the-temple-of-hate",
+   "titre": "The Temple of Hate",
+   "album": "templeofshadows",
+   "no": 6,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "5:13",
+   "bref": "Jérusalem tombe",
+   "texte": "Les croisés prennent Jérusalem et massacrent la population. La femme et les deux enfants du héros sont tués par des soldats chrétiens, donc par son propre camp. Kai Hansen, de Gamma Ray, chante avec Edu Falaschi.",
+   "video": "7SM-p6hlPK4",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "tsjer",
+     "statut": "k",
+     "ok": "Nommé dans le livret",
+     "note": "Le livret raconte le massacre de juillet 1099 et cite un livre d’histoire, The Monks of War, de Desmond Seward.",
+     "sources": [
+      "tsli"
+     ]
+    },
+    {
+     "element": "tsapo",
+     "statut": "n",
+     "note": "Les paroles citent ce livre de la Bible avec le chiffre XI, sans l’expliquer. C’est peut-être le chapitre 11, où il est question du Temple et de Jérusalem envahie.",
+     "sources": [
+      "tsli",
+      "apo1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "the-shadow-hunter",
+   "titre": "The Shadow Hunter",
+   "album": "templeofshadows",
+   "no": 7,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "8:04",
+   "bref": "La vision du blessé",
+   "texte": "L’histoire revient trois ans avant la prise de Jérusalem. Une voyante tire les cartes au croisé. Blessé au combat, il s’enfuit et fait un rêve qui va changer sa vie. Kiko Loureiro dit avoir mélangé le flamenco et le baião, un rythme du Brésil.",
+   "video": "o1Dzqn7Nl80",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "tsxer",
+     "statut": "k",
+     "ok": "Nommé dans le livret",
+     "note": "Le croisé est blessé à la forteresse de Xérigordon et fuit les troupes du sultan Kilij Arslan.",
+     "sources": [
+      "tsli"
+     ]
+    },
+    {
+     "element": "tssalomon",
+     "statut": "k",
+     "ok": "Nommé dans le livret",
+     "note": "En rêve, il voit des rouleaux cachés dans les ruines du Temple.",
+     "sources": [
+      "tsli"
+     ]
+    },
+    {
+     "element": "tsmer",
+     "statut": "m",
+     "ok": "Même idée que dans le livret",
+     "note": "Dans le même rêve, d’autres rouleaux sont cachés dans des grottes, au bord de la mer Morte. C’est là qu’on en a vraiment trouvé, au 20e siècle.",
+     "sources": [
+      "tsli",
+      "mer1"
+     ]
+    },
+    {
+     "element": "tsecc",
+     "statut": "t",
+     "vers": "Vanitas vanitatum, et omnia vanitas",
+     "ref": "L’Ecclésiaste, chapitre 1, en latin",
+     "trad": "Vanité des vanités, tout est vanité",
+     "note": "La chanson reprend le mot latin « vanitas » et une autre image du même livre : courir après le vent.",
+     "sources": [
+      "tssh",
+      "ecc1"
+     ],
+     "exact": 1
+    },
+    {
+     "element": "tsgraal",
+     "statut": "n",
+     "note": "Le croisé se dit prêt à se battre jusqu’au bout pour trouver son Graal.",
+     "sources": [
+      "tssh"
+     ]
+    }
+   ],
+   "sources": [
+    "tsim"
+   ]
+  },
+  {
+   "id": "no-pain-for-the-dead",
+   "titre": "No Pain for the Dead",
+   "album": "templeofshadows",
+   "no": 8,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "5:05",
+   "bref": "L’enterrement",
+   "texte": "Le croisé enterre sa femme et ses enfants. Il se dit qu’au moins, les morts ne souffrent plus. Sabine Edelsbacher chante avec Edu Falaschi.",
+   "video": "BRqtTPHMtXI",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "tsange",
+     "statut": "n",
+     "note": "Les paroles nomment l’Ange de la mort.",
+     "sources": [
+      "tsli"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "winds-of-destination",
+   "titre": "Winds of Destination",
+   "album": "templeofshadows",
+   "no": 9,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "6:56",
+   "bref": "Le secret du Temple",
+   "texte": "En 1123, des chevaliers trouvent d’anciens manuscrits à Jérusalem. Leur but secret : la liberté de penser, et le retour à une seule religion pour tous. Hansi Kürsch, de Blind Guardian, chante avec Edu Falaschi.",
+   "video": "EEamaweDPJQ",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "tstempliers",
+     "statut": "k",
+     "ok": "Nommé dans le livret",
+     "note": "Le livret parle de deux nobles et de sept chevaliers, soit neuf hommes, et les appelle les Templiers.",
+     "sources": [
+      "tsli"
+     ]
+    },
+    {
+     "element": "tssalomon",
+     "statut": "n",
+     "note": "Les chevaliers doivent garder les ruines du Temple. C’est là qu’ils trouvent les manuscrits, liés au judaïsme et à l’Égypte ancienne.",
+     "sources": [
+      "tsli"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sprouts-of-time",
+   "titre": "Sprouts of Time",
+   "album": "templeofshadows",
+   "no": 10,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "5:09",
+   "bref": "Semer pour plus tard",
+   "texte": "Le croisé fonde sa propre religion, faite de paix et d’amour. Peu de gens l’écoutent, mais ce qu’on sème aujourd’hui poussera demain.",
+   "video": "AXEn5SFkhJs",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "tsli"
+   ]
+  },
+  {
+   "id": "morning-star",
+   "titre": "Morning Star",
+   "album": "templeofshadows",
+   "no": 11,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "7:39",
+   "bref": "La prophétie",
+   "texte": "Deux frères musulmans recueillent le croisé blessé, et leur sœur Laura le soigne. L’étoile du matin brille et des loups hurlent : pour lui, la première prophétie se réalise.",
+   "video": "llnLfGhcuOE",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "tsetoile",
+     "statut": "n",
+     "ok": "Nommée dans la chanson",
+     "note": "La voyante lui avait dit qu’il ne comprendrait les mots du vieux rabbin qu’après avoir trouvé cette étoile. Dans le ciel, ce nom désigne la planète Vénus. En latin, elle s’appelait « lucifer ».",
+     "sources": [
+      "tsli",
+      "luc1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "late-redemption",
+   "titre": "Late Redemption",
+   "album": "templeofshadows",
+   "no": 12,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "4:55",
+   "bref": "Le pardon, à la fin",
+   "texte": "Le croisé va mourir et se demande s’il a eu raison. Il finit par accepter la mort, sûr d’être sauvé. Milton Nascimento, un géant de la musique brésilienne, chante avec Edu Falaschi, en anglais et en portugais.",
+   "video": "nsWmD66bUpg",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "tsange",
+     "statut": "k",
+     "ok": "Nommé dans le livret",
+     "note": "Dans le livret, l’Ange de la mort lui offre un silence éternel.",
+     "sources": [
+      "tsli"
+     ]
+    }
+   ],
+   "sources": [
+    "tsdc",
+    "tsms",
+    "tsim"
+   ]
+  },
+  {
+   "id": "gate-xiii",
+   "titre": "Gate XIII",
+   "album": "templeofshadows",
+   "no": 13,
+   "paroles": "Musique : Edu Falaschi, Kiko Loureiro et Rafael Bittencourt",
+   "duree": "5:04",
+   "bref": "Tout recommence",
+   "texte": "Une pièce pour orchestre, sans paroles, qui reprend des mélodies des autres chansons.",
+   "video": "o_XVycODotg",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "tsserpent",
+     "statut": "k",
+     "ok": "Nommé dans le livret",
+     "note": "Le livret dit que la vie se nourrit d’autres vies, et que le serpent qui se mord la queue fait repartir le cycle.",
+     "sources": [
+      "tsli"
+     ]
+    }
+   ],
+   "no_paroles": 1,
+   "sources": [
+    "tswp"
+   ]
+  },
   {
    "id": "crossing",
    "titre": "Crossing",
@@ -4635,6 +5511,198 @@ const DATA={
    "court": "Catholic Encyclopedia",
    "titre": "Lucifer (Catholic Encyclopedia, en anglais)",
    "url": "https://www.newadvent.org/cathen/09410a.htm",
+   "album": ""
+  },
+  "tsli": {
+   "court": "livret",
+   "titre": "Texte du livret et paroles, transcrits par Whiplash (2005, en portugais)",
+   "url": "https://whiplash.net/materias/traducoes/026164-angra.html",
+   "album": "templeofshadows"
+  },
+  "tsdc": {
+   "court": "crédits du disque",
+   "titre": "Crédits de l’album, relevés par Discogs",
+   "url": "https://www.discogs.com/release/423980-Angra-Temple-Of-Shadows",
+   "album": "templeofshadows"
+  },
+  "tsim": {
+   "court": "Vieira (2024)",
+   "titre": "Marcelo Vieira, l’histoire de Temple of Shadows, avec des propos du groupe (igormiranda.com.br, 2024, en portugais)",
+   "url": "https://igormiranda.com.br/2024/09/angra-temple-of-shadows-album-historia/",
+   "album": "templeofshadows"
+  },
+  "tscr": {
+   "court": "Bittencourt (2004)",
+   "titre": "Rafael Bittencourt sur le concept de l’album (entrevue de 2004 reprise par Comissão do Rock, en portugais)",
+   "url": "https://comissaodorock.blogspot.com/2013/01/temple-of-shadows-angra.html",
+   "album": "templeofshadows"
+  },
+  "tstr": {
+   "court": "Bittencourt (2025)",
+   "titre": "Rafael Bittencourt et Felipe Andreoli sur Temple of Shadows (Rolling Stone Brasil / Terra, 2025, en portugais)",
+   "url": "https://www.terra.com.br/diversao/angra-conta-a-rs-tudo-o-que-voce-precisa-saber-sobre-hiato-shows-finais-e-temple-of-shadows,4c8ad891dd90674880177f25638ed2d7u4xlvxqm.html",
+   "album": "templeofshadows"
+  },
+  "tsms": {
+   "court": "Loureiro (2004)",
+   "titre": "Kiko Loureiro sur l’album (Metal Storm, 2004, en anglais)",
+   "url": "https://metalstorm.net/pub/interview.php?interview_id=96",
+   "album": "templeofshadows"
+  },
+  "tswp": {
+   "court": "Wikipédia",
+   "titre": "Temple of Shadows, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Temple_of_Shadows",
+   "album": "templeofshadows"
+  },
+  "tssf": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Spread Your Fire (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/angra-spread-your-fire-3740",
+   "album": "templeofshadows"
+  },
+  "tssh": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de The Shadow Hunter (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/angra-the-shadow-hunter-3745",
+   "album": "templeofshadows"
+  },
+  "dlv1": {
+   "court": "Wikipédia",
+   "titre": "Dieu le veut, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Dieu_le_veut",
+   "album": ""
+  },
+  "dlv2": {
+   "court": "Wikipédia",
+   "titre": "Concile de Clermont (1095), Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Concile_de_Clermont_(1095)",
+   "album": ""
+  },
+  "jer1": {
+   "court": "World History",
+   "titre": "La prise de Jérusalem en 1099 (World History Encyclopedia, en anglais)",
+   "url": "https://www.worldhistory.org/article/1254/the-capture-of-jerusalem-1099-ce",
+   "album": ""
+  },
+  "jer2": {
+   "court": "Wikipédia",
+   "titre": "Siège de Jérusalem (1099), Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Siège_de_Jérusalem_(1099)",
+   "album": ""
+  },
+  "tem1": {
+   "court": "Encyclopedia.com",
+   "titre": "Templars (Encyclopedia.com, en anglais)",
+   "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/templars",
+   "album": ""
+  },
+  "tem2": {
+   "court": "Wikipédia",
+   "titre": "Ordre du Temple, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Ordre_du_Temple",
+   "album": ""
+  },
+  "sal1": {
+   "court": "Wikipédia",
+   "titre": "Temple de Salomon, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Temple_de_Salomon",
+   "album": ""
+  },
+  "xer1": {
+   "court": "Wikipédia",
+   "titre": "Croisade populaire, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Croisade_populaire",
+   "album": ""
+  },
+  "xer2": {
+   "court": "Wikipédia",
+   "titre": "Kılıç Arslan Ier, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/K%C4%B1l%C4%B1%C3%A7_Arslan_Ier",
+   "album": ""
+  },
+  "mer1": {
+   "court": "Wikipédia",
+   "titre": "Manuscrits de la mer Morte, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Manuscrits_de_la_mer_Morte",
+   "album": ""
+  },
+  "ecc1": {
+   "court": "le texte",
+   "titre": "L’Ecclésiaste, traduction Louis Segond, 1910 (Wikisource)",
+   "url": "https://fr.wikisource.org/wiki/Bible_Segond_1910/Eccl%C3%A9siaste",
+   "album": ""
+  },
+  "ecc2": {
+   "court": "Universalis",
+   "titre": "Livre de l’Ecclésiaste (Encyclopædia Universalis)",
+   "url": "https://www.universalis.fr/encyclopedie/livre-de-l-ecclesiaste/",
+   "album": ""
+  },
+  "gra1": {
+   "court": "Wikipédia",
+   "titre": "Graal, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Graal",
+   "album": ""
+  },
+  "azr1": {
+   "court": "Wikipédia",
+   "titre": "Azraël, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Azra%C3%ABl",
+   "album": ""
+  },
+  "our1": {
+   "court": "Wikipédia",
+   "titre": "Ouroboros, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Ouroboros",
+   "album": ""
+  },
+  "dlv3": {
+   "court": "Fordham",
+   "titre": "Les cinq versions du discours d’Urbain II (Université Fordham, en anglais)",
+   "url": "https://sourcebooks.web.fordham.edu/source/urban2-5vers.asp",
+   "album": ""
+  },
+  "jer3": {
+   "court": "Wikipédia (en)",
+   "titre": "Siege of Jerusalem (1099), Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(1099)",
+   "album": ""
+  },
+  "xer3": {
+   "court": "Wikipédia (en)",
+   "titre": "Siege of Xerigordos, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Xerigordos",
+   "album": ""
+  },
+  "gra2": {
+   "court": "Universalis",
+   "titre": "Perceval ou le Conte du Graal (Encyclopædia Universalis)",
+   "url": "https://www.universalis.fr/encyclopedie/perceval-ou-le-conte-du-graal/1-la-terre-gaste/",
+   "album": ""
+  },
+  "azr2": {
+   "court": "Encyclopedia.com",
+   "titre": "Angel of Death (Encyclopedia.com, en anglais)",
+   "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/angel-death",
+   "album": ""
+  },
+  "apo1": {
+   "court": "le texte",
+   "titre": "L’Apocalypse, chapitre 11, traduction Louis Segond",
+   "url": "https://fr.wikisource.org/wiki/Bible_Segond_1910/Apocalypse#Bible_Segond_1910/ApocalypseCH11",
+   "album": ""
+  },
+  "apo2": {
+   "court": "Wikipédia",
+   "titre": "Apocalypse, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Apocalypse",
+   "album": ""
+  },
+  "vex1": {
+   "court": "Catholic Encyclopedia",
+   "titre": "Vexilla Regis Prodeunt (Catholic Encyclopedia, en anglais)",
+   "url": "https://www.newadvent.org/cathen/15396a.htm",
    "album": ""
   }
  },

@@ -1,5 +1,53 @@
 // Images libres (Wikimedia Commons)
 const IMAGES={
+ "dieuleveut": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/CouncilofClermont.jpg/960px-CouncilofClermont.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:CouncilofClermont.jpg",
+  "leg": "L’appel du pape à Clermont, peint vers 1474, presque quatre siècles plus tard.",
+  "par": "Jean Colombe",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "jerusalem1099": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Taking_of_Jerusalem_by_the_Crusaders%2C_15th_July_1099.jpg/960px-Taking_of_Jerusalem_by_the_Crusaders%2C_15th_July_1099.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Taking_of_Jerusalem_by_the_Crusaders,_15th_July_1099.jpg",
+  "leg": "La prise de Jérusalem, imaginée par un peintre français du 19e siècle.",
+  "par": "Émile Signol",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "templiers": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/Seal_of_Templars.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Seal_of_Templars.jpg",
+  "leg": "Le sceau des Templiers : deux chevaliers sur un seul cheval.",
+  "par": "Archer et Kingsford",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "mermorte": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Qumran.jpeg/960px-Qumran.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:Qumran.jpeg",
+  "leg": "Les grottes de Qumrân, où les manuscrits étaient cachés.",
+  "par": "Effi Schweizer",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "xerigordon": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cruzada_de_los_pobres%2C_BNF_Fr._5594%2C_f.21r.jpg/960px-Cruzada_de_los_pobres%2C_BNF_Fr._5594%2C_f.21r.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cruzada_de_los_pobres,_BNF_Fr._5594,_f.21r.jpg",
+  "leg": "La croisade populaire, dans un manuscrit du 15e siècle.",
+  "par": "Jean Colombe",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "ouroboros": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/7/71/Serpiente_alquimica.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Serpiente_alquimica.jpg",
+  "leg": "Un ouroboros dans un livre d’alchimie de 1478.",
+  "par": "auteur inconnu",
+  "lic": "domaine public",
+  "licurl": ""
+ },
  "renaissance": {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg/960px-%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg",
@@ -211,6 +259,11 @@ const IMAGES={
 };
 // Vidéo officielle de l’album et image de la référence principale
 const YT={
+ "templeofshadows": [
+  "1kcvj1BW9p8?playlist=tk0kFrVaSSM,9eNwZlvY04Y,u-zy_vIDefM,7SM-p6hlPK4,o1Dzqn7Nl80,BRqtTPHMtXI,EEamaweDPJQ,AXEn5SFkhJs,llnLfGhcuOE,nsWmD66bUpg,o_XVycODotg",
+  "dieuleveut",
+  "Les chansons de l’album, sur la chaîne officielle du groupe."
+ ],
  "holyland": [
   "GW-F6Ri3feg?list=OLAK5uy_m0w-TaUa4Dpc-zR8-0oMd885Ke5mN8nzk",
   "bresil1500",
