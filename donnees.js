@@ -117,6 +117,18 @@ const DATA={
   }
  },
  "albums": {
+  "freedomcall": {
+   "titre": "Freedom Call",
+   "artiste": "angra",
+   "annee": 1996,
+   "info": "EP, un disque plus court qu’un album",
+   "couleur": "#3f86c4",
+   "sources": [
+    "fcdc",
+    "fcdf",
+    "fcub"
+   ]
+  },
   "angelscry": {
    "titre": "Angels Cry",
    "artiste": "angra",
@@ -2168,7 +2180,8 @@ const DATA={
    "texte": "Le dernier livre de la Bible chrétienne.",
    "sources": [
     "apo1",
-    "apo2"
+    "apo2",
+    "arm1"
    ],
    "sections": [
     {
@@ -2178,6 +2191,10 @@ const DATA={
     {
      "t": "Le chapitre 11",
      "x": "On y mesure le Temple de Dieu, et la ville sainte est piétinée par des étrangers pendant 42 mois."
+    },
+    {
+     "t": "Le chapitre 16",
+     "x": "Les rois de la terre se rassemblent pour la dernière bataille, dans un lieu appelé Armageddon. Le nom vient sans doute de Megiddo, une ville antique qui a connu de grandes batailles, dans l’Israël d’aujourd’hui."
     }
    ],
    "liens": [
@@ -2576,6 +2593,154 @@ const DATA={
      "titre": "L’histoire de l’Ação da Cidadania",
      "url": "https://www.acaodacidadania.org.br/nossa-historia",
      "note": "En portugais"
+    }
+   ]
+  },
+  "esclavagebresil": {
+   "titre": "L’esclavage au Brésil",
+   "genre": "Événements",
+   "info": "16e au 19e siècle",
+   "texte": "Pendant plus de trois siècles, des millions d’Africains ont été emmenés de force au Brésil.",
+   "sources": [
+    "esc1",
+    "esc2",
+    "esc3"
+   ],
+   "sections": [
+    {
+     "t": "Ce qui s’est passé",
+     "x": "Environ cinq millions de personnes ont été arrachées à l’Afrique et vendues au Brésil. Aucun autre pays des Amériques n’en a reçu autant. Elles étaient forcées de travailler dans les champs de canne à sucre, les mines d’or et les plantations de café."
+    },
+    {
+     "t": "Ceux qui ont résisté",
+     "x": "Des personnes en fuite ont fondé des villages libres, les quilombos. Le plus célèbre, Palmares, a tenu presque tout le 17e siècle. Son dernier chef s’appelait Zumbi."
+    },
+    {
+     "t": "La fin",
+     "x": "La loi d’or abolit l’esclavage le 13 mai 1888. Le Brésil est le dernier pays des Amériques à le faire. Les anciens esclaves sont libres, mais ne reçoivent presque aucune aide."
+    }
+   ],
+   "mots": [
+    [
+     "Un quilombo",
+     "Un village fondé par des personnes qui avaient fui l’esclavage.",
+     "https://fr.wikipedia.org/wiki/Quilombo"
+    ],
+    [
+     "Zumbi",
+     "Le dernier chef de Palmares, aujourd’hui un héros au Brésil.",
+     "https://fr.wikipedia.org/wiki/Zumbi_dos_Palmares"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Esclavage au Brésil, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Esclavage_au_Br%C3%A9sil",
+     "note": "En français"
+    }
+   ]
+  },
+  "painkiller": {
+   "titre": "« Painkiller » de Judas Priest",
+   "genre": "Musique",
+   "info": "1990",
+   "texte": "Un des morceaux les plus célèbres du heavy metal.",
+   "sources": [
+    "pkl1",
+    "pkl2"
+   ],
+   "sections": [
+    {
+     "t": "L’histoire",
+     "x": "Le monde est détruit et les humains supplient qu’on les aide. Le Painkiller descend du ciel. Mi-homme, mi-machine, il chevauche un monstre de métal et sauve l’humanité."
+    },
+    {
+     "t": "Le nom du groupe",
+     "x": "Judas Priest est un groupe anglais fondé en 1969. Son nom vient d’une chanson de Bob Dylan, « The Ballad of Frankie Lee and Judas Priest »."
+    }
+   ],
+   "mots": [
+    [
+     "Judas Priest",
+     "Un groupe anglais, un des grands noms du heavy metal.",
+     "https://fr.wikipedia.org/wiki/Judas_Priest"
+    ],
+    [
+     "Bob Dylan",
+     "Un chanteur américain, prix Nobel de littérature en 2016.",
+     "https://fr.wikipedia.org/wiki/Bob_Dylan"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Painkiller, Wikipédia",
+     "url": "https://en.wikipedia.org/wiki/Painkiller_(Judas_Priest_song)",
+     "note": "En anglais"
+    }
+   ]
+  },
+  "chainoffools": {
+   "titre": "« Chain of Fools »",
+   "genre": "Musique",
+   "info": "Aretha Franklin · 1967",
+   "texte": "Un grand succès d’Aretha Franklin, la reine de la soul.",
+   "sources": [
+    "cof1",
+    "cof2"
+   ],
+   "sections": [
+    {
+     "t": "De quoi parle-t-elle ?",
+     "x": "Une femme découvre que l’homme qu’elle aime en a beaucoup d’autres. Elle n’est qu’un maillon dans une « chaîne d’idiotes », mais elle l’aime encore."
+    },
+    {
+     "t": "Écrite pour un autre",
+     "x": "Don Covay avait écrit la chanson quand il était jeune. Un producteur lui demande des chansons pour Otis Redding. Mais en entendant celle-ci, il la donne à Aretha Franklin."
+    }
+   ],
+   "mots": [
+    [
+     "Aretha Franklin",
+     "Une chanteuse américaine, née en 1942 et morte en 2018.",
+     "https://fr.wikipedia.org/wiki/Aretha_Franklin"
+    ],
+    [
+     "La soul",
+     "Une musique née aux États-Unis, entre le gospel et le rhythm and blues.",
+     "https://fr.wikipedia.org/wiki/Musique_soul"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Chain of Fools, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Chain_of_Fools",
+     "note": "En français"
+    }
+   ]
+  },
+  "hymnebresil": {
+   "titre": "L’hymne national du Brésil",
+   "genre": "Musique",
+   "info": "Francisco Manuel da Silva · vers 1831",
+   "texte": "Une musique jouée longtemps avant d’avoir ses paroles d’aujourd’hui.",
+   "sources": [
+    "hym1"
+   ],
+   "sections": [
+    {
+     "t": "D’abord la musique",
+     "x": "Francisco Manuel da Silva la compose sans doute vers 1831, quelques années après l’indépendance du Brésil. Certains historiens pensent qu’elle est plus ancienne."
+    },
+    {
+     "t": "Puis les paroles",
+     "x": "Le poète Joaquim Osório Duque-Estrada écrit le texte actuel en 1909. Il devient officiel en 1922, pour les cent ans de l’indépendance. Les paroles racontent comment l’indépendance a été proclamée au bord d’une rivière de São Paulo, l’Ipiranga."
+    }
+   ],
+   "liens": [
+    {
+     "titre": "Hymne national du Brésil, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Hino_Nacional_Brasileiro",
+     "note": "En français"
     }
    ]
   }
@@ -3120,9 +3285,278 @@ const DATA={
    "groupe": "Musique",
    "role": "De Felix Mendelssohn",
    "reference": "variationsserieuses"
+  },
+  "fcescl": {
+   "nom": "L’esclavage au Brésil",
+   "type": "événement",
+   "groupe": "Événement",
+   "role": "Les rois de l’esclavage",
+   "reference": "esclavagebresil"
+  },
+  "fcpain": {
+   "nom": "« Painkiller » de Judas Priest",
+   "type": "chanson originale",
+   "groupe": "Musique",
+   "role": "La version d’origine",
+   "reference": "painkiller"
+  },
+  "fcarma": {
+   "nom": "Armageddon",
+   "type": "lieu de la Bible",
+   "groupe": "Lieu",
+   "role": "La dernière bataille",
+   "reference": "apocalypse"
+  },
+  "fcchain": {
+   "nom": "« Chain of Fools »",
+   "type": "chanson",
+   "groupe": "Musique",
+   "role": "D’Aretha Franklin",
+   "reference": "chainoffools"
+  },
+  "fchymne": {
+   "nom": "L’hymne national du Brésil",
+   "type": "musique",
+   "groupe": "Musique",
+   "role": "De Francisco Manuel da Silva",
+   "reference": "hymnebresil"
   }
  },
  "chansons": [
+  {
+   "id": "freedom-call",
+   "titre": "Freedom Call",
+   "album": "freedomcall",
+   "no": 1,
+   "paroles": "Écrite par Andre Matos et Kiko Loureiro",
+   "duree": "5:04",
+   "bref": "L’appel de la liberté",
+   "texte": "La chanson commence avec les maîtres de l’esclavage, et des êtres humains traités comme des animaux. Puis des millions de voix se lèvent pour réclamer la liberté, et un monde où la couleur de peau ne sépare plus personne.",
+   "video": "dy31tcSGNXQ",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "fcescl",
+     "statut": "n",
+     "ok": "L’esclavage est nommé dans la chanson",
+     "note": "La chanson parle de l’esclavage, de quatre cents ans d’histoire et de la domination des Blancs. Le Brésil n’est pas nommé, mais c’est le pays du groupe, et il a connu plus de trois siècles d’esclavage.",
+     "sources": [
+      "fcfc",
+      "fcub"
+     ]
+    }
+   ],
+   "sources": [
+    "fcfc"
+   ]
+  },
+  {
+   "id": "queen-of-the-night",
+   "titre": "Queen of the Night",
+   "album": "freedomcall",
+   "no": 2,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "4:42",
+   "bref": "Une femme rêvée",
+   "texte": "Quelqu’un fuit le jour et retrouve en rêve une reine mystérieuse, pleine de secrets et d’illusions. Bien plus tard, Bittencourt a raconté que c’était une femme qu’il cherchait sans la connaître encore. La chanson existait déjà sur la première démo du groupe, enregistrée en 1992.",
+   "video": "l6iXPOhF4WY",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "fcqn",
+    "fcrb",
+    "fcrh"
+   ]
+  },
+  {
+   "id": "reaching-horizons",
+   "titre": "Reaching Horizons",
+   "album": "freedomcall",
+   "no": 3,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "5:08",
+   "bref": "Deux aigles",
+   "texte": "Deux personnes se séparent. Sous la pluie, quelqu’un repense à un bonheur qui semblait parfait. À la fin, elles s’envolent comme deux aigles, sous le même horizon mais sur des terres différentes. C’était la chanson-titre de la première démo du groupe, enregistrée en 1992.",
+   "video": "eyXXjLNB0mE",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "fcho",
+    "fcrh"
+   ]
+  },
+  {
+   "id": "stand-away-orchestral",
+   "titre": "Stand Away (version orchestrale)",
+   "album": "freedomcall",
+   "no": 4,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "4:37",
+   "bref": "Avec un orchestre",
+   "texte": "La chanson d’Angels Cry, rejouée avec un son d’orchestre. Devant un peuple qui a faim, une voix supplie ceux qui gouvernent de comprendre.",
+   "video": "zdP-3pODpL8",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "acjug",
+     "statut": "n",
+     "note": "La chanson demande que les pécheurs paient pour leurs actes au jour du Jugement.",
+     "sources": [
+      "acsa"
+     ]
+    }
+   ],
+   "recherche": "Angra Stand Away",
+   "sources": [
+    "fcdc",
+    "acsa"
+   ]
+  },
+  {
+   "id": "painkiller",
+   "titre": "Painkiller",
+   "album": "freedomcall",
+   "no": 5,
+   "paroles": "Paroles : Rob Halford, Glenn Tipton et K. K. Downing",
+   "duree": "6:03",
+   "bref": "Le sauveur de métal",
+   "texte": "Un héros mi-homme, mi-machine descend du ciel pour sauver l’humanité. Angra a enregistré cette reprise pour un disque en hommage à Judas Priest.",
+   "video": "HFlOR6lIB0s",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "fcpain",
+     "statut": "k",
+     "note": "C’est une reprise de la chanson de Judas Priest, sortie en 1990.",
+     "sources": [
+      "fcdf",
+      "pkl1"
+     ]
+    },
+    {
+     "element": "fcarma",
+     "statut": "n",
+     "note": "Vers la fin de la chanson, le héros revient d’Armageddon. Dans la Bible, c’est le lieu où les armées se rassemblent pour la grande bataille de la fin des temps.",
+     "sources": [
+      "fcpk",
+      "arm1"
+     ]
+    }
+   ],
+   "sources": [
+    "fcpk",
+    "fcwh",
+    "fcwc"
+   ]
+  },
+  {
+   "id": "deep-blue-edit",
+   "titre": "Deep Blue (version courte)",
+   "album": "freedomcall",
+   "no": 6,
+   "paroles": "Paroles : Andre Matos",
+   "duree": "3:55",
+   "bref": "L’océan, en plus court",
+   "texte": "Une version raccourcie de la chanson de Holy Land. Dans un paysage de falaises, quelqu’un attend le jour où la mer et le ciel recouvriront la terre de bleu.",
+   "video": "eVDxq0L2W4I",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "hlrenais",
+     "statut": "n",
+     "note": "Le refrain dit que la Renaissance est finie. C’est l’époque des grands voyages racontés par Holy Land.",
+     "sources": [
+      "hldb"
+     ]
+    }
+   ],
+   "recherche": "Angra Deep Blue",
+   "sources": [
+    "fcdb",
+    "fcdf"
+   ]
+  },
+  {
+   "id": "angels-cry-acoustic",
+   "titre": "Angels Cry (acoustique)",
+   "album": "freedomcall",
+   "no": 7,
+   "paroles": "Paroles : Andre Matos",
+   "duree": "9:51",
+   "bref": "En concert à Paris",
+   "texte": "La chanson d’Angels Cry, jouée en acoustique à la Fnac du Forum des Halles, à Paris, en mai 1995. Le groupe y glisse plusieurs clins d’œil musicaux. Ce titre bonus n’est pas sur toutes les éditions du disque.",
+   "video": "V6AH6gFZXvU",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "acfaim",
+     "statut": "g",
+     "note": "Matos disait que les pleurs des anges peuvent être ceux d’un enfant brésilien qui a faim.",
+     "sources": [
+      "acim"
+     ]
+    },
+    {
+     "element": "accap",
+     "statut": "m",
+     "ok": "Relevé par un chercheur",
+     "note": "Les guitares citent le Caprice nº 24 de Paganini pendant les solos.",
+     "sources": [
+      "fcub"
+     ]
+    },
+    {
+     "element": "fcchain",
+     "statut": "m",
+     "ok": "Relevé par un chercheur",
+     "note": "Quand arrive le mot « chain » (chaîne), Matos le répète trois fois. Sa façon de chanter rappelle la chanson d’Aretha Franklin.",
+     "sources": [
+      "fcub"
+     ]
+    },
+    {
+     "element": "fchymne",
+     "statut": "m",
+     "ok": "Relevé par un chercheur",
+     "note": "Le chercheur y reconnaît les accords qui terminent l’hymne national du Brésil.",
+     "sources": [
+      "fcub"
+     ]
+    }
+   ],
+   "recherche": "Angra Angels Cry",
+   "sources": [
+    "fcdc"
+   ]
+  },
+  {
+   "id": "never-understand-acoustic",
+   "titre": "Never Understand (acoustique)",
+   "album": "freedomcall",
+   "no": 8,
+   "paroles": "Paroles : Andre Matos",
+   "duree": "6:22",
+   "bref": "En concert à Paris",
+   "texte": "La chanson d’Angels Cry, jouée au même concert. Quelqu’un se sent en colère et incompris, et ne sait plus où aller. Ce titre bonus n’est pas sur toutes les éditions du disque.",
+   "video": "uGzUwzXmRqA",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "acasa",
+     "statut": "m",
+     "ok": "Mélodie reprise, selon la critique",
+     "note": "Avant la chanson, le groupe joue des extraits d’« Asa Branca », un classique du Nordeste du Brésil.",
+     "sources": [
+      "fcwc"
+     ]
+    }
+   ],
+   "recherche": "Angra Never Understand",
+   "sources": [
+    "fcdc",
+    "acnu"
+   ]
+  },
   {
    "id": "unfinished-allegro",
    "titre": "Unfinished Allegro",
@@ -3237,7 +3671,7 @@ const DATA={
     {
      "element": "acjug",
      "statut": "n",
-     "note": "La chanson annonce que les pécheurs devront payer au jour du Jugement.",
+     "note": "La chanson demande que les pécheurs paient pour leurs actes au jour du Jugement.",
      "sources": [
       "acsa"
      ]
@@ -6584,6 +7018,132 @@ const DATA={
    "court": "Ação da Cidadania",
    "titre": "Histoire de l’Ação da Cidadania (en portugais)",
    "url": "https://www.acaodacidadania.org.br/nossa-historia",
+   "album": ""
+  },
+  "fcdc": {
+   "court": "crédits du disque",
+   "titre": "Crédits de l’édition brésilienne de 1996 (Discogs)",
+   "url": "https://www.discogs.com/release/7110239-Angra-Freedom-Call",
+   "album": "freedomcall"
+  },
+  "fcdf": {
+   "court": "crédits du disque",
+   "titre": "Crédits de l’édition française de 1996 (Discogs)",
+   "url": "https://www.discogs.com/release/2717748-Angra-Freedom-Call",
+   "album": "freedomcall"
+  },
+  "fcub": {
+   "court": "Anselmo Sobrinho (2013)",
+   "titre": "Jorge Anselmo Sobrinho, mémoire sur le métal brésilien (Université de Brasília, 2013, en portugais)",
+   "url": "https://repositorio.unb.br/jspui/bitstream/10482/13459/1/2013_JorgeAlexandreFernandesAnselmoSobrinho.pdf",
+   "album": "freedomcall"
+  },
+  "fcrb": {
+   "court": "Bittencourt (2026)",
+   "titre": "Rafael Bittencourt sur Queen of the Night (Whiplash, 2026, en portugais)",
+   "url": "https://whiplash.net/materias/news_671/379026-angra.html",
+   "album": "freedomcall"
+  },
+  "fcrh": {
+   "court": "Wikipédia (en)",
+   "titre": "Reaching Horizons, la démo de 1992, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Reaching_Horizons",
+   "album": "freedomcall"
+  },
+  "fcwh": {
+   "court": "Whiplash",
+   "titre": "Biographie d’Angra (Whiplash, en portugais)",
+   "url": "https://whiplash.net/materias/biografias/038602-angra.html",
+   "album": "freedomcall"
+  },
+  "fcwc": {
+   "court": "Whiplash",
+   "titre": "Critique de Freedom Call (Whiplash, en portugais)",
+   "url": "https://whiplash.net/materias/cds/003331-angra.html",
+   "album": "freedomcall"
+  },
+  "fcdb": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Deep Blue (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/deep-blue.html",
+   "album": "freedomcall"
+  },
+  "fcfc": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Freedom Call (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/freedom-call.html",
+   "album": "freedomcall"
+  },
+  "fcqn": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Queen of the Night (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/queen-of-the-night.html",
+   "album": "freedomcall"
+  },
+  "fcho": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Reaching Horizons (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/reaching-horizons.html",
+   "album": "freedomcall"
+  },
+  "fcpk": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Painkiller (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/judas-priest-painkiller-10",
+   "album": "freedomcall"
+  },
+  "esc1": {
+   "court": "Wikipédia",
+   "titre": "Esclavage au Brésil, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Esclavage_au_Br%C3%A9sil",
+   "album": ""
+  },
+  "esc2": {
+   "court": "Wikipédia (en)",
+   "titre": "Slavery in Brazil, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Slavery_in_Brazil",
+   "album": ""
+  },
+  "esc3": {
+   "court": "Wikipédia (en)",
+   "titre": "Palmares, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Palmares_(quilombo)",
+   "album": ""
+  },
+  "pkl1": {
+   "court": "Wikipédia (en)",
+   "titre": "Painkiller, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Painkiller_(Judas_Priest_song)",
+   "album": ""
+  },
+  "pkl2": {
+   "court": "Wikipédia (en)",
+   "titre": "Judas Priest, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Judas_Priest",
+   "album": ""
+  },
+  "arm1": {
+   "court": "Wikipédia",
+   "titre": "Armageddon, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Armageddon",
+   "album": ""
+  },
+  "cof1": {
+   "court": "Wikipédia",
+   "titre": "Chain of Fools, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Chain_of_Fools",
+   "album": ""
+  },
+  "cof2": {
+   "court": "Wikipédia (en)",
+   "titre": "Chain of Fools, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Chain_of_Fools",
+   "album": ""
+  },
+  "hym1": {
+   "court": "Wikipédia (en)",
+   "titre": "Hymne national du Brésil, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Brazilian_National_Anthem",
    "album": ""
   }
  },

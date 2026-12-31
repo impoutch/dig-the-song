@@ -1,5 +1,37 @@
 // Images libres (Wikimedia Commons)
 const IMAGES={
+ "esclavagebresil": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Slaves_in_coffee_farm_by_marc_ferrez_1885.jpg/960px-Slaves_in_coffee_farm_by_marc_ferrez_1885.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Slaves_in_coffee_farm_by_marc_ferrez_1885.jpg",
+  "leg": "Des esclaves dans une plantation de café, vers 1885",
+  "par": "Marc Ferrez",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "painkiller": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Rob_Halford_march_2009.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rob_Halford_march_2009.jpg",
+  "leg": "Rob Halford, le chanteur de Judas Priest, en 2009",
+  "par": "arj03",
+  "lic": "CC BY-SA 2.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "chainoffools": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Aretha_Franklin_on_January_20%2C_2009_%28cropped%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Aretha_Franklin_on_January_20,_2009_(cropped).jpg",
+  "leg": "Aretha Franklin en 2009, à l’investiture de Barack Obama",
+  "par": "Cecilio Ricardo, U.S. Air Force",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "hymnebresil": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Pedro_Am%C3%A9rico_-_Independ%C3%AAncia_ou_Morte_-_Google_Art_Project.jpg/960px-Pedro_Am%C3%A9rico_-_Independ%C3%AAncia_ou_Morte_-_Google_Art_Project.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pedro_Am%C3%A9rico_-_Independ%C3%AAncia_ou_Morte_-_Google_Art_Project.jpg",
+  "leg": "L’indépendance proclamée au bord de l’Ipiranga, la scène racontée par l’hymne",
+  "par": "Pedro Américo",
+  "lic": "domaine public",
+  "licurl": ""
+ },
  "hurlevent": {
   "src": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Emily_Bront%C3%AB_by_Patrick_Branwell_Bront%C3%AB_restored.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Emily_Bront%C3%AB_by_Patrick_Branwell_Bront%C3%AB_restored.jpg",
@@ -331,6 +363,11 @@ const IMAGES={
 };
 // Vidéo officielle de l’album et image de la référence principale
 const YT={
+ "freedomcall": [
+  "dy31tcSGNXQ?list=OLAK5uy_lhkjJIazBuP_OWuqiNt0d4Ne-2vmHlCHc",
+  "esclavagebresil",
+  "Le disque complet, sur la chaîne officielle du groupe."
+ ],
  "angelscry": [
   "TBegfRKsgtA?playlist=LqaDmOLRhME,r8-mF4l-07o,YrNoS0RPeeg,KYwTvl7xhFk,Lnu2Ko22UtA,pN-pE31-7xk,wyI-3fMQq6Q,rbsG6q2dEVU,px8Ca6bYKh4",
   "hurlevent",
