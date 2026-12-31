@@ -3,7 +3,7 @@ const IMAGES={
  "dieuleveut": {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/CouncilofClermont.jpg/960px-CouncilofClermont.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:CouncilofClermont.jpg",
-  "leg": "L’appel du pape à Clermont, peint vers 1474, presque quatre siècles plus tard.",
+  "leg": "L’appel du pape à Clermont, peint vers 1474, presque quatre siècles plus tard",
   "par": "Jean Colombe",
   "lic": "domaine public",
   "licurl": ""
@@ -11,7 +11,7 @@ const IMAGES={
  "jerusalem1099": {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Taking_of_Jerusalem_by_the_Crusaders%2C_15th_July_1099.jpg/960px-Taking_of_Jerusalem_by_the_Crusaders%2C_15th_July_1099.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Taking_of_Jerusalem_by_the_Crusaders,_15th_July_1099.jpg",
-  "leg": "La prise de Jérusalem, imaginée par un peintre français du 19e siècle.",
+  "leg": "La prise de Jérusalem, imaginée par un peintre français du 19e siècle",
   "par": "Émile Signol",
   "lic": "domaine public",
   "licurl": ""
@@ -19,7 +19,7 @@ const IMAGES={
  "templiers": {
   "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/Seal_of_Templars.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Seal_of_Templars.jpg",
-  "leg": "Le sceau des Templiers : deux chevaliers sur un seul cheval.",
+  "leg": "Le sceau des Templiers : deux chevaliers sur un seul cheval",
   "par": "Archer et Kingsford",
   "lic": "domaine public",
   "licurl": ""
@@ -27,7 +27,7 @@ const IMAGES={
  "mermorte": {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Qumran.jpeg/960px-Qumran.jpeg",
   "page": "https://commons.wikimedia.org/wiki/File:Qumran.jpeg",
-  "leg": "Les grottes de Qumrân, où les manuscrits étaient cachés.",
+  "leg": "Les grottes de Qumrân, où les manuscrits étaient cachés",
   "par": "Effi Schweizer",
   "lic": "domaine public",
   "licurl": ""
@@ -35,7 +35,7 @@ const IMAGES={
  "xerigordon": {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cruzada_de_los_pobres%2C_BNF_Fr._5594%2C_f.21r.jpg/960px-Cruzada_de_los_pobres%2C_BNF_Fr._5594%2C_f.21r.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Cruzada_de_los_pobres,_BNF_Fr._5594,_f.21r.jpg",
-  "leg": "La croisade populaire, dans un manuscrit du 15e siècle.",
+  "leg": "La croisade populaire, dans un manuscrit du 15e siècle",
   "par": "Jean Colombe",
   "lic": "domaine public",
   "licurl": ""
@@ -43,7 +43,7 @@ const IMAGES={
  "ouroboros": {
   "src": "https://upload.wikimedia.org/wikipedia/commons/7/71/Serpiente_alquimica.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Serpiente_alquimica.jpg",
-  "leg": "Un ouroboros dans un livre d’alchimie de 1478.",
+  "leg": "Un ouroboros dans un livre d’alchimie de 1478",
   "par": "auteur inconnu",
   "lic": "domaine public",
   "licurl": ""
