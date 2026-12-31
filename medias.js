@@ -1,5 +1,77 @@
 // Images libres (Wikimedia Commons)
 const IMAGES={
+ "hurlevent": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Emily_Bront%C3%AB_by_Patrick_Branwell_Bront%C3%AB_restored.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Emily_Bront%C3%AB_by_Patrick_Branwell_Bront%C3%AB_restored.jpg",
+  "leg": "Emily Brontë, peinte par son frère",
+  "par": "Branwell Brontë",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "katebush": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Kate_Bush-_%27Wuthering_Heights%27_gold_vinyl_UK_pressing.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kate_Bush-_%27Wuthering_Heights%27_gold_vinyl_UK_pressing.jpg",
+  "leg": "Un disque de Wuthering Heights pressé en 1978, dans un rare vinyle doré",
+  "par": "Mike",
+  "lic": "CC BY-SA 2.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "inachevee": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Franz_Schubert_by_Wilhelm_August_Rieder_1875.jpg/960px-Franz_Schubert_by_Wilhelm_August_Rieder_1875.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Franz_Schubert_by_Wilhelm_August_Rieder_1875.jpg",
+  "leg": "Franz Schubert",
+  "par": "Wilhelm August Rieder",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "caprice24": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/7/73/Niccolo_Paganini01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Niccolo_Paganini01.jpg",
+  "leg": "Niccolò Paganini et son violon",
+  "par": "Andrea Cefaly",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "hiver": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Vivaldi.jpg/960px-Vivaldi.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vivaldi.jpg",
+  "leg": "Un violoniste du 18e siècle, sans doute Antonio Vivaldi",
+  "par": "auteur inconnu",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "asabranca": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Patagioenas_picazuro.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Patagioenas_picazuro.jpg",
+  "leg": "L’asa branca, le pigeon sauvage de la chanson",
+  "par": "Ana Elizabeth Ribeiro",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "variationsserieuses": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/8/87/Mendelssohn_Bartholdy.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mendelssohn_Bartholdy.jpg",
+  "leg": "Felix Mendelssohn",
+  "par": "James Warren Childe",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "jugementdernier": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Last_Judgement_%28Michelangelo%29.jpg/960px-Last_Judgement_%28Michelangelo%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Last_Judgement_(Michelangelo).jpg",
+  "leg": "Le Jugement dernier dans la chapelle Sixtine",
+  "par": "Michel-Ange",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "faimbresil": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/0/02/Herbert_Jos%C3%A9_de_Sousa_c.1990.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Herbert_Jos%C3%A9_de_Sousa_c.1990.jpg",
+  "leg": "Betinho, vers 1990",
+  "par": "Ibasenarede",
+  "lic": "CC BY-SA 2.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
  "dieuleveut": {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/CouncilofClermont.jpg/960px-CouncilofClermont.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:CouncilofClermont.jpg",
@@ -259,6 +331,11 @@ const IMAGES={
 };
 // Vidéo officielle de l’album et image de la référence principale
 const YT={
+ "angelscry": [
+  "TBegfRKsgtA?playlist=LqaDmOLRhME,r8-mF4l-07o,YrNoS0RPeeg,KYwTvl7xhFk,Lnu2Ko22UtA,pN-pE31-7xk,wyI-3fMQq6Q,rbsG6q2dEVU,px8Ca6bYKh4",
+  "hurlevent",
+  "Les chansons de l’album, sur la chaîne officielle du groupe."
+ ],
  "templeofshadows": [
   "1kcvj1BW9p8?playlist=tk0kFrVaSSM,9eNwZlvY04Y,u-zy_vIDefM,7SM-p6hlPK4,o1Dzqn7Nl80,BRqtTPHMtXI,EEamaweDPJQ,AXEn5SFkhJs,llnLfGhcuOE,nsWmD66bUpg,o_XVycODotg",
   "dieuleveut",

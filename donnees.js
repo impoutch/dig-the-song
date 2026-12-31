@@ -117,6 +117,20 @@ const DATA={
   }
  },
  "albums": {
+  "angelscry": {
+   "titre": "Angels Cry",
+   "artiste": "angra",
+   "annee": 1993,
+   "info": "Premier album studio",
+   "couleur": "#e0763f",
+   "sources": [
+    "acdc",
+    "acwp",
+    "acim",
+    "acrb",
+    "acmm"
+   ]
+  },
   "templeofshadows": {
    "titre": "Temple of Shadows",
    "artiste": "angra",
@@ -2233,6 +2247,337 @@ const DATA={
      "note": "En français"
     }
    ]
+  },
+  "hurlevent": {
+   "titre": "Les Hauts de Hurlevent",
+   "genre": "Romans et nouvelles",
+   "info": "Emily Brontë · 1847",
+   "texte": "Une histoire d’amour et de vengeance, dans une lande battue par le vent.",
+   "sources": [
+    "hur1",
+    "hur2",
+    "hur3"
+   ],
+   "sections": [
+    {
+     "t": "L’histoire",
+     "x": "M. Earnshaw recueille un enfant abandonné, Heathcliff. Le garçon et Catherine, la fille de la maison, deviennent inséparables. Mais elle épouse un voisin plus riche. Heathcliff s’en va, revient avec de l’argent et se venge des deux familles, même après la mort de Catherine."
+    },
+    {
+     "t": "Le fantôme à la fenêtre",
+     "x": "Au début du livre, un visiteur dort dans l’ancienne chambre de Catherine. Il fait un cauchemar : le fantôme de la jeune femme gratte à la fenêtre et supplie qu’on le laisse entrer."
+    },
+    {
+     "t": "L’autrice",
+     "x": "Emily Brontë publie le livre en 1847 sous un faux nom, Ellis Bell, qui ne dit pas si l’auteur est un homme ou une femme. C’est son seul roman. Elle meurt un an plus tard, à 30 ans. À l’époque, les critiques sentent la force du livre, mais beaucoup sont choqués par sa violence."
+    }
+   ],
+   "mots": [
+    [
+     "Une lande",
+     "Un grand terrain sauvage couvert de bruyère et de petits arbustes.",
+     "https://fr.wikipedia.org/wiki/Lande"
+    ],
+    [
+     "Les sœurs Brontë",
+     "Charlotte, Emily et Anne, trois sœurs anglaises devenues écrivaines.",
+     "https://fr.wikipedia.org/wiki/Famille_Bront%C3%AB"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Les Hauts de Hurlevent, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Hauts_de_Hurlevent",
+     "note": "En français"
+    }
+   ]
+  },
+  "katebush": {
+   "titre": "« Wuthering Heights » de Kate Bush",
+   "genre": "Musique",
+   "info": "1978",
+   "texte": "La chanson qui a rendu Kate Bush célèbre à 19 ans.",
+   "sources": [
+    "ackb",
+    "wut1"
+   ],
+   "sections": [
+    {
+     "t": "D’où vient-elle ?",
+     "x": "Kate Bush voit à la télévision la fin d’une série de la BBC tirée des Hauts de Hurlevent. Elle écrit la chanson en une nuit, au piano, à 18 ans."
+    },
+    {
+     "t": "Qui parle ?",
+     "x": "C’est Catherine, le fantôme du roman. Elle a froid et demande à Heathcliff de lui ouvrir la fenêtre."
+    },
+    {
+     "t": "Le succès",
+     "x": "La chanson est numéro un au Royaume-Uni en 1978. C’est la première fois qu’une femme y arrive avec une chanson qu’elle a écrite et chantée elle-même."
+    }
+   ],
+   "mots": [
+    [
+     "Kate Bush",
+     "Une chanteuse et compositrice anglaise, née en 1958.",
+     "https://fr.wikipedia.org/wiki/Kate_Bush"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Wuthering Heights, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Wuthering_Heights_(chanson)",
+     "note": "En français"
+    }
+   ]
+  },
+  "inachevee": {
+   "titre": "La Symphonie inachevée",
+   "genre": "Musique",
+   "info": "Franz Schubert · 1822",
+   "texte": "Une symphonie célèbre à qui il manque la fin.",
+   "sources": [
+    "sch1",
+    "sch2"
+   ],
+   "sections": [
+    {
+     "t": "Pourquoi inachevée ?",
+     "x": "Une symphonie avait d’habitude quatre parties. En 1822, l’Autrichien Franz Schubert en termine deux et commence la troisième, puis s’arrête. Personne ne sait vraiment pourquoi."
+    },
+    {
+     "t": "Une longue attente",
+     "x": "Schubert meurt en 1828, à 31 ans. La symphonie n’est jouée pour la première fois qu’en 1865, à Vienne."
+    }
+   ],
+   "mots": [
+    [
+     "Une symphonie",
+     "Une longue pièce pour orchestre, en plusieurs parties.",
+     "https://fr.wikipedia.org/wiki/Symphonie"
+    ],
+    [
+     "Un allegro",
+     "Un morceau joué assez vite. Le mot vient de l’italien et veut dire « gai ».",
+     "https://fr.wikipedia.org/wiki/Tempo"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Symphonie nº 8 de Schubert, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Symphonie_n%C2%BA_8_de_Schubert",
+     "note": "En français"
+    }
+   ]
+  },
+  "caprice24": {
+   "titre": "Le Caprice nº 24",
+   "genre": "Musique",
+   "info": "Niccolò Paganini · début du 19e siècle",
+   "texte": "Souvent citée parmi les pièces les plus difficiles écrites pour le violon.",
+   "sources": [
+    "pag1"
+   ],
+   "sections": [
+    {
+     "t": "Un défi",
+     "x": "L’Italien Niccolò Paganini a écrit 24 caprices pour violon seul. Le dernier part d’un petit air simple, puis le transforme onze fois, avec une difficulté différente à chaque fois."
+    },
+    {
+     "t": "Un air partout",
+     "x": "Liszt, Brahms et Rachmaninov ont repris cet air dans leurs propres œuvres. Des guitaristes de métal, comme Yngwie Malmsteen, l’ont aussi repris."
+    }
+   ],
+   "mots": [
+    [
+     "Paganini",
+     "Un violoniste italien si doué qu’une légende le disait aidé par le diable.",
+     "https://fr.wikipedia.org/wiki/Niccol%C3%B2_Paganini"
+    ],
+    [
+     "Un caprice",
+     "Une pièce de musique libre et souvent brillante.",
+     "https://fr.wikipedia.org/wiki/Caprice_(musique)"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Caprice nº 24, Wikipédia",
+     "url": "https://en.wikipedia.org/wiki/Caprice_No._24_(Paganini)",
+     "note": "En anglais"
+    }
+   ]
+  },
+  "hiver": {
+   "titre": "L’Hiver",
+   "genre": "Musique",
+   "info": "Antonio Vivaldi · 1725",
+   "texte": "Un des quatre concertos des Quatre Saisons.",
+   "sources": [
+    "viv1",
+    "viv2"
+   ],
+   "sections": [
+    {
+     "t": "La musique du froid",
+     "x": "Chaque concerto raconte une saison. Dans L’Hiver, la musique imite les dents qui claquent, le vent glacé et les pas prudents sur la glace. Des petits poèmes accompagnent la musique et disent ce qu’on entend."
+    },
+    {
+     "t": "Le compositeur",
+     "x": "Antonio Vivaldi était un prêtre et violoniste de Venise. Oubliées pendant longtemps, Les Quatre Saisons sont aujourd’hui une des œuvres classiques les plus connues."
+    }
+   ],
+   "mots": [
+    [
+     "Un concerto",
+     "Une pièce où un ou plusieurs instruments dialoguent avec l’orchestre.",
+     "https://fr.wikipedia.org/wiki/Concerto"
+    ],
+    [
+     "Vivaldi",
+     "Un compositeur italien, né en 1678 et mort en 1741.",
+     "https://fr.wikipedia.org/wiki/Antonio_Vivaldi"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Les Quatre Saisons, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Quatre_Saisons",
+     "note": "En français"
+    }
+   ]
+  },
+  "asabranca": {
+   "titre": "« Asa Branca »",
+   "genre": "Musique",
+   "info": "Luiz Gonzaga et Humberto Teixeira · 1947",
+   "texte": "Une des chansons les plus connues du Brésil.",
+   "sources": [
+    "asa1",
+    "asa2"
+   ],
+   "sections": [
+    {
+     "t": "De quoi parle-t-elle ?",
+     "x": "Dans le sertão, l’intérieur très sec du Nordeste du Brésil, il ne pleut plus. Même l’asa branca, un pigeon sauvage, s’est envolé. Un homme doit partir à son tour et promet à celle qu’il aime de revenir quand la terre reverdira."
+    },
+    {
+     "t": "Le baião",
+     "x": "Luiz Gonzaga jouait de l’accordéon et a fait connaître à tout le pays le baião, le rythme de sa région."
+    }
+   ],
+   "mots": [
+    [
+     "Luiz Gonzaga",
+     "Un chanteur et accordéoniste brésilien, surnommé « le roi du baião ».",
+     "https://fr.wikipedia.org/wiki/Luiz_Gonzaga"
+    ],
+    [
+     "Le baião",
+     "Une musique et une danse du Nordeste du Brésil.",
+     "https://fr.wikipedia.org/wiki/Bai%C3%A3o_(musique)"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Asa Branca, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Asa_Branca",
+     "note": "En français"
+    }
+   ]
+  },
+  "variationsserieuses": {
+   "titre": "Les Variations sérieuses",
+   "genre": "Musique",
+   "info": "Felix Mendelssohn · 1841",
+   "texte": "Une pièce pour piano, sombre et très difficile.",
+   "sources": [
+    "men1"
+   ],
+   "sections": [
+    {
+     "t": "Des variations ?",
+     "x": "Le compositeur présente d’abord un air court, puis le transforme encore et encore. Ici, l’Allemand Felix Mendelssohn le fait dix-sept fois."
+    },
+    {
+     "t": "Pour Beethoven",
+     "x": "Il l’a écrite pour un recueil vendu afin de payer une statue de Beethoven à Bonn, sa ville natale. Liszt et Chopin y ont aussi participé."
+    }
+   ],
+   "mots": [
+    [
+     "Mendelssohn",
+     "Un compositeur allemand, né en 1809 et mort en 1847.",
+     "https://fr.wikipedia.org/wiki/Felix_Mendelssohn"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Variations sérieuses, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Variations_s%C3%A9rieuses",
+     "note": "En français"
+    }
+   ]
+  },
+  "jugementdernier": {
+   "titre": "Le Jugement dernier",
+   "genre": "Croyances",
+   "info": "Christianisme, islam, judaïsme",
+   "texte": "Dans plusieurs religions, le jour où Dieu jugera les actes de tous les humains.",
+   "sources": [
+    "jug1"
+   ],
+   "sections": [
+    {
+     "t": "L’idée",
+     "x": "À la fin des temps, les morts reviennent à la vie et chacun est jugé sur ce qu’il a fait. On trouve cette idée dans le christianisme et l’islam, et sous des formes plus variées dans le judaïsme."
+    },
+    {
+     "t": "Dans l’art",
+     "x": "Beaucoup d’églises en montrent une image. L’une des plus célèbres est la fresque de Michel-Ange dans la chapelle Sixtine, au Vatican."
+    }
+   ],
+   "liens": [
+    {
+     "titre": "Jugement dernier, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Jugement_dernier",
+     "note": "En français"
+    }
+   ]
+  },
+  "faimbresil": {
+   "titre": "La faim au Brésil",
+   "genre": "Événements",
+   "info": "Début des années 1990",
+   "texte": "Quand Angra enregistre son premier album, des millions de Brésiliens ne mangent pas à leur faim.",
+   "sources": [
+    "fai1",
+    "fai2",
+    "fai3"
+   ],
+   "sections": [
+    {
+     "t": "Ce qui se passe",
+     "x": "En 1993, une étude d’un institut public, l’Ipea, estime que 32 millions de Brésiliens sont trop pauvres pour se nourrir correctement. Pourtant, le pays a assez de nourriture pour tous."
+    },
+    {
+     "t": "La réponse",
+     "x": "La même année, le sociologue Herbert de Souza, surnommé Betinho, lance une grande campagne contre la faim. Partout dans le pays, des bénévoles récoltent de la nourriture."
+    }
+   ],
+   "mots": [
+    [
+     "Betinho",
+     "Herbert de Souza, un sociologue brésilien engagé contre la faim.",
+     "https://fr.wikipedia.org/wiki/Herbert_de_Souza"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "L’histoire de l’Ação da Cidadania",
+     "url": "https://www.acaodacidadania.org.br/nossa-historia",
+     "note": "En portugais"
+    }
+   ]
   }
  },
  "elements": {
@@ -2712,9 +3057,335 @@ const DATA={
    "groupe": "Croyance",
    "role": "La fin est un début",
    "reference": "ouroboros"
+  },
+  "acinach": {
+   "nom": "La Symphonie inachevée",
+   "type": "musique classique",
+   "groupe": "Musique",
+   "role": "De Franz Schubert",
+   "reference": "inachevee"
+  },
+  "acfaim": {
+   "nom": "La faim au Brésil",
+   "type": "thème social",
+   "groupe": "Événement",
+   "role": "L’enfant derrière les anges",
+   "reference": "faimbresil"
+  },
+  "accap": {
+   "nom": "Le Caprice nº 24",
+   "type": "musique classique",
+   "groupe": "Musique",
+   "role": "De Niccolò Paganini",
+   "reference": "caprice24"
+  },
+  "acjug": {
+   "nom": "Le Jugement dernier",
+   "type": "croyance",
+   "groupe": "Croyance",
+   "role": "Le jour où tout se paie",
+   "reference": "jugementdernier"
+  },
+  "acasa": {
+   "nom": "« Asa Branca »",
+   "type": "chanson brésilienne",
+   "groupe": "Musique",
+   "role": "De Luiz Gonzaga et Humberto Teixeira",
+   "reference": "asabranca"
+  },
+  "ackate": {
+   "nom": "« Wuthering Heights » de Kate Bush",
+   "type": "chanson originale",
+   "groupe": "Musique",
+   "role": "La version d’origine",
+   "reference": "katebush"
+  },
+  "achur": {
+   "nom": "Les Hauts de Hurlevent",
+   "type": "roman",
+   "groupe": "Livre",
+   "role": "D’Emily Brontë",
+   "reference": "hurlevent"
+  },
+  "achiv": {
+   "nom": "L’Hiver",
+   "type": "musique classique",
+   "groupe": "Musique",
+   "role": "D’Antonio Vivaldi",
+   "reference": "hiver"
+  },
+  "acvar": {
+   "nom": "Les Variations sérieuses",
+   "type": "musique classique",
+   "groupe": "Musique",
+   "role": "De Felix Mendelssohn",
+   "reference": "variationsserieuses"
   }
  },
  "chansons": [
+  {
+   "id": "unfinished-allegro",
+   "titre": "Unfinished Allegro",
+   "album": "angelscry",
+   "no": 1,
+   "paroles": "Musique : Franz Schubert et Andre Matos",
+   "duree": "1:14",
+   "bref": "L’ouverture",
+   "texte": "Une courte ouverture pour orchestre, sans paroles, qui mène tout droit à « Carry On ».",
+   "video": "TBegfRKsgtA",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "acinach",
+     "statut": "m",
+     "ok": "Mélodie reprise, selon la critique",
+     "note": "Le morceau adapte un passage de la première partie de la Symphonie inachevée de Schubert. Le titre y fait écho : « unfinished » veut dire « inachevé ».",
+     "sources": [
+      "acwp",
+      "accr",
+      "acde"
+     ]
+    }
+   ],
+   "no_paroles": 1,
+   "sources": [
+    "acde",
+    "acwp"
+   ]
+  },
+  {
+   "id": "carry-on",
+   "titre": "Carry On",
+   "album": "angelscry",
+   "no": 2,
+   "paroles": "Paroles : Andre Matos",
+   "duree": "5:03",
+   "bref": "Avancer quand même",
+   "texte": "Un encouragement à continuer malgré la solitude et les épreuves. André Bastos, guitariste du groupe à ses débuts, raconte que Matos inventait des paroles sur-le-champ pendant que le groupe composait la chanson. Selon lui, le refrain doit beaucoup à « Guardians », du groupe allemand Helloween.",
+   "video": "LqaDmOLRhME",
+   "video_type": "clip",
+   "liens": [],
+   "sources": [
+    "acco",
+    "acba"
+   ]
+  },
+  {
+   "id": "time",
+   "titre": "Time",
+   "album": "angelscry",
+   "no": 3,
+   "paroles": "Paroles : Andre Matos",
+   "duree": "5:55",
+   "bref": "Le temps qui apaise",
+   "texte": "Quelqu’un cherche un sens à sa vie et invite l’autre à laisser ses peurs. Le temps peut aider à apaiser le cœur.",
+   "video": "r8-mF4l-07o",
+   "video_type": "clip",
+   "liens": [],
+   "sources": [
+    "acti"
+   ]
+  },
+  {
+   "id": "angels-cry",
+   "titre": "Angels Cry",
+   "album": "angelscry",
+   "no": 4,
+   "paroles": "Paroles : Andre Matos",
+   "duree": "6:48",
+   "bref": "Les anges ont faim",
+   "texte": "Des anges pleurent devant la misère. Des gens travaillent la terre et attendent une récolte qui ne vient pas. Leur peine ne nourrit que quelques-uns.",
+   "video": "YrNoS0RPeeg",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "acfaim",
+     "statut": "g",
+     "note": "Matos disait que la chanson parle de la réalité de son pays, et que les pleurs des anges peuvent être ceux d’un enfant brésilien qui a faim.",
+     "sources": [
+      "acim"
+     ]
+    },
+    {
+     "element": "accap",
+     "statut": "m",
+     "ok": "Mélodie reprise, selon la critique",
+     "note": "Pendant le solo, les guitares reprennent l’air du Caprice nº 24 de Paganini.",
+     "sources": [
+      "acro",
+      "accr",
+      "acde"
+     ]
+    }
+   ],
+   "sources": [
+    "acac"
+   ]
+  },
+  {
+   "id": "stand-away",
+   "titre": "Stand Away",
+   "album": "angelscry",
+   "no": 5,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "4:55",
+   "bref": "Au nom des affamés",
+   "texte": "Devant un peuple qui a faim, une voix supplie ceux qui gouvernent de comprendre. Elle reproche aussi à l’Église de vendre du réconfort.",
+   "video": "KYwTvl7xhFk",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "acjug",
+     "statut": "n",
+     "note": "La chanson annonce que les pécheurs devront payer au jour du Jugement.",
+     "sources": [
+      "acsa"
+     ]
+    }
+   ],
+   "sources": [
+    "acsa"
+   ]
+  },
+  {
+   "id": "never-understand",
+   "titre": "Never Understand",
+   "album": "angelscry",
+   "no": 6,
+   "paroles": "Paroles : Andre Matos",
+   "duree": "7:48",
+   "bref": "Perdu à l’aube",
+   "texte": "Quelqu’un se sent en colère et incompris, et ne sait plus où aller. Trois invités jouent des solos de guitare : Kai Hansen et Dirk Schlächter, du groupe allemand Gamma Ray, et Sascha Paeth, un des producteurs de l’album.",
+   "video": "Lnu2Ko22UtA",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "acasa",
+     "statut": "m",
+     "ok": "Mélodie reprise, selon la critique",
+     "note": "L’introduction reprend l’air d’« Asa Branca », une chanson célèbre du Nordeste du Brésil. Angra y mêle la musique brésilienne et le métal.",
+     "sources": [
+      "acwp",
+      "accr",
+      "acde"
+     ]
+    }
+   ],
+   "sources": [
+    "acnu",
+    "acdc"
+   ]
+  },
+  {
+   "id": "wuthering-heights",
+   "titre": "Wuthering Heights",
+   "album": "angelscry",
+   "no": 7,
+   "paroles": "Paroles : Kate Bush",
+   "duree": "4:38",
+   "bref": "Le fantôme à la fenêtre",
+   "texte": "Le fantôme de Cathy revient dans la nuit. Elle a froid et supplie Heathcliff de lui ouvrir la fenêtre. Kiko Loureiro raconte que le groupe voulait en faire une version métal. Le producteur a proposé d’essayer aussi une version proche de l’originale, et c’est elle qui a été gardée.",
+   "video": "pN-pE31-7xk",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "ackate",
+     "statut": "k",
+     "note": "C’est une reprise. Matos admirait Kate Bush pour son mélange de classique et de rock.",
+     "sources": [
+      "acdc",
+      "acim",
+      "ackl"
+     ]
+    },
+    {
+     "element": "achur",
+     "statut": "n",
+     "note": "Le titre est celui du roman en anglais. Cathy et Heathcliff en sont les deux héros.",
+     "sources": [
+      "ackb",
+      "hur1"
+     ]
+    }
+   ],
+   "sources": [
+    "ackl",
+    "ackb"
+   ]
+  },
+  {
+   "id": "streets-of-tomorrow",
+   "titre": "Streets of Tomorrow",
+   "album": "angelscry",
+   "no": 8,
+   "paroles": "Paroles : Andre Matos",
+   "duree": "5:02",
+   "bref": "Vers demain",
+   "texte": "Quelqu’un se sent bloqué et veut s’enfuir pour retrouver la personne qu’il aime. Il se demande comment marcher vers un avenir meilleur.",
+   "video": "wyI-3fMQq6Q",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "acst"
+   ]
+  },
+  {
+   "id": "evil-warning",
+   "titre": "Evil Warning",
+   "album": "angelscry",
+   "no": 9,
+   "paroles": "Paroles : Andre Matos",
+   "duree": "6:41",
+   "bref": "Le temps est compté",
+   "texte": "Un avertissement à quelqu’un qui vit trop vite et se laisse guider par l’orgueil : le temps lui est compté.",
+   "video": "rbsG6q2dEVU",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "achiv",
+     "statut": "m",
+     "ok": "Mélodie reprise, selon la critique",
+     "note": "On y entend un court passage de L’Hiver, un des concertos des Quatre Saisons de Vivaldi.",
+     "sources": [
+      "acro",
+      "acwp",
+      "accr",
+      "acde"
+     ]
+    }
+   ],
+   "sources": [
+    "acew"
+   ]
+  },
+  {
+   "id": "lasting-child",
+   "titre": "Lasting Child",
+   "album": "angelscry",
+   "no": 10,
+   "paroles": "Paroles : Andre Matos",
+   "duree": "7:37",
+   "bref": "L’enfant qu’on reste",
+   "texte": "Quelqu’un regarde les années passées et sent que l’enfant qu’il était vit encore en lui. La chanson a deux parties : « The Parting Words », chantée, puis « Renaissance », sans paroles.",
+   "video": "px8Ca6bYKh4",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "acvar",
+     "statut": "m",
+     "ok": "Mélodie reprise, selon la critique",
+     "note": "Au début, Matos joue seul au piano une adaptation de l’air des Variations sérieuses de Mendelssohn.",
+     "sources": [
+      "acwp",
+      "accr",
+      "acde"
+     ]
+    }
+   ],
+   "sources": [
+    "aclc"
+   ]
+  },
   {
    "id": "deus-le-volt",
    "titre": "Deus le Volt!",
@@ -5703,6 +6374,216 @@ const DATA={
    "court": "Catholic Encyclopedia",
    "titre": "Vexilla Regis Prodeunt (Catholic Encyclopedia, en anglais)",
    "url": "https://www.newadvent.org/cathen/15396a.htm",
+   "album": ""
+  },
+  "acdc": {
+   "court": "crédits du disque",
+   "titre": "Crédits du pressage japonais de 1993 (Discogs)",
+   "url": "https://www.discogs.com/release/2183145-Angra-Angels-Cry",
+   "album": "angelscry"
+  },
+  "acwp": {
+   "court": "Wikipédia (en)",
+   "titre": "Angels Cry, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Angels_Cry_(album)",
+   "album": "angelscry"
+  },
+  "acim": {
+   "court": "Miranda (2023)",
+   "titre": "Igor Miranda, l’histoire d’Angels Cry, avec des propos d’Andre Matos (2023, en portugais)",
+   "url": "https://igormiranda.com.br/2023/11/angra-angels-cry-1993-album-historia/",
+   "album": "angelscry"
+  },
+  "ackl": {
+   "court": "Loureiro (2025)",
+   "titre": "Kiko Loureiro sur la reprise de Wuthering Heights (Whiplash, 2025, en portugais)",
+   "url": "https://whiplash.net/materias/news_683/369968-kikoloureiro.html",
+   "album": "angelscry"
+  },
+  "acba": {
+   "court": "Bastos (2022)",
+   "titre": "André Bastos sur la naissance de Carry On (Whiplash, 2022, en portugais)",
+   "url": "https://whiplash.net/materias/news_719/342023-angra.html",
+   "album": "angelscry"
+  },
+  "acmm": {
+   "court": "Matos",
+   "titre": "Andre Matos sur l’enregistrement d’Angels Cry (Metal Meltdown, en anglais)",
+   "url": "http://www.metalmeltdown.com/dr-metals-blog/interviews-andrematos2",
+   "album": "angelscry"
+  },
+  "acrb": {
+   "court": "RockBizz (2024)",
+   "titre": "La pochette d’Angels Cry (RockBizz, 2024, en portugais)",
+   "url": "https://www.rockbizz.com.br/angra-capa-de-angels-cry-foi-motivo-de-briga-entre-rafael-bittencourt-e-andre-matos/",
+   "album": "angelscry"
+  },
+  "accr": {
+   "court": "Collector’s Room (2021)",
+   "titre": "Critique d’Angels Cry (Collector’s Room, 2021, en portugais)",
+   "url": "https://www.collectorsroom.com.br/2021/06/review-angra-angels-cry-30-years.html",
+   "album": "angelscry"
+  },
+  "acde": {
+   "court": "Depart (2026)",
+   "titre": "Critique d’Angels Cry (Depart, 2026, en grec)",
+   "url": "https://depart.gr/angra-angels-cry/",
+   "album": "angelscry"
+  },
+  "acro": {
+   "court": "Rockontro (2020)",
+   "titre": "La musique classique chez Angra (Rockontro, 2020, en portugais)",
+   "url": "https://rockontro.org/2020/06/05/musica-classica-no-rock-angra/",
+   "album": "angelscry"
+  },
+  "acco": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Carry On (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/carry-on.html",
+   "album": "angelscry"
+  },
+  "acti": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Time (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/time.html",
+   "album": "angelscry"
+  },
+  "acac": {
+   "court": "paroles",
+   "titre": "Transcription des paroles d’Angels Cry (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/angels-cry.html",
+   "album": "angelscry"
+  },
+  "acsa": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Stand Away (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/stand-away.html",
+   "album": "angelscry"
+  },
+  "acnu": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Never Understand (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/never-understand.html",
+   "album": "angelscry"
+  },
+  "acst": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Streets of Tomorrow (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/angra-streets-of-tomorrow-3562",
+   "album": "angelscry"
+  },
+  "acew": {
+   "court": "paroles",
+   "titre": "Transcription des paroles d’Evil Warning (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/evil-warning.html",
+   "album": "angelscry"
+  },
+  "aclc": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Lasting Child (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/angra-lasting-child-%28part-i-the-parting-words-part-ii-renaissance%29-3564",
+   "album": "angelscry"
+  },
+  "ackb": {
+   "court": "Kate Bush Encyclopedia",
+   "titre": "Wuthering Heights (Kate Bush Encyclopedia, en anglais)",
+   "url": "https://www.katebushencyclopedia.com/wuthering-heights/",
+   "album": ""
+  },
+  "wut1": {
+   "court": "Wikipédia",
+   "titre": "Wuthering Heights (chanson), Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Wuthering_Heights_(chanson)",
+   "album": ""
+  },
+  "hur1": {
+   "court": "Wikipédia",
+   "titre": "Les Hauts de Hurlevent, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Les_Hauts_de_Hurlevent",
+   "album": ""
+  },
+  "hur2": {
+   "court": "Wikipédia",
+   "titre": "Emily Brontë, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Emily_Bront%C3%AB",
+   "album": ""
+  },
+  "sch1": {
+   "court": "Wikipédia",
+   "titre": "Symphonie nº 8 de Schubert, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Symphonie_n%C2%BA_8_de_Schubert",
+   "album": ""
+  },
+  "pag1": {
+   "court": "Wikipédia (en)",
+   "titre": "Caprice No. 24, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Caprice_No._24_(Paganini)",
+   "album": ""
+  },
+  "viv1": {
+   "court": "Wikipédia",
+   "titre": "Les Quatre Saisons, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Les_Quatre_Saisons",
+   "album": ""
+  },
+  "asa1": {
+   "court": "Wikipédia",
+   "titre": "Asa Branca, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Asa_Branca",
+   "album": ""
+  },
+  "men1": {
+   "court": "Wikipédia",
+   "titre": "Variations sérieuses, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Variations_s%C3%A9rieuses",
+   "album": ""
+  },
+  "jug1": {
+   "court": "Wikipédia",
+   "titre": "Jugement dernier, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Jugement_dernier",
+   "album": ""
+  },
+  "hur3": {
+   "court": "Charlotte Brontë",
+   "titre": "Charlotte Brontë explique les faux noms des trois sœurs (Projet Gutenberg, en anglais)",
+   "url": "https://gutenberg.org/cache/epub/771/pg771-images.html",
+   "album": ""
+  },
+  "sch2": {
+   "court": "Philharmonie de Berlin",
+   "titre": "La Symphonie inachevée (Philharmonie de Berlin, en anglais)",
+   "url": "https://www.berliner-philharmoniker.de/en/programme-notes/franz-schubert-symphony-no-7-in-b-minor-d-759-unfinished/",
+   "album": ""
+  },
+  "viv2": {
+   "court": "Teoria",
+   "titre": "L’Hiver expliqué, avec ses poèmes (Teoria, en anglais)",
+   "url": "https://teoria.com/en/articles/2022/vivaldi-seasons/inverno/index.php",
+   "album": ""
+  },
+  "asa2": {
+   "court": "UCSB",
+   "titre": "Le disque Asa Branca de 1947 (Université de Californie, en anglais)",
+   "url": "https://adp.library.ucsb.edu/index.php/matrix/refer/200056135",
+   "album": ""
+  },
+  "fai2": {
+   "court": "Ipea (1993)",
+   "titre": "La carte de la faim (Ipea, 1993, en portugais)",
+   "url": "https://repositorio.ipea.gov.br/bitstream/11058/11220/1/O_mapa_da_fome_I.pdf",
+   "album": ""
+  },
+  "fai3": {
+   "court": "Sesc",
+   "titre": "La lutte contre la faim (Sesc São Paulo, en portugais)",
+   "url": "https://portal.sescsp.org.br/online/artigo/compartilhar/1796_A+LUTA+CONTRA+A+FOME",
+   "album": ""
+  },
+  "fai1": {
+   "court": "Ação da Cidadania",
+   "titre": "Histoire de l’Ação da Cidadania (en portugais)",
+   "url": "https://www.acaodacidadania.org.br/nossa-historia",
    "album": ""
   }
  },
