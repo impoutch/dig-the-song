@@ -1,25 +1,21 @@
-<!doctype html><meta charset=utf-8><meta name=robots content=noindex><title>Vérification</title><pre id=o>…</pre>
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="robots" content="noindex"><title>Vérification</title><pre id="o"></pre>
 <script src="donnees.js"></script><script src="medias.js"></script><script>
-const o=document.getElementById("o"),log=s=>o.textContent+=s+"\n",D=DATA;
+// verif.html : tout le site. verif.html#cle : un seul album. Teste les vidéos, les pages Wikipédia et les images.
+const L=s=>o.textContent+=s+"\n",D=DATA,k=location.hash.slice(1),o=document.getElementById("o");
 const pool=async(a,n,f)=>{const q=[...a];await Promise.all(Array.from({length:n},async()=>{while(q.length)await f(q.shift())}))};
-const img=(u,t=20000)=>new Promise(r=>{const i=new Image();i.onload=()=>r(i.naturalWidth);i.onerror=()=>r(0);setTimeout(()=>r(-1),t);i.src=u});
-const js=async u=>{for(let k=0;k<3;k++)try{return await(await fetch(u)).json()}catch(e){await new Promise(r=>setTimeout(r,4000*(k+1)))}return null};
+const js=async u=>{for(let i=0;i<4;i++)try{return await(await fetch(u)).json()}catch(e){await new Promise(r=>setTimeout(r,4000*(i+1)))}};
+const img=u=>new Promise(r=>{const i=new Image();i.onload=()=>r(i.naturalWidth);i.onerror=()=>r(0);setTimeout(()=>r(-1),2e4);i.src=u});
 const nz=s=>(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/&/g,"and").replace(/[^a-z0-9]/g,"");
-(async()=>{o.textContent="";
-const seul=location.hash.slice(1).split(',').filter(x=>x);const V=new Map();D.chansons.filter(c=>!seul.length||seul.includes(c.video)).forEach(c=>V.set(c.video,[...(V.get(c.video)||[]),c]));let m=[],d=[],ok=0;
-await pool(V,4,async([v,cs])=>{const w=await img("https://i.ytimg.com/vi/"+v+"/mqdefault.jpg"),j=await js("https://noembed.com/embed?url=https://www.youtube.com/watch?v="+v);
- if(w<=120||!j||j.error)m.push(cs[0].id+"@"+cs[0].album+" "+v+" vignette="+w+" "+(j?j.error||"ok":"sans réponse"));
- if(j&&j.title){ok++;const t=nz(j.title);if(!cs.some(c=>t.includes(nz(c.titre.replace(/\(.*?\)/g,"")))))d.push(cs[0].id+"@"+cs[0].album+" ["+cs[0].video_type+"] → "+j.title+" / "+j.author_name)}});
-log("VIDÉOS "+V.size+" titres lus "+ok+"\nproblème : "+m.length+"\n "+m.join("\n ")+"\ntitre différent : "+d.length+"\n "+d.join("\n "));
-if(seul.length){const H=[...new Set([...Object.values(D.sources).map(s=>s.url),...Object.values(D.references).map(r=>r.lire[1])].filter(u=>/^https/.test(u||"")).map(u=>new URL(u).origin))];let k=[];await pool(H,10,async h=>{const c=new AbortController(),z=setTimeout(()=>c.abort(),15000);try{await fetch(h,{mode:"no-cors",signal:c.signal})}catch(e){k.push(h)}clearTimeout(z)});log("SITES "+H.length+" injoignables : "+k.join(" "));for(const [h,q] of [["fr","marchand de sable folklore"],["fr","Terre promise Bible Canaan"],["fr","lune de sang éclipse"],["fr","Ted Hughes poète"],["fr","Vieux carré La Nouvelle-Orléans quartier"],["en","40 U2 song War album"]]){const j=await js("https://"+h+".wikipedia.org/w/api.php?origin=*&action=query&format=json&list=search&srlimit=5&srsearch="+encodeURIComponent(q));log(q+" : "+(j?j.query.search.map(x=>x.title).join(" | "):"?"))}log("FIN");return}
-const U=[...new Set([...Object.values(D.sources).map(s=>s.url),...Object.values(D.references).map(r=>r.lire[1])])];
-for(const h of ["fr","en","pt","de"]){const T=[...new Set(U.filter(u=>u&&u.startsWith("https://"+h+".wikipedia.org/wiki/")).map(u=>decodeURIComponent(u.split("/wiki/")[1].split("#")[0])))];let b=[],r=[];
-for(let i=0;i<T.length;i+=40){const j=await js("https://"+h+".wikipedia.org/w/api.php?origin=*&action=query&format=json&prop=pageprops&ppprop=disambiguation&redirects=1&titles="+T.slice(i,i+40).map(encodeURIComponent).join("|"));if(!j){b.push("lot "+i+" sans réponse");continue}
-Object.values(j.query.pages).forEach(p=>{if("missing" in p||"invalid" in p)b.push("ABSENTE "+p.title);else if(p.pageprops)b.push("HOMONYMIE "+p.title)});(j.query.redirects||[]).forEach(x=>r.push(x.from+" → "+x.to))}
-log("WIKI "+h+" "+T.length+" problème : "+b.join(" | ")+"\n redirections : "+r.join(" | "))}
-const I=[...new Set((JSON.stringify(window.__M||"")+[...document.scripts].map(s=>s.src).join()).match(/x^/g)||[])];
-const txt=await(await fetch("medias.js")).text(),F=[...new Set([...txt.matchAll(/commons\.wikimedia\.org\/wiki\/(File:[^"\\]+)/g)].map(x=>decodeURIComponent(x[1])))];let b=[];
-for(let i=0;i<F.length;i+=40){const j=await js("https://commons.wikimedia.org/w/api.php?origin=*&action=query&format=json&prop=imageinfo&iiprop=extmetadata&iiextmetadatafilter=LicenseShortName&titles="+F.slice(i,i+40).map(encodeURIComponent).join("|"));if(!j){b.push("lot "+i);continue}
-Object.values(j.query.pages).forEach(p=>{if("missing" in p)b.push("ABSENTE "+p.title);else{const l=(((p.imageinfo||[])[0]||{}).extmetadata||{}).LicenseShortName;L.push(p.title+"\t"+(l?l.value:"?"))}})}
-log("IMAGES "+F.length+" problème : "+b.join(" | "));log("LICENCES\n"+L.join("\n"));log("FIN")})();var L=[];
-</script>
+(async()=>{const C=D.chansons.filter(c=>!k||c.album==k),el=new Set(C.flatMap(c=>c.liens.map(l=>l.element))),rf=new Set([...el].map(e=>D.elements[e].reference));
+const so=new Set([...C.flatMap(c=>[...(c.sources||[]),...c.liens.flatMap(l=>l.sources||[])])]);const U=new Set([...[...so].map(s=>D.sources[s].url),...[...rf].map(r=>D.references[r].lire[1])]);
+let ko=[],av=[];await pool(C,4,async c=>{const w=await img("https://i.ytimg.com/vi/"+c.video+"/mqdefault.jpg"),j=await js("https://noembed.com/embed?url=https://www.youtube.com/watch?v="+c.video);
+ if(w<=120)ko.push("VIDÉO MORTE "+c.id+" "+c.video);if(!j||!j.title)av.push("titre non lu "+c.id+" "+c.video);else if(!nz(j.title).includes(nz(c.titre.replace(/\(.*?\)/g,""))))av.push(c.id+" ["+c.video_type+"] → "+j.title+" / "+j.author_name)});
+for(const h of ["fr","en","pt","de"]){const p="https://"+h+".wikipedia.org/wiki/",T=[...new Set([...U].filter(u=>u&&u.startsWith(p)).map(u=>decodeURIComponent(u.slice(p.length).split("#")[0])))];
+ for(let i=0;i<T.length;i+=40){const j=await js("https://"+h+".wikipedia.org/w/api.php?origin=*&action=query&format=json&prop=pageprops&ppprop=disambiguation&redirects=1&titles="+T.slice(i,i+40).map(encodeURIComponent).join("|"));if(!j){av.push("Wikipédia "+h+" ne répond pas");continue}
+ for(const q of Object.values(j.query.pages))if("missing" in q||"invalid" in q)ko.push("PAGE ABSENTE "+h+" "+q.title);else if(q.pageprops)ko.push("PAGE D'HOMONYMIE "+h+" "+q.title);for(const r of j.query.redirects||[])av.push("redirigée : "+r.from+" → "+r.to)}}
+const I=[...rf].filter(r=>IMAGES[r]),F=I.map(r=>decodeURIComponent(IMAGES[r].page.split("/wiki/")[1]));
+for(let i=0;i<F.length;i+=40){const j=await js("https://commons.wikimedia.org/w/api.php?origin=*&action=query&format=json&prop=imageinfo&iiprop=extmetadata&iiextmetadatafilter=LicenseShortName&titles="+F.slice(i,i+40).map(encodeURIComponent).join("|"));if(!j){av.push("Commons ne répond pas");continue}
+ for(const q of Object.values(j.query.pages)){if("missing" in q){ko.push("IMAGE ABSENTE "+q.title);continue}const l=((((q.imageinfo||[])[0]||{}).extmetadata||{}).LicenseShortName||{}).value||"?",r=I[F.findIndex(f=>f.replace(/_/g," ")==q.title)],d=r&&IMAGES[r].lic;
+ if(d&&!(nz(l).includes(nz(d))||(d=="domaine public"&&/public|pd|cc0/i.test(l))))ko.push("LICENCE "+q.title+" : "+l+", le site dit "+d)}}
+L((k||"tout le site")+" : "+C.length+" chansons, "+U.size+" adresses, "+F.length+" images");L("\nÀ CORRIGER "+ko.length+"\n"+ko.join("\n"));L("\nÀ VOIR "+av.length+"\n"+av.join("\n"));L("\nFIN")})();
+</script></html>
