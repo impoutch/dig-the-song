@@ -13818,7 +13818,7 @@ const DATA={
   },
   "av9": {
    "court": "paroles",
-   "titre": "Transcription des paroles de Avantasia (Metal Kingdom)",
+   "titre": "Transcription des paroles d’Avantasia (Metal Kingdom)",
    "url": "https://www.metalkingdom.net/lyrics-song/avantasia-avantasia-2336",
    "album": "metalopera"
   },
