@@ -147,7 +147,7 @@ const DATA={
    "annee": 2014,
    "info": "Huitième album studio",
    "couleur": "#8f7bd0",
-   "texte": "L’album raconte une histoire inventée. Morten, un scientifique qui ne croit pas en Dieu, perd sa femme dans un accident de voiture. Il conduisait et se sent coupable. Un ange vient le consoler, mais il se demande si c’est son cerveau qui l’invente.",
+   "texte": "L’album raconte une histoire inventée, celle de Morten. Ce scientifique ne croit pas en Dieu. Il perd sa femme dans un accident de voiture. Il conduisait et se sent coupable. Un ange vient le consoler, mais il se demande si c’est son cerveau qui l’invente.",
    "sources": [
     "sgmm",
     "sgwh",
@@ -261,7 +261,7 @@ const DATA={
    "artiste": "angra",
    "annee": 2010,
    "info": "Septième album studio",
-   "texte": "Un ami du groupe voulait tirer une bande dessinée de La Tempête et leur a raconté la pièce. Fascinés, les musiciens l’ont lue, en ont discuté, puis ont écrit les paroles à plusieurs.",
+   "texte": "L’album s’inspire de La Tempête, une pièce de Shakespeare. Prospero, un magicien, vit en exil sur une île avec sa fille Miranda. Il déchaîne une tempête pour se venger du frère qui lui a volé sa place. Il a deux serviteurs : Ariel, un esprit de l’air, et Caliban, né sur l’île. Un ami du groupe voulait en tirer une bande dessinée et leur a raconté la pièce. Fascinés, les musiciens l’ont lue, puis ont écrit les paroles à plusieurs.",
    "sources": [
     "sot",
     "bl"
@@ -295,7 +295,7 @@ const DATA={
    "annee": 1988,
    "info": "Septième album studio",
    "couleur": "#8fd0ea",
-   "texte": "Un album-concept, au fil assez libre. Steve Harris lit un roman sur le septième fils d’un septième fils, à qui le folklore prête des pouvoirs. Il en parle à Bruce Dickinson, qui propose d’en tirer tout un disque.",
+   "texte": "Un album sur le septième fils d’un septième fils, à qui le folklore prête des pouvoirs. Steve Harris lit un roman sur le sujet et en parle à Bruce Dickinson, qui propose d’en tirer tout un disque. Mais Dickinson reconnaît que l’histoire n’est pas allée jusqu’au bout : certaines chansons suivent ce personnage, d’autres non.",
    "sources": [
     "wss7",
     "lou"
@@ -1751,15 +1751,15 @@ const DATA={
    "texte": "« Agneau de Dieu » en latin : un nom donné à Jésus. C’est aussi une prière de la messe, qui demande à Dieu d’avoir pitié de nous et de nous donner la paix."
   },
   "hemispheres": {
-   "titre": "Les deux côtés du cerveau",
+   "titre": "Les hémisphères du cerveau",
    "genre": "Sciences",
-   "info": "Hémisphère gauche et hémisphère droit",
-   "mini": "Notre cerveau a deux moitiés qui travaillent ensemble. Le langage, par exemple, dépend surtout de la gauche. Mais dire que certains sont « cerveau gauche » et d’autres « cerveau droit » est un mythe.",
+   "info": "Le gauche et le droit",
+   "mini": "Notre cerveau est fait de deux moitiés, l’hémisphère gauche et l’hémisphère droit. Chacun commande le côté opposé du corps : c’est le gauche qui fait bouger la main droite. Un épais faisceau de nerfs les relie, pour qu’ils travaillent ensemble.",
    "lire": [
     "sur Wikipédia",
-    "https://fr.wikipedia.org/wiki/Asym%C3%A9trie_c%C3%A9r%C3%A9brale"
+    "https://fr.wikipedia.org/wiki/H%C3%A9misph%C3%A8re_c%C3%A9r%C3%A9bral"
    ],
-   "texte": "Notre cerveau a deux moitiés qui travaillent ensemble. Le langage, par exemple, dépend surtout de la gauche. Mais dire que certains sont « cerveau gauche » et d’autres « cerveau droit » est un mythe."
+   "texte": "Notre cerveau est fait de deux moitiés, l’hémisphère gauche et l’hémisphère droit. Chacun commande le côté opposé du corps : c’est le gauche qui fait bouger la main droite. Un épais faisceau de nerfs les relie, pour qu’ils travaillent ensemble."
   },
   "soleilminuit": {
    "titre": "Le soleil de minuit",
@@ -2796,7 +2796,7 @@ const DATA={
    "reference": "agnusdei"
   },
   "sghem": {
-   "nom": "Les deux côtés du cerveau",
+   "nom": "Les hémisphères du cerveau",
    "type": "science",
    "groupe": "Science",
    "role": "La bataille dans sa tête",
@@ -3536,14 +3536,14 @@ const DATA={
    "paroles": "Paroles : Rafael Bittencourt",
    "duree": "6:13",
    "bref": "Renaître",
-   "texte": "Un homme s’enfonce dans la nuit, mais l’espoir le tire du désespoir. Il voit naître un nouveau lui-même. Des anges l’appellent par son nom, et il se demande s’il devient fou.",
+   "texte": "Après la mort de sa femme, Morten s’enfonce dans la nuit, mais l’espoir le tire du désespoir. Il voit naître un nouveau lui-même. Des anges l’appellent par son nom, et il se demande s’il devient fou.",
    "video": "0wIqIRK5ynM",
    "video_type": "video",
    "liens": [
     {
      "element": "sghem",
      "statut": "n",
-     "note": "Dans la chanson, les deux côtés de son cerveau se disputent, et chacun croit avoir raison.",
+     "note": "Dans la chanson, ses deux hémisphères se font la guerre : ce qui est vrai pour l’un est faux pour l’autre. C’est l’image de son doute.",
      "sources": [
       "sg1",
       "hem1"
@@ -3563,7 +3563,7 @@ const DATA={
    "paroles": "Paroles : Rafael Bittencourt",
    "duree": "4:48",
    "bref": "Sortir du noir",
-   "texte": "Quelqu’un a un côté sombre et refuse de tomber dans le piège d’un autre. Chacun doit dompter son propre démon et chercher la lumière.",
+   "texte": "Morten affronte son côté sombre et refuse de tomber dans le piège d’un autre. Chacun doit dompter son propre démon et chercher la lumière.",
    "video": "4VIteJzGCr8",
    "video_type": "clip",
    "liens": [
@@ -3597,7 +3597,7 @@ const DATA={
    "paroles": "Paroles : Felipe Andreoli",
    "duree": "4:24",
    "bref": "Le chemin compte plus que la fin",
-   "texte": "Quelqu’un cherche un sens à tout, mais aucune réponse ne suffit. On tombe, on se relève et on repart : ce qui compte, c’est le chemin. Le clip montre tout autre chose : des combats d’avions de la Seconde Guerre mondiale.",
+   "texte": "Morten cherche un sens à ce qui lui arrive, mais aucune réponse ne suffit. On tombe, on se relève et on repart : ce qui compte, c’est le chemin. Le clip montre tout autre chose : des combats d’avions de la Seconde Guerre mondiale.",
    "video": "yp1vXOiKVgk",
    "video_type": "clip",
    "liens": [
@@ -3625,7 +3625,7 @@ const DATA={
    "paroles": "Paroles : Fabio Lione, Rafael Bittencourt et Felipe Andreoli",
    "duree": "4:56",
    "bref": "La tempête va passer",
-   "texte": "Une voix réveille un ami et l’encourage à affronter ses peurs. Quelqu’un attend que la tempête dans son cœur se calme. Il faut laisser sortir ce qu’on ressent et reprendre sa vie en main.",
+   "texte": "Une voix réveille Morten et l’encourage à affronter ses peurs. Il attend que la tempête dans son cœur se calme. Il doit laisser sortir ce qu’il ressent et reprendre sa vie en main.",
    "video": "s99o09I7jNs",
    "video_type": "clip",
    "liens": [],
@@ -3697,7 +3697,7 @@ const DATA={
    "paroles": "Paroles : Kiko Loureiro et Rafael Bittencourt",
    "duree": "4:48",
    "bref": "Laisser partir le passé",
-   "texte": "Sous un ciel violet, quelqu’un revient sans cesse sur son passé. On ne peut pas le changer, alors il faut le laisser partir. Un passage en italien l’invite à briller dans le noir comme une étoile.",
+   "texte": "Sous un ciel violet, Morten revient sans cesse sur son passé. Il ne peut pas le changer, alors il doit le laisser partir. Un passage en italien l’invite à briller dans le noir comme une étoile.",
    "video": "X3SHwWc4_0Q",
    "video_type": "piste",
    "liens": [],
@@ -3713,7 +3713,7 @@ const DATA={
    "paroles": "Paroles : Maria Ilmoniemi",
    "duree": "4:03",
    "bref": "Le jardin des rêves",
-   "texte": "La nuit, des anges mènent deux amoureux dans un jardin caché, où la lumière de leurs regards ne s’éteint jamais. C’est Simone Simons, du groupe Epica, qui chante. Pour Bittencourt, elle joue l’ange ; pour Fabio Lione, la femme disparue. Bittencourt dit que ce jardin est le fond de notre esprit, là où naissent les idées.",
+   "texte": "La nuit, des anges mènent Morten et sa femme dans un jardin caché, où la lumière de leurs regards ne s’éteint jamais. C’est Simone Simons, du groupe Epica, qui chante. Pour Bittencourt, elle joue l’ange ; pour Fabio Lione, la femme disparue. Bittencourt dit que ce jardin est le fond de notre esprit, là où naissent les idées.",
    "video": "OAcojr7WZ0o",
    "video_type": "piste",
    "liens": [],
@@ -3732,7 +3732,7 @@ const DATA={
    "paroles": "Paroles : Rafael Bittencourt",
    "duree": "6:28",
    "bref": "Tout est lié",
-   "texte": "Une voix demande d’ouvrir les yeux : nos vies sont liées les unes aux autres. L’étoile et le grain de sable ont la même origine. La vie serait bien plus grande que notre corps.",
+   "texte": "Une voix demande à Morten d’ouvrir les yeux : nos vies sont liées les unes aux autres. L’étoile et le grain de sable ont la même origine. La vie serait bien plus grande que notre corps.",
    "video": "362XpqvJiUQ",
    "video_type": "piste",
    "liens": [
@@ -3759,7 +3759,7 @@ const DATA={
    "paroles": "Paroles : Maria Ilmoniemi et Rafael Bittencourt",
    "duree": "5:07",
    "bref": "La pièce qui se referme",
-   "texte": "Un homme ne se reconnaît plus dans le miroir. Sans sa femme, la pièce devient trop petite et l’écrase. Il demande pardon et veut revenir vers elle. Bittencourt chante avec l’Allemande Doro Pesch, qui joue la femme de Morten.",
+   "texte": "Morten ne se reconnaît plus dans le miroir. Sans sa femme, la pièce devient trop petite et l’écrase. Il demande pardon et veut revenir vers elle. Bittencourt chante avec l’Allemande Doro Pesch, qui joue la femme de Morten.",
    "video": "SOK5jxj0MT8",
    "video_type": "piste",
    "liens": [],
@@ -3776,7 +3776,7 @@ const DATA={
    "paroles": "Paroles : Rafael Bittencourt",
    "duree": "4:22",
    "bref": "Partager ce qu’on a compris",
-   "texte": "Ce qu’on apprend, il faut le partager et le transformer en actes d’amour. Les étoiles annoncent que l’âme survit. Certains se moquent et refusent d’y croire, mais leur esprit est tout petit face à l’univers.",
+   "texte": "Morten, qui ne croyait à rien, veut maintenant partager ce qu’il a compris et le transformer en actes d’amour. Les étoiles annoncent que l’âme survit. Certains se moquent et refusent d’y croire, mais leur esprit est tout petit face à l’univers.",
    "video": null,
    "video_type": "piste",
    "liens": [],
@@ -3792,7 +3792,7 @@ const DATA={
    "paroles": "Paroles : Rafael Bittencourt",
    "duree": "3:48",
    "bref": "L’appel des anges",
-   "texte": "Un homme est perdu dans la nuit suédoise, avec un sac plein de souvenirs. Au loin, il entend l’appel des anges. Il déploie ses ailes et s’envole, guidé seulement par sa foi. Le clip a été tourné au Japon.",
+   "texte": "Morten est perdu dans la nuit suédoise, avec un sac plein de souvenirs. Au loin, il entend l’appel des anges. Il déploie ses ailes et s’envole, guidé seulement par sa foi. Le clip a été tourné au Japon.",
    "video": "bpvkkQXyt-c",
    "video_type": "clip",
    "liens": [
@@ -4179,7 +4179,7 @@ const DATA={
    "paroles": "Paroles : Rafael Bittencourt",
    "duree": "3:35",
    "bref": "Renaître, en douceur",
-   "texte": "La chanson de Rebirth, raccourcie et rejouée en acoustique. Un homme repense à son passé, regrette, puis retrouve l’espoir.",
+   "texte": "La chanson de Rebirth, raccourcie et rejouée en acoustique. Un survivant repense à son passé, regrette, puis retrouve l’espoir.",
    "video": "6rZxUhDqw5M",
    "video_type": "piste",
    "liens": [],
@@ -4367,7 +4367,7 @@ const DATA={
    "paroles": "Paroles : Rafael Bittencourt",
    "duree": "5:11",
    "bref": "Un siècle se termine",
-   "texte": "Un siècle s’achève, avec ses tensions et ses foules endormies par la télévision. Quelqu’un demande au soleil du nouveau millénaire de revenir et de montrer le chemin. Ce soleil représente l’espoir dans l’avenir.",
+   "texte": "Un siècle s’achève, avec ses tensions et ses foules endormies par la télévision. Les survivants demandent au soleil du nouveau millénaire de revenir et de montrer le chemin. Ce soleil représente l’espoir dans l’avenir.",
    "video": "w7x73ZN2IWw",
    "video_type": "piste",
    "liens": [
@@ -4515,7 +4515,7 @@ const DATA={
    "paroles": "Paroles : Rafael Bittencourt",
    "duree": "5:17",
    "bref": "Renaître",
-   "texte": "Un homme repense à son passé. Il se sent exploser, regrette, puis sa misère prend fin. Il retrouve l’espoir et s’envole. La chanson parle de la confiance en soi qui revient après une mauvaise période.",
+   "texte": "Un survivant repense à son passé. Il se sent exploser, regrette, puis sa misère prend fin. Il retrouve l’espoir et s’envole. La chanson parle de la confiance en soi qui revient après une mauvaise période.",
    "video": "UEI32VzuzBI",
    "video_type": "piste",
    "liens": [],
@@ -4568,7 +4568,7 @@ const DATA={
    "paroles": "Paroles : Rafael Bittencourt",
    "duree": "7:14",
    "bref": "Seul après la bataille",
-   "texte": "Un soldat fuit la guerre. Ses amis sont devenus des ennemis et le capitaine est parti avant l’aube. Il court seul, couvert de cicatrices. C’est un des premiers textes écrits pour l’album. Bittencourt y parle, avec une histoire inventée, de la renaissance d’Angra.",
+   "texte": "Un soldat, seul survivant, fuit la guerre. Ses amis sont devenus des ennemis et le capitaine est parti avant l’aube. Il court seul, couvert de cicatrices. C’est un des premiers textes écrits pour l’album. Bittencourt y parle, avec une histoire inventée, de la renaissance d’Angra.",
    "video": "UNOkg6Ffzb0",
    "video_type": "piste",
    "liens": [
@@ -4595,7 +4595,7 @@ const DATA={
    "paroles": "Paroles : Rafael Bittencourt",
    "duree": "4:31",
    "bref": "Le début de l’histoire",
-   "texte": "C’est la dernière chanson du disque, mais le début de l’histoire. Après la tempête, quelqu’un découvre un pays dévasté. Une vision venue de la mer lui donne l’envie de tout reconstruire.",
+   "texte": "C’est la dernière chanson du disque, mais le début de l’histoire. Après la tempête, un survivant découvre un pays dévasté. Une vision venue de la mer lui donne l’envie de tout reconstruire.",
    "video": null,
    "video_type": "piste",
    "liens": [
@@ -6191,7 +6191,7 @@ const DATA={
    "paroles": "Paroles : Edu Falaschi",
    "duree": "4:34",
    "bref": "Ferdinand tombe amoureux",
-   "texte": "La ballade amoureuse. Un naufragé suit un chant mystérieux et tombe amoureux.",
+   "texte": "La ballade amoureuse. Ferdinand, un jeune prince naufragé, suit un chant mystérieux et tombe amoureux de Miranda, la fille de Prospero.",
    "video": "K3D_ENwGXrI",
    "commentaire": "https://angrafrancefrenchblog.blogspot.com/2010/08/edu-falaschi-tells-about-lease-of-life.html",
    "liens": [
@@ -6258,7 +6258,7 @@ const DATA={
    "paroles": "Paroles : Edu Falaschi",
    "duree": "5:23",
    "bref": "Ariel réclame sa liberté",
-   "texte": "Ariel s’adresse à son maître : obéissant, mais impatient d’être libre. C’est ici que les emprunts à la pièce sont les plus nets.",
+   "texte": "L’esprit Ariel s’adresse à son maître, Prospero : obéissant, mais impatient d’être libre. C’est ici que les emprunts à la pièce sont les plus nets.",
    "video": "OSPYh5bibys",
    "liens": [
     {
@@ -6310,7 +6310,7 @@ const DATA={
    "paroles": "Paroles : Felipe Andreoli",
    "duree": "5:30",
    "bref": "Caliban veut se venger",
-   "texte": "Le ressentiment de Caliban et son complot raté contre Prospero.",
+   "texte": "Caliban, réduit en esclavage par Prospero, lui en veut et complote contre lui, sans succès.",
    "video": "2RO7meqGbe4",
    "commentaire": "https://angrafrancefrenchblog.blogspot.com/2010/08/felipe-andreoli-tells-about-hollow.html",
    "liens": [
@@ -7097,7 +7097,7 @@ const DATA={
    "paroles": "Paroles : Steve Harris",
    "duree": "4:55",
    "bref": "Voir l’avenir, sauf sa mort",
-   "texte": "La première chanson écrite pour l’album. Un voyant sent ses pouvoirs grandir et craint de ne plus les maîtriser. Il voit l’avenir, mais pas sa propre fin.",
+   "texte": "La première chanson écrite pour l’album. Steve Harris imagine que le septième fils a aussi le don de voir l’avenir. Il sent ses pouvoirs grandir et craint de ne plus les maîtriser. Il voit l’avenir, mais pas sa propre fin.",
    "video": "s5Q_rbs9ul8",
    "video_type": "video",
    "liens": [
@@ -9560,8 +9560,8 @@ const DATA={
   },
   "hem1": {
    "court": "Wikipédia",
-   "titre": "Asymétrie cérébrale, Wikipédia",
-   "url": "https://fr.wikipedia.org/wiki/Asym%C3%A9trie_c%C3%A9r%C3%A9brale",
+   "titre": "Hémisphère cérébral, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/H%C3%A9misph%C3%A8re_c%C3%A9r%C3%A9bral",
    "album": ""
   },
   "smi1": {

@@ -1,5 +1,13 @@
 // Images libres (Wikimedia Commons)
 const IMAGES={
+ "hemispheres": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Sobo_1909_628.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Sobo_1909_628.png",
+  "leg": "Le cerveau humain, dans un livre d’anatomie ancien",
+  "par": "Johannes Sobotta",
+  "lic": "domaine public",
+  "licurl": ""
+ },
  "vidassecas": {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Auge_da_Seca_III.JPG/960px-Auge_da_Seca_III.JPG",
   "page": "https://commons.wikimedia.org/wiki/File:Auge_da_Seca_III.JPG",
