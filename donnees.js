@@ -149,6 +149,20 @@ const DATA={
   }
  },
  "albums": {
+  "wickedsymphony": {
+   "titre": "The Wicked Symphony",
+   "artiste": "avantasia",
+   "annee": 2010,
+   "info": "Quatrième album studio",
+   "couleur": "#b0566a",
+   "texte": "La suite de l’histoire de The Scarecrow. L’Épouvantail, un musicien isolé et mal aimé, est devenu célèbre. Plus il a de succès, plus la tentation est forte. Chaque chanson montre un moment de sa vie : sa colère, son ivresse, ses regrets. Tobias Sammet chante l’Épouvantail. Les invités sont les voix autour de lui ou dans sa tête, comme Méphistophélès, chanté par Jørn Lande. L’histoire se termine sur Angel of Babylon, sorti le même jour.",
+   "sources": [
+    "btmi",
+    "btgr",
+    "btpe",
+    "btwp"
+   ]
+  },
   "scarecrow": {
    "titre": "The Scarecrow",
    "artiste": "avantasia",
@@ -2740,6 +2754,105 @@ const DATA={
     "https://fr.wikipedia.org/wiki/Babylone"
    ],
    "texte": "Une des plus grandes villes de l’Antiquité, au bord de l’Euphrate. La Bible en parle surtout en mal : elle y devient le symbole de la richesse et du vice."
+  },
+  "souffledivin": {
+   "titre": "Le souffle divin",
+   "genre": "Croyances",
+   "info": "Rome antique · Cicéron",
+   "mini": "« Afflatus », en latin. Chez les Romains, une idée géniale était comme un vent envoyé par les dieux, qui souffle d’un coup sur l’artiste. Le mot « inspiration » vient de la même image.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Afflatus"
+   ],
+   "texte": "« Afflatus », en latin. Chez les Romains, une idée géniale était comme un vent envoyé par les dieux, qui souffle d’un coup sur l’artiste. Le mot « inspiration » vient de la même image."
+  },
+  "frankenstein": {
+   "titre": "Frankenstein",
+   "genre": "Romans et nouvelles",
+   "info": "Mary Shelley · 1818",
+   "mini": "Un jeune savant, Victor Frankenstein, fabrique un être vivant avec des morceaux de cadavres. Horrifié par sa créature, il l’abandonne. Rejetée par tous, elle se retourne contre lui.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Frankenstein_ou_le_Prom%C3%A9th%C3%A9e_moderne"
+   ],
+   "texte": "Un jeune savant, Victor Frankenstein, fabrique un être vivant avec des morceaux de cadavres. Horrifié par sa créature, il l’abandonne. Rejetée par tous, elle se retourne contre lui."
+  },
+  "damejustice": {
+   "titre": "La balance de la Justice",
+   "genre": "Croyances",
+   "info": "Rome antique",
+   "mini": "On représente la Justice comme une femme. Sa balance pèse le pour et le contre, et son épée montre son autorité. Le bandeau sur ses yeux, ajouté au 16e siècle, veut dire aujourd’hui qu’elle juge tout le monde de la même façon.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Lady_Justice"
+   ],
+   "texte": "On représente la Justice comme une femme. Sa balance pèse le pour et le contre, et son épée montre son autorité. Le bandeau sur ses yeux, ajouté au 16e siècle, veut dire aujourd’hui qu’elle juge tout le monde de la même façon."
+  },
+  "acedie": {
+   "titre": "L’acédie",
+   "genre": "Croyances",
+   "info": "Christianisme · à partir du 4e siècle",
+   "mini": "Le fait de ne plus prendre soin de soi ni de ce qu’on a dans le cœur. Des moines du désert en parlaient comme d’un démon. Plus tard, on l’a classée dans les sept péchés capitaux, sous le nom de paresse.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Ac%C3%A9die"
+   ],
+   "texte": "Le fait de ne plus prendre soin de soi ni de ce qu’on a dans le cœur. Des moines du désert en parlaient comme d’un démon. Plus tard, on l’a classée dans les sept péchés capitaux, sous le nom de paresse."
+  },
+  "audacieux": {
+   "titre": "« La fortune sourit aux audacieux »",
+   "genre": "Poèmes",
+   "info": "Virgile, L’Énéide · 1er siècle avant J.-C.",
+   "mini": "Un proverbe latin : la chance aide ceux qui osent. Il existait déjà avant Virgile. Dans son grand poème, c’est le guerrier Turnus qui le lance.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Fortune_favours_the_bold"
+   ],
+   "texte": "Un proverbe latin : la chance aide ceux qui osent. Il existait déjà avant Virgile. Dans son grand poème, c’est le guerrier Turnus qui le lance."
+  },
+  "paveenfer": {
+   "titre": "« L’enfer est pavé de bonnes intentions »",
+   "genre": "Langues",
+   "info": "Proverbe",
+   "mini": "Un proverbe connu en français et en anglais. Il veut dire qu’on peut faire beaucoup de mal en croyant bien faire.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/The_road_to_hell_is_paved_with_good_intentions"
+   ],
+   "texte": "Un proverbe connu en français et en anglais. Il veut dire qu’on peut faire beaucoup de mal en croyant bien faire."
+  },
+  "queenforever": {
+   "titre": "« Who Wants to Live Forever » de Queen",
+   "genre": "Musique",
+   "info": "Queen · 1986",
+   "mini": "« Qui veut vivre pour toujours ? » Brian May a écrit cette chanson pour le film Highlander. Le héros du film est immortel, et il voit vieillir et mourir la femme qu’il aime.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Who_Wants_to_Live_Forever"
+   ],
+   "texte": "« Qui veut vivre pour toujours ? » Brian May a écrit cette chanson pour le film Highlander. Le héros du film est immortel, et il voit vieillir et mourir la femme qu’il aime."
+  },
+  "temperance": {
+   "titre": "La tempérance",
+   "genre": "Philosophie",
+   "info": "Antiquité",
+   "mini": "L’une des quatre grandes vertus, avec la prudence, la force et la justice. Elle consiste à garder la mesure : profiter des bonnes choses sans se laisser mener par ses envies.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Vertus_cardinales"
+   ],
+   "texte": "L’une des quatre grandes vertus, avec la prudence, la force et la justice. Elle consiste à garder la mesure : profiter des bonnes choses sans se laisser mener par ses envies."
+  },
+  "kybalion": {
+   "titre": "Le Kybalion",
+   "genre": "Philosophie",
+   "info": "« Trois Initiés » · 1908",
+   "mini": "Un livre mystérieux, signé par des inconnus. Il dit que l’univers entier est un seul esprit, « le Tout », et que tout vibre. Les contraires, comme l’amour et la haine, seraient la même chose à des degrés différents.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Kybalion"
+   ],
+   "texte": "Un livre mystérieux, signé par des inconnus. Il dit que l’univers entier est un seul esprit, « le Tout », et que tout vibre. Les contraires, comme l’amour et la haine, seraient la même chose à des degrés différents."
   }
  },
  "elements": {
@@ -4320,9 +4433,420 @@ const DATA={
    "groupe": "Lieu",
    "role": "La ville de tous les excès",
    "reference": "babylone"
+  },
+  "btsouf": {
+   "nom": "Le souffle divin",
+   "type": "idée de l’Antiquité",
+   "groupe": "Idée",
+   "role": "Ce que l’artiste réclame",
+   "reference": "souffledivin"
+  },
+  "btfaus": {
+   "nom": "Faust et Méphistophélès",
+   "type": "pièce de théâtre",
+   "groupe": "Livre",
+   "role": "Une âme donnée au démon",
+   "reference": "faust"
+  },
+  "btfran": {
+   "nom": "Frankenstein",
+   "type": "roman",
+   "groupe": "Livre",
+   "role": "Le mentor et sa créature",
+   "reference": "frankenstein"
+  },
+  "btjust": {
+   "nom": "La balance de la Justice",
+   "type": "symbole",
+   "groupe": "Culture",
+   "role": "Le titre de la chanson",
+   "reference": "damejustice"
+  },
+  "btaced": {
+   "nom": "L’acédie",
+   "type": "péché",
+   "groupe": "Croyance",
+   "role": "Fermer les yeux sur soi-même",
+   "reference": "acedie"
+  },
+  "btauda": {
+   "nom": "« La fortune sourit aux audacieux »",
+   "type": "proverbe latin",
+   "groupe": "Culture",
+   "role": "Toujours trop tard",
+   "reference": "audacieux"
+  },
+  "btpave": {
+   "nom": "« L’enfer est pavé de bonnes intentions »",
+   "type": "proverbe",
+   "groupe": "Culture",
+   "role": "La mauvaise route",
+   "reference": "paveenfer"
+  },
+  "btquee": {
+   "nom": "« Who Wants to Live Forever » de Queen",
+   "type": "chanson",
+   "groupe": "Musique",
+   "role": "La même question",
+   "reference": "queenforever"
+  },
+  "btpard": {
+   "nom": "« Pardonne-leur, car ils ne savent pas ce qu’ils font »",
+   "type": "passage de la Bible",
+   "groupe": "Texte",
+   "role": "Une demande de pardon",
+   "reference": "pardonneleur"
+  },
+  "btange": {
+   "nom": "Les anges déchus",
+   "type": "symbole",
+   "groupe": "Croyance",
+   "role": "La chute",
+   "reference": "angesdechus"
+  },
+  "bttemp": {
+   "nom": "La tempérance",
+   "type": "vertu",
+   "groupe": "Idée",
+   "role": "Ce que la colère veut chasser",
+   "reference": "temperance"
+  },
+  "btkyba": {
+   "nom": "Le Kybalion",
+   "type": "livre de philosophie",
+   "groupe": "Livre",
+   "role": "Tout vibre, les contraires se rejoignent",
+   "reference": "kybalion"
   }
  },
  "chansons": [
+  {
+   "id": "the-wicked-symphony",
+   "titre": "The Wicked Symphony",
+   "album": "wickedsymphony",
+   "no": 1,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "9:29",
+   "bref": "Le succès à tout prix",
+   "texte": "L’Épouvantail sent que le temps lui manque et que la folie approche. Il veut créer de la beauté et une musique qui dure. Deux voix se disputent son attention. Jørn Lande, la voix de Méphistophélès, est la tentation. Russell Allen, la voix de l’inspiration, lui rappelle ses buts de départ et l’avertit : ses vœux pourraient se réaliser.",
+   "video": "tFcRkTYm9NM",
+   "video_type": "fan",
+   "liens": [
+    {
+     "element": "btsouf",
+     "statut": "n",
+     "note": "Le refrain lui demande de venir. Le mot latin « afflatus » est dans les paroles.",
+     "sources": [
+      "bt1",
+      "btafl"
+     ]
+    },
+    {
+     "element": "btfaus",
+     "statut": "a",
+     "note": "Tobias Sammet compare l’histoire de ces deux albums à Faust : le héros va et vient entre la tentation et les regrets.",
+     "sources": [
+      "btgr",
+      "btfau"
+     ]
+    }
+   ],
+   "sources": [
+    "bt1",
+    "btpe",
+    "btwp"
+   ]
+  },
+  {
+   "id": "wastelands",
+   "titre": "Wastelands",
+   "album": "wickedsymphony",
+   "no": 2,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "4:44",
+   "bref": "La rupture avec le maître",
+   "texte": "La gloire passe vite, et l’Épouvantail se sent enfermé. Il ne supporte plus qu’on lui fasse la morale. Il annonce qu’il change de camp et fait ses adieux. Michael Kiske, la voix de son mentor, chante avec lui. Ceux qui vivent dans ces terres désolées ferment les yeux pour ne rien voir.",
+   "video": "JRmfjBDKCpE",
+   "video_type": "fan",
+   "liens": [
+    {
+     "element": "btfran",
+     "statut": "k",
+     "ok": "D’après la description des personnages",
+     "note": "L’Épouvantail s’éloigne du mentor qui l’a formé. Il est décrit comme sa créature de Frankenstein.",
+     "sources": [
+      "btpe",
+      "btfra"
+     ]
+    }
+   ],
+   "sources": [
+    "bt2",
+    "btpe",
+    "btwp"
+   ]
+  },
+  {
+   "id": "scales-of-justice",
+   "titre": "Scales of Justice",
+   "album": "wickedsymphony",
+   "no": 3,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "5:03",
+   "bref": "La rage",
+   "texte": "Tim « Ripper » Owens chante la rage de l’Épouvantail, furieux que son mentor le désapprouve. Aveuglé par la colère, il se croit presque au paradis et se donne raison. On mène quelqu’un à l’échafaud, et la chanson dit de détourner les yeux.",
+   "video": "ka3YpRHBrCg",
+   "video_type": "fan",
+   "liens": [
+    {
+     "element": "btjust",
+     "statut": "n",
+     "note": "Dans la chanson, elle reste en équilibre à côté de l’échafaud, et on nous dit de regarder ailleurs.",
+     "sources": [
+      "bt3",
+      "btjus"
+     ]
+    }
+   ],
+   "sources": [
+    "bt3",
+    "btpe",
+    "btwp"
+   ]
+  },
+  {
+   "id": "dying-for-an-angel",
+   "titre": "Dying for an Angel",
+   "album": "wickedsymphony",
+   "no": 4,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "4:32",
+   "bref": "Un rêve dangereux",
+   "texte": "L’Épouvantail attend un miracle, mais l’ange dont il rêve lui tourne le dos. Klaus Meine, du groupe Scorpions, est la voix d’un avenir glorieux qu’il s’imagine. La chanson a l’air joyeuse, mais ce rêve le pousse à prendre des risques.",
+   "video": "quH_vUCdy2o",
+   "video_type": "clip",
+   "liens": [],
+   "sources": [
+    "bt4",
+    "btpe",
+    "btwp"
+   ]
+  },
+  {
+   "id": "blizzard-on-a-broken-mirror",
+   "titre": "Blizzard on a Broken Mirror",
+   "album": "wickedsymphony",
+   "no": 5,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "6:08",
+   "bref": "Fermer les yeux",
+   "texte": "Seul dans une pièce vide, l’Épouvantail a l’impression que les murs le regardent. Il a froid et il a perdu ses rêves. Il compte sur le vin pour ne plus penser. Andre Matos est la voix qui lui dit de fermer les yeux, pour ne pas avoir à se regarder en face.",
+   "video": "lk2hxl_GZBY",
+   "video_type": "fan",
+   "liens": [
+    {
+     "element": "btaced",
+     "statut": "k",
+     "ok": "D’après la description des personnages",
+     "note": "C’est le rôle d’Andre Matos dans l’histoire.",
+     "sources": [
+      "btpe",
+      "btace"
+     ]
+    },
+    {
+     "element": "btauda",
+     "statut": "t",
+     "note": "Il reprend ce proverbe avec amertume : en amour, lui, il arrive toujours trop tard.",
+     "sources": [
+      "bt5",
+      "btfor"
+     ]
+    }
+   ],
+   "sources": [
+    "bt5",
+    "btpe",
+    "btwp"
+   ]
+  },
+  {
+   "id": "runaway-train",
+   "titre": "Runaway Train",
+   "album": "wickedsymphony",
+   "no": 6,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "8:43",
+   "bref": "Impossible de s’arrêter",
+   "texte": "L’Épouvantail a donné son âme pour la gloire, et il n’est même pas sûr de le regretter. Il s’accroche à un train fou qui ne fera pas demi-tour. Trois voix l’entourent : Jørn Lande, la tentation, Michael Kiske, le mentor, et Bob Catley, la voix de sa conscience. On le prévient : il danse sur la glace, et elle va casser.",
+   "video": "gBQf1sLwrrE",
+   "video_type": "fan",
+   "liens": [
+    {
+     "element": "btfaus",
+     "statut": "a",
+     "note": "Comme Faust, il a donné son âme. Tobias Sammet fait lui-même la comparaison avec Faust pour cette histoire.",
+     "sources": [
+      "bt6",
+      "btgr",
+      "btfau"
+     ]
+    },
+    {
+     "element": "btpard",
+     "statut": "m",
+     "note": "Il parle à un père et avoue qu’il ne sait pas ce qu’il fait.",
+     "sources": [
+      "bt6",
+      "btluc"
+     ]
+    },
+    {
+     "element": "btquee",
+     "statut": "t",
+     "note": "La chanson pose la même question, presque avec les mêmes mots.",
+     "sources": [
+      "bt6",
+      "btque"
+     ]
+    },
+    {
+     "element": "btpave",
+     "statut": "t",
+     "note": "On s’y agenouille sur une route pavée de bonnes intentions.",
+     "sources": [
+      "bt6",
+      "bthel"
+     ]
+    }
+   ],
+   "sources": [
+    "bt6",
+    "btpe",
+    "btwp"
+   ]
+  },
+  {
+   "id": "crestfallen",
+   "titre": "Crestfallen",
+   "album": "wickedsymphony",
+   "no": 7,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "4:03",
+   "bref": "On m’observe",
+   "texte": "L’Épouvantail se regarde dans le miroir et se sent perdu. Il a l’impression que des yeux l’observent partout. Une voix se présente comme la réponse à sa douleur, et à la fois comme la raison et le vice. Jørn Lande, la voix de Méphistophélès, chante avec lui. Celui qui n’en peut plus finit par tomber de haut.",
+   "video": "hNhx4fWzpIA",
+   "video_type": "fan",
+   "liens": [
+    {
+     "element": "btange",
+     "statut": "n",
+     "note": "Dans la chanson, des anges s’écrasent en tombant du ciel.",
+     "sources": [
+      "bt7",
+      "btang"
+     ]
+    }
+   ],
+   "sources": [
+    "bt7",
+    "btpe",
+    "btwp"
+   ]
+  },
+  {
+   "id": "forever-is-a-long-time",
+   "titre": "Forever Is a Long Time",
+   "album": "wickedsymphony",
+   "no": 8,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "5:05",
+   "bref": "L’attente",
+   "texte": "Les jours de l’Épouvantail se ressemblent tous. Il ne choisit ni le diable ni le salut, et il attend que quelqu’un décide à sa place. Une voix le pousse à sortir de cette vie vide. Jørn Lande, la voix de Méphistophélès, chante avec lui. À force d’attendre, « pour toujours » paraît bien long.",
+   "video": "MJLjuJJSDvE",
+   "video_type": "fan",
+   "liens": [],
+   "sources": [
+    "bt8",
+    "btpe",
+    "btwp"
+   ]
+  },
+  {
+   "id": "black-wings",
+   "titre": "Black Wings",
+   "album": "wickedsymphony",
+   "no": 9,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "4:39",
+   "bref": "La colère qui protège",
+   "texte": "Ici, c’est la colère qui parle à l’Épouvantail, avec la voix de Ralf Zdiarstek. Elle dit qu’elle vit en lui depuis toujours et qu’elle va le libérer. Elle l’abrite sous ses ailes, mais elle avoue qu’elle est aussi un poison dans ses veines.",
+   "video": "aF1UVWtfvFQ",
+   "video_type": "fan",
+   "liens": [
+    {
+     "element": "bttemp",
+     "statut": "n",
+     "note": "La colère s’en prend à elle dans la chanson.",
+     "sources": [
+      "bt9",
+      "btver"
+     ]
+    }
+   ],
+   "sources": [
+    "bt9",
+    "btpe",
+    "btwp"
+   ]
+  },
+  {
+   "id": "states-of-matter",
+   "titre": "States of Matter",
+   "album": "wickedsymphony",
+   "no": 10,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "3:58",
+   "bref": "Tout ne fait qu’un",
+   "texte": "L’Épouvantail pense à l’infini, mais il doit encore remonter sur scène, soir après soir. Russell Allen, la voix de l’inspiration, chante avec lui. Il se dit que l’amour et la haine, le plaisir et la douleur sont une seule et même chose. Mourir serait juste passer d’un état de la matière à un autre.",
+   "video": "bH8UqTMb2vU",
+   "video_type": "fan",
+   "liens": [
+    {
+     "element": "btkyba",
+     "statut": "m",
+     "note": "On retrouve dans la chanson trois idées de ce livre : « le Tout », les vibrations et les contraires qui n’en sont pas. Tobias Sammet n’en parle pas dans les entretiens consultés.",
+     "sources": [
+      "bt10",
+      "btkyb",
+      "btkye"
+     ]
+    }
+   ],
+   "sources": [
+    "bt10",
+    "btpe",
+    "btwp"
+   ]
+  },
+  {
+   "id": "the-edge",
+   "titre": "The Edge",
+   "album": "wickedsymphony",
+   "no": 11,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "4:12",
+   "bref": "Au bord du vide",
+   "texte": "Seul au bout de la route, l’Épouvantail n’avait pas prévu d’aller si loin. Il ne veut ni gloire ni pitié. Il se tient au bord du vide, avec l’alcool pour seule compagnie. Il regrette des mots qui n’ont jamais été dits. Le premier disque s’arrête là, et la suite est sur Angel of Babylon.",
+   "video": "pQa9DDbHcnU",
+   "video_type": "fan",
+   "liens": [],
+   "sources": [
+    "bt11",
+    "btpe",
+    "btwp"
+   ]
+  },
   {
    "id": "twisted-mind",
    "titre": "Twisted Mind",
@@ -15326,6 +15850,174 @@ const DATA={
    "court": "Wikipédia",
    "titre": "Babylone, Wikipédia",
    "url": "https://fr.wikipedia.org/wiki/Babylone",
+   "album": ""
+  },
+  "btwp": {
+   "court": "Wikipédia (en)",
+   "titre": "The Wicked Symphony : chanteurs et durées, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/The_Wicked_Symphony",
+   "album": "wickedsymphony"
+  },
+  "btmi": {
+   "court": "Metalitalia (2010)",
+   "titre": "Les deux albums titre par titre et entretien avec Tobias Sammet (Metalitalia, 2010, en italien)",
+   "url": "https://metalitalia.com/articolo/avantasia-the-wicked-symphony-e-angel-of-babylon-traccia-per-traccia-e-intervista-con-tobias-sammet/",
+   "album": "wickedsymphony"
+  },
+  "btgr": {
+   "court": "La Grosse Radio",
+   "titre": "Entretien avec Tobias Sammet (La Grosse Radio)",
+   "url": "https://www.lagrosseradio.com/webzine-metal/p2668-tobias-sammet-leader-du-projet-avantasia/",
+   "album": "wickedsymphony"
+  },
+  "btpe": {
+   "court": "site de fans",
+   "titre": "Les personnages et leurs chanteurs (site de fans, en anglais)",
+   "url": "https://tobiassammet-edguyavantasia.tumblr.com/TheWickedSymphony&AngelOfBabylon-DeluxeEdition",
+   "album": "wickedsymphony"
+  },
+  "bt1": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de The Wicked Symphony (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-the-wicked-symphony-2308",
+   "album": "wickedsymphony"
+  },
+  "bt2": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Wastelands (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-wastelands-2309",
+   "album": "wickedsymphony"
+  },
+  "bt3": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Scales of Justice (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-scales-of-justice-2310",
+   "album": "wickedsymphony"
+  },
+  "bt4": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Dying for an Angel (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-dying-for-an-angel-2311",
+   "album": "wickedsymphony"
+  },
+  "bt5": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Blizzard on a Broken Mirror (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-blizzard-on-a-broken-mirror-2312",
+   "album": "wickedsymphony"
+  },
+  "bt6": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Runaway Train (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-runaway-train-2313",
+   "album": "wickedsymphony"
+  },
+  "bt7": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Crestfallen (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-crestfallen-2314",
+   "album": "wickedsymphony"
+  },
+  "bt8": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Forever Is a Long Time (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-forever-is-a-long-time-2315",
+   "album": "wickedsymphony"
+  },
+  "bt9": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Black Wings (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-black-wings-2316",
+   "album": "wickedsymphony"
+  },
+  "bt10": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de States of Matter (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-states-of-matter-2317",
+   "album": "wickedsymphony"
+  },
+  "bt11": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de The Edge (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-the-edge-2318",
+   "album": "wickedsymphony"
+  },
+  "btafl": {
+   "court": "Wikipédia (en)",
+   "titre": "Afflatus, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Afflatus",
+   "album": ""
+  },
+  "btfra": {
+   "court": "Wikipédia",
+   "titre": "Frankenstein ou le Prométhée moderne, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Frankenstein_ou_le_Prom%C3%A9th%C3%A9e_moderne",
+   "album": ""
+  },
+  "btjus": {
+   "court": "Wikipédia (en)",
+   "titre": "Lady Justice, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Lady_Justice",
+   "album": ""
+  },
+  "btace": {
+   "court": "Wikipédia",
+   "titre": "Acédie, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Ac%C3%A9die",
+   "album": ""
+  },
+  "btfor": {
+   "court": "Wikipédia (en)",
+   "titre": "Fortune favours the bold, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Fortune_favours_the_bold",
+   "album": ""
+  },
+  "bthel": {
+   "court": "Wikipédia (en)",
+   "titre": "The road to hell is paved with good intentions, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/The_road_to_hell_is_paved_with_good_intentions",
+   "album": ""
+  },
+  "btque": {
+   "court": "Wikipédia",
+   "titre": "Who Wants to Live Forever, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Who_Wants_to_Live_Forever",
+   "album": ""
+  },
+  "btver": {
+   "court": "Wikipédia",
+   "titre": "Vertus cardinales, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Vertus_cardinales",
+   "album": ""
+  },
+  "btkyb": {
+   "court": "Wikipédia",
+   "titre": "Kybalion, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Kybalion",
+   "album": ""
+  },
+  "btkye": {
+   "court": "Wikipédia (en)",
+   "titre": "The Kybalion, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/The_Kybalion",
+   "album": ""
+  },
+  "btfau": {
+   "court": "Wikipédia",
+   "titre": "Faust (Goethe), Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Faust_(Goethe)",
+   "album": ""
+  },
+  "btang": {
+   "court": "Wikipédia",
+   "titre": "Ange déchu, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Ange_d%C3%A9chu",
+   "album": ""
+  },
+  "btluc": {
+   "court": "TopBible",
+   "titre": "Évangile de Luc, chapitre 23, verset 34 (TopBible)",
+   "url": "https://topbible.topchretien.com/luc.23.34/S21/",
    "album": ""
   }
  },

@@ -80,6 +80,54 @@ const IMAGES={
   "lic": "domaine public",
   "licurl": ""
  },
+ "souffledivin": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/L%27Inspiration_du_po%C3%A8te_-_circa_1629_-_Nicolas_Poussin_-_Louvre_-_RF_1774.jpg/960px-L%27Inspiration_du_po%C3%A8te_-_circa_1629_-_Nicolas_Poussin_-_Louvre_-_RF_1774.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:L'Inspiration_du_poète_-_circa_1629_-_Nicolas_Poussin_-_Louvre_-_RF_1774.jpg",
+  "leg": "L’Inspiration du poète, tableau peint vers 1629",
+  "par": "Nicolas Poussin",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "frankenstein": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Frontispiece_to_Frankenstein_1831.jpg/960px-Frontispiece_to_Frankenstein_1831.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Frontispiece_to_Frankenstein_1831.jpg",
+  "leg": "Le savant s’enfuit devant sa créature, gravure de l’édition de 1831",
+  "par": "Theodor von Holst",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "damejustice": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Gerechtigkeit-1537.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gerechtigkeit-1537.jpg",
+  "leg": "La Justice, avec sa balance et son épée, tableau de 1537",
+  "par": "Lucas Cranach l’Ancien",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "acedie": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/0/01/Jheronimus_Bosch_Table_of_the_Mortal_Sins_(Accidia).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jheronimus_Bosch_Table_of_the_Mortal_Sins_(Accidia).jpg",
+  "leg": "L’acédie, dans un tableau sur les sept péchés capitaux",
+  "par": "Attribué à Jérôme Bosch",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "temperance": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Piero_del_Pollaiolo_-_Temperance_-_Uffizi.jpeg/960px-Piero_del_Pollaiolo_-_Temperance_-_Uffizi.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:Piero_del_Pollaiolo_-_Temperance_-_Uffizi.jpeg",
+  "leg": "La Tempérance verse un liquide d’un vase à l’autre, tableau du 15e siècle",
+  "par": "Piero del Pollaiuolo",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "kybalion": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Hermes_Trismegistus_Sienna_Cathedral_Mosaic.jpg/960px-Hermes_Trismegistus_Sienna_Cathedral_Mosaic.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hermes_Trismegistus_Sienna_Cathedral_Mosaic.jpg",
+  "leg": "Hermès Trismégiste, le sage légendaire dont le livre se réclame, au sol de la cathédrale de Sienne",
+  "par": "Giovanni di Stefano",
+  "lic": "domaine public",
+  "licurl": ""
+ },
  "malleus": {
   "src": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Malleus_maleficarum,_K%C3%B6ln_1520,_Titelseite.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Malleus_maleficarum,_Köln_1520,_Titelseite.jpg",
@@ -1195,6 +1243,11 @@ const IMAGES={
 };
 // Vidéo officielle de l’album et image de la référence principale
 const YT={
+ "wickedsymphony": [
+  "quH_vUCdy2o",
+  "souffledivin",
+  "Le clip officiel de Dying for an Angel."
+ ],
  "scarecrow": [
   "aC-FqllS6Ls",
   "faust",
