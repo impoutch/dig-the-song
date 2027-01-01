@@ -149,6 +149,19 @@ const DATA={
   }
  },
  "albums": {
+  "herebedragons": {
+   "titre": "Here Be Dragons",
+   "artiste": "avantasia",
+   "annee": 2025,
+   "info": "Dixième album studio",
+   "couleur": "#b0603f",
+   "texte": "",
+   "sources": [
+    "hdwp",
+    "hdbc",
+    "hdlm"
+   ]
+  },
   "moonflower": {
    "titre": "A Paranormal Evening with the Moonflower Society",
    "artiste": "avantasia",
@@ -3529,6 +3542,105 @@ const DATA={
     "https://fr.wikipedia.org/wiki/Carmina_Burana_(Orff)"
    ],
    "texte": "Une grande œuvre pour chœur et orchestre, sur des poèmes du Moyen Âge. Son début, « O Fortuna », est très connu : on l’entend souvent dans les films et les publicités."
+  },
+  "charfeu": {
+   "titre": "Le char de feu",
+   "genre": "Textes sacrés",
+   "info": "Bible · deuxième livre des Rois, chapitre 2",
+   "mini": "Le prophète Élie marche avec son élève Élisée. Un char de feu, tiré par des chevaux de feu, les sépare. Élie est emporté au ciel dans un tourbillon, sans mourir.",
+   "lire": [
+    "sur Bible Gateway (en anglais)",
+    "https://www.biblegateway.com/verse/en/2%20Kings%202:11"
+   ],
+   "texte": "Le prophète Élie marche avec son élève Élisée. Un char de feu, tiré par des chevaux de feu, les sépare. Élie est emporté au ciel dans un tourbillon, sans mourir."
+  },
+  "icidragons": {
+   "titre": "« Ici sont les dragons »",
+   "genre": "Langues",
+   "info": "Expression ancienne",
+   "mini": "Une phrase pour dire : attention, lieu inconnu et dangereux. On croit qu’elle était partout sur les vieilles cartes. En fait, on ne la connaît en latin, « hic sunt dracones », que sur le globe de Hunt-Lenox, fabriqué vers 1508.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Here_be_dragons"
+   ],
+   "texte": "Une phrase pour dire : attention, lieu inconnu et dangereux. On croit qu’elle était partout sur les vieilles cartes. En fait, on ne la connaît en latin, « hic sunt dracones », que sur le globe de Hunt-Lenox, fabriqué vers 1508."
+  },
+  "balvampires": {
+   "titre": "Le Bal des vampires",
+   "genre": "Comédies musicales",
+   "info": "Musique de Jim Steinman · 1997",
+   "mini": "Un professeur un peu fou et son élève vont en Transylvanie pour prouver que les vampires existent. L’élève tombe amoureux d’une jeune fille, mais un comte vampire l’emmène dans son château. Le spectacle est tiré d’un film de 1967.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Le_Bal_des_vampires_(com%C3%A9die_musicale)"
+   ],
+   "texte": "Un professeur un peu fou et son élève vont en Transylvanie pour prouver que les vampires existent. L’élève tombe amoureux d’une jeune fille, mais un comte vampire l’emmène dans son château. Le spectacle est tiré d’un film de 1967."
+  },
+  "abime": {
+   "titre": "Regarder l’abîme",
+   "genre": "Philosophie",
+   "info": "Friedrich Nietzsche · Par-delà bien et mal · 1886",
+   "mini": "Le philosophe allemand prévient : celui qui combat des monstres risque d’en devenir un. Il ajoute que si tu regardes longtemps un abîme, l’abîme te regarde aussi.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Beyond_Good_and_Evil"
+   ],
+   "texte": "Le philosophe allemand prévient : celui qui combat des monstres risque d’en devenir un. Il ajoute que si tu regardes longtemps un abîme, l’abîme te regarde aussi."
+  },
+  "tonyclarkin": {
+   "titre": "Tony Clarkin",
+   "genre": "Musique",
+   "info": "Guitariste anglais · 1946 à 2024",
+   "mini": "Le guitariste du groupe de rock Magnum. Il en a écrit toutes les chansons, et Bob Catley les chantait. Les deux hommes ont commencé à travailler ensemble en 1972.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Tony_Clarkin"
+   ],
+   "texte": "Le guitariste du groupe de rock Magnum. Il en a écrit toutes les chansons, et Bob Catley les chantait. Les deux hommes ont commencé à travailler ensemble en 1972."
+  },
+  "kraken": {
+   "titre": "Le kraken",
+   "genre": "Croyances",
+   "info": "Légendes de Scandinavie",
+   "mini": "Un monstre marin géant avec de longs tentacules. Selon les marins, il attrapait les bateaux et les entraînait au fond. La légende vient peut-être des vrais calmars géants.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Kraken"
+   ],
+   "texte": "Un monstre marin géant avec de longs tentacules. Selon les marins, il attrapait les bateaux et les entraînait au fond. La légende vient peut-être des vrais calmars géants."
+  },
+  "cornouailles": {
+   "titre": "Les Cornouailles",
+   "genre": "Lieux",
+   "info": "Sud-ouest de l’Angleterre",
+   "mini": "Une région presque entourée par la mer, avec de hautes falaises. Plusieurs légendes s’y passent, dont une partie de celle de Tristan et Iseult.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Cornouailles"
+   ],
+   "texte": "Une région presque entourée par la mer, avec de hautes falaises. Plusieurs légendes s’y passent, dont une partie de celle de Tristan et Iseult."
+  },
+  "champselysees": {
+   "titre": "Les Champs Élysées",
+   "genre": "Croyances",
+   "info": "Mythologie grecque",
+   "mini": "Le coin paisible du monde des morts, réservé aux héros et aux gens bons.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Champs_%C3%89lys%C3%A9es_(mythologie)"
+   ],
+   "texte": "Le coin paisible du monde des morts, réservé aux héros et aux gens bons."
+  },
+  "bettyford": {
+   "titre": "Le centre Betty Ford",
+   "genre": "Lieux",
+   "info": "Californie · ouvert en 1982",
+   "mini": "Une clinique pour les gens dépendants de l’alcool ou des drogues. Betty Ford, l’épouse de l’ancien président américain Gerald Ford, l’a cofondée après avoir vaincu sa propre dépendance.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Betty_Ford_Center"
+   ],
+   "texte": "Une clinique pour les gens dépendants de l’alcool ou des drogues. Betty Ford, l’épouse de l’ancien président américain Gerald Ford, l’a cofondée après avoir vaincu sa propre dépendance."
   }
  },
  "elements": {
@@ -5699,9 +5811,447 @@ const DATA={
    "groupe": "Lieu",
    "role": "Un paradis qui déçoit",
    "reference": "terrepromise"
+  },
+  "hdchar": {
+   "nom": "Le char de feu",
+   "type": "récit de la Bible",
+   "groupe": "Texte",
+   "role": "Foncer dans les rêves",
+   "reference": "charfeu"
+  },
+  "hddrag": {
+   "nom": "« Ici sont les dragons »",
+   "type": "expression ancienne",
+   "groupe": "Culture",
+   "role": "La phrase du titre",
+   "reference": "icidragons"
+  },
+  "hdalic": {
+   "nom": "Alice au pays des merveilles",
+   "type": "roman",
+   "groupe": "Livre",
+   "role": "Descendre dans le terrier du lapin",
+   "reference": "alice"
+  },
+  "hdneff": {
+   "nom": "La nef des fous",
+   "type": "image littéraire",
+   "groupe": "Culture",
+   "role": "Un bateau de cet autre monde",
+   "reference": "nefdesfous"
+  },
+  "hdbalv": {
+   "nom": "Le Bal des vampires",
+   "type": "comédie musicale",
+   "groupe": "Musique",
+   "role": "Une ambiance de théâtre",
+   "reference": "balvampires"
+  },
+  "hdfant": {
+   "nom": "La fantasmagorie",
+   "type": "spectacle de fantômes",
+   "groupe": "Culture",
+   "role": "Le spectacle de la chanson",
+   "reference": "fantasmagorie"
+  },
+  "hdabim": {
+   "nom": "Regarder l’abîme",
+   "type": "phrase de Nietzsche",
+   "groupe": "Idée",
+   "role": "L’abîme regarde aussi",
+   "reference": "abime"
+  },
+  "hdclar": {
+   "nom": "Tony Clarkin",
+   "type": "guitariste",
+   "groupe": "Personnage",
+   "role": "L’ami à qui l’on rend hommage",
+   "reference": "tonyclarkin"
+  },
+  "hdkrak": {
+   "nom": "Le kraken",
+   "type": "monstre marin",
+   "groupe": "Mythe",
+   "role": "La force que l’on libère",
+   "reference": "kraken"
+  },
+  "hdaval": {
+   "nom": "Avalon",
+   "type": "île légendaire",
+   "groupe": "Lieu",
+   "role": "L’île au bout du voyage",
+   "reference": "avalon"
+  },
+  "hdcorn": {
+   "nom": "Les Cornouailles",
+   "type": "région d’Angleterre",
+   "groupe": "Lieu",
+   "role": "La côte qui a inspiré la chanson",
+   "reference": "cornouailles"
+  },
+  "hdgraa": {
+   "nom": "Le Graal",
+   "type": "objet légendaire",
+   "groupe": "Objet",
+   "role": "Le but d’une quête",
+   "reference": "graal"
+  },
+  "hdelys": {
+   "nom": "Les Champs Élysées",
+   "type": "lieu de la mythologie grecque",
+   "groupe": "Lieu",
+   "role": "Le paradis qui apparaît",
+   "reference": "champselysees"
+  },
+  "hdbett": {
+   "nom": "Le centre Betty Ford",
+   "type": "clinique",
+   "groupe": "Lieu",
+   "role": "Peut-être une blague sur l’alcool",
+   "reference": "bettyford"
   }
  },
  "chansons": [
+  {
+   "id": "creepshow",
+   "titre": "Creepshow",
+   "album": "herebedragons",
+   "no": 1,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "3:10",
+   "bref": "Bienvenue au spectacle",
+   "texte": "Des créatures de la nuit arrivent avec l’orage et nous invitent à leur spectacle d’horreur. Elles disent être les envies que l’on cache derrière les bonnes manières. Il ne faut pas trop réfléchir, juste sortir et faire la fête. Tobias Sammet la décrit comme courte et légère. Il chante seul.",
+   "video": "SNEdqMFkXO4",
+   "video_type": "clip",
+   "liens": [
+    {
+     "element": "hdchar",
+     "statut": "n",
+     "note": "Les créatures le conduisent jusque dans nos rêves.",
+     "sources": [
+      "hd1",
+      "hdeli"
+     ]
+    }
+   ],
+   "sources": [
+    "hd1",
+    "hdbw",
+    "hdwp"
+   ]
+  },
+  {
+   "id": "here-be-dragons",
+   "titre": "Here Be Dragons",
+   "album": "herebedragons",
+   "no": 2,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "8:54",
+   "bref": "Un monde pour ceux qui dérangent",
+   "texte": "Quelqu’un est rejeté par sa ville, et on se sert de lui comme d’un jouet. Une voix l’appelle vers un autre monde, étrange et magique, où il peut être lui-même. On y croise une personne que l’on appelle « elle » et qui se sent garçon, un homme dont personne ne voit la peine et une femme qui ne parle plus. On y trouve aussi un « Moonflower Garden », un jardin dont le nom fait penser à l’album précédent. Geoff Tate chante avec Tobias Sammet.",
+   "video": "Ls46nq50VC0",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "hddrag",
+     "statut": "n",
+     "note": "C’est le titre de l’album. Dans la chanson, la phrase annonce un monde inconnu, où l’on ne sera pas seul.",
+     "sources": [
+      "hd2",
+      "hddra"
+     ]
+    },
+    {
+     "element": "hdalic",
+     "statut": "n",
+     "ok": "Allusion dans la chanson",
+     "note": "On entre dans cet autre monde par un terrier de lapin.",
+     "sources": [
+      "hd2",
+      "hdali"
+     ]
+    },
+    {
+     "element": "hdneff",
+     "statut": "n",
+     "note": "Ce bateau est cité parmi les choses étranges de ce monde.",
+     "sources": [
+      "hd2",
+      "hdnef"
+     ]
+    }
+   ],
+   "sources": [
+    "hd2",
+    "hdwp"
+   ]
+  },
+  {
+   "id": "the-moorlands-at-twilight",
+   "titre": "The Moorlands at Twilight",
+   "album": "herebedragons",
+   "no": 3,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "5:10",
+   "bref": "Seul dans la lande",
+   "texte": "Le soir tombe sur la lande, une plaine sauvage couverte de bruyère. Les arbres semblent vivants, et des ombres surveillent un passage. Le voyageur ne sait plus si ce qu’il voit est réel. C’est terrifiant et beau comme un conte de fées. Michael Kiske chante avec Tobias Sammet.",
+   "video": "mAVVYmq2M5I",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "hdbalv",
+     "statut": "c",
+     "ok": "Comparaison faite par le compositeur",
+     "note": "Tobias Sammet compare la chanson au Bal des vampires, pour son côté opéra et dessin animé. Il pense sans doute à la comédie musicale, mais il ne le précise pas.",
+     "sources": [
+      "hdlm",
+      "hdbal"
+     ]
+    }
+   ],
+   "sources": [
+    "hd3",
+    "hdbw",
+    "hdwp"
+   ]
+  },
+  {
+   "id": "the-witch",
+   "titre": "The Witch",
+   "album": "herebedragons",
+   "no": 4,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "4:15",
+   "bref": "Des cris dans le vent",
+   "texte": "Un matin gris de novembre, quelqu’un entend des pas sur les feuilles mortes, dans les champs. Il entend aussi des cris et des murmures, et il sent un fantôme le toucher. Il devient fou, mais il se répète que c’est une belle journée. Tommy Karevik, du groupe Kamelot, chante avec Tobias Sammet.",
+   "video": "yg-32mWU8_E",
+   "video_type": "clip",
+   "liens": [],
+   "sources": [
+    "hd4",
+    "hdum",
+    "hdwp"
+   ]
+  },
+  {
+   "id": "phantasmagoria",
+   "titre": "Phantasmagoria",
+   "album": "herebedragons",
+   "no": 5,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "3:42",
+   "bref": "Le maître des illusions",
+   "texte": "Un maître mystérieux présente un spectacle effrayant. Des formes sortent du noir et s’emparent des spectateurs, qui n’arrivent plus à détourner les yeux. Tobias Sammet fait le lien avec les réseaux sociaux, qui récompensent ce qui est négatif. Ronnie Atkins chante avec lui.",
+   "video": "tR43e-1Pujk",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "hdfant",
+     "statut": "g",
+     "note": "Tobias Sammet s’est inspiré de ces spectacles du 18e siècle.",
+     "sources": [
+      "hdlm",
+      "hdfan"
+     ]
+    },
+    {
+     "element": "hdabim",
+     "statut": "t",
+     "note": "La chanson reprend cette idée, et Tobias Sammet cite aussi la phrase en entretien, sans nommer Nietzsche.",
+     "sources": [
+      "hd5",
+      "hdlm",
+      "hdnie"
+     ]
+    }
+   ],
+   "sources": [
+    "hd5",
+    "hdlm",
+    "hdwp"
+   ]
+  },
+  {
+   "id": "bring-on-the-night",
+   "titre": "Bring on the Night",
+   "album": "herebedragons",
+   "no": 6,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "4:08",
+   "bref": "Un hommage à un ami",
+   "texte": "Des gens rejetés par le monde se rassemblent à la tombée du jour. Ils attendent la nuit, les étoiles et une musique venue du ciel. Tobias Sammet a écrit la chanson en une soirée, pour rendre hommage au groupe Magnum et à son guitariste, mort quelques mois plus tôt. Bob Catley, le chanteur de Magnum, chante avec lui.",
+   "video": "rzJwIuOalic",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "hdclar",
+     "statut": "g",
+     "note": "La chanson lui rend hommage. Les claviers imitent ceux de Magnum dans les années 1980.",
+     "sources": [
+      "hdbw",
+      "hdlm",
+      "hdcla"
+     ]
+    }
+   ],
+   "sources": [
+    "hd6",
+    "hdbw",
+    "hdwp"
+   ]
+  },
+  {
+   "id": "unleash-the-kraken",
+   "titre": "Unleash the Kraken",
+   "album": "herebedragons",
+   "no": 7,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "5:19",
+   "bref": "Libérer le monstre",
+   "texte": "Quelqu’un est seul et fait tout par habitude, comme un jouet mécanique. Une voix lui promet de le réparer et l’appelle à libérer le kraken, un monstre marin. Tobias Sammet dit que la chanson vient de la colère d’avoir été harcelé quand il était enfant. Il l’a changée en confiance en soi. Il chante seul.",
+   "video": "Zglh4UbYfL8",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "hdkrak",
+     "statut": "g",
+     "note": "Le kraken est la force que l’on a en soi. Tobias Sammet compare aussi son guitariste, Sascha Paeth, à une créature à huit bras.",
+     "sources": [
+      "hdbw",
+      "hdlm",
+      "hdkra"
+     ]
+    }
+   ],
+   "sources": [
+    "hd7",
+    "hdlm",
+    "hdwp"
+   ]
+  },
+  {
+   "id": "avalon",
+   "titre": "Avalon",
+   "album": "herebedragons",
+   "no": 8,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "5:36",
+   "bref": "Une île dans la brume",
+   "texte": "Un voyageur est debout sur une falaise, au-dessus de la mer. Une tour apparaît au loin dans la brume, portée par des fantômes, et l’appelle. On raconte que personne n’est jamais revenu de là-bas. Il peut choisir d’y aller quand même. Adrienne Cowan chante avec Tobias Sammet.",
+   "video": "muyRd1KHH34",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "hdaval",
+     "statut": "n",
+     "note": "C’est l’île mystérieuse où le voyageur peut aller.",
+     "sources": [
+      "hd8",
+      "hdava"
+     ]
+    },
+    {
+     "element": "hdcorn",
+     "statut": "g",
+     "note": "Tobias Sammet y a vu le brouillard avancer sur la mer. Sa photo est dans le livret de l’album.",
+     "sources": [
+      "hdlm",
+      "hdcor"
+     ]
+    }
+   ],
+   "sources": [
+    "hd8",
+    "hdlm",
+    "hdwp"
+   ]
+  },
+  {
+   "id": "against-the-wind",
+   "titre": "Against the Wind",
+   "album": "herebedragons",
+   "no": 9,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "4:42",
+   "bref": "À ma façon",
+   "texte": "Quelqu’un revient au bord de l’eau pour rallumer le feu qu’il avait en lui. Il refuse que les autres lui disent qui il doit être. Ceux qui n’aiment pas ce qu’il fait n’ont qu’à regarder ailleurs. Tobias Sammet y parle d’où il vient et de l’envie de rester soi-même. Kenny Leckremo, du groupe H.E.A.T., chante avec lui.",
+   "video": "xN-AAIYw3Fs",
+   "video_type": "video",
+   "liens": [
+    {
+     "element": "hdgraa",
+     "statut": "n",
+     "note": "La chanson parle d’une quête du Graal, où se mêlent l’orgueil et la haine.",
+     "sources": [
+      "hd9",
+      "hdgra"
+     ]
+    },
+    {
+     "element": "hdelys",
+     "statut": "n",
+     "note": "Ce paradis apparaît quand les étoiles se perdent dans la mer.",
+     "sources": [
+      "hd9",
+      "hdely"
+     ]
+    }
+   ],
+   "sources": [
+    "hd9",
+    "hdbw",
+    "hdlm",
+    "hdwp"
+   ]
+  },
+  {
+   "id": "everybodys-here-until-the-end",
+   "titre": "Everybody’s Here Until the End",
+   "album": "herebedragons",
+   "no": 10,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "5:22",
+   "bref": "Pour son père",
+   "texte": "Quelqu’un entre seul dans une pièce silencieuse et sent la présence d’une personne qu’il a perdue. Il allume une bougie et promet de prendre soin des autres, comme cette personne l’a fait pour lui. Tobias Sammet a dédié cette chanson à son père, mort douze ans plus tôt. Roy Khan, l’ancien chanteur de Kamelot, chante avec lui.",
+   "video": "Iboi5ezuFMk",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "hd10",
+    "hdlm",
+    "hdbw",
+    "hdwp"
+   ]
+  },
+  {
+   "id": "return-to-the-opera",
+   "titre": "Return to the Opera",
+   "album": "herebedragons",
+   "no": 11,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "4:41",
+   "bref": "Vous l’avez voulue, la voilà",
+   "texte": "Une chanson en plus, sur l’édition limitée. Des fans réclament une chanson comme au début d’Avantasia, et Tobias Sammet leur en fait une, avec humour. Il est 9 heures du soir, il doit finir vite, et il écrit en buvant du vin. Il cite Gabriel et Anna, de The Metal Opera, et glisse deux titres de ses vieilles chansons. Il a vraiment écrit celle-ci en une nuit. Il chante sans invité.",
+   "video": "dQr0YEDeTKk",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "hdbett",
+     "statut": "n",
+     "ok": "Betty Ford est nommée dans la chanson",
+     "note": "Il imagine un duo avec Betty Ford. Son nom est aussi celui de cette clinique : c’est peut-être une blague sur le vin qu’il boit.",
+     "sources": [
+      "hd11",
+      "hdfor"
+     ]
+    }
+   ],
+   "sources": [
+    "hd11",
+    "hdum",
+    "hdwp"
+   ]
+  },
   {
    "id": "welcome-to-the-shadows",
    "titre": "Welcome to the Shadows",
@@ -20029,6 +20579,186 @@ const DATA={
    "court": "Wikipédia",
    "titre": "Terre promise, Wikipédia",
    "url": "https://fr.wikipedia.org/wiki/Terre_promise",
+   "album": ""
+  },
+  "hdwp": {
+   "court": "Wikipédia (en)",
+   "titre": "Here Be Dragons : présentation de l’album, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Here_Be_Dragons_(Avantasia_album)",
+   "album": "herebedragons"
+  },
+  "hdlm": {
+   "court": "Lords of Metal (2025)",
+   "titre": "Entretien avec Tobias Sammet (Lords of Metal, 2025, en anglais)",
+   "url": "https://arrowlordsofmetal.nl/avantasia-interview-met-tobias-sammet-vocals-bass-keys/",
+   "album": "herebedragons"
+  },
+  "hdbw": {
+   "court": "BraveWords (2025)",
+   "titre": "Tobias Sammet présente ses chansons une par une (BraveWords, 2025, en anglais)",
+   "url": "https://bravewords.com/news/avantasias-tobias-sammet-on-new-track-unleash-the-kraken-old-school-not-modern/",
+   "album": "herebedragons"
+  },
+  "hdum": {
+   "court": "Ultimate Metal (2025)",
+   "titre": "Les commentaires de Tobias Sammet sur chaque chanson (Ultimate Metal, 2025, en anglais)",
+   "url": "https://ultimatemetal.com/threads/avantasia-here-be-dragons.1787607/",
+   "album": "herebedragons"
+  },
+  "hdbc": {
+   "court": "Bandcamp",
+   "titre": "Here Be Dragons : invités et durées (Bandcamp officiel, en anglais)",
+   "url": "https://avantasia.bandcamp.com/album/here-be-dragons",
+   "album": "herebedragons"
+  },
+  "hd1": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Creepshow (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-creepshow-283804",
+   "album": "herebedragons"
+  },
+  "hd2": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Here Be Dragons (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-here-be-dragons-283805",
+   "album": "herebedragons"
+  },
+  "hd3": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de The Moorlands at Twilight (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-the-moorlands-at-twilight-283806",
+   "album": "herebedragons"
+  },
+  "hd4": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de The Witch (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-the-witch-283807",
+   "album": "herebedragons"
+  },
+  "hd5": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Phantasmagoria (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-phantasmagoria-283808",
+   "album": "herebedragons"
+  },
+  "hd6": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Bring on the Night (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-bring-on-the-night-283809",
+   "album": "herebedragons"
+  },
+  "hd7": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Unleash the Kraken (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-unleash-the-kraken-283810",
+   "album": "herebedragons"
+  },
+  "hd8": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Avalon (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-avalon-283811",
+   "album": "herebedragons"
+  },
+  "hd9": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Against the Wind (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-against-the-wind-283812",
+   "album": "herebedragons"
+  },
+  "hd10": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Everybody’s Here Until the End (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-everybodys-here-until-the-end-283813",
+   "album": "herebedragons"
+  },
+  "hd11": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Return to the Opera (LyricsTranslate)",
+   "url": "https://lyricstranslate.com/en/avantasia-return-opera-lyrics",
+   "album": "herebedragons"
+  },
+  "hdeli": {
+   "court": "Bible",
+   "titre": "L’enlèvement d’Élie, deuxième livre des Rois, chapitre 2 (Bible Gateway, en anglais)",
+   "url": "https://www.biblegateway.com/verse/en/2%20Kings%202:11",
+   "album": "herebedragons"
+  },
+  "hddra": {
+   "court": "Wikipédia (en)",
+   "titre": "Here be dragons, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Here_be_dragons",
+   "album": ""
+  },
+  "hdali": {
+   "court": "Wikipédia",
+   "titre": "Les Aventures d’Alice au pays des merveilles, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Les_Aventures_d%27Alice_au_pays_des_merveilles",
+   "album": ""
+  },
+  "hdnef": {
+   "court": "Wikipédia (en)",
+   "titre": "Ship of fools, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Ship_of_fools",
+   "album": ""
+  },
+  "hdbal": {
+   "court": "Wikipédia",
+   "titre": "Le Bal des vampires, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Le_Bal_des_vampires_(com%C3%A9die_musicale)",
+   "album": ""
+  },
+  "hdfan": {
+   "court": "Wikipédia (en)",
+   "titre": "Phantasmagoria, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Phantasmagoria",
+   "album": ""
+  },
+  "hdnie": {
+   "court": "Wikipédia (en)",
+   "titre": "Beyond Good and Evil, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Beyond_Good_and_Evil",
+   "album": ""
+  },
+  "hdcla": {
+   "court": "Wikipédia (en)",
+   "titre": "Tony Clarkin, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Tony_Clarkin",
+   "album": ""
+  },
+  "hdkra": {
+   "court": "Wikipédia",
+   "titre": "Kraken, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Kraken",
+   "album": ""
+  },
+  "hdava": {
+   "court": "Wikipédia",
+   "titre": "Avalon, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Avalon",
+   "album": ""
+  },
+  "hdcor": {
+   "court": "Wikipédia",
+   "titre": "Cornouailles, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Cornouailles",
+   "album": ""
+  },
+  "hdgra": {
+   "court": "Wikipédia",
+   "titre": "Graal, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Graal",
+   "album": ""
+  },
+  "hdely": {
+   "court": "Wikipédia",
+   "titre": "Champs Élysées, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Champs_%C3%89lys%C3%A9es_(mythologie)",
+   "album": ""
+  },
+  "hdfor": {
+   "court": "Wikipédia (en)",
+   "titre": "Betty Ford Center, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Betty_Ford_Center",
    "album": ""
   }
  },

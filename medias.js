@@ -488,6 +488,54 @@ const IMAGES={
   "lic": "domaine public",
   "licurl": ""
  },
+ "charfeu": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Elijah_Taken_Up_in_a_Chariot_of_Fire_E11219.jpg/960px-Elijah_Taken_Up_in_a_Chariot_of_Fire_E11219.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Elijah_Taken_Up_in_a_Chariot_of_Fire_E11219.jpg",
+  "leg": "Élie emporté au ciel devant Élisée, tableau du 18e siècle",
+  "par": "Giuseppe Angeli",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "icidragons": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Lenox_Globe.png/960px-Lenox_Globe.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Lenox_Globe.png",
+  "leg": "Le globe de Hunt-Lenox, vers 1508",
+  "par": "New York Public Library",
+  "lic": "CC0",
+  "licurl": "https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "abime": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Nietzsche1882.jpg/960px-Nietzsche1882.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nietzsche1882.jpg",
+  "leg": "Friedrich Nietzsche en 1882",
+  "par": "Gustav-Adolf Schultze",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "kraken": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Histoire_naturelle%2C_g%C3%A9n%C3%A9rale_et_particuli%C3%A8re_des_mollusques_(6261008252).jpg/960px-Histoire_naturelle%2C_g%C3%A9n%C3%A9rale_et_particuli%C3%A8re_des_mollusques_(6261008252).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Histoire_naturelle,_générale_et_particulière_des_mollusques_(6261008252).jpg",
+  "leg": "Un poulpe géant attaque un bateau, gravure du début du 19e siècle",
+  "par": "Pierre Denys de Montfort",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "cornouailles": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Bedruthan_Steps_Cornwall_by_Kernow_Skies.jpg/960px-Bedruthan_Steps_Cornwall_by_Kernow_Skies.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bedruthan_Steps_Cornwall_by_Kernow_Skies.jpg",
+  "leg": "La côte à Bedruthan Steps, en Cornouailles",
+  "par": "Kernow Skies",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "champselysees": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/8/8c/The-waters-of-lethe-by-the-plains-of-elysium-1880.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The-waters-of-lethe-by-the-plains-of-elysium-1880.jpg",
+  "leg": "Des âmes au bord du fleuve Léthé, près des Champs Élysées, tableau de 1880",
+  "par": "John Roddam Spencer Stanhope",
+  "lic": "domaine public",
+  "licurl": ""
+ },
  "malleus": {
   "src": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Malleus_maleficarum,_K%C3%B6ln_1520,_Titelseite.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Malleus_maleficarum,_Köln_1520,_Titelseite.jpg",
@@ -1603,6 +1651,11 @@ const IMAGES={
 };
 // Vidéo officielle de l’album et image de la référence principale
 const YT={
+ "herebedragons": [
+  "SNEdqMFkXO4",
+  "icidragons",
+  "Le clip officiel de Creepshow."
+ ],
  "moonflower": [
   "pLZ_za4a-88",
   "fleurdelune",
