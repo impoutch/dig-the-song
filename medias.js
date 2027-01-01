@@ -776,6 +776,70 @@ const IMAGES={
   "lic": "CC BY 2.0",
   "licurl": "https://creativecommons.org/licenses/by/2.0"
  },
+ "ilouest": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/West_Mitten_Butte_-_Monument_Valley_Luca_Galuzzi_2007.jpg/960px-West_Mitten_Butte_-_Monument_Valley_Luca_Galuzzi_2007.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:West_Mitten_Butte_-_Monument_Valley_Luca_Galuzzi_2007.jpg",
+  "leg": "Monument Valley, où une partie du film a été tournée",
+  "par": "Luca Galuzzi",
+  "lic": "CC BY-SA 2.5",
+  "licurl": "https://creativecommons.org/licenses/by-sa/2.5"
+ },
+ "viergemarie": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/SASSOFERRATO_-_Virgen_rezando_(National_Gallery%2C_Londres%2C_1640-50).jpg/960px-SASSOFERRATO_-_Virgen_rezando_(National_Gallery%2C_Londres%2C_1640-50).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:SASSOFERRATO_-_Virgen_rezando_(National_Gallery,_Londres,_1640-50).jpg",
+  "leg": "La Vierge en prière, par Sassoferrato, 17e siècle",
+  "par": "Sassoferrato",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "peterpan": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Peter_Pan_statue%2C_Hyde_Park.jpg/960px-Peter_Pan_statue%2C_Hyde_Park.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Peter_Pan_statue,_Hyde_Park.jpg",
+  "leg": "Statue de Peter Pan, à Londres",
+  "par": "JRennocks",
+  "lic": "CC BY 4.0",
+  "licurl": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "saintgeorges": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Saint_George_and_the_Dragon_by_Paolo_Uccello_(London)_01.jpg/960px-Saint_George_and_the_Dragon_by_Paolo_Uccello_(London)_01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Saint_George_and_the_Dragon_by_Paolo_Uccello_(London)_01.jpg",
+  "leg": "Saint Georges et le dragon, par Paolo Uccello, 15e siècle",
+  "par": "Paolo Uccello",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "portobelloroad": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Portobello_Road_Market_c_1968_-_geograph.org.uk_-_2436004.jpg/960px-Portobello_Road_Market_c_1968_-_geograph.org.uk_-_2436004.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Portobello_Road_Market_c_1968_-_geograph.org.uk_-_2436004.jpg",
+  "leg": "Le marché de Portobello Road, vers 1968",
+  "par": "Peter Watt",
+  "lic": "CC BY-SA 2.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "belladone": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Atropa_belladonna_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-018.jpg/960px-Atropa_belladonna_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-018.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Atropa_belladonna_-_Köhler–s_Medizinal-Pflanzen-018.jpg",
+  "leg": "La belladone, planche de botanique du 19e siècle",
+  "par": "Franz Eugen Köhler",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "gipsymoth": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Gipsy_Moth_IV_at_Greenwich_(1986)_-_geograph.org.uk_-_2064164.jpg/960px-Gipsy_Moth_IV_at_Greenwich_(1986)_-_geograph.org.uk_-_2064164.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gipsy_Moth_IV_at_Greenwich_(1986)_-_geograph.org.uk_-_2064164.jpg",
+  "leg": "Le Gipsy Moth IV à Greenwich, en 1986",
+  "par": "Stanley Howe",
+  "lic": "CC BY-SA 2.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "cuttysark": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Cutty_Sark_Greenwich_89537.jpg/960px-Cutty_Sark_Greenwich_89537.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cutty_Sark_Greenwich_89537.jpg",
+  "leg": "Le Cutty Sark, la nuit",
+  "par": "Richard Toy",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
  "malleus": {
   "src": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Malleus_maleficarum,_K%C3%B6ln_1520,_Titelseite.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Malleus_maleficarum,_Köln_1520,_Titelseite.jpg",
@@ -1891,6 +1955,11 @@ const IMAGES={
 };
 // Vidéo officielle de l’album et image de la référence principale
 const YT={
+ "communique": [
+  "BlD6jCGVU4A",
+  "cuttysark",
+  "Le clip officiel de « Lady Writer »."
+ ],
  "direstraits1978": [
   "h0ffIJ7ZO4U",
   "dixieland",

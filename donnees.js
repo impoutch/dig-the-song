@@ -149,6 +149,17 @@ const DATA={
   }
  },
  "albums": {
+  "communique": {
+   "titre": "Communiqué",
+   "artiste": "direstraits",
+   "annee": 1979,
+   "info": "Deuxième album studio",
+   "couleur": "#5b8fb5",
+   "texte": "",
+   "sources": [
+    "cqwp"
+   ]
+  },
   "direstraits1978": {
    "titre": "Dire Straits",
    "artiste": "direstraits",
@@ -4368,6 +4379,138 @@ const DATA={
     "https://en.wikipedia.org/wiki/Evensong"
    ],
    "texte": "Une prière chantée en fin de journée dans les églises anglaises. Le chœur y chante des psaumes, des poèmes de la Bible."
+  },
+  "ilouest": {
+   "titre": "Il était une fois dans l’Ouest",
+   "genre": "Films",
+   "info": "Sergio Leone · 1968",
+   "mini": "Un des plus célèbres westerns. Un homme mystérieux, qui joue de l’harmonica, veut se venger d’un tueur. Autour d’eux, tout le monde se bat pour un terrain où doit passer le train. En anglais, le film s’appelle « Once Upon a Time in the West ».",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Il_%C3%A9tait_une_fois_dans_l%27Ouest"
+   ],
+   "texte": "Un des plus célèbres westerns. Un homme mystérieux, qui joue de l’harmonica, veut se venger d’un tueur. Autour d’eux, tout le monde se bat pour un terrain où doit passer le train. En anglais, le film s’appelle « Once Upon a Time in the West »."
+  },
+  "viergemarie": {
+   "titre": "La Vierge Marie",
+   "genre": "Croyances",
+   "info": "Christianisme",
+   "mini": "La mère de Jésus. Les catholiques et les orthodoxes la prient beaucoup et lui demandent de protéger les gens. On la voit dans des milliers de tableaux et de statues.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Marie_(m%C3%A8re_de_J%C3%A9sus)"
+   ],
+   "texte": "La mère de Jésus. Les catholiques et les orthodoxes la prient beaucoup et lui demandent de protéger les gens. On la voit dans des milliers de tableaux et de statues."
+  },
+  "yorkshirepost": {
+   "titre": "Le Yorkshire Evening Post",
+   "genre": "Objets",
+   "info": "Journal de Leeds · Angleterre",
+   "mini": "Le journal local de la ville de Leeds, dans le nord de l’Angleterre. Mark Knopfler y a travaillé comme jeune reporter, bien avant d’être célèbre.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Yorkshire_Evening_Post"
+   ],
+   "texte": "Le journal local de la ville de Leeds, dans le nord de l’Angleterre. Mark Knopfler y a travaillé comme jeune reporter, bien avant d’être célèbre."
+  },
+  "marinawarner": {
+   "titre": "Marina Warner",
+   "genre": "Personnes",
+   "info": "Écrivaine britannique née en 1946",
+   "mini": "Elle écrit sur les mythes et les contes. En 1976, elle publie un livre qui raconte comment la Vierge Marie est devenue si importante au fil des siècles.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Marina_Warner"
+   ],
+   "texte": "Elle écrit sur les mythes et les contes. En 1976, elle publie un livre qui raconte comment la Vierge Marie est devenue si importante au fil des siècles."
+  },
+  "peterpan": {
+   "titre": "Peter Pan",
+   "genre": "Théâtre",
+   "info": "J. M. Barrie · 1904",
+   "mini": "Le garçon qui ne veut pas grandir. Il sait voler. Une nuit, il emmène Wendy et ses frères au Pays imaginaire, où il se bat contre le capitaine Crochet.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Peter_Pan"
+   ],
+   "texte": "Le garçon qui ne veut pas grandir. Il sait voler. Une nuit, il emmène Wendy et ses frères au Pays imaginaire, où il se bat contre le capitaine Crochet."
+  },
+  "saintgeorges": {
+   "titre": "Saint Georges et le dragon",
+   "genre": "Croyances",
+   "info": "Légende chrétienne du Moyen Âge",
+   "mini": "Un dragon terrorise une ville et va dévorer la fille du roi. Le chevalier Georges arrive à cheval et le bat. Georges est le saint patron de l’Angleterre.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Georges_de_Lydda"
+   ],
+   "texte": "Un dragon terrorise une ville et va dévorer la fille du roi. Le chevalier Georges arrive à cheval et le bat. Georges est le saint patron de l’Angleterre."
+  },
+  "cielrouge": {
+   "titre": "« Red sky at night, shepherd’s delight »",
+   "genre": "Langues",
+   "info": "Dicton anglais sur la météo",
+   "mini": "En français : ciel rouge le soir, le berger est content. Un ciel rouge au coucher du soleil annonce souvent du beau temps pour le lendemain, en Angleterre par exemple. L’idée est déjà dans la Bible.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Red_sky_at_morning"
+   ],
+   "texte": "En français : ciel rouge le soir, le berger est content. Un ciel rouge au coucher du soleil annonce souvent du beau temps pour le lendemain, en Angleterre par exemple. L’idée est déjà dans la Bible."
+  },
+  "portobelloroad": {
+   "titre": "Portobello Road",
+   "genre": "Lieux",
+   "info": "Notting Hill · Londres",
+   "mini": "Une longue rue de Londres, connue pour son grand marché. Le samedi, les gens y viennent surtout pour les antiquités.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Portobello_Road"
+   ],
+   "texte": "Une longue rue de Londres, connue pour son grand marché. Le samedi, les gens y viennent surtout pour les antiquités."
+  },
+  "belladone": {
+   "titre": "La belladone",
+   "genre": "Sciences",
+   "info": "Plante très toxique",
+   "mini": "Une plante dont les baies noires ressemblent à des cerises, mais qui sont un poison dangereux. Son nom vient de l’italien « bella donna », qui veut dire « belle dame ».",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Atropa_belladonna"
+   ],
+   "texte": "Une plante dont les baies noires ressemblent à des cerises, mais qui sont un poison dangereux. Son nom vient de l’italien « bella donna », qui veut dire « belle dame »."
+  },
+  "englishrose": {
+   "titre": "« English rose »",
+   "genre": "Langues",
+   "info": "Expression anglaise",
+   "mini": "En français : une rose anglaise. On le dit d’une femme anglaise à la beauté naturelle.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/English_rose_(epithet)"
+   ],
+   "texte": "En français : une rose anglaise. On le dit d’une femme anglaise à la beauté naturelle."
+  },
+  "gipsymoth": {
+   "titre": "Le Gipsy Moth IV",
+   "genre": "Objets",
+   "info": "Voilier de Francis Chichester · 1966",
+   "mini": "Le bateau avec lequel Francis Chichester a fait le tour du monde tout seul, en s’arrêtant une seule fois. Il avait 65 ans à l’arrivée, en 1967. La reine l’a fait chevalier. Le voilier a ensuite été exposé à Greenwich, à Londres.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Gipsy_Moth_IV"
+   ],
+   "texte": "Le bateau avec lequel Francis Chichester a fait le tour du monde tout seul, en s’arrêtant une seule fois. Il avait 65 ans à l’arrivée, en 1967. La reine l’a fait chevalier. Le voilier a ensuite été exposé à Greenwich, à Londres."
+  },
+  "cuttysark": {
+   "titre": "Le Cutty Sark",
+   "genre": "Objets",
+   "info": "Grand voilier · 1869",
+   "mini": "Un des voiliers les plus rapides de son époque. Il transportait du thé depuis la Chine, puis de la laine depuis l’Australie. C’est aujourd’hui un musée, posé au sec à Greenwich, à Londres.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Cutty_Sark"
+   ],
+   "texte": "Un des voiliers les plus rapides de son époque. Il transportait du thé depuis la Chine, puis de la laine depuis l’Australie. C’est aujourd’hui un musée, posé au sec à Greenwich, à Londres."
   }
  },
  "elements": {
@@ -7063,9 +7206,399 @@ const DATA={
    "groupe": "Croyance",
    "role": "La cloche que personne n’écoute",
    "reference": "evensong"
+  },
+  "cqoues": {
+   "nom": "Il était une fois dans l’Ouest",
+   "type": "film de Sergio Leone",
+   "groupe": "Film",
+   "role": "Le titre de la chanson",
+   "reference": "ilouest"
+  },
+  "cqmari": {
+   "nom": "La Vierge Marie",
+   "type": "mère de Jésus",
+   "groupe": "Croyance",
+   "role": "Celle que l’on prie",
+   "reference": "viergemarie"
+  },
+  "cqyork": {
+   "nom": "Le Yorkshire Evening Post",
+   "type": "journal de Leeds",
+   "groupe": "Objet",
+   "role": "L’ancien métier du parolier",
+   "reference": "yorkshirepost"
+  },
+  "cqwarn": {
+   "nom": "Marina Warner",
+   "type": "écrivaine",
+   "groupe": "Personnage",
+   "role": "La femme à la télé",
+   "reference": "marinawarner"
+  },
+  "cqpete": {
+   "nom": "Peter Pan",
+   "type": "personnage de théâtre",
+   "groupe": "Personnage",
+   "role": "La lune",
+   "reference": "peterpan"
+  },
+  "cqgeor": {
+   "nom": "Saint Georges et le dragon",
+   "type": "légende",
+   "groupe": "Mythe",
+   "role": "Le chevalier vainqueur",
+   "reference": "saintgeorges"
+  },
+  "cqciel": {
+   "nom": "« Red sky at night, shepherd’s delight »",
+   "type": "dicton",
+   "groupe": "Culture",
+   "role": "Le ciel du soir",
+   "reference": "cielrouge"
+  },
+  "cqport": {
+   "nom": "Portobello Road",
+   "type": "rue et marché de Londres",
+   "groupe": "Lieu",
+   "role": "Le décor",
+   "reference": "portobelloroad"
+  },
+  "cqbell": {
+   "nom": "La belladone",
+   "type": "plante toxique",
+   "groupe": "Science",
+   "role": "Le nom de l’héroïne",
+   "reference": "belladone"
+  },
+  "cqrose": {
+   "nom": "« English rose »",
+   "type": "expression anglaise",
+   "groupe": "Culture",
+   "role": "Ce qu’elle n’est pas",
+   "reference": "englishrose"
+  },
+  "cqgips": {
+   "nom": "Le Gipsy Moth IV",
+   "type": "voilier",
+   "groupe": "Objet",
+   "role": "Le petit bateau",
+   "reference": "gipsymoth"
+  },
+  "cqcutt": {
+   "nom": "Le Cutty Sark",
+   "type": "grand voilier",
+   "groupe": "Objet",
+   "role": "Le décor de la nuit",
+   "reference": "cuttysark"
+  },
+  "cqrule": {
+   "nom": "« Rule, Britannia! »",
+   "type": "chant patriotique",
+   "groupe": "Musique",
+   "role": "La phrase retournée",
+   "reference": "rulebritannia"
   }
  },
  "chansons": [
+  {
+   "id": "once-upon-a-time-in-the-west",
+   "titre": "Once Upon a Time in the West",
+   "album": "communique",
+   "no": 1,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "5:24",
+   "bref": "La ville, c’est le Far West",
+   "texte": "Des gens conduisent n’importe comment et font peur aux piétons. Les innocents sont en danger, et même le héros peut prendre une balle. Le monde d’aujourd’hui ressemble à un western, et rester sans rien faire ne protège personne.",
+   "video": "oBP1tSgyluI",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "cqoues",
+     "statut": "t",
+     "ok": "Même titre, clin d’œil probable",
+     "note": "C’est exactement le titre anglais du film. L’histoire de la chanson est différente.",
+     "sources": [
+      "cqpar",
+      "cqoue"
+     ]
+    },
+    {
+     "element": "cqmari",
+     "statut": "n",
+     "note": "Le chanteur lui crie que ses enfants se font massacrer.",
+     "sources": [
+      "cqpar",
+      "cqmar"
+     ]
+    }
+   ],
+   "sources": [
+    "cqpar",
+    "cqwp"
+   ]
+  },
+  {
+   "id": "news",
+   "titre": "News",
+   "album": "communique",
+   "no": 2,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "4:11",
+   "bref": "Une ligne dans le journal",
+   "texte": "Un homme têtu vit trop vite et prend tous les risques. Sa femme le supplie d’arrêter, mais il ne l’écoute pas. À la fin, il ne reste de lui qu’une ligne dans le journal. Selon Songfacts, c’est l’histoire d’un motard qui meurt dans un accident.",
+   "video": "_KWwvI83-fI",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "cqpar",
+    "cqnew",
+    "cqwp"
+   ]
+  },
+  {
+   "id": "where-do-you-think-youre-going",
+   "titre": "Where Do You Think You’re Going?",
+   "album": "communique",
+   "no": 3,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "3:50",
+   "bref": "Ne pars pas",
+   "texte": "Une femme est sur le point de partir. L’homme lui demande où elle pense aller comme ça, et il insiste pour qu’elle reste avec lui. Il dit pourtant qu’il aime la savoir libre. Il répète qu’il ne plaisante plus.",
+   "video": "LROnjfhnZMo",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "cqpar",
+    "cqwp"
+   ]
+  },
+  {
+   "id": "communique",
+   "titre": "Communiqué",
+   "album": "communique",
+   "no": 4,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "5:49",
+   "bref": "La chasse aux rumeurs",
+   "texte": "Un homme connu refuse de parler aux journalistes. On raconte qu’il fréquente la femme d’un autre. On le signale à l’aéroport, puis à la gare. Il finira bien par publier un communiqué, c’est-à-dire une annonce officielle pour la presse.",
+   "video": "Pwsw1Jim-zk",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "cqyork",
+     "statut": "s",
+     "ok": "Lien fait par Songfacts",
+     "note": "Mark Knopfler connaît bien ce métier : il a été reporter dans ce journal. Selon Michael Oldfield, auteur d’un livre sur le groupe, la chanson est pleine d’expressions de journalistes.",
+     "sources": [
+      "cqcom",
+      "cqyor"
+     ]
+    }
+   ],
+   "sources": [
+    "cqpar",
+    "cqcom",
+    "cqwp"
+   ]
+  },
+  {
+   "id": "lady-writer",
+   "titre": "Lady Writer",
+   "album": "communique",
+   "no": 5,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "3:43",
+   "bref": "L’écrivaine à la télé",
+   "texte": "Un homme voit une écrivaine à la télévision. Elle ressemble beaucoup à une femme qu’il a aimée, et tous ses souvenirs reviennent, même les mauvais. Mais la ressemblance est seulement physique : l’autre ne lisait jamais de livres.",
+   "video": "BlD6jCGVU4A",
+   "video_type": "clip",
+   "liens": [
+    {
+     "element": "cqwarn",
+     "statut": "s",
+     "ok": "Selon une biographie du groupe",
+     "note": "La chanson ne la nomme pas. Selon une biographie du groupe, Mark Knopfler l’a vue dans une émission. Interrogée par le magazine Time, elle a répondu en riant qu’elle supposait que c’était elle.",
+     "sources": [
+      "cqlad",
+      "cqtim"
+     ]
+    },
+    {
+     "element": "cqmari",
+     "statut": "n",
+     "note": "C’est le sujet dont l’écrivaine parle à la télé. C’est aussi le sujet du livre de Marina Warner.",
+     "sources": [
+      "cqpar",
+      "cqlad"
+     ]
+    }
+   ],
+   "sources": [
+    "cqpar",
+    "cqlad",
+    "cqwp"
+   ]
+  },
+  {
+   "id": "angel-of-mercy",
+   "titre": "Angel of Mercy",
+   "album": "communique",
+   "no": 6,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "4:32",
+   "bref": "La récompense du chevalier",
+   "texte": "Un homme se prend pour un chevalier. Il a gagné son combat, il est prêt à abandonner son épée et il demande sa récompense à la femme qu’il aime. Il l’appelle son ange et veut passer la nuit avec elle.",
+   "video": "qXsDfUEsYVA",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "cqgeor",
+     "statut": "m",
+     "ok": "Même idée, allusion probable",
+     "note": "Il se vante d’avoir battu le dragon à midi. C’est le combat de cette légende, mais le nom de Georges n’est pas dans la chanson.",
+     "sources": [
+      "cqpar",
+      "cqgeo"
+     ]
+    },
+    {
+     "element": "cqpete",
+     "statut": "n",
+     "note": "Il voit dans le ciel une lune à la Peter Pan.",
+     "sources": [
+      "cqpar",
+      "cqpet"
+     ]
+    },
+    {
+     "element": "cqciel",
+     "statut": "t",
+     "ok": "Mêmes mots que le dicton",
+     "note": "Il reprend les derniers mots du dicton pour décrire le ciel du soir.",
+     "sources": [
+      "cqpar",
+      "cqsky"
+     ]
+    }
+   ],
+   "sources": [
+    "cqpar",
+    "cqwp"
+   ]
+  },
+  {
+   "id": "portobello-belle",
+   "titre": "Portobello Belle",
+   "album": "communique",
+   "no": 7,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "4:29",
+   "bref": "La belle du marché",
+   "texte": "Une femme se promène dans un marché de Londres, au milieu des vendeurs et des vieux vêtements. Une perruche crie, un aveugle chante une chanson irlandaise et on entend du reggae. Il y a même un rhinocéros sur un camion. Elle est libre et coriace, et elle n’a besoin de personne pour la sauver.",
+   "video": "uzRdFVSBMP0",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "cqport",
+     "statut": "n",
+     "note": "C’est la rue du titre. La chanson décrit son marché.",
+     "sources": [
+      "cqpar",
+      "cqpor",
+      "cqroa"
+     ]
+    },
+    {
+     "element": "cqbell",
+     "statut": "n",
+     "note": "L’héroïne est appelée « Bella Donna », comme la plante. C’est une « belle dame », et on précise qu’elle n’est pas une fleur de jardin.",
+     "sources": [
+      "cqpar",
+      "cqbel"
+     ]
+    },
+    {
+     "element": "cqrose",
+     "statut": "n",
+     "note": "Elle se croit coriace, et la chanson dit qu’elle n’a rien d’une rose anglaise.",
+     "sources": [
+      "cqpar",
+      "cqros"
+     ]
+    }
+   ],
+   "sources": [
+    "cqpar",
+    "cqpor",
+    "cqwp"
+   ]
+  },
+  {
+   "id": "single-handed-sailor",
+   "titre": "Single-Handed Sailor",
+   "album": "communique",
+   "no": 8,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "4:42",
+   "bref": "Le marin solitaire",
+   "texte": "Il est deux heures du matin au bord de la Tamise, à Londres. Un petit voilier célèbre est coincé au sec, à côté d’un grand. La nuit, en imagination, le marin solitaire repart en mer.",
+   "video": "vPS_hYKSJGE",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "cqgips",
+     "statut": "n",
+     "note": "La chanson ne nomme pas le marin, mais elle nomme son bateau. Selon Songfacts, c’est un hommage à Francis Chichester. Son voilier était exposé à côté du Cutty Sark.",
+     "sources": [
+      "cqsai",
+      "cqgip",
+      "cqpar"
+     ]
+    },
+    {
+     "element": "cqcutt",
+     "statut": "n",
+     "note": "Le vent souffle autour de lui pendant que le marin s’en va.",
+     "sources": [
+      "cqpar",
+      "cqcut"
+     ]
+    },
+    {
+     "element": "cqrule",
+     "statut": "m",
+     "ok": "Phrase retournée, allusion probable",
+     "note": "Ce vieux chant demande à la Grande-Bretagne de régner sur les vagues. Ici, au contraire, personne ne règne sur elles.",
+     "sources": [
+      "cqpar",
+      "cqrul"
+     ]
+    }
+   ],
+   "sources": [
+    "cqpar",
+    "cqsai",
+    "cqwp"
+   ]
+  },
+  {
+   "id": "follow-me-home",
+   "titre": "Follow Me Home",
+   "album": "communique",
+   "no": 9,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "5:51",
+   "bref": "Une fête, puis une invitation",
+   "texte": "C’est la fête. On mange, on boit du vin, la cloche sonne et un prêtre crie. Un homme n’a pas besoin de prêtre : il invite une femme à le suivre chez lui. Selon Songfacts, la chanson vient d’un souvenir de Mark Knopfler, avec une fille, sur une île.",
+   "video": "CvIfkGZfvog",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "cqpar",
+    "cqfol",
+    "cqwp"
+   ]
+  },
   {
    "id": "down-to-the-waterline",
    "titre": "Down to the Waterline",
@@ -23968,6 +24501,132 @@ const DATA={
    "court": "Wikipédia",
    "titre": "Ted Hughes, Wikipédia",
    "url": "https://fr.wikipedia.org/wiki/Ted_Hughes",
+   "album": ""
+  },
+  "cqwp": {
+   "court": "Wikipédia (en)",
+   "titre": "Communiqué : présentation de l’album, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Communiqu%C3%A9_(Dire_Straits_album)",
+   "album": "communique"
+  },
+  "cqpar": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de l’album (dire-straits.org)",
+   "url": "https://dire-straits.org/Lyrics_Communique.html",
+   "album": "communique"
+  },
+  "cqnew": {
+   "court": "Songfacts",
+   "titre": "News, Songfacts (en anglais)",
+   "url": "https://www.songfacts.com/facts/dire-straits/news",
+   "album": "communique"
+  },
+  "cqcom": {
+   "court": "Songfacts",
+   "titre": "Communiqué, Songfacts (en anglais)",
+   "url": "https://www.songfacts.com/facts/dire-straits/communique",
+   "album": "communique"
+  },
+  "cqlad": {
+   "court": "Songfacts",
+   "titre": "Lady Writer, Songfacts (en anglais)",
+   "url": "https://www.songfacts.com/facts/dire-straits/lady-writer",
+   "album": "communique"
+  },
+  "cqpor": {
+   "court": "Songfacts",
+   "titre": "Portobello Belle, Songfacts (en anglais)",
+   "url": "https://www.songfacts.com/facts/dire-straits/portobello-belle",
+   "album": "communique"
+  },
+  "cqsai": {
+   "court": "Songfacts",
+   "titre": "Single-Handed Sailor, Songfacts (en anglais)",
+   "url": "https://www.songfacts.com/facts/dire-straits/single-handed-sailor",
+   "album": "communique"
+  },
+  "cqfol": {
+   "court": "Songfacts",
+   "titre": "Follow Me Home, Songfacts (en anglais)",
+   "url": "https://www.songfacts.com/facts/dire-straits/follow-me-home",
+   "album": "communique"
+  },
+  "cqtim": {
+   "court": "Time",
+   "titre": "Marina Warner parle de « Lady Writer » (Time, en anglais)",
+   "url": "https://time.com/archive/6735444/books-boo-scared-yet",
+   "album": "communique"
+  },
+  "cqoue": {
+   "court": "Wikipédia",
+   "titre": "Il était une fois dans l’Ouest, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Il_%C3%A9tait_une_fois_dans_l%27Ouest",
+   "album": ""
+  },
+  "cqmar": {
+   "court": "Wikipédia",
+   "titre": "Marie, mère de Jésus, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Marie_(m%C3%A8re_de_J%C3%A9sus)",
+   "album": ""
+  },
+  "cqyor": {
+   "court": "Wikipédia (en)",
+   "titre": "Yorkshire Evening Post, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Yorkshire_Evening_Post",
+   "album": ""
+  },
+  "cqpet": {
+   "court": "Wikipédia",
+   "titre": "Peter Pan, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Peter_Pan",
+   "album": ""
+  },
+  "cqgeo": {
+   "court": "Wikipédia",
+   "titre": "Georges de Lydda, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Georges_de_Lydda",
+   "album": ""
+  },
+  "cqsky": {
+   "court": "Wikipédia (en)",
+   "titre": "Red sky at morning, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Red_sky_at_morning",
+   "album": ""
+  },
+  "cqroa": {
+   "court": "Wikipédia",
+   "titre": "Portobello Road, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Portobello_Road",
+   "album": ""
+  },
+  "cqbel": {
+   "court": "Wikipédia",
+   "titre": "Belladone, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Atropa_belladonna",
+   "album": ""
+  },
+  "cqros": {
+   "court": "Wikipédia (en)",
+   "titre": "English rose, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/English_rose_(epithet)",
+   "album": ""
+  },
+  "cqgip": {
+   "court": "Wikipédia (en)",
+   "titre": "Gipsy Moth IV, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Gipsy_Moth_IV",
+   "album": ""
+  },
+  "cqcut": {
+   "court": "Wikipédia",
+   "titre": "Cutty Sark, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Cutty_Sark",
+   "album": ""
+  },
+  "cqrul": {
+   "court": "Wikipédia (en)",
+   "titre": "Rule, Britannia!, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Rule,_Britannia!",
    "album": ""
   }
  },
