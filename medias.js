@@ -972,9 +972,9 @@ const IMAGES={
 // Vidéo officielle de l’album et image de la référence principale
 const YT={
  "rescue": [
-  "Syd4BjKu6i8?playlist=AbYNgyj1UXM,xCQmJL01Voc",
+  "AbYNgyj1UXM?playlist=xCQmJL01Voc",
   "etapesdeuil",
-  "Les clips de The “I” Inside, Brand New Me et Gone Too Soon."
+  "Les clips de Brand New Me et de Gone Too Soon."
  ],
  "origins": [
   "DzuBg6FJH34",
