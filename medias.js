@@ -16,6 +16,142 @@ const IMAGES={
   "lic": "domaine public",
   "licurl": ""
  },
+ "malleus": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Malleus_maleficarum,_K%C3%B6ln_1520,_Titelseite.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Malleus_maleficarum,_Köln_1520,_Titelseite.jpg",
+  "leg": "La page de titre du livre, édition de Cologne, 1520",
+  "par": "Auteur inconnu",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "processorcieres": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Zeitung_Derenburg_1555_crop.jpg/960px-Zeitung_Derenburg_1555_crop.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zeitung_Derenburg_1555_crop.jpg",
+  "leg": "Une feuille de nouvelles allemande de 1555 sur un procès de sorcières",
+  "par": "Auteur inconnu",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "dominicains": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Toulouse_Couvent_des_Jacobins_%C3%89glise_Int%C3%A9rieure_Vo%C3%BBte_2.jpg/960px-Toulouse_Couvent_des_Jacobins_%C3%89glise_Int%C3%A9rieure_Vo%C3%BBte_2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Toulouse_Couvent_des_Jacobins_Église_Intérieure_Voûte_2.jpg",
+  "leg": "L’église des dominicains de Toulouse, la ville où l’ordre est né",
+  "par": "Zairon",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "bicken": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Heinrich_Franz_Schalck_Mainz_Domansicht_vom_Marktplatz_her.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Heinrich_Franz_Schalck_Mainz_Domansicht_vom_Marktplatz_her.jpg",
+  "leg": "La cathédrale de Mayence",
+  "par": "Heinrich Franz Schalck",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "clement8": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Saint_Peter%27s_Basilica_facade,_Rome,_Italy.jpg/960px-Saint_Peter%27s_Basilica_facade,_Rome,_Italy.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Saint_Peter's_Basilica_facade,_Rome,_Italy.jpg",
+  "leg": "La basilique Saint-Pierre, au Vatican",
+  "par": "Jebulon",
+  "lic": "CC0",
+  "licurl": "https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "druides": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/a/ab/No%C3%ABl_Hall%C3%A9_(1711-1781)_-_A_Druids%27_Ceremony_-_NG_2558_-_National_Galleries_of_Scotland.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Noël_Hallé_(1711-1781)_-_A_Druids'_Ceremony_-_NG_2558_-_National_Galleries_of_Scotland.jpg",
+  "leg": "Une cérémonie de druides, imaginée au 18e siècle",
+  "par": "Noël Hallé",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "cerclespierres": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Castlerigg_Stone_Circle_with_Latrigg_behind.jpg/960px-Castlerigg_Stone_Circle_with_Latrigg_behind.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Castlerigg_Stone_Circle_with_Latrigg_behind.jpg",
+  "leg": "Le cercle de pierres de Castlerigg, en Angleterre",
+  "par": "Dominic Nelson",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "avalon": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Day_breaks_from_the_Tor_-_geograph.org.uk_-_7730441.jpg/960px-Day_breaks_from_the_Tor_-_geograph.org.uk_-_7730441.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Day_breaks_from_the_Tor_-_geograph.org.uk_-_7730441.jpg",
+  "leg": "Le jour se lève sur Glastonbury, que la légende associe à Avalon",
+  "par": "Neil Owen",
+  "lic": "CC BY-SA 2.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "gnose": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/6/61/Nag_Hammadi_Codex_V_17.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Nag_Hammadi_Codex_V_17.png",
+  "leg": "Une page des manuscrits gnostiques de Nag Hammadi, en Égypte",
+  "par": "Auteur inconnu",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "elfesnains": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/9/97/%C3%84ngs%C3%A4lvor_-_Nils_Blomm%C3%A9r_1850.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ängsälvor_-_Nils_Blommér_1850.jpg",
+  "leg": "Des elfes dans une prairie",
+  "par": "Nils Blommér",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "hades": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/6/67/Hades_with_cerberus.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hades_with_cerberus.jpg",
+  "leg": "Hadès et son chien Cerbère",
+  "par": "Mark Zamoyski",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "mammon": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/The_worship_of_Mammon.jpg/960px-The_worship_of_Mammon.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_worship_of_Mammon.jpg",
+  "leg": "L’Adoration de Mammon",
+  "par": "Evelyn De Morgan",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "horeb": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Mount_Sinai_Egypt.jpg/960px-Mount_Sinai_Egypt.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mount_Sinai_Egypt.jpg",
+  "leg": "Le mont Sinaï, en Égypte",
+  "par": "Tamerlan",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "signedecroix": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Altar_crucifix,_St_Joseph%27s,_Takapuna.jpg/960px-Altar_crucifix,_St_Joseph%27s,_Takapuna.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Altar_crucifix,_St_Joseph's,_Takapuna.jpg",
+  "leg": "Une croix sur un autel (image d’ambiance)",
+  "par": "Bjankuloski06",
+  "lic": "CC BY 4.0",
+  "licurl": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "catacombes": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Catacombe_di_San_Callisto_-_panoramio.jpg/960px-Catacombe_di_San_Callisto_-_panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Catacombe_di_San_Callisto_-_panoramio.jpg",
+  "leg": "Les catacombes de Saint-Calixte, à Rome",
+  "par": "Mister No",
+  "lic": "CC BY 3.0",
+  "licurl": "https://creativecommons.org/licenses/by/3.0"
+ },
+ "kosovo": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Mitrovica_Bridge_1.JPG/960px-Mitrovica_Bridge_1.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Mitrovica_Bridge_1.JPG",
+  "leg": "Le pont de Mitrovica, au Kosovo",
+  "par": "Julian Nyča",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "kingdomedguy": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Crown_of_the_Holy_Roman_Empire_(Heraldry).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Crown_of_the_Holy_Roman_Empire_(Heraldry).jpg",
+  "leg": "Une couronne (image d’ambiance)",
+  "par": "Hugo Gerard Ströhl",
+  "lic": "CC0",
+  "licurl": "https://creativecommons.org/publicdomain/zero/1.0/"
+ },
  "shawadawa": {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/190_Red-and-green_macaw_flying_in_Chapada_dos_Guimar%C3%A3es_National_Park_Photo_by_Giles_Laurent.jpg/960px-190_Red-and-green_macaw_flying_in_Chapada_dos_Guimar%C3%A3es_National_Park_Photo_by_Giles_Laurent.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:190_Red-and-green_macaw_flying_in_Chapada_dos_Guimarães_National_Park_Photo_by_Giles_Laurent.jpg",
@@ -995,6 +1131,11 @@ const IMAGES={
 };
 // Vidéo officielle de l’album et image de la référence principale
 const YT={
+ "metalopera": [
+  "JumE_BqD_7o",
+  "malleus",
+  "La piste officielle de Reach Out for the Light. YouTube la bloque dans certains pays."
+ ],
  "whenforever": [
   "0xddGIPHENI",
   "chamanisme",

@@ -130,9 +130,39 @@ const DATA={
      "note": "En anglais"
     }
    ]
+  },
+  "avantasia": {
+   "nom": "Avantasia",
+   "info": "Metal opera · Allemagne",
+   "liens": [
+    {
+     "titre": "Chaîne officielle d’Avantasia",
+     "url": "https://www.youtube.com/channel/UCNEStAEX0fKYbZIXTAW8Juw",
+     "note": "Sur YouTube"
+    },
+    {
+     "titre": "Avantasia, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Avantasia",
+     "note": "En français"
+    }
+   ]
   }
  },
  "albums": {
+  "metalopera": {
+   "titre": "The Metal Opera",
+   "artiste": "avantasia",
+   "annee": 2001,
+   "info": "Premier album studio",
+   "couleur": "#b5872c",
+   "texte": "Mayence, en Allemagne, en 1602. Gabriel Laymann, un jeune religieux débutant, participe à la chasse aux sorcières. Puis il découvre qu’Anna, sa sœur par alliance, est accusée elle aussi. Il lit un livre interdit et finit en prison, où un druide, Lugaid, lui parle d’un autre monde : Avantasia. Chaque personnage a son chanteur : Tobias Sammet est Gabriel, Michael Kiske, ancien chanteur de Helloween, est Lugaid et Andre Matos est l’elfe Elderane. Sammet dit s’être servi de cette époque pour parler de la nôtre. L’histoire continue sur un deuxième album.",
+   "sources": [
+    "avde",
+    "avwp",
+    "avwd",
+    "avbw"
+   ]
+  },
   "whenforever": {
    "titre": "When Forever Comes",
    "artiste": "shaman",
@@ -2364,6 +2394,193 @@ const DATA={
     "#album-ritual"
    ],
    "texte": "Le disque qui a lancé le groupe, avec Andre Matos au chant. Il parle de chamanisme et des croyances de nombreux peuples."
+  },
+  "malleus": {
+   "titre": "Malleus Maleficarum",
+   "genre": "Textes sacrés",
+   "info": "Heinrich Kramer · vers 1486",
+   "mini": "« Le Marteau des sorcières », en latin. Ce livre écrit par un religieux dominicain explique comment repérer, juger et torturer les personnes accusées de sorcellerie. Il a été réimprimé pendant près de deux siècles.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Malleus_Maleficarum"
+   ],
+   "texte": "« Le Marteau des sorcières », en latin. Ce livre écrit par un religieux dominicain explique comment repérer, juger et torturer les personnes accusées de sorcellerie. Il a été réimprimé pendant près de deux siècles."
+  },
+  "processorcieres": {
+   "titre": "Les procès de sorcières de Fulda et de Mayence",
+   "genre": "Événements",
+   "info": "Allemagne · 16e et 17e siècles",
+   "mini": "À cette époque, des milliers de personnes accusées de sorcellerie sont exécutées dans les régions allemandes, surtout des femmes. Rien qu’à Fulda, environ 250 personnes meurent entre 1603 et 1606.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Fulda_witch_trials"
+   ],
+   "texte": "À cette époque, des milliers de personnes accusées de sorcellerie sont exécutées dans les régions allemandes, surtout des femmes. Rien qu’à Fulda, environ 250 personnes meurent entre 1603 et 1606."
+  },
+  "dominicains": {
+   "titre": "Les dominicains",
+   "genre": "Croyances",
+   "info": "Ordre religieux catholique · 1215",
+   "mini": "Des religieux qui vivent en communauté et voyagent pour prêcher. Saint Dominique a fondé leur ordre à Toulouse. Au 13e siècle, le pape leur confie l’Inquisition, le tribunal de l’Église qui juge ceux qui s’écartent de la foi.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Ordre_des_Pr%C3%AAcheurs"
+   ],
+   "texte": "Des religieux qui vivent en communauté et voyagent pour prêcher. Saint Dominique a fondé leur ordre à Toulouse. Au 13e siècle, le pape leur confie l’Inquisition, le tribunal de l’Église qui juge ceux qui s’écartent de la foi."
+  },
+  "bicken": {
+   "titre": "Johann Adam von Bicken",
+   "genre": "Personnes",
+   "info": "Archevêque de Mayence · 1564-1604",
+   "mini": "Il dirige l’archevêché et la région de Mayence de 1601 à sa mort. Environ 650 personnes accusées de sorcellerie y sont exécutées pendant ces années-là.",
+   "lire": [
+    "sur Wikipédia (en allemand)",
+    "https://de.wikipedia.org/wiki/Johann_Adam_von_Bicken"
+   ],
+   "texte": "Il dirige l’archevêché et la région de Mayence de 1601 à sa mort. Environ 650 personnes accusées de sorcellerie y sont exécutées pendant ces années-là."
+  },
+  "clement8": {
+   "titre": "Le pape Clément VIII",
+   "genre": "Personnes",
+   "info": "Pape de 1592 à 1605",
+   "mini": "Un pape italien. Sous son règne, l’Inquisition de Rome condamne le philosophe Giordano Bruno, brûlé vif en 1600 pour ses idées.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Cl%C3%A9ment_VIII"
+   ],
+   "texte": "Un pape italien. Sous son règne, l’Inquisition de Rome condamne le philosophe Giordano Bruno, brûlé vif en 1600 pour ses idées."
+  },
+  "druides": {
+   "titre": "Les druides",
+   "genre": "Croyances",
+   "info": "Antiquité celtique",
+   "mini": "Chez les Celtes, le druide s’occupe de la religion, mais il est aussi professeur, juge et conseiller du roi. Les druides ont disparu avec l’arrivée des Romains, puis du christianisme.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Druide"
+   ],
+   "texte": "Chez les Celtes, le druide s’occupe de la religion, mais il est aussi professeur, juge et conseiller du roi. Les druides ont disparu avec l’arrivée des Romains, puis du christianisme."
+  },
+  "cerclespierres": {
+   "titre": "Les cercles de pierres",
+   "genre": "Lieux",
+   "info": "Préhistoire",
+   "mini": "De grandes pierres dressées en rond, il y a plusieurs milliers d’années. Stonehenge, en Angleterre, est le plus célèbre. On ne sait pas vraiment à quoi ils servaient.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Cromlech"
+   ],
+   "texte": "De grandes pierres dressées en rond, il y a plusieurs milliers d’années. Stonehenge, en Angleterre, est le plus célèbre. On ne sait pas vraiment à quoi ils servaient."
+  },
+  "avalon": {
+   "titre": "Avalon",
+   "genre": "Croyances",
+   "info": "Légende du roi Arthur",
+   "mini": "L’île où l’on emmène le roi Arthur, blessé dans sa dernière bataille. La fée Morgane l’y soigne. La légende de l’île apparaît dans un livre du 12e siècle.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Avalon"
+   ],
+   "texte": "L’île où l’on emmène le roi Arthur, blessé dans sa dernière bataille. La fée Morgane l’y soigne. La légende de l’île apparaît dans un livre du 12e siècle."
+  },
+  "gnose": {
+   "titre": "La gnose",
+   "genre": "Croyances",
+   "info": "2e et 3e siècles",
+   "mini": "« Connaissance », en grec. Selon les gnostiques, notre monde matériel est une prison pour l’âme. On s’en libère grâce à un savoir caché, réservé à ceux qui y sont préparés.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Gnosticisme"
+   ],
+   "texte": "« Connaissance », en grec. Selon les gnostiques, notre monde matériel est une prison pour l’âme. On s’en libère grâce à un savoir caché, réservé à ceux qui y sont préparés."
+  },
+  "elfesnains": {
+   "titre": "Les elfes et les nains",
+   "genre": "Croyances",
+   "info": "Légendes du nord de l’Europe",
+   "mini": "Dans les vieilles légendes nordiques, les elfes sont des esprits de la nature et les nains, des forgerons qui vivent sous terre. L’écrivain J. R. R. Tolkien a beaucoup changé l’image des elfes : chez lui, ils sont beaux et sages.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Elfe"
+   ],
+   "texte": "Dans les vieilles légendes nordiques, les elfes sont des esprits de la nature et les nains, des forgerons qui vivent sous terre. L’écrivain J. R. R. Tolkien a beaucoup changé l’image des elfes : chez lui, ils sont beaux et sages."
+  },
+  "hades": {
+   "titre": "Hadès",
+   "genre": "Croyances",
+   "info": "Mythologie grecque",
+   "mini": "Le dieu grec qui règne sur les morts, sous la terre. C’est le frère de Zeus. Son nom désigne aussi le monde des morts lui-même.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Had%C3%A8s"
+   ],
+   "texte": "Le dieu grec qui règne sur les morts, sous la terre. C’est le frère de Zeus. Son nom désigne aussi le monde des morts lui-même."
+  },
+  "mammon": {
+   "titre": "Mammon",
+   "genre": "Textes sacrés",
+   "info": "Bible · Évangile selon Matthieu",
+   "mini": "Dans la Bible, c’est l’argent, présenté comme un faux dieu. Jésus dit qu’on ne peut pas servir à la fois Dieu et Mammon.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Mammon"
+   ],
+   "texte": "Dans la Bible, c’est l’argent, présenté comme un faux dieu. Jésus dit qu’on ne peut pas servir à la fois Dieu et Mammon."
+  },
+  "horeb": {
+   "titre": "Le mont Horeb",
+   "genre": "Textes sacrés",
+   "info": "Bible · Ancien Testament",
+   "mini": "La montagne où, dans la Bible, Dieu donne les Dix Commandements à Moïse. On pense souvent que c’est le même lieu que le mont Sinaï.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Mont_Horeb"
+   ],
+   "texte": "La montagne où, dans la Bible, Dieu donne les Dix Commandements à Moïse. On pense souvent que c’est le même lieu que le mont Sinaï."
+  },
+  "signedecroix": {
+   "titre": "Le signe de croix",
+   "genre": "Croyances",
+   "info": "Geste chrétien",
+   "mini": "Un geste de prière : on trace une croix sur soi avec la main en disant « Au nom du Père, et du Fils, et du Saint-Esprit ». En latin, la phrase commence par « In nomine Patris ».",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Signe_de_croix"
+   ],
+   "texte": "Un geste de prière : on trace une croix sur soi avec la main en disant « Au nom du Père, et du Fils, et du Saint-Esprit ». En latin, la phrase commence par « In nomine Patris »."
+  },
+  "catacombes": {
+   "titre": "Les catacombes de Rome",
+   "genre": "Lieux",
+   "info": "À partir du 2e siècle",
+   "mini": "Des cimetières creusés sous la terre, autour de Rome, où les premiers chrétiens enterraient leurs morts. On en connaît une soixantaine, avec des centaines de kilomètres de galeries.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Catacombes_de_Rome"
+   ],
+   "texte": "Des cimetières creusés sous la terre, autour de Rome, où les premiers chrétiens enterraient leurs morts. On en connaît une soixantaine, avec des centaines de kilomètres de galeries."
+  },
+  "kosovo": {
+   "titre": "La guerre du Kosovo",
+   "genre": "Événements",
+   "info": "1998-1999",
+   "mini": "Un conflit dans les Balkans entre les forces yougoslaves et des combattants albanais du Kosovo. En 1999, l’OTAN, une alliance militaire occidentale, bombarde la Yougoslavie pendant 78 jours.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Guerre_du_Kosovo"
+   ],
+   "texte": "Un conflit dans les Balkans entre les forces yougoslaves et des combattants albanais du Kosovo. En 1999, l’OTAN, une alliance militaire occidentale, bombarde la Yougoslavie pendant 78 jours."
+  },
+  "kingdomedguy": {
+   "titre": "« The Kingdom » d’Edguy",
+   "genre": "Musique",
+   "info": "Tobias Sammet · 1997",
+   "mini": "Une chanson de plus de 18 minutes, qui ferme l’album Kingdom of Madness. Edguy est le premier groupe de Tobias Sammet, fondé quand il était adolescent.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Kingdom_of_Madness_(Edguy_album)"
+   ],
+   "texte": "Une chanson de plus de 18 minutes, qui ferme l’album Kingdom of Madness. Edguy est le premier groupe de Tobias Sammet, fondé quand il était adolescent."
   }
  },
  "elements": {
@@ -3621,9 +3838,636 @@ const DATA={
    "groupe": "Culture",
    "role": "Le peuple du chaman invité",
    "reference": "shawadawa"
+  },
+  "avproc": {
+   "nom": "Les procès de sorcières",
+   "type": "événement",
+   "groupe": "Événement",
+   "role": "La vraie histoire derrière l’album",
+   "reference": "processorcieres"
+  },
+  "avdomi": {
+   "nom": "Les dominicains",
+   "type": "ordre religieux",
+   "groupe": "Croyance",
+   "role": "L’ordre religieux de Gabriel",
+   "reference": "dominicains"
+  },
+  "avdrui": {
+   "nom": "Les druides",
+   "type": "prêtres celtes",
+   "groupe": "Croyance",
+   "role": "Lugaid, le druide",
+   "reference": "druides"
+  },
+  "avluci": {
+   "nom": "Lucifer",
+   "type": "figure religieuse",
+   "groupe": "Croyance",
+   "role": "La tentation de Gabriel",
+   "reference": "lucifer"
+  },
+  "avmall": {
+   "nom": "Malleus Maleficarum",
+   "type": "livre",
+   "groupe": "Texte",
+   "role": "Le manuel des chasseurs de sorcières",
+   "reference": "malleus"
+  },
+  "avking": {
+   "nom": "« The Kingdom » d’Edguy",
+   "type": "chanson",
+   "groupe": "Musique",
+   "role": "La scène vient de là",
+   "reference": "kingdomedguy"
+  },
+  "avhade": {
+   "nom": "Hadès",
+   "type": "mythologie",
+   "groupe": "Croyance",
+   "role": "Aller jusqu’en enfer",
+   "reference": "hades"
+  },
+  "avbick": {
+   "nom": "Johann Adam von Bicken",
+   "type": "personnage historique",
+   "groupe": "Personne",
+   "role": "L’évêque de l’histoire",
+   "reference": "bicken"
+  },
+  "avclem": {
+   "nom": "Le pape Clément VIII",
+   "type": "personnage historique",
+   "groupe": "Personne",
+   "role": "Le pape de l’histoire",
+   "reference": "clement8"
+  },
+  "avscea": {
+   "nom": "Le livre aux sept sceaux",
+   "type": "passage de la Bible",
+   "groupe": "Texte",
+   "role": "Le modèle des sept parties du sceau",
+   "reference": "apocalypse",
+   "mini": "Dans l’Apocalypse, le dernier livre de la Bible, Dieu tient un livre fermé par sept sceaux. Seul l’Agneau, qui représente Jésus, peut les ouvrir. Leur ouverture déclenche une série de catastrophes."
+  },
+  "avsept": {
+   "nom": "L’Agneau aux sept yeux",
+   "type": "passage de la Bible",
+   "groupe": "Texte",
+   "role": "Une image de la fin du monde",
+   "reference": "apocalypse",
+   "mini": "Dans l’Apocalypse, le dernier livre de la Bible, l’Agneau a sept yeux. Il représente Jésus, sacrifié pour sauver les humains."
+  },
+  "avcata": {
+   "nom": "Les catacombes de Rome",
+   "type": "cimetières souterrains",
+   "groupe": "Lieu",
+   "role": "Le passage secret du pape",
+   "reference": "catacombes"
+  },
+  "avsigc": {
+   "nom": "Le signe de croix",
+   "type": "geste de prière",
+   "groupe": "Croyance",
+   "role": "Les mots du titre",
+   "reference": "signedecroix"
+  },
+  "avaval": {
+   "nom": "Avalon",
+   "type": "île légendaire",
+   "groupe": "Croyance",
+   "role": "La première moitié du nom",
+   "reference": "avalon"
+  },
+  "avgnos": {
+   "nom": "La gnose",
+   "type": "croyance",
+   "groupe": "Croyance",
+   "role": "Le savoir caché",
+   "reference": "gnose"
+  },
+  "avcerc": {
+   "nom": "Les cercles de pierres",
+   "type": "monuments préhistoriques",
+   "groupe": "Lieu",
+   "role": "La porte vers l’autre monde",
+   "reference": "cerclespierres"
+  },
+  "avelna": {
+   "nom": "Les elfes et les nains",
+   "type": "créatures légendaires",
+   "groupe": "Croyance",
+   "role": "Elderane et Regrin",
+   "reference": "elfesnains"
+  },
+  "avmamm": {
+   "nom": "Mammon",
+   "type": "figure de la Bible",
+   "groupe": "Texte",
+   "role": "L’argent comme faux dieu",
+   "reference": "mammon"
+  },
+  "avhore": {
+   "nom": "Le mont Horeb",
+   "type": "lieu de la Bible",
+   "groupe": "Texte",
+   "role": "La montagne des Dix Commandements",
+   "reference": "horeb"
+  },
+  "avkoso": {
+   "nom": "La guerre du Kosovo",
+   "type": "guerre",
+   "groupe": "Événement",
+   "role": "Le monde d’aujourd’hui derrière l’histoire",
+   "reference": "kosovo"
   }
  },
  "chansons": [
+  {
+   "id": "prelude",
+   "titre": "Prelude",
+   "album": "metalopera",
+   "no": 1,
+   "paroles": "Musique : Tobias Sammet",
+   "duree": "1:12",
+   "bref": "Mayence, 1602",
+   "texte": "Une courte ouverture instrumentale. L’histoire commence : Gabriel, un jeune religieux, aide à juger des femmes accusées de sorcellerie. Dans la tour où on les enferme, il reconnaît Anna.",
+   "video": "sXcdhxApbTQ",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "avproc",
+     "statut": "a",
+     "note": "Tobias Sammet vient de Fulda. Il dit s’être inspiré en partie des vrais procès de sa ville et de ceux de Mayence.",
+     "sources": [
+      "avwp",
+      "avful",
+      "avbic"
+     ]
+    }
+   ],
+   "no_paroles": 1,
+   "sources": [
+    "avwd",
+    "avwp"
+   ]
+  },
+  {
+   "id": "reach-out-for-the-light",
+   "titre": "Reach Out for the Light",
+   "album": "metalopera",
+   "no": 2,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "6:33",
+   "bref": "Le livre interdit",
+   "texte": "Gabriel a lu un livre interdit et se retrouve en prison. Son maître, frère Jakob, lui faisait confiance. Gabriel ne sait plus qui croire : Anna est-elle coupable ? Le diable l’a-t-il trompé ? Lugaid, le vieux druide enfermé avec lui, lui répond de chercher la lumière au-delà des limites qu’on lui a fixées.",
+   "video": "JumE_BqD_7o",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "avdomi",
+     "statut": "k",
+     "ok": "Dans l’histoire de l’album",
+     "note": "Gabriel est novice, c’est-à-dire religieux débutant, chez les dominicains de Mayence.",
+     "sources": [
+      "avde",
+      "avdom"
+     ]
+    },
+    {
+     "element": "avdrui",
+     "statut": "k",
+     "ok": "Dans l’histoire de l’album",
+     "note": "Lugaid Vandroiy se présente comme un druide. En vrai, il n’y avait plus de druides depuis longtemps en 1602.",
+     "sources": [
+      "avde",
+      "avdru"
+     ]
+    },
+    {
+     "element": "avluci",
+     "statut": "n",
+     "note": "Gabriel l’appelle la lumière déchue. Il se demande si c’est le diable qui l’a égaré.",
+     "sources": [
+      "av2",
+      "avluc"
+     ]
+    }
+   ],
+   "sources": [
+    "av2",
+    "avwd",
+    "avwp"
+   ]
+  },
+  {
+   "id": "serpents-in-paradise",
+   "titre": "Serpents in Paradise",
+   "album": "metalopera",
+   "no": 3,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "6:16",
+   "bref": "Les remords",
+   "texte": "Gabriel repense à une femme morte sur le bûcher et demande pardon de ne pas avoir vu l’être humain en elle. Frère Jakob a des remords lui aussi : il a dénoncé Gabriel, qu’il aimait comme un fils. Mais il reste persuadé qu’il faut garder les gens dans la peur. Gabriel demande à Lugaid de l’aider à sortir et à libérer Anna.",
+   "video": "7MlFdr7NnxQ",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "avmall",
+     "statut": "n",
+     "note": "Gabriel le cite comme la loi que suivent les juges.",
+     "sources": [
+      "av3",
+      "avmal"
+     ]
+    }
+   ],
+   "sources": [
+    "av3",
+    "avwd",
+    "avwp"
+   ]
+  },
+  {
+   "id": "malleus-maleficarum",
+   "titre": "Malleus Maleficarum",
+   "album": "metalopera",
+   "no": 4,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "1:43",
+   "bref": "L’interrogatoire",
+   "texte": "Une scène parlée, pas une chanson. Falk von Kronberg, un officier de justice, interroge Else Vogler. Elle jure qu’elle n’a rien fait. Il ordonne au bourreau de continuer. Selon un résumé de l’histoire, Gabriel repense à ce procès pendant la nuit.",
+   "video": "3IVgaHIHk-U",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "avmall",
+     "statut": "t",
+     "ok": "Même titre",
+     "note": "Le titre est celui de ce livre, qui explique comment interroger et torturer les accusées.",
+     "sources": [
+      "av4",
+      "avmal"
+     ]
+    },
+    {
+     "element": "avking",
+     "statut": "c",
+     "ok": "Extrait repris",
+     "note": "Le passage est repris de cette chanson, que Tobias Sammet avait écrite quatre ans plus tôt avec son autre groupe.",
+     "sources": [
+      "avwp",
+      "avkin"
+     ]
+    }
+   ],
+   "sources": [
+    "av4",
+    "avwd",
+    "avwp"
+   ]
+  },
+  {
+   "id": "breaking-away",
+   "titre": "Breaking Away",
+   "album": "metalopera",
+   "no": 5,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "4:35",
+   "bref": "L’évasion",
+   "texte": "Lugaid a un plan : s’occuper du gardien et s’enfuir, sans retour possible. Gabriel accepte, sinon Anna va mourir pendant qu’ils sont enchaînés. C’est dur pour lui. Il doit laisser sa vie de religieux derrière lui, et il espère qu’on lui pardonnera d’abandonner sa foi.",
+   "video": "7KFLZfNtbE8",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "avhade",
+     "statut": "n",
+     "note": "Gabriel partira même si le chemin le mène chez Hadès.",
+     "sources": [
+      "av5",
+      "avhad"
+     ]
+    }
+   ],
+   "sources": [
+    "av5",
+    "avwd",
+    "avwp"
+   ]
+  },
+  {
+   "id": "farewell",
+   "titre": "Farewell",
+   "album": "metalopera",
+   "no": 6,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "6:33",
+   "bref": "L’adieu à Anna",
+   "texte": "Gabriel se souvient de son enfance avec Anna. Il la protégeait comme un grand frère. Anna lui demande où il était quand on l’a emmenée. Elle soignait les gens avec des plantes, et elle attend maintenant le bûcher. Gabriel refuse que ce soit un adieu : il reviendra. Sharon den Adel, du groupe Within Temptation, chante le rôle d’Anna.",
+   "video": "3z4z5QLCvH8",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "av6",
+    "avwd",
+    "avwp"
+   ]
+  },
+  {
+   "id": "the-glory-of-rome",
+   "titre": "The Glory of Rome",
+   "album": "metalopera",
+   "no": 7,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "5:29",
+   "bref": "Le voyage à Rome",
+   "texte": "Falk von Kronberg et l’évêque de Mayence apportent à Rome le livre que Gabriel a lu. L’évêque parle de gloire et de salut, et veut combattre par le feu ceux que l’Église rejette. Le pape tient dans sa main les sept parties d’un sceau. D’après une prophétie, elles ouvrent un pays de lumière.",
+   "video": "0AR_0SwMWXk",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "avbick",
+     "statut": "k",
+     "ok": "Personnage de l’album",
+     "note": "Il chante dans cette chanson. Le vrai, un archevêque, dirigeait bien Mayence en 1602, l’année de l’histoire.",
+     "sources": [
+      "av7",
+      "avbic"
+     ]
+    },
+    {
+     "element": "avclem",
+     "statut": "k",
+     "ok": "Personnage de l’album",
+     "note": "Il chante dans cette chanson. C’était bien lui le pape en 1602.",
+     "sources": [
+      "av7",
+      "avcle"
+     ]
+    },
+    {
+     "element": "avscea",
+     "statut": "m",
+     "note": "Dans l’album, sept parties d’un sceau donnent accès à un savoir caché. La Bible a son livre fermé par sept sceaux.",
+     "sources": [
+      "av7",
+      "avde",
+      "avapo"
+     ]
+    }
+   ],
+   "sources": [
+    "av7",
+    "avwd",
+    "avwp"
+   ]
+  },
+  {
+   "id": "in-nomine-patris",
+   "titre": "In Nomine Patris",
+   "album": "metalopera",
+   "no": 8,
+   "paroles": "Musique : Tobias Sammet",
+   "duree": "1:04",
+   "bref": "Sous la ville",
+   "texte": "Un morceau instrumental. Dans l’histoire, le pape emmène ses visiteurs sous la ville de Rome. Ils trouvent une porte qui porte le même sceau que le livre lu par Gabriel. Elle s’ouvre sur un autre monde.",
+   "video": "yxTTcCCYHsA",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "avsigc",
+     "statut": "t",
+     "note": "Le titre veut dire « au nom du Père ». Ce sont les premiers mots de la prière, en latin.",
+     "sources": [
+      "avsig"
+     ]
+    },
+    {
+     "element": "avcata",
+     "statut": "k",
+     "ok": "Dans l’histoire de l’album",
+     "note": "Le pape et ses visiteurs les traversent pour arriver à la porte.",
+     "sources": [
+      "avwd",
+      "avcat"
+     ]
+    }
+   ],
+   "no_paroles": 1,
+   "sources": [
+    "avwd",
+    "avwp"
+   ]
+  },
+  {
+   "id": "avantasia",
+   "titre": "Avantasia",
+   "album": "metalopera",
+   "no": 9,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "5:32",
+   "bref": "Quitter son corps",
+   "texte": "Gabriel est blessé. Lugaid l’invite à se servir de son esprit pour quitter le monde de la chair. Des voix, dans la tête de Gabriel, décrivent un royaume de lumière, de rêves et de vie. Mais quand les gens manquent d’imagination, une tour s’élève et garde les âmes prisonnières. Il faut la faire tomber.",
+   "video": "I_uXsVgS0hQ",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "avaval",
+     "statut": "g",
+     "note": "Le nom « Avantasia » mélange « Avalon » et « fantasia », l’imagination. Le livret parle d’un monde au-delà de l’imagination humaine.",
+     "sources": [
+      "avnom",
+      "avava"
+     ]
+    },
+    {
+     "element": "avgnos",
+     "statut": "n",
+     "note": "Le mot est dans le refrain, pour décrire Avantasia.",
+     "sources": [
+      "av9",
+      "avgno"
+     ]
+    },
+    {
+     "element": "avcerc",
+     "statut": "k",
+     "ok": "Dans l’histoire de l’album",
+     "note": "Selon un résumé de l’histoire, c’est dans un cercle de pierres que Lugaid envoie Gabriel dans l’autre monde.",
+     "sources": [
+      "avde",
+      "avcer"
+     ]
+    }
+   ],
+   "sources": [
+    "av9",
+    "avwd",
+    "avwp"
+   ]
+  },
+  {
+   "id": "a-new-dimension",
+   "titre": "A New Dimension",
+   "album": "metalopera",
+   "no": 10,
+   "paroles": "Musique : Tobias Sammet",
+   "duree": "1:39",
+   "bref": "De l’autre côté",
+   "texte": "Un morceau instrumental. Gabriel ouvre les yeux à Avantasia, dans une nature éclatante. Son vrai corps est resté dans notre monde, et il en a un nouveau ici.",
+   "video": "rHtgZTOfM6c",
+   "video_type": "piste",
+   "liens": [],
+   "no_paroles": 1,
+   "sources": [
+    "avwd",
+    "avwp"
+   ]
+  },
+  {
+   "id": "inside",
+   "titre": "Inside",
+   "album": "metalopera",
+   "no": 11,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "2:24",
+   "bref": "Au fond de toi",
+   "texte": "Elderane l’elfe et Regrin le nain expliquent à Gabriel qu’ils vivent tout au fond de l’esprit des humains. Certains les appellent l’imagination, beaucoup ne les trouvent jamais. Gabriel voudrait être ailleurs, car il rêve d’Anna en larmes. Il se demande si ses deux hôtes mourront le jour où il arrêtera de rêver.",
+   "video": "4ZmdjZP9ueI",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "avelna",
+     "statut": "k",
+     "ok": "Personnages de l’album",
+     "note": "Andre Matos, le premier chanteur d’Angra et de Shaman, joue l’elfe Elderane. Kai Hansen, du groupe Gamma Ray, joue le nain Regrin.",
+     "sources": [
+      "avwp",
+      "av11",
+      "avelf",
+      "avnai"
+     ]
+    }
+   ],
+   "sources": [
+    "av11",
+    "avwd",
+    "avwp"
+   ]
+  },
+  {
+   "id": "sign-of-the-cross",
+   "titre": "Sign of the Cross",
+   "album": "metalopera",
+   "no": 12,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "6:26",
+   "bref": "La mission",
+   "texte": "Le pape veut le pouvoir et dit que le monde obéit à l’argent. L’évêque menace au nom d’un Dieu sévère. Gabriel, lui, voit surtout du sang et de la colère sous le signe de la croix. Elderane prévient : si Avantasia disparaît, les humains perdront leur liberté. Regrin donne alors sa mission à Gabriel : reprendre le sceau au pape.",
+   "video": "Yc0reRCUWCM",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "avsigc",
+     "statut": "t",
+     "note": "Le titre veut dire « le signe de la croix ». Ici, c’est surtout au nom de la croix que l’on punit.",
+     "sources": [
+      "av12",
+      "avsig"
+     ]
+    },
+    {
+     "element": "avmamm",
+     "statut": "n",
+     "note": "Le pape dit que Mammon, l’argent, mène le monde.",
+     "sources": [
+      "av12",
+      "avmam"
+     ]
+    },
+    {
+     "element": "avhore",
+     "statut": "n",
+     "note": "L’évêque rappelle que Moïse y a reçu la loi, gravée dans la pierre.",
+     "sources": [
+      "av12",
+      "avhor"
+     ]
+    },
+    {
+     "element": "avsept",
+     "statut": "m",
+     "note": "Gabriel parle de sept yeux aveuglés et du sang de l’agneau.",
+     "sources": [
+      "av12",
+      "avde",
+      "avapo"
+     ]
+    },
+    {
+     "element": "avgnos",
+     "statut": "n",
+     "note": "Le pape dit que les siens ont été choisis pour cacher ce savoir.",
+     "sources": [
+      "av12",
+      "avgno"
+     ]
+    },
+    {
+     "element": "avkoso",
+     "statut": "a",
+     "ok": "Confirmé par le parolier, pour l’album",
+     "note": "Tobias Sammet était troublé par cette guerre et par le goût de l’argent à son époque. Il a transposé tout cela au temps des sorcières. Il ne dit pas quelle chanson en parle.",
+     "sources": [
+      "avbw",
+      "avkos"
+     ]
+    }
+   ],
+   "sources": [
+    "av12",
+    "avwd",
+    "avwp"
+   ]
+  },
+  {
+   "id": "the-tower",
+   "titre": "The Tower",
+   "album": "metalopera",
+   "no": 13,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "9:43",
+   "bref": "Le vol du sceau",
+   "texte": "Gabriel rejoint la tour, au centre d’Avantasia. À l’intérieur, une voix réclame le sceau et ordonne de le jeter par-dessus les murs. Le pape pense à la récompense promise par la prophétie. Gabriel en profite pour voler le sceau. Lugaid le sent de loin : rien n’est gagné, tout commence. Jakob, lui, se demande si c’est sa faute. L’histoire s’arrête là, jusqu’au deuxième album.",
+   "video": "WCtk3fUoLF4",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "avgnos",
+     "statut": "n",
+     "note": "C’est la récompense dont rêve le pape : tout savoir.",
+     "sources": [
+      "av13",
+      "avgno"
+     ]
+    },
+    {
+     "element": "avscea",
+     "statut": "m",
+     "note": "La voix réclame les sept parties du sceau.",
+     "sources": [
+      "av13",
+      "avde",
+      "avapo"
+     ]
+    }
+   ],
+   "sources": [
+    "av13",
+    "avwd",
+    "avwp"
+   ]
+  },
   {
    "id": "when-forever-comes",
    "titre": "When Forever Comes",
@@ -12904,6 +13748,216 @@ const DATA={
    "court": "Wikipédia (en)",
    "titre": "Ritual, Wikipédia (en anglais)",
    "url": "https://en.wikipedia.org/wiki/Ritual_(Shaman_album)",
+   "album": ""
+  },
+  "avwp": {
+   "court": "Wikipédia (en)",
+   "titre": "The Metal Opera : chanteurs, personnages et durées, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/The_Metal_Opera",
+   "album": "metalopera"
+  },
+  "avde": {
+   "court": "Wikipédia (de)",
+   "titre": "The Metal Opera : l’histoire et ses sources, Wikipédia (en allemand)",
+   "url": "https://de.wikipedia.org/wiki/The_Metal_Opera",
+   "album": "metalopera"
+  },
+  "avwd": {
+   "court": "W Defender (2020)",
+   "titre": "L’histoire racontée chanson par chanson (The W Defender, 2020, en anglais)",
+   "url": "https://www.wdefender.com/2020/04/concept-corner-avantasia-metal-opera.html",
+   "album": "metalopera"
+  },
+  "avbw": {
+   "court": "BraveWords",
+   "titre": "Entretien avec Tobias Sammet (BraveWords, en anglais)",
+   "url": "https://bravewords.com/news/avantasia-the-metal-opera-part-ii-tobias-sammet-delivers-the-goods/",
+   "album": "metalopera"
+  },
+  "avnom": {
+   "court": "Wikipédia (en)",
+   "titre": "Avantasia, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Avantasia",
+   "album": ""
+  },
+  "av2": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Reach Out for the Light (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-reach-out-for-the-light-2330",
+   "album": "metalopera"
+  },
+  "av3": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Serpents in Paradise (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-serpents-in-paradise-2331",
+   "album": "metalopera"
+  },
+  "av4": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Malleus Maleficarum (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-malleus-maleficarum-2332",
+   "album": "metalopera"
+  },
+  "av5": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Breaking Away (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-breaking-away-2333",
+   "album": "metalopera"
+  },
+  "av6": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Farewell (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-farewell-2334",
+   "album": "metalopera"
+  },
+  "av7": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de The Glory of Rome (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-the-glory-of-rome-2335",
+   "album": "metalopera"
+  },
+  "av9": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Avantasia (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-avantasia-2336",
+   "album": "metalopera"
+  },
+  "av11": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Inside (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-inside-2337",
+   "album": "metalopera"
+  },
+  "av12": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Sign of the Cross (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-sign-of-the-cross-2338",
+   "album": "metalopera"
+  },
+  "av13": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de The Tower (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-the-tower-2339",
+   "album": "metalopera"
+  },
+  "avmal": {
+   "court": "Wikipédia",
+   "titre": "Malleus Maleficarum, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Malleus_Maleficarum",
+   "album": ""
+  },
+  "avful": {
+   "court": "Wikipédia (en)",
+   "titre": "Fulda witch trials, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Fulda_witch_trials",
+   "album": ""
+  },
+  "avbic": {
+   "court": "Wikipédia (de)",
+   "titre": "Johann Adam von Bicken, Wikipédia (en allemand)",
+   "url": "https://de.wikipedia.org/wiki/Johann_Adam_von_Bicken",
+   "album": ""
+  },
+  "avcle": {
+   "court": "Wikipédia",
+   "titre": "Clément VIII, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Cl%C3%A9ment_VIII",
+   "album": ""
+  },
+  "avdom": {
+   "court": "Wikipédia",
+   "titre": "Ordre des Prêcheurs, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Ordre_des_Pr%C3%AAcheurs",
+   "album": ""
+  },
+  "avdru": {
+   "court": "Wikipédia",
+   "titre": "Druide, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Druide",
+   "album": ""
+  },
+  "avcer": {
+   "court": "Wikipédia",
+   "titre": "Cromlech, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Cromlech",
+   "album": ""
+  },
+  "avava": {
+   "court": "Wikipédia",
+   "titre": "Avalon, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Avalon",
+   "album": ""
+  },
+  "avgno": {
+   "court": "Wikipédia",
+   "titre": "Gnosticisme, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Gnosticisme",
+   "album": ""
+  },
+  "avhad": {
+   "court": "Wikipédia",
+   "titre": "Hadès, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Had%C3%A8s",
+   "album": ""
+  },
+  "avmam": {
+   "court": "Wikipédia",
+   "titre": "Mammon, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Mammon",
+   "album": ""
+  },
+  "avhor": {
+   "court": "Wikipédia",
+   "titre": "Mont Horeb, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Mont_Horeb",
+   "album": ""
+  },
+  "avsig": {
+   "court": "Wikipédia",
+   "titre": "Signe de croix, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Signe_de_croix",
+   "album": ""
+  },
+  "avcat": {
+   "court": "Wikipédia",
+   "titre": "Catacombes de Rome, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Catacombes_de_Rome",
+   "album": ""
+  },
+  "avkos": {
+   "court": "Wikipédia",
+   "titre": "Guerre du Kosovo, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Guerre_du_Kosovo",
+   "album": ""
+  },
+  "avelf": {
+   "court": "Wikipédia",
+   "titre": "Elfe, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Elfe",
+   "album": ""
+  },
+  "avnai": {
+   "court": "Wikipédia",
+   "titre": "Nain (mythologie), Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Nain_(mythologie)",
+   "album": ""
+  },
+  "avapo": {
+   "court": "Wikipédia",
+   "titre": "Apocalypse, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Apocalypse",
+   "album": ""
+  },
+  "avluc": {
+   "court": "Wikipédia",
+   "titre": "Lucifer, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Lucifer",
+   "album": ""
+  },
+  "avkin": {
+   "court": "Wikipédia (en)",
+   "titre": "Kingdom of Madness, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Kingdom_of_Madness_(Edguy_album)",
    "album": ""
   }
  },
