@@ -149,6 +149,18 @@ const DATA={
   }
  },
  "albums": {
+  "direstraits1978": {
+   "titre": "Dire Straits",
+   "artiste": "direstraits",
+   "annee": 1978,
+   "info": "Premier album studio",
+   "couleur": "#b5654a",
+   "texte": "",
+   "sources": [
+    "dswp",
+    "dslou"
+   ]
+  },
   "oneverystreet": {
    "titre": "On Every Street",
    "artiste": "direstraits",
@@ -4235,6 +4247,127 @@ const DATA={
     "https://en.wikipedia.org/wiki/Mojo_(African-American_culture)"
    ],
    "texte": "Un petit sac porte-bonheur, souvent rouge, rempli de racines et d’herbes. On le porte sur soi pour trouver l’amour, avoir de la chance ou se protéger. La tradition vient d’Afrique centrale."
+  },
+  "dogleap": {
+   "titre": "Dog Leap Stairs",
+   "genre": "Lieux",
+   "info": "Escalier de Newcastle · Angleterre",
+   "mini": "Un vieil escalier de pierre, raide et étroit, près du château de Newcastle. Il descend vers une rue qui mène aux quais. Selon la légende, deux amoureux en fuite l’ont grimpé à cheval en 1772. On croit lire « le saut du chien », mais le nom viendrait d’un vieux mot pour un bout de terrain étroit entre des maisons.",
+   "lire": [
+    "chez Icy Sedgwick (en anglais)",
+    "https://www.icysedgwick.com/street-names-2/"
+   ],
+   "texte": "Un vieil escalier de pierre, raide et étroit, près du château de Newcastle. Il descend vers une rue qui mène aux quais. Selon la légende, deux amoureux en fuite l’ont grimpé à cheval en 1772. On croit lire « le saut du chien », mais le nom viendrait d’un vieux mot pour un bout de terrain étroit entre des maisons."
+  },
+  "tyne": {
+   "titre": "La Tyne",
+   "genre": "Lieux",
+   "info": "Fleuve du nord-est de l’Angleterre",
+   "mini": "Le fleuve qui traverse Newcastle, la grande ville de l’enfance de Mark Knopfler. Plusieurs ponts le franchissent. L’un d’eux, le High Level Bridge, a deux étages : les trains passent en haut et la route est en bas.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/River_Tyne"
+   ],
+   "texte": "Le fleuve qui traverse Newcastle, la grande ville de l’enfance de Mark Knopfler. Plusieurs ponts le franchissent. L’un d’eux, le High Level Bridge, a deux étages : les trains passent en haut et la route est en bas."
+  },
+  "dixieland": {
+   "titre": "Le dixieland",
+   "genre": "Musique",
+   "info": "Jazz de La Nouvelle-Orléans · début du 20e siècle",
+   "mini": "Un des tout premiers styles de jazz. La trompette, le trombone et la clarinette jouent ensemble et improvisent en même temps. C’est une musique joyeuse, qui vient en partie des fanfares de rue.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Dixieland"
+   ],
+   "texte": "Un des tout premiers styles de jazz. La trompette, le trombone et la clarinette jouent ensemble et improvisent en même temps. C’est une musique joyeuse, qui vient en partie des fanfares de rue."
+  },
+  "harryphillips": {
+   "titre": "Harry Phillips",
+   "genre": "Personnes",
+   "info": "Sculpteur anglais · 1911 à 1976",
+   "mini": "Il sculpte des personnages que l’on reconnaît, pas de l’art abstrait. En 1950, il devient responsable de la sculpture à l’école d’art de Leeds. Une de ses œuvres montre un mineur, comme dans la chanson. Son fils, Steve Phillips, est un ami musicien de Mark Knopfler.",
+   "lire": [
+    "sur Art UK (en anglais)",
+    "https://artuk.org/discover/artists/phillips-harry-19111976"
+   ],
+   "texte": "Il sculpte des personnages que l’on reconnaît, pas de l’art abstrait. En 1950, il devient responsable de la sculpture à l’école d’art de Leeds. Une de ses œuvres montre un mineur, comme dans la chanson. Son fils, Steve Phillips, est un ami musicien de Mark Knopfler."
+  },
+  "angelucci": {
+   "titre": "Angelucci",
+   "genre": "Lieux",
+   "info": "Marchand de café · Soho, à Londres",
+   "mini": "Une minuscule boutique tenue par la même famille italienne depuis 1929. On y vendait du café en grains, avec un mélange maison gardé secret. Elle a quitté Soho depuis.",
+   "lire": [
+    "sur le blogue No Crowds (en anglais)",
+    "https://nocrowds.blogspot.com/2008/02/soho-rediscovered.html"
+   ],
+   "texte": "Une minuscule boutique tenue par la même famille italienne depuis 1929. On y vendait du café en grains, avec un mélange maison gardé secret. Elle a quitté Soho depuis."
+  },
+  "shaftesbury": {
+   "titre": "Shaftesbury Avenue",
+   "genre": "Lieux",
+   "info": "Londres · West End",
+   "mini": "La grande rue des théâtres de Londres. Elle passe au cœur du West End, le quartier des spectacles et des sorties, entre Soho et Chinatown.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Shaftesbury_Avenue"
+   ],
+   "texte": "La grande rue des théâtres de Londres. Elle passe au cœur du West End, le quartier des spectacles et des sorties, entre Soho et Chinatown."
+  },
+  "farwest": {
+   "titre": "Le Far West",
+   "genre": "Événements",
+   "info": "États-Unis · 19e siècle",
+   "mini": "En anglais, on dit « Wild West », l’Ouest sauvage. C’est l’époque des pionniers, des cow-boys et des saloons, dans des régions où la loi était encore peu présente.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Conqu%C3%AAte_de_l%27Ouest"
+   ],
+   "texte": "En anglais, on dit « Wild West », l’Ouest sauvage. C’est l’époque des pionniers, des cow-boys et des saloons, dans des régions où la loi était encore peu présente."
+  },
+  "trafalgarlions": {
+   "titre": "Les lions de Trafalgar Square",
+   "genre": "Lieux",
+   "info": "Londres · 1867",
+   "mini": "Quatre énormes lions de bronze couchés sur une grande place de Londres. Ils gardent la colonne de l’amiral Nelson, un héros de la marine anglaise.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Trafalgar_Square"
+   ],
+   "texte": "Quatre énormes lions de bronze couchés sur une grande place de Londres. Ils gardent la colonne de l’amiral Nelson, un héros de la marine anglaise."
+  },
+  "retiredcolonel": {
+   "titre": "« The Retired Colonel » de Ted Hughes",
+   "genre": "Poèmes",
+   "info": "Ted Hughes, poète anglais · 1930 à 1998",
+   "mini": "En français : le colonel à la retraite. Un vieux militaire grincheux s’accroche à un monde qui disparaît. Le poème le compare au lion britannique, autrefois si fort, dont il ne reste qu’une tête accrochée comme un trophée.",
+   "lire": [
+    "sur Transatlantic Times (en anglais)",
+    "https://transatlantictimes.substack.com/p/mark-knopflers-literary-inspirations"
+   ],
+   "texte": "En français : le colonel à la retraite. Un vieux militaire grincheux s’accroche à un monde qui disparaît. Le poème le compare au lion britannique, autrefois si fort, dont il ne reste qu’une tête accrochée comme un trophée."
+  },
+  "chinatown": {
+   "titre": "Chinatown",
+   "genre": "Lieux",
+   "info": "Londres · près de Soho",
+   "mini": "Le quartier chinois de Londres, autour de Gerrard Street, avec ses restaurants et ses boutiques. Il s’est vraiment formé dans les années 1970, peu avant la chanson.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Chinatown,_London"
+   ],
+   "texte": "Le quartier chinois de Londres, autour de Gerrard Street, avec ses restaurants et ses boutiques. Il s’est vraiment formé dans les années 1970, peu avant la chanson."
+  },
+  "evensong": {
+   "titre": "L’evensong",
+   "genre": "Croyances",
+   "info": "Office du soir de l’Église anglicane",
+   "mini": "Une prière chantée en fin de journée dans les églises anglaises. Le chœur y chante des psaumes, des poèmes de la Bible.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Evensong"
+   ],
+   "texte": "Une prière chantée en fin de journée dans les églises anglaises. Le chœur y chante des psaumes, des poèmes de la Bible."
   }
  },
  "elements": {
@@ -6853,9 +6986,381 @@ const DATA={
    "groupe": "Croyance",
    "role": "Ce qu’il cache dans son costume",
    "reference": "mojo"
+  },
+  "dsdogl": {
+   "nom": "Dog Leap Stairs",
+   "type": "escalier de Newcastle",
+   "groupe": "Lieu",
+   "role": "Le chemin du rendez-vous",
+   "reference": "dogleap"
+  },
+  "dstyne": {
+   "nom": "La Tyne",
+   "type": "fleuve de Newcastle",
+   "groupe": "Lieu",
+   "role": "Le fleuve de son enfance",
+   "reference": "tyne"
+  },
+  "dsdixi": {
+   "nom": "Le dixieland",
+   "type": "style de jazz",
+   "groupe": "Musique",
+   "role": "La musique du groupe",
+   "reference": "dixieland"
+  },
+  "dsharr": {
+   "nom": "Harry Phillips",
+   "type": "sculpteur",
+   "groupe": "Personnage",
+   "role": "Le Harry de la chanson",
+   "reference": "harryphillips"
+  },
+  "dsange": {
+   "nom": "Angelucci",
+   "type": "marchand de café",
+   "groupe": "Lieu",
+   "role": "Là où il achète son café",
+   "reference": "angelucci"
+  },
+  "dsshaf": {
+   "nom": "Shaftesbury Avenue",
+   "type": "rue de Londres",
+   "groupe": "Lieu",
+   "role": "La rue de la rencontre",
+   "reference": "shaftesbury"
+  },
+  "dschin": {
+   "nom": "Chinatown",
+   "type": "quartier chinois de Londres",
+   "groupe": "Lieu",
+   "role": "Le passage plus louche",
+   "reference": "chinatown"
+  },
+  "dsfarw": {
+   "nom": "Le Far West",
+   "type": "époque de l’histoire américaine",
+   "groupe": "Événement",
+   "role": "Le jeu de mots du titre",
+   "reference": "farwest"
+  },
+  "dslion": {
+   "nom": "Les lions de Trafalgar Square",
+   "type": "statues de Londres",
+   "groupe": "Objet",
+   "role": "Les lions de pierre",
+   "reference": "trafalgarlions"
+  },
+  "dscolo": {
+   "nom": "« The Retired Colonel »",
+   "type": "poème de Ted Hughes",
+   "groupe": "Texte",
+   "role": "Les lions disparus",
+   "reference": "retiredcolonel"
+  },
+  "dseven": {
+   "nom": "L’evensong",
+   "type": "prière du soir",
+   "groupe": "Croyance",
+   "role": "La cloche que personne n’écoute",
+   "reference": "evensong"
   }
  },
  "chansons": [
+  {
+   "id": "down-to-the-waterline",
+   "titre": "Down to the Waterline",
+   "album": "direstraits1978",
+   "no": 1,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "3:55",
+   "bref": "Un amour au bord du fleuve",
+   "texte": "Un homme se souvient d’un amour de jeunesse. Les deux amoureux se retrouvaient en cachette la nuit, près des quais, entre les bateaux et les lumières. À la fin, c’est elle qui repense à lui. Selon son frère David, Mark Knopfler s’est inspiré de ses promenades au bord du fleuve, la nuit, avec une copine, quand il était adolescent.",
+   "video": "Y2Duog7ZWcA",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "dstyne",
+     "statut": "s",
+     "note": "Les paroles parlent des quais et du fleuve sans dire son nom. C’est David Knopfler, guitariste du groupe, qui explique que c’est la Tyne.",
+     "sources": [
+      "dswat",
+      "dspar"
+     ]
+    },
+    {
+     "element": "dsdogl",
+     "statut": "n",
+     "note": "Les amoureux passent par cet escalier, qui existe vraiment tout près des quais.",
+     "sources": [
+      "dspar",
+      "dsdog",
+      "dsicy"
+     ]
+    }
+   ],
+   "sources": [
+    "dspar",
+    "dswat",
+    "dswp"
+   ]
+  },
+  {
+   "id": "water-of-love",
+   "titre": "Water of Love",
+   "album": "direstraits1978",
+   "no": 2,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "5:23",
+   "bref": "Mourir de soif",
+   "texte": "Un homme a chaud et soif, comme dans un désert, et un oiseau attend sa mort. En fait, c’est d’amour qu’il manque : la femme qu’il avait est partie. Mark Knopfler dit qu’il parlait de lui : à cette époque, il en avait assez et se sentait coincé.",
+   "video": "rQF4kK63UKs",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "dspar",
+    "dslov",
+    "dswp"
+   ]
+  },
+  {
+   "id": "setting-me-up",
+   "titre": "Setting Me Up",
+   "album": "direstraits1978",
+   "no": 3,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "3:18",
+   "bref": "Flatté puis rejeté",
+   "texte": "Un homme a compris le jeu de sa copine. Elle lui fait des compliments, puis elle le laisse tomber et parle d’un autre. Il en a assez de passer pour un clown.",
+   "video": "YEBdP8JKdAE",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "dspar",
+    "dswp"
+   ]
+  },
+  {
+   "id": "six-blade-knife",
+   "titre": "Six Blade Knife",
+   "album": "direstraits1978",
+   "no": 4,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "4:10",
+   "bref": "Un couteau à six lames",
+   "texte": "Une personne a un grand pouvoir sur le chanteur, et il compare ce pouvoir à un couteau à six lames. Ce couteau peut tout faire, même lui briser le cœur et lui prendre un bout de son âme. Il voudrait s’en libérer.",
+   "video": "yRN04uR9kcc",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "dspar",
+    "dswp"
+   ]
+  },
+  {
+   "id": "southbound-again",
+   "titre": "Southbound Again",
+   "album": "direstraits1978",
+   "no": 5,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "2:58",
+   "bref": "Encore en route vers le sud",
+   "texte": "Un homme sans argent quitte le nord de l’Angleterre et repart vers le sud. La femme qu’il aimait est avec un autre. Mark Knopfler parle de son propre trajet vers Londres, qu’il imaginait comme un grand voyage à travers un continent. L’histoire d’amour, elle, n’est pas forcément la sienne.",
+   "video": "F7YgXdms6-0",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "dstyne",
+     "statut": "n",
+     "note": "Chaque fois qu’il traverse ce fleuve, il ressent la même chose. Mark Knopfler dit que passer la Tyne sur le High Level Bridge est encore un moment fort pour lui.",
+     "sources": [
+      "dspar",
+      "dslou",
+      "dshig"
+     ]
+    }
+   ],
+   "sources": [
+    "dspar",
+    "dslou",
+    "dssou",
+    "dswp"
+   ]
+  },
+  {
+   "id": "sultans-of-swing",
+   "titre": "Sultans of Swing",
+   "album": "direstraits1978",
+   "no": 6,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "5:47",
+   "bref": "Les rois du swing dans un pub presque vide",
+   "texte": "Un soir de pluie, un petit groupe de jazz joue dans un pub où il n’y a pas grand monde. Les jeunes s’en moquent, car ce n’est pas du rock. Les musiciens jouent quand même, pour le plaisir. L’histoire est vraie : Mark Knopfler a vu ce groupe à Deptford, à Londres. À la fin, le chanteur a annoncé leur nom, « les Sultans du swing », et ce nom de rois pour un groupe si modeste l’a amusé.",
+   "video": "h0ffIJ7ZO4U",
+   "video_type": "clip",
+   "liens": [
+    {
+     "element": "dsdixi",
+     "statut": "g",
+     "note": "C’est le style du groupe que Mark Knopfler a vu ce soir-là. Les paroles parlent de « Dixie » et de cuivres.",
+     "sources": [
+      "dslif",
+      "dssul",
+      "dspar",
+      "dsdix"
+     ]
+    }
+   ],
+   "sources": [
+    "dspar",
+    "dslif",
+    "dssul",
+    "dswp"
+   ]
+  },
+  {
+   "id": "in-the-gallery",
+   "titre": "In the Gallery",
+   "album": "direstraits1978",
+   "no": 7,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "6:16",
+   "bref": "Le sculpteur oublié",
+   "texte": "Harry sculpte un mineur, un cavalier, une patineuse et même Jésus sur la croix. Les gens à la mode l’ignorent. Pendant ce temps, un autre accroche une toile vide, et les marchands décident qui aura du succès. Harry meurt inconnu, puis les vautours arrivent. Mark Knopfler a écrit les paroles d’un trait, après une visite décevante dans une galerie de Shaftesbury Avenue, à Londres.",
+   "video": "0_6CaC_gNCk",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "dsharr",
+     "statut": "s",
+     "note": "La chanson lui rend hommage. Il est mort deux ans avant la sortie de l’album.",
+     "sources": [
+      "dsgal",
+      "dslou",
+      "dsart"
+     ]
+    },
+    {
+     "element": "dsshaf",
+     "statut": "s",
+     "ok": "Lieu de l’inspiration, pas dans les paroles",
+     "note": "La galerie qui l’a agacé se trouvait dans cette rue. Elle est aussi nommée dans « Wild West End ».",
+     "sources": [
+      "dsgal",
+      "dssha"
+     ]
+    }
+   ],
+   "sources": [
+    "dspar",
+    "dsgal",
+    "dswp"
+   ]
+  },
+  {
+   "id": "wild-west-end",
+   "titre": "Wild West End",
+   "album": "direstraits1978",
+   "no": 8,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "4:42",
+   "bref": "Balade dans Londres",
+   "texte": "Un homme se promène dans le West End, à Londres. Il achète son café, passe devant le Barocco Bar et remarque plusieurs femmes, dont la receveuse du bus 19. Le quartier a aussi un côté plus louche, avec ses clubs et ses danseuses. John Illsley, le bassiste, raconte que Mark Knopfler et lui y allaient souvent en 1976.",
+   "video": "T4Ad_J_2l0w",
+   "video_type": "clip",
+   "liens": [
+    {
+     "element": "dsange",
+     "statut": "n",
+     "note": "Il y va pour acheter son café en grains (la chanson écrit « Angellucci »). Mark Knopfler y allait vraiment, raconte John Illsley.",
+     "sources": [
+      "dspar",
+      "dsill",
+      "dscaf",
+      "dscat"
+     ]
+    },
+    {
+     "element": "dsshaf",
+     "statut": "n",
+     "note": "C’est là qu’il voit passer une femme et qu’il veut tout de suite l’épouser.",
+     "sources": [
+      "dspar",
+      "dssha"
+     ]
+    },
+    {
+     "element": "dschin",
+     "statut": "n",
+     "note": "C’est là qu’il parle d’une arrière-salle et d’une danseuse de club.",
+     "sources": [
+      "dspar",
+      "dschi"
+     ]
+    },
+    {
+     "element": "dsfarw",
+     "statut": "t",
+     "ok": "Jeu de mots évident",
+     "note": "Le titre mélange « Wild West », le Far West, et « West End », le quartier de Londres.",
+     "sources": [
+      "dspar"
+     ]
+    }
+   ],
+   "sources": [
+    "dspar",
+    "dsill",
+    "dswp"
+   ]
+  },
+  {
+   "id": "lions",
+   "titre": "Lions",
+   "album": "direstraits1978",
+   "no": 9,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "5:05",
+   "bref": "Où sont passés les lions ?",
+   "texte": "Le soir tombe sur une place de Londres. Une jeune femme rentre chez elle dans la foule. Un vieux soldat ivre, comparé à un lion fou, lui fait peur. Les étourneaux sont partout, mais les lions sont en pierre. Pour Mark Knopfler, ces lions sont des figures de force qui étaient là avant et qui n’y sont plus.",
+   "video": "va7aQJt0Qh8",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "dslion",
+     "statut": "g",
+     "note": "Les paroles ne nomment pas la place. Mark Knopfler dit qu’il a écrit la chanson juste à côté de Trafalgar Square. Les vrais lions sont en bronze, pas en pierre.",
+     "sources": [
+      "dslit",
+      "dstra",
+      "dspar"
+     ]
+    },
+    {
+     "element": "dscolo",
+     "statut": "m",
+     "ok": "Poète cité par le parolier, titre probable",
+     "note": "Mark Knopfler dit qu’il pense aussi à un poème de Ted Hughes, sans donner le titre. Ce serait celui-ci, selon le site Transatlantic Times : on y trouve un vieux soldat et un lion disparu.",
+     "sources": [
+      "dslit",
+      "dshug"
+     ]
+    },
+    {
+     "element": "dseven",
+     "statut": "n",
+     "note": "Une cloche appelle les gens à cette prière, mais ils sont à la gare, où ils prient pour avoir un train.",
+     "sources": [
+      "dspar",
+      "dseve"
+     ]
+    }
+   ],
+   "sources": [
+    "dspar",
+    "dslit",
+    "dswp"
+   ]
+  },
   {
    "id": "calling-elvis",
    "titre": "Calling Elvis",
@@ -23325,6 +23830,144 @@ const DATA={
    "court": "Wikipédia",
    "titre": "Vieux Carré de La Nouvelle-Orléans, Wikipédia",
    "url": "https://fr.wikipedia.org/wiki/Vieux_carr%C3%A9_de_La_Nouvelle-Orl%C3%A9ans",
+   "album": ""
+  },
+  "dswp": {
+   "court": "Wikipédia (en)",
+   "titre": "Dire Straits : présentation de l’album, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Dire_Straits_(album)",
+   "album": "direstraits1978"
+  },
+  "dspar": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de l’album (dire-straits.org)",
+   "url": "https://dire-straits.org/Lyrics_Dire_Straits.html",
+   "album": "direstraits1978"
+  },
+  "dslou": {
+   "court": "Louder",
+   "titre": "Mark Knopfler raconte les débuts du groupe (Louder, en anglais)",
+   "url": "https://www.loudersound.com/bands-artists/interviews/mark-knopfler-dire-straits-humble-origins-classic-debut",
+   "album": "direstraits1978"
+  },
+  "dslif": {
+   "court": "A Life in Songs",
+   "titre": "Mark Knopfler: A Life in Songs, documentaire de la BBC (transcription, en anglais)",
+   "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=mark-knopfler-a-life-in-songs",
+   "album": "direstraits1978"
+  },
+  "dslit": {
+   "court": "Transatlantic Times",
+   "titre": "Les livres qui ont inspiré Mark Knopfler (Transatlantic Times, en anglais)",
+   "url": "https://transatlantictimes.substack.com/p/mark-knopflers-literary-inspirations",
+   "album": "direstraits1978"
+  },
+  "dsill": {
+   "court": "Killer Guitar Rigs",
+   "titre": "John Illsley raconte « Wild West End » (en anglais)",
+   "url": "https://killerguitarrigs.com/dire-straits-john-illsley-good-songwriting-example/",
+   "album": "direstraits1978"
+  },
+  "dsgal": {
+   "court": "Songfacts",
+   "titre": "In the Gallery, Songfacts (en anglais)",
+   "url": "https://www.songfacts.com/facts/dire-straits/in-the-gallery",
+   "album": "direstraits1978"
+  },
+  "dssou": {
+   "court": "Songfacts",
+   "titre": "Southbound Again, Songfacts (en anglais)",
+   "url": "https://www.songfacts.com/facts/dire-straits/southbound-again",
+   "album": "direstraits1978"
+  },
+  "dsart": {
+   "court": "Art UK",
+   "titre": "Harry Phillips, sculpteur (Art UK, en anglais)",
+   "url": "https://artuk.org/discover/artists/phillips-harry-19111976",
+   "album": "direstraits1978"
+  },
+  "dsdog": {
+   "court": "Ville de Newcastle",
+   "titre": "Dog Leap Stairs, inventaire du patrimoine de Newcastle (en anglais)",
+   "url": "https://sitelines.newcastle.gov.uk/SMR/9916",
+   "album": "direstraits1978"
+  },
+  "dsicy": {
+   "court": "Icy Sedgwick",
+   "titre": "Les noms de rues de Newcastle (Icy Sedgwick, en anglais)",
+   "url": "https://www.icysedgwick.com/street-names-2/",
+   "album": "direstraits1978"
+  },
+  "dscat": {
+   "court": "The Caterer",
+   "titre": "Le Bar Italia et la boutique Angelucci (The Caterer, en anglais)",
+   "url": "https://thecaterer.com/news/restaurant/sohos-bar-italia-celebrates-60-years",
+   "album": "direstraits1978"
+  },
+  "dschi": {
+   "court": "Wikipédia (en)",
+   "titre": "Chinatown, à Londres, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Chinatown,_London",
+   "album": ""
+  },
+  "dscaf": {
+   "court": "No Crowds",
+   "titre": "Angelucci, marchand de café à Soho (blogue No Crowds, en anglais)",
+   "url": "https://nocrowds.blogspot.com/2008/02/soho-rediscovered.html",
+   "album": "direstraits1978"
+  },
+  "dswat": {
+   "court": "Wikipédia (en)",
+   "titre": "Down to the Waterline, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Down_to_the_Waterline",
+   "album": ""
+  },
+  "dslov": {
+   "court": "Wikipédia (en)",
+   "titre": "Water of Love, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Water_of_Love",
+   "album": ""
+  },
+  "dssul": {
+   "court": "Wikipédia (en)",
+   "titre": "Sultans of Swing, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Sultans_of_Swing",
+   "album": ""
+  },
+  "dshig": {
+   "court": "Wikipédia (en)",
+   "titre": "High Level Bridge, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/High_Level_Bridge,_River_Tyne",
+   "album": ""
+  },
+  "dsdix": {
+   "court": "Wikipédia",
+   "titre": "Dixieland, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Dixieland",
+   "album": ""
+  },
+  "dssha": {
+   "court": "Wikipédia",
+   "titre": "Shaftesbury Avenue, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Shaftesbury_Avenue",
+   "album": ""
+  },
+  "dstra": {
+   "court": "Wikipédia",
+   "titre": "Trafalgar Square, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Trafalgar_Square",
+   "album": ""
+  },
+  "dseve": {
+   "court": "Wikipédia (en)",
+   "titre": "Evensong, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Evensong",
+   "album": ""
+  },
+  "dshug": {
+   "court": "Wikipédia",
+   "titre": "Ted Hughes, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Ted_Hughes",
    "album": ""
   }
  },

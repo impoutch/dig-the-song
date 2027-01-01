@@ -720,6 +720,62 @@ const IMAGES={
   "lic": "domaine public",
   "licurl": ""
  },
+ "dogleap": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Dog_Leap_Stairs%2C_Newcastle_-_geograph.org.uk_-_7189205.jpg/960px-Dog_Leap_Stairs%2C_Newcastle_-_geograph.org.uk_-_7189205.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dog_Leap_Stairs,_Newcastle_-_geograph.org.uk_-_7189205.jpg",
+  "leg": "Dog Leap Stairs, à Newcastle",
+  "par": "habiloid",
+  "lic": "CC BY-SA 2.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "tyne": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/High_Level_Bridge_at_night.jpg/960px-High_Level_Bridge_at_night.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:High_Level_Bridge_at_night.jpg",
+  "leg": "La Tyne et le High Level Bridge, la nuit",
+  "par": "Poliphilo",
+  "lic": "CC0",
+  "licurl": "https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "dixieland": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Original_Dixieland_Jass_Band_-_A_Brass_Band_Gone_Crazy_1917.jpg/960px-Original_Dixieland_Jass_Band_-_A_Brass_Band_Gone_Crazy_1917.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Original_Dixieland_Jass_Band_-_A_Brass_Band_Gone_Crazy_1917.jpg",
+  "leg": "Publicité de 1917 pour l’Original Dixieland Jass Band",
+  "par": "Victor Talking Machine Company",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "angelucci": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/A._Angelucci%2C_Soho%2C_W1.jpg/960px-A._Angelucci%2C_Soho%2C_W1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:A._Angelucci,_Soho,_W1.jpg",
+  "leg": "La boutique Angelucci, à Soho",
+  "par": "Ewan Munro",
+  "lic": "CC BY-SA 2.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "shaftesbury": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/London%2C_Shaftesbury_Avenue%2C_2016_(27252339290).jpg/960px-London%2C_Shaftesbury_Avenue%2C_2016_(27252339290).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:London,_Shaftesbury_Avenue,_2016_(27252339290).jpg",
+  "leg": "Shaftesbury Avenue, en 2016",
+  "par": "Christian Scheja",
+  "lic": "CC BY 2.0",
+  "licurl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "trafalgarlions": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Landseer_Lion_and_Nelson%27s_Column.jpg/960px-Landseer_Lion_and_Nelson%27s_Column.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Landseer_Lion_and_Nelson's_Column.jpg",
+  "leg": "Un lion de Trafalgar Square et la colonne de Nelson",
+  "par": "Farbades420",
+  "lic": "CC0",
+  "licurl": "https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "chinatown": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Chinatown%2C_London_-_Gerrard_Street_(4042214075).jpg/960px-Chinatown%2C_London_-_Gerrard_Street_(4042214075).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chinatown,_London_-_Gerrard_Street_(4042214075).jpg",
+  "leg": "Gerrard Street, à Chinatown",
+  "par": "Elliott Brown",
+  "lic": "CC BY 2.0",
+  "licurl": "https://creativecommons.org/licenses/by/2.0"
+ },
  "malleus": {
   "src": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Malleus_maleficarum,_K%C3%B6ln_1520,_Titelseite.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Malleus_maleficarum,_Köln_1520,_Titelseite.jpg",
@@ -1835,6 +1891,11 @@ const IMAGES={
 };
 // Vidéo officielle de l’album et image de la référence principale
 const YT={
+ "direstraits1978": [
+  "h0ffIJ7ZO4U",
+  "dixieland",
+  "Le clip officiel de « Sultans of Swing »."
+ ],
  "oneverystreet": [
   "BUavFsfbFv8",
   "elvis",
