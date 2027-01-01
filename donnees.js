@@ -149,6 +149,18 @@ const DATA={
   }
  },
  "albums": {
+  "pieceofmind": {
+   "titre": "Piece of Mind",
+   "artiste": "maiden",
+   "annee": 1983,
+   "info": "Quatrième album studio",
+   "couleur": "#c9b27a",
+   "texte": "",
+   "sources": [
+    "pmwp",
+    "pmbg"
+   ]
+  },
   "powerslave": {
    "titre": "Powerslave",
    "artiste": "maiden",
@@ -4699,6 +4711,193 @@ const DATA={
     "https://fr.wikipedia.org/wiki/La_Complainte_du_vieux_marin"
    ],
    "texte": "Un marin tue sans raison l’albatros qui portait chance à son navire. Une malédiction s’abat sur l’équipage, et lui seul survit. Il doit ensuite errer et raconter son histoire."
+  },
+  "aiglesattaquent": {
+   "titre": "Quand les aigles attaquent",
+   "genre": "Films",
+   "info": "Brian G. Hutton · 1968",
+   "mini": "Pendant la Seconde Guerre mondiale, un commando saute en parachute dans les Alpes. Il doit entrer dans un château tenu par les nazis, qu’on ne peut atteindre qu’en téléphérique. Richard Burton et Clint Eastwood jouent les héros. L’histoire est d’Alistair MacLean, qui en a aussi fait un roman.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Quand_les_aigles_attaquent"
+   ],
+   "texte": "Pendant la Seconde Guerre mondiale, un commando saute en parachute dans les Alpes. Il doit entrer dans un château tenu par les nazis, qu’on ne peut atteindre qu’en téléphérique. Richard Burton et Clint Eastwood jouent les héros. L’histoire est d’Alistair MacLean, qui en a aussi fait un roman."
+  },
+  "chestertonhymne": {
+   "titre": "« O God of Earth and Altar »",
+   "genre": "Musique",
+   "info": "Paroles de G. K. Chesterton · 1906",
+   "mini": "Un hymne chanté dans les églises anglaises. L’écrivain G. K. Chesterton y demande à Dieu de secouer un pays où les dirigeants se trompent, où l’argent enferme les gens et où le mépris les divise.",
+   "lire": [
+    "sur Hymnology (en anglais)",
+    "https://hymnology.hymnsam.co.uk/o/o-god-of-earth-and-altar"
+   ],
+   "texte": "Un hymne chanté dans les églises anglaises. L’écrivain G. K. Chesterton y demande à Dieu de secouer un pays où les dirigeants se trompent, où l’argent enferme les gens et où le mépris les divise."
+  },
+  "pendutarot": {
+   "titre": "Le Pendu",
+   "genre": "Croyances",
+   "info": "Carte du tarot",
+   "mini": "Une carte du tarot, un jeu qui sert aussi à prédire l’avenir. Un homme y est suspendu par un pied, la tête en bas, souvent avec un visage calme. Elle fait souvent penser au sacrifice ou au malheur.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Le_Pendu_(tarot)"
+   ],
+   "texte": "Une carte du tarot, un jeu qui sert aussi à prédire l’avenir. Un homme y est suspendu par un pied, la tête en bas, souvent avec un visage calme. Elle fait souvent penser au sacrifice ou au malheur."
+  },
+  "kundalini": {
+   "titre": "La kundalini",
+   "genre": "Croyances",
+   "info": "Yoga, Inde",
+   "mini": "Dans le yoga, une énergie qui dort en bas de la colonne vertébrale. On l’imagine comme un serpent enroulé. Quand elle se réveille, elle monte jusqu’à la tête et la personne voit le monde autrement.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Kundalini"
+   ],
+   "texte": "Dans le yoga, une énergie qui dort en bas de la colonne vertébrale. On l’imagine comme un serpent enroulé. Quand elle se réveille, elle monte jusqu’à la tête et la personne voit le monde autrement."
+  },
+  "crowley": {
+   "titre": "Aleister Crowley",
+   "genre": "Personnes",
+   "info": "Écrivain et occultiste anglais · 1875-1947",
+   "mini": "Un écrivain anglais passionné de magie, qui a fondé sa propre religion. Il aimait choquer et se faisait appeler « la Grande Bête 666 ». Il a inspiré beaucoup de musiciens rock.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Aleister_Crowley"
+   ],
+   "texte": "Un écrivain anglais passionné de magie, qui a fondé sa propre religion. Il aimait choquer et se faisait appeler « la Grande Bête 666 ». Il a inspiré beaucoup de musiciens rock."
+  },
+  "nostradamus": {
+   "titre": "Nostradamus",
+   "genre": "Personnes",
+   "info": "Michel de Nostredame · 1503-1566",
+   "mini": "Un apothicaire français qui a publié des centaines de petits poèmes obscurs, présentés comme des prédictions. Depuis, des gens croient y reconnaître des guerres et des catastrophes, le plus souvent après coup.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Nostradamus"
+   ],
+   "texte": "Un apothicaire français qui a publié des centaines de petits poèmes obscurs, présentés comme des prédictions. Depuis, des gens croient y reconnaître des guerres et des catastrophes, le plus souvent après coup."
+  },
+  "brigadelegere": {
+   "titre": "La charge de la brigade légère",
+   "genre": "Événements",
+   "info": "Bataille de Balaklava · 25 octobre 1854",
+   "mini": "Pendant la guerre de Crimée, un ordre mal compris envoie plus de 600 cavaliers britanniques droit sur les canons russes. Environ 120 sont tués et autant sont blessés. Cette erreur est devenue un symbole de courage, mais aussi de l’absurdité de la guerre.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Charge_de_la_brigade_l%C3%A9g%C3%A8re"
+   ],
+   "texte": "Pendant la guerre de Crimée, un ordre mal compris envoie plus de 600 cavaliers britanniques droit sur les canons russes. Environ 120 sont tués et autant sont blessés. Cette erreur est devenue un symbole de courage, mais aussi de l’absurdité de la guerre."
+  },
+  "tennysoncharge": {
+   "titre": "« The Charge of the Light Brigade »",
+   "genre": "Poèmes",
+   "info": "Alfred Tennyson · 1854",
+   "mini": "Un poème écrit quelques semaines après la bataille. Tennyson y salue des cavaliers qui obéissent sans discuter, alors qu’ils savent que l’ordre est une erreur et qu’ils vont mourir.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/The_Charge_of_the_Light_Brigade_(poem)"
+   ],
+   "texte": "Un poème écrit quelques semaines après la bataille. Tennyson y salue des cavaliers qui obéissent sans discuter, alors qu’ils savent que l’ordre est une erreur et qu’ils vont mourir."
+  },
+  "brigadefilm": {
+   "titre": "La Charge de la brigade légère (le film)",
+   "genre": "Films",
+   "info": "Michael Curtiz · 1936",
+   "mini": "Un film d’aventures américain avec Errol Flynn et Olivia de Havilland. Il raconte très librement la célèbre charge et se termine par une grande scène de cavalerie.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/La_Charge_de_la_brigade_l%C3%A9g%C3%A8re_(film,_1936)"
+   ],
+   "texte": "Un film d’aventures américain avec Errol Flynn et Olivia de Havilland. Il raconte très librement la célèbre charge et se termine par une grande scène de cavalerie."
+  },
+  "habitantlac": {
+   "titre": "« The Inhabitant of the Lake »",
+   "genre": "Romans et nouvelles",
+   "info": "Ramsey Campbell · 1964",
+   "mini": "Une nouvelle d’horreur britannique, dans la lignée de H. P. Lovecraft. Elle se passe au bord d’un lac où vit quelque chose d’inquiétant.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/The_Inhabitant_of_the_Lake_and_Less_Welcome_Tenants"
+   ],
+   "texte": "Une nouvelle d’horreur britannique, dans la lignée de H. P. Lovecraft. Elle se passe au bord d’un lac où vit quelque chose d’inquiétant."
+  },
+  "backmasking": {
+   "titre": "Le message à l’envers",
+   "genre": "Musique",
+   "info": "Technique d’enregistrement",
+   "mini": "Enregistrer une voix, puis la mettre à l’envers sur un disque. Dans les années 1980, des groupes religieux accusaient le rock de cacher ainsi des messages sataniques. Certains musiciens en ont mis exprès, pour rire.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Backmasking"
+   ],
+   "texte": "Enregistrer une voix, puis la mettre à l’envers sur un disque. Dans les années 1980, des groupes religieux accusaient le rock de cacher ainsi des messages sataniques. Certains musiciens en ont mis exprès, pour rire."
+  },
+  "guerredufeu": {
+   "titre": "La Guerre du feu",
+   "genre": "Films",
+   "info": "Jean-Jacques Annaud · 1981",
+   "mini": "À la préhistoire, une tribu perd le feu qu’elle gardait, mais ne sait pas comment le rallumer. Trois hommes partent en chercher un autre. Le film est tiré d’un roman de J.-H. Rosny aîné.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/La_Guerre_du_feu_(film,_1981)"
+   ],
+   "texte": "À la préhistoire, une tribu perd le feu qu’elle gardait, mais ne sait pas comment le rallumer. Trois hommes partent en chercher un autre. Le film est tiré d’un roman de J.-H. Rosny aîné."
+  },
+  "musashi": {
+   "titre": "Miyamoto Musashi",
+   "genre": "Personnes",
+   "info": "Japon · vers 1584-1645",
+   "mini": "Un des plus célèbres samouraïs. On raconte qu’il a tué son premier adversaire en duel à 13 ans et qu’il en a livré une soixantaine sans perdre. À la fin de sa vie, il a peint et écrit.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Miyamoto_Musashi"
+   ],
+   "texte": "Un des plus célèbres samouraïs. On raconte qu’il a tué son premier adversaire en duel à 13 ans et qu’il en a livré une soixantaine sans perdre. À la fin de sa vie, il a peint et écrit."
+  },
+  "cinqanneaux": {
+   "titre": "Le Livre des cinq anneaux",
+   "genre": "Philosophie",
+   "info": "Miyamoto Musashi · vers 1645",
+   "mini": "Un traité sur l’art du sabre et sur la façon de gagner un combat, écrit par Musashi à la fin de sa vie. Il a cinq parties : Terre, Eau, Feu, Vent et Vide.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Livre_des_cinq_anneaux"
+   ],
+   "texte": "Un traité sur l’art du sabre et sur la façon de gagner un combat, écrit par Musashi à la fin de sa vie. Il a cinq parties : Terre, Eau, Feu, Vent et Vide."
+  },
+  "mishimaacier": {
+   "titre": "Le Soleil et l’Acier",
+   "genre": "Philosophie",
+   "info": "Yukio Mishima · 1968",
+   "mini": "Un essai de l’écrivain japonais Yukio Mishima. Il y raconte comment le soleil et les poids de musculation lui ont fait découvrir son corps, après une jeunesse passée dans les livres.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Le_Soleil_et_l%27Acier"
+   ],
+   "texte": "Un essai de l’écrivain japonais Yukio Mishima. Il y raconte comment le soleil et les poids de musculation lui ont fait découvrir son corps, après une jeunesse passée dans les livres."
+  },
+  "dune": {
+   "titre": "Dune",
+   "genre": "Romans et nouvelles",
+   "info": "Frank Herbert · 1965",
+   "mini": "Un grand roman de science-fiction. Sur une planète désertique pleine de vers géants, on récolte l’épice, la substance la plus précieuse de l’univers. Le jeune Paul Atréides y devient le chef et le prophète du peuple du désert.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Dune_(roman)"
+   ],
+   "texte": "Un grand roman de science-fiction. Sur une planète désertique pleine de vers géants, on récolte l’épice, la substance la plus précieuse de l’univers. Le jeune Paul Atréides y devient le chef et le prophète du peuple du désert."
+  },
+  "asturias": {
+   "titre": "« Asturias (Leyenda) »",
+   "genre": "Musique",
+   "info": "Isaac Albéniz · années 1890",
+   "mini": "Un morceau espagnol écrit pour le piano, mais surtout connu à la guitare. Une même note y revient très vite, comme dans le flamenco.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Asturias_(%C5%93uvre_musicale)"
+   ],
+   "texte": "Un morceau espagnol écrit pour le piano, mais surtout connu à la guitare. Une même note y revient très vite, comme dans le flamenco."
   }
  },
  "elements": {
@@ -7604,9 +7803,527 @@ const DATA={
    "groupe": "Livre",
    "role": "La source de la chanson",
    "reference": "vieuxmarin"
+  },
+  "pmaigl": {
+   "nom": "Quand les aigles attaquent",
+   "type": "film de guerre de 1968",
+   "groupe": "Film",
+   "role": "La source de la chanson",
+   "reference": "aiglesattaquent"
+  },
+  "pmhymn": {
+   "nom": "« O God of Earth and Altar »",
+   "type": "hymne anglais",
+   "groupe": "Musique",
+   "role": "Le premier couplet",
+   "reference": "chestertonhymne"
+  },
+  "pmpend": {
+   "nom": "Le Pendu",
+   "type": "carte du tarot",
+   "groupe": "Croyance",
+   "role": "Un homme qui sourit, la tête en bas",
+   "reference": "pendutarot"
+  },
+  "pmkund": {
+   "nom": "La kundalini",
+   "type": "énergie du yoga",
+   "groupe": "Croyance",
+   "role": "Le venin dans la colonne",
+   "reference": "kundalini"
+  },
+  "pmcrow": {
+   "nom": "Aleister Crowley",
+   "type": "écrivain passionné de magie",
+   "groupe": "Personne",
+   "role": "Une influence des paroles",
+   "reference": "crowley"
+  },
+  "pmapoc": {
+   "nom": "L’Apocalypse",
+   "type": "dernier livre de la Bible",
+   "groupe": "Texte",
+   "role": "Le titre",
+   "reference": "apocalypse"
+  },
+  "pmicar": {
+   "nom": "Icare",
+   "type": "héros grec",
+   "groupe": "Personnage",
+   "role": "Le garçon qui s’envole",
+   "reference": "icare"
+  },
+  "pmnost": {
+   "nom": "Nostradamus",
+   "type": "auteur français de prédictions",
+   "groupe": "Personne",
+   "role": "Le Français des paroles",
+   "reference": "nostradamus"
+  },
+  "pmbete": {
+   "nom": "La Bête de l’Apocalypse",
+   "type": "monstre de la Bible",
+   "groupe": "Texte",
+   "role": "La Bête et le nombre 13",
+   "reference": "apocalypse"
+  },
+  "pmboot": {
+   "nom": "Die with your boots on",
+   "type": "expression anglaise",
+   "groupe": "Culture",
+   "role": "Le titre et le refrain",
+   "reference": "bootson"
+  },
+  "pmchar": {
+   "nom": "La charge de la brigade légère",
+   "type": "bataille de 1854",
+   "groupe": "Événement",
+   "role": "Le combat raconté",
+   "reference": "brigadelegere"
+  },
+  "pmtenn": {
+   "nom": "« The Charge of the Light Brigade »",
+   "type": "poème de Tennyson",
+   "groupe": "Texte",
+   "role": "Le même combat en poème",
+   "reference": "tennysoncharge"
+  },
+  "pmflyn": {
+   "nom": "La Charge de la brigade légère",
+   "type": "film de 1936",
+   "groupe": "Film",
+   "role": "Les images du clip",
+   "reference": "brigadefilm"
+  },
+  "pmlac": {
+   "nom": "« The Inhabitant of the Lake »",
+   "type": "nouvelle de Ramsey Campbell",
+   "groupe": "Livre",
+   "role": "Une source possible",
+   "reference": "habitantlac"
+  },
+  "pmback": {
+   "nom": "Le message à l’envers",
+   "type": "technique d’enregistrement",
+   "groupe": "Musique",
+   "role": "La voix bizarre du début",
+   "reference": "backmasking"
+  },
+  "pmfeu": {
+   "nom": "La Guerre du feu",
+   "type": "film de Jean-Jacques Annaud",
+   "groupe": "Film",
+   "role": "Le film du même titre",
+   "reference": "guerredufeu"
+  },
+  "pmmusa": {
+   "nom": "Miyamoto Musashi",
+   "type": "samouraï japonais",
+   "groupe": "Personne",
+   "role": "Le guerrier de la chanson",
+   "reference": "musashi"
+  },
+  "pmcinq": {
+   "nom": "Le Livre des cinq anneaux",
+   "type": "traité de Musashi",
+   "groupe": "Livre",
+   "role": "La terre, l’eau, le feu et le vent",
+   "reference": "cinqanneaux"
+  },
+  "pmmish": {
+   "nom": "Le Soleil et l’Acier",
+   "type": "essai de Yukio Mishima",
+   "groupe": "Livre",
+   "role": "Le titre",
+   "reference": "mishimaacier"
+  },
+  "pmdune": {
+   "nom": "Dune",
+   "type": "roman de Frank Herbert",
+   "groupe": "Livre",
+   "role": "La source de la chanson",
+   "reference": "dune"
+  },
+  "pmastu": {
+   "nom": "« Asturias »",
+   "type": "morceau d’Isaac Albéniz",
+   "groupe": "Musique",
+   "role": "Un air de guitare",
+   "reference": "asturias"
   }
  },
  "chansons": [
+  {
+   "id": "where-eagles-dare",
+   "no": 1,
+   "titre": "Where Eagles Dare",
+   "duree": "6:12",
+   "paroles": "Paroles : Steve Harris",
+   "bref": "Un commando dans les Alpes",
+   "texte": "Une nuit de tempête, des soldats sautent en parachute au-dessus des Alpes. Ils doivent prendre une forteresse perchée, où seul un téléphérique peut monter. Des cris et des coups de feu éclatent dans la vallée, puis ils s’échappent, mission accomplie.",
+   "video": "DOGM6FfHYyM",
+   "video_type": "piste",
+   "sources": [
+    "pmwel",
+    "pmwp"
+   ],
+   "liens": [
+    {
+     "element": "pmaigl",
+     "statut": "s",
+     "note": "La chanson a le titre anglais du film et raconte la même mission. En 1993, le chanteur Bruce Dickinson l’a résumée en disant que Clint Eastwood, un des acteurs, réparerait tout ce qui va mal dans le monde.",
+     "sources": [
+      "pmfq",
+      "pmwew"
+     ]
+    }
+   ],
+   "album": "pieceofmind"
+  },
+  {
+   "id": "revelations",
+   "no": 2,
+   "titre": "Revelations",
+   "duree": "6:49",
+   "paroles": "Paroles : Bruce Dickinson",
+   "bref": "Prière, tarot et magie",
+   "texte": "La chanson commence comme une prière pour un pays mal dirigé. Elle mélange ensuite des images de plusieurs religions : un pendu qui sourit, un serpent, le Nil, le soleil et la lune. Bruce Dickinson parle d’une chanson sur la religion, mais vue du côté de la magie et de l’alchimie.",
+   "video": "jRqPFEb3CLs",
+   "video_type": "piste",
+   "sources": [
+    "pmrel",
+    "pmrsf",
+    "pmwp"
+   ],
+   "liens": [
+    {
+     "element": "pmhymn",
+     "statut": "g",
+     "note": "Le premier couplet est celui de l’hymne. Bruce Dickinson l’avait appris à l’école et trouvait que ses mots restaient actuels.",
+     "sources": [
+      "pmrsf",
+      "pmvt",
+      "pmbg"
+     ]
+    },
+    {
+     "element": "pmpend",
+     "statut": "g",
+     "note": "Bruce Dickinson dit que le pendu des paroles est la carte du tarot, et que son sourire vient de la tradition hindoue, où il porterait chance.",
+     "sources": [
+      "pmvt"
+     ]
+    },
+    {
+     "element": "pmkund",
+     "statut": "g",
+     "note": "Le venin qui remonte dans la colonne vertébrale, c’est elle. Bruce Dickinson l’a confirmé.",
+     "sources": [
+      "pmvt"
+     ]
+    },
+    {
+     "element": "pmcrow",
+     "statut": "m",
+     "ok": "Influence citée par la presse",
+     "note": "Plusieurs livres et sites voient ses idées dans les paroles. Bruce Dickinson s’est beaucoup intéressé à Crowley : il a même écrit le scénario d’un film sur lui, sorti en 2008.",
+     "sources": [
+      "pmrsf",
+      "pmvt"
+     ]
+    },
+    {
+     "element": "pmapoc",
+     "statut": "t",
+     "ok": "Même titre, clin d’œil probable",
+     "note": "En anglais, ce livre de la Bible s’appelle « Revelation ». Un de ses passages est imprimé dans la pochette de l’album, avec un mot changé : « pain » (douleur) y devient « brain » (cerveau).",
+     "sources": [
+      "pmapw",
+      "pmwp"
+     ]
+    }
+   ],
+   "album": "pieceofmind"
+  },
+  {
+   "id": "flight-of-icarus",
+   "no": 3,
+   "titre": "Flight of Icarus",
+   "duree": "3:50",
+   "paroles": "Paroles : Smith et Dickinson",
+   "bref": "Un garçon vole vers le soleil",
+   "texte": "À l’aube, un vieil homme au regard étrange appelle à voler jusqu’au soleil. Un garçon sort de la foule et s’élance, au nom de son père. En plein vol, il se sent trahi par lui. Ses ailes tombent en cendres, et on comprend qu’il va mourir.",
+   "video": "p4w2BZXL6Ss",
+   "video_type": "clip",
+   "sources": [
+    "pmicl",
+    "pmvt",
+    "pmwp"
+   ],
+   "liens": [
+    {
+     "element": "pmicar",
+     "statut": "g",
+     "note": "Dans le mythe, Icare désobéit à son père. Ici, c’est un vieil homme, sans doute son père, qui le pousse à voler. Bruce Dickinson dit avoir changé l’histoire pour parler de la révolte des adolescents.",
+     "sources": [
+      "pmvt",
+      "pmicl"
+     ]
+    }
+   ],
+   "album": "pieceofmind"
+  },
+  {
+   "id": "die-with-your-boots-on",
+   "no": 4,
+   "titre": "Die with Your Boots On",
+   "duree": "5:27",
+   "paroles": "Paroles : Bruce Dickinson",
+   "bref": "Ne pas écouter les prophètes",
+   "texte": "Des prophètes de malheur annoncent la guerre et la fin du monde pour faire peur aux gens. La chanson répond de ne pas trembler : l’avenir dépend de ce qu’on fait, pas des prédictions. Et s’il faut mourir, autant que ce soit debout.",
+   "video": "eeJu_eQPKKI",
+   "video_type": "piste",
+   "sources": [
+    "pmdil",
+    "pmbg",
+    "pmwp"
+   ],
+   "liens": [
+    {
+     "element": "pmboot",
+     "statut": "n",
+     "note": "C’est le titre et le refrain : affronter la mort debout, au lieu de vivre dans la peur.",
+     "sources": [
+      "pmdil",
+      "pmdis"
+     ]
+    },
+    {
+     "element": "pmnost",
+     "statut": "m",
+     "ok": "Un prophète français, sans son nom",
+     "note": "Les paroles parlent d’un Français qui annonce des tremblements de terre, la famine et un chef de guerre. Il n’est pas nommé, mais c’est tout le portrait de Nostradamus.",
+     "sources": [
+      "pmdil",
+      "pmbg"
+     ]
+    },
+    {
+     "element": "pmbete",
+     "statut": "t",
+     "ok": "Mêmes mots, allusion probable",
+     "note": "Les paroles associent le nombre 13 à une Bête qui se lève. Dans la Bible, la Bête sort de la mer au chapitre 13 de l’Apocalypse.",
+     "sources": [
+      "pmdil",
+      "pmbew"
+     ]
+    }
+   ],
+   "album": "pieceofmind"
+  },
+  {
+   "id": "the-trooper",
+   "no": 5,
+   "titre": "The Trooper",
+   "duree": "4:12",
+   "paroles": "Paroles : Steve Harris",
+   "bref": "Un cavalier fonce vers les canons",
+   "texte": "Un cavalier raconte sa dernière charge. Le clairon sonne et il fonce sur les canons russes pendant que ses camarades tombent. Un soldat ennemi le vise et tire, et son cheval s’écroule sous lui. Il reste seul par terre, oublié de tous, et meurt en regardant le ciel.",
+   "video": "X4bgXH3sJ2Q",
+   "video_type": "clip",
+   "sources": [
+    "pmtrl",
+    "pmtrh",
+    "pmwp"
+   ],
+   "liens": [
+    {
+     "element": "pmchar",
+     "statut": "g",
+     "note": "Steve Harris dit que la chanson parle de la guerre de Crimée, et que le début imite les chevaux au galop pendant cette charge.",
+     "sources": [
+      "pmtrh",
+      "pmtrw"
+     ]
+    },
+    {
+     "element": "pmtenn",
+     "statut": "m",
+     "ok": "Source citée par la presse",
+     "note": "Le poème raconte la même charge. Il salue toute la troupe, alors que la chanson se met à la place d’un seul cavalier.",
+     "sources": [
+      "pmtrw",
+      "pmtro"
+     ]
+    },
+    {
+     "element": "pmflyn",
+     "statut": "m",
+     "ok": "On le voit dans le clip",
+     "note": "Le clip reprend des scènes de bataille du film. La BBC les trouvait trop violentes et a refusé de le passer sans coupures.",
+     "sources": [
+      "pmtrw",
+      "pmtro"
+     ]
+    }
+   ],
+   "album": "pieceofmind"
+  },
+  {
+   "id": "still-life",
+   "no": 6,
+   "titre": "Still Life",
+   "duree": "4:57",
+   "paroles": "Paroles : Murray et Harris",
+   "bref": "Des visages au fond de l’eau",
+   "texte": "Un homme passe des heures devant une mare, où il voit des visages qui l’appellent. On le croit fou, et il fait des cauchemars. À la fin, il veut entraîner quelqu’un avec lui au fond de l’eau. Steve Harris, le bassiste, dit que l’idée vient de la peur de se noyer.",
+   "video": "q3FykOVl9lg",
+   "video_type": "piste",
+   "sources": [
+    "pmsll",
+    "pmbg",
+    "pmwp"
+   ],
+   "liens": [
+    {
+     "element": "pmback",
+     "statut": "s",
+     "ok": "On l’entend au début",
+     "note": "On accusait le groupe d’être sataniste. Pour se moquer, il a mis une voix à l’envers avant la chanson : le batteur Nicko McBrain, ivre, refait une imitation comique du dictateur ougandais Idi Amin Dada.",
+     "sources": [
+      "pmwp",
+      "pmvt"
+     ]
+    },
+    {
+     "element": "pmlac",
+     "statut": "m",
+     "ok": "Ressemblance signalée par la presse",
+     "note": "On dit souvent que la chanson vient de cette nouvelle. Steve Harris ne l’a jamais confirmé ni démenti.",
+     "sources": [
+      "pmvt",
+      "pmwp"
+     ]
+    }
+   ],
+   "album": "pieceofmind"
+  },
+  {
+   "id": "quest-for-fire",
+   "no": 7,
+   "titre": "Quest for Fire",
+   "duree": "3:42",
+   "paroles": "Paroles : Steve Harris",
+   "bref": "La préhistoire et le feu",
+   "texte": "À la préhistoire, le feu est le bien le plus précieux. Des tribus se battent pour le voler. Quand le leur s’éteint, des hommes traversent forêts et marais pour en trouver un autre, sans savoir qu’on peut en allumer un soi-même. Les dinosaures des paroles, eux, avaient disparu depuis longtemps.",
+   "video": "qFD0eo-hErU",
+   "video_type": "piste",
+   "sources": [
+    "pmqfl",
+    "pmwp"
+   ],
+   "liens": [
+    {
+     "element": "pmfeu",
+     "statut": "t",
+     "ok": "Même titre et même histoire",
+     "note": "La chanson porte le titre anglais du film, sorti deux ans plus tôt, et suit la même quête.",
+     "sources": [
+      "pmqfw",
+      "pmwp"
+     ]
+    }
+   ],
+   "album": "pieceofmind"
+  },
+  {
+   "id": "sun-and-steel",
+   "no": 8,
+   "titre": "Sun and Steel",
+   "duree": "3:27",
+   "paroles": "Paroles : Bruce Dickinson",
+   "bref": "La vie d’un samouraï",
+   "texte": "Le portrait d’un guerrier qui a tué dès l’adolescence et qui consacre sa vie au sabre. Il n’a pas peur de mourir : pour lui, la vie est un cycle qui ne s’arrête jamais vraiment.",
+   "video": "wc23MVePGhg",
+   "video_type": "piste",
+   "sources": [
+    "pmsul",
+    "pmbg",
+    "pmwp"
+   ],
+   "liens": [
+    {
+     "element": "pmmusa",
+     "statut": "m",
+     "ok": "Même vie, sans son nom",
+     "note": "Il n’est pas nommé, mais tout correspond : le premier duel à 13 ans, le sabre et les éléments de son livre.",
+     "sources": [
+      "pmsul",
+      "pmmuw",
+      "pmbg"
+     ]
+    },
+    {
+     "element": "pmcinq",
+     "statut": "t",
+     "ok": "Mêmes mots, allusion très probable",
+     "note": "Les paroles citent la terre, l’eau, le feu et le vent, dans le même ordre que les quatre premières parties du livre.",
+     "sources": [
+      "pmsul",
+      "pmvt"
+     ]
+    },
+    {
+     "element": "pmmish",
+     "statut": "t",
+     "ok": "Même titre, emprunt probable",
+     "note": "La chanson a le titre anglais de cet essai. Contrairement à ce qu’on lit souvent, l’essai ne raconte pas la vie de Musashi.",
+     "sources": [
+      "pmmiw",
+      "pmwp"
+     ]
+    }
+   ],
+   "album": "pieceofmind"
+  },
+  {
+   "id": "to-tame-a-land",
+   "no": 9,
+   "titre": "To Tame a Land",
+   "duree": "7:28",
+   "paroles": "Paroles : Steve Harris",
+   "bref": "Le roi d’une planète de sable",
+   "texte": "Sur une planète de sable, l’eau vaut plus que tout et des vers géants vivent sous les dunes. Un jeune homme venu d’ailleurs voit l’avenir et est promis au trône. Il finira par régner et par tenir tête au mal qui s’étend.",
+   "video": "F3MCzpXTELc",
+   "video_type": "piste",
+   "sources": [
+    "pmtal",
+    "pmtan",
+    "pmwp"
+   ],
+   "liens": [
+    {
+     "element": "pmdune",
+     "statut": "g",
+     "note": "Les paroles sont pleines de mots du roman : Arrakis, Caladan, Muad’Dib. La chanson devait s’appeler « Dune » et commencer par un extrait lu du roman. Les agents de Frank Herbert ont refusé : il n’aimait pas le rock, et surtout pas les groupes comme Iron Maiden.",
+     "sources": [
+      "pmtan",
+      "pmtal"
+     ]
+    },
+    {
+     "element": "pmastu",
+     "statut": "m",
+     "ok": "Air ressemblant, signalé par la presse",
+     "note": "Des spécialistes du groupe entendent cet air espagnol dans la partie de guitare.",
+     "sources": [
+      "pmvt",
+      "pmbg"
+     ]
+    }
+   ],
+   "album": "pieceofmind"
+  },
   {
    "id": "aces-high",
    "no": 1,
@@ -25357,6 +26074,156 @@ const DATA={
    "court": "paroles",
    "titre": "Paroles de « Rime of the Ancient Mariner » (en anglais)",
    "url": "https://www.songfacts.com/lyrics/iron-maiden/rime-of-the-ancient-mariner",
+   "album": ""
+  },
+  "pmwp": {
+   "court": "Wikipédia (en)",
+   "titre": "Piece of Mind, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Piece_of_Mind",
+   "album": ""
+  },
+  "pmbg": {
+   "court": "Iron Maiden Bulgaria",
+   "titre": "Piece of Mind chanson par chanson, avec les propos du groupe (Iron Maiden Bulgaria, en anglais)",
+   "url": "https://www.ironmaiden-bg.com/web/index.php/en/piece-of-mind-songs-en",
+   "album": ""
+  },
+  "pmvt": {
+   "court": "Velvet Thunder",
+   "titre": "Extrait du livre Iron Maiden: On Track, de Steve Pilkington (en anglais)",
+   "url": "https://www.velvetthunder.co.uk/iron-maiden-on-track-exclusive-sample-chapter/",
+   "album": ""
+  },
+  "pmfq": {
+   "court": "FAQ des fans",
+   "titre": "L’origine des chansons d’Iron Maiden (FAQ des fans, en anglais)",
+   "url": "https://stason.org/TULARC/music-bands/iron-maiden/19-Song-And-Name-Origins-Iron-Maiden.html",
+   "album": ""
+  },
+  "pmwel": {
+   "court": "paroles",
+   "titre": "Paroles de « Where Eagles Dare » (en anglais)",
+   "url": "https://www.songfacts.com/lyrics/iron-maiden/where-eagles-dare",
+   "album": ""
+  },
+  "pmwew": {
+   "court": "Wikipédia",
+   "titre": "Quand les aigles attaquent, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Quand_les_aigles_attaquent",
+   "album": ""
+  },
+  "pmrel": {
+   "court": "paroles",
+   "titre": "Paroles de « Revelations » (en anglais)",
+   "url": "https://www.songfacts.com/lyrics/iron-maiden/revelations",
+   "album": ""
+  },
+  "pmrsf": {
+   "court": "Songfacts",
+   "titre": "Revelations (Songfacts, en anglais)",
+   "url": "https://www.songfacts.com/facts/iron-maiden/revelations",
+   "album": ""
+  },
+  "pmapw": {
+   "court": "Wikipédia",
+   "titre": "Apocalypse, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Apocalypse",
+   "album": ""
+  },
+  "pmicl": {
+   "court": "paroles",
+   "titre": "Paroles de « Flight of Icarus » (en anglais)",
+   "url": "https://www.songfacts.com/lyrics/iron-maiden/flight-of-icarus",
+   "album": ""
+  },
+  "pmdil": {
+   "court": "paroles",
+   "titre": "Paroles de « Die with Your Boots On » (en anglais)",
+   "url": "https://www.metalkingdom.net/lyrics-song/iron-maiden-die-with-your-boots-on-9157",
+   "album": ""
+  },
+  "pmdis": {
+   "court": "Songfacts",
+   "titre": "Die with Your Boots On (Songfacts, en anglais)",
+   "url": "https://www.songfacts.com/facts/iron-maiden/die-with-your-boots-on",
+   "album": ""
+  },
+  "pmbew": {
+   "court": "Wikipédia",
+   "titre": "Bête de l’Apocalypse, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/B%C3%AAte_de_l%27Apocalypse",
+   "album": ""
+  },
+  "pmtrl": {
+   "court": "paroles",
+   "titre": "Paroles de « The Trooper » (en anglais)",
+   "url": "https://www.songfacts.com/lyrics/iron-maiden/the-trooper",
+   "album": ""
+  },
+  "pmtrh": {
+   "court": "Steve Harris",
+   "titre": "The Trooper, avec les propos de Steve Harris (Iron Maiden Bulgaria, en anglais)",
+   "url": "https://www.ironmaiden-bg.com/web/index.php/en/piece-of-mind-songs-en/1089-the-trooper-song-info",
+   "album": ""
+  },
+  "pmtrw": {
+   "court": "Wikipédia (en)",
+   "titre": "The Trooper, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/The_Trooper",
+   "album": ""
+  },
+  "pmtro": {
+   "court": "Louder",
+   "titre": "L’histoire de « The Trooper » (Louder, en anglais)",
+   "url": "https://www.loudersound.com/features/iron-maiden-the-story-of-the-trooper",
+   "album": ""
+  },
+  "pmsll": {
+   "court": "paroles",
+   "titre": "Paroles de « Still Life » (en anglais)",
+   "url": "https://www.songfacts.com/lyrics/iron-maiden/still-life",
+   "album": ""
+  },
+  "pmqfl": {
+   "court": "paroles",
+   "titre": "Paroles de « Quest for Fire » (en anglais)",
+   "url": "https://www.songfacts.com/lyrics/iron-maiden/quest-for-fire",
+   "album": ""
+  },
+  "pmqfw": {
+   "court": "Wikipédia",
+   "titre": "La Guerre du feu, le film, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/La_Guerre_du_feu_(film,_1981)",
+   "album": ""
+  },
+  "pmsul": {
+   "court": "paroles",
+   "titre": "Paroles de « Sun and Steel » (en anglais)",
+   "url": "https://www.songfacts.com/lyrics/iron-maiden/sun-and-steel",
+   "album": ""
+  },
+  "pmmuw": {
+   "court": "Wikipédia",
+   "titre": "Miyamoto Musashi, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Miyamoto_Musashi",
+   "album": ""
+  },
+  "pmmiw": {
+   "court": "Wikipédia",
+   "titre": "Le Soleil et l’Acier, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Le_Soleil_et_l%27Acier",
+   "album": ""
+  },
+  "pmtal": {
+   "court": "paroles",
+   "titre": "Paroles de « To Tame a Land » (en anglais)",
+   "url": "https://www.songfacts.com/lyrics/iron-maiden/to-tame-a-land",
+   "album": ""
+  },
+  "pmtan": {
+   "court": "Norselands Rock",
+   "titre": "L’histoire de « To Tame a Land » (Norselands Rock, en anglais)",
+   "url": "https://norselandsrock.com/to-tame-a-land-iron-maiden/",
    "album": ""
   }
  },

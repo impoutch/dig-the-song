@@ -2055,10 +2055,127 @@ const IMAGES={
   "par": "Gustave Doré",
   "lic": "domaine public",
   "licurl": ""
+ },
+ "aiglesattaquent": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Castillo_de_Hohenwerfen%2C_Werfen%2C_Austria%2C_2019-05-17%2C_DD_143-149_PAN.jpg/960px-Castillo_de_Hohenwerfen%2C_Werfen%2C_Austria%2C_2019-05-17%2C_DD_143-149_PAN.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Castillo_de_Hohenwerfen,_Werfen,_Austria,_2019-05-17,_DD_143-149_PAN.jpg",
+  "leg": "Le château de Hohenwerfen, en Autriche, où le film a été tourné",
+  "par": "Diego Delso",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "chestertonhymne": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Gilbert_Chesterton.jpg/960px-Gilbert_Chesterton.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gilbert_Chesterton.jpg",
+  "leg": "L’écrivain G. K. Chesterton",
+  "par": "Ernest Herbert Mills",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "pendutarot": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/RWS_Tarot_12_Hanged_Man.jpg/960px-RWS_Tarot_12_Hanged_Man.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_12_Hanged_Man.jpg",
+  "leg": "Le Pendu, carte d’un tarot anglais",
+  "par": "Pamela Colman Smith",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "kundalini": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Yogin_in_meditation_chakras_kundalini_snake.jpg/960px-Yogin_in_meditation_chakras_kundalini_snake.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Yogin_in_meditation_chakras_kundalini_snake.jpg",
+  "leg": "Un yogi et les points d’énergie de son corps, peinture indienne",
+  "par": "Auteur inconnu",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "crowley": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Aleister_Crowley.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Aleister_Crowley.jpg",
+  "leg": "Aleister Crowley",
+  "par": "Auteur inconnu",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "nostradamus": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Nostradamus_by_Cesar.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nostradamus_by_Cesar.jpg",
+  "leg": "Nostradamus, peint par son fils",
+  "par": "César de Notre-Dame",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "brigadelegere": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Charge_of_the_Light_Brigade%2C_Balaclava%2C_25_October_1854.jpg/960px-Charge_of_the_Light_Brigade%2C_Balaclava%2C_25_October_1854.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Charge_of_the_Light_Brigade,_Balaclava,_25_October_1854.jpg",
+  "leg": "La charge de la brigade légère, tableau de 1894",
+  "par": "Richard Caton Woodville Jr.",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "tennysoncharge": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Alfred%2C_Lord_Tennyson_by_Julia_Margaret_Cameron_-_Original.jpg/960px-Alfred%2C_Lord_Tennyson_by_Julia_Margaret_Cameron_-_Original.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Alfred,_Lord_Tennyson_by_Julia_Margaret_Cameron_-_Original.jpg",
+  "leg": "Le poète Alfred Tennyson",
+  "par": "Julia Margaret Cameron",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "backmasking": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Revox_B77_reel-to-reel_audio_tape_recorder%2C_ca._1977_(cropped_and_edited).jpg/960px-Revox_B77_reel-to-reel_audio_tape_recorder%2C_ca._1977_(cropped_and_edited).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Revox_B77_reel-to-reel_audio_tape_recorder,_ca._1977_(cropped_and_edited).jpg",
+  "leg": "Un magnétophone à bande des années 1970",
+  "par": "touhotus",
+  "lic": "CC BY 2.0",
+  "licurl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "guerredufeu": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/History_of_Inventions_USNM_03_Making_Fire_by_Friction_(cropped).jpg/960px-History_of_Inventions_USNM_03_Making_Fire_by_Friction_(cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:History_of_Inventions_USNM_03_Making_Fire_by_Friction_(cropped).jpg",
+  "leg": "Un homme allume un feu en frottant du bois",
+  "par": "Smithsonian Institution",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "musashi": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Miyamoto_Musashi_Self-Portrait.jpg/960px-Miyamoto_Musashi_Self-Portrait.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Miyamoto_Musashi_Self-Portrait.jpg",
+  "leg": "Musashi et ses deux sabres, autoportrait",
+  "par": "Miyamoto Musashi",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "cinqanneaux": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Reigand%C5%8D.jpg/960px-Reigand%C5%8D.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Reigandō.jpg",
+  "leg": "La grotte où Musashi aurait écrit son livre",
+  "par": "STA3816",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "mishimaacier": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Yukio_Mishima%2C_1955.jpg/960px-Yukio_Mishima%2C_1955.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Yukio_Mishima,_1955.jpg",
+  "leg": "Yukio Mishima en 1955",
+  "par": "Ken Domon",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "dune": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Sossusvlei_sand_dunes.jpg/960px-Sossusvlei_sand_dunes.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sossusvlei_sand_dunes.jpg",
+  "leg": "Les dunes du désert du Namib",
+  "par": "Winfried Bruenken",
+  "lic": "CC BY-SA 2.5",
+  "licurl": "https://creativecommons.org/licenses/by-sa/2.5"
  }
 };
 // Vidéo officielle de l’album et image de la référence principale
 const YT={
+ "pieceofmind": [
+  "X4bgXH3sJ2Q",
+  "brigadelegere",
+  "Le clip officiel de « The Trooper »."
+ ],
  "powerslave": [
   "Xg9aQvjMS60",
   "pharaon",
