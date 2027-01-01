@@ -1,5 +1,45 @@
 // Images libres (Wikimedia Commons)
 const IMAGES={
+ "etapesdeuil": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Vincent_van_Gogh_-_Old_Man_in_Sorrow_%28On_the_Threshold_of_Eternity%29.jpg/960px-Vincent_van_Gogh_-_Old_Man_in_Sorrow_%28On_the_Threshold_of_Eternity%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Old_Man_in_Sorrow_(On_the_Threshold_of_Eternity).jpg",
+  "leg": "Un vieil homme triste, peint en 1890",
+  "par": "Vincent van Gogh",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "bootson": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/A_Dash_for_the_Timber_by_Frederic_Remington.jpg/960px-A_Dash_for_the_Timber_by_Frederic_Remington.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:A_Dash_for_the_Timber_by_Frederic_Remington.jpg",
+  "leg": "Des cow-boys en plein combat, peints en 1889",
+  "par": "Frederic Remington",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "fairytaleshaman": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Thomas_Ralph_Spence_-_The_Sleeping_Beauty.jpg/960px-Thomas_Ralph_Spence_-_The_Sleeping_Beauty.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Thomas_Ralph_Spence_-_The_Sleeping_Beauty.jpg",
+  "leg": "La Belle au bois dormant (image d’ambiance)",
+  "par": "Thomas Ralph Spence",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "rescuematos": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Winslow_Homer_-_The_Life_Line.jpg/960px-Winslow_Homer_-_The_Life_Line.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Winslow_Homer_-_The_Life_Line.jpg",
+  "leg": "Un sauvetage en mer, peint en 1884 (image d’ambiance)",
+  "par": "Winslow Homer",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "carryonangra": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Gibson_Flying_V_Classic_White_body_%282015-05-04_07.49.26_by_Monika_Fischer_Flickr%29.jpg/960px-Gibson_Flying_V_Classic_White_body_%282015-05-04_07.49.26_by_Monika_Fischer_Flickr%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gibson_Flying_V_Classic_White_body_(2015-05-04_07.49.26_by_Monika_Fischer_Flickr).jpg",
+  "leg": "Une guitare électrique (image d’ambiance)",
+  "par": "Monika Fischer",
+  "lic": "CC BY-SA 2.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
  "amagyat": {
   "src": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Le_Tour_du_monde-02-p177.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Le_Tour_du_monde-02-p177.jpg",
@@ -931,6 +971,11 @@ const IMAGES={
 };
 // Vidéo officielle de l’album et image de la référence principale
 const YT={
+ "rescue": [
+  "Syd4BjKu6i8?playlist=AbYNgyj1UXM,xCQmJL01Voc",
+  "etapesdeuil",
+  "Les clips de The “I” Inside, Brand New Me et Gone Too Soon."
+ ],
  "origins": [
   "DzuBg6FJH34",
   "narcisse",

@@ -133,6 +133,19 @@ const DATA={
   }
  },
  "albums": {
+  "rescue": {
+   "titre": "Rescue",
+   "artiste": "shaman",
+   "annee": 2022,
+   "info": "Cinquième album studio",
+   "couleur": "#c9a13b",
+   "texte": "Andre Matos, le premier chanteur du groupe, meurt en juin 2019, en pleine tournée de retrouvailles. Alírio Netto prend sa place. Selon lui, les paroles parlent de la perte et des étapes du deuil, mais sans être négatives. Un critique rapporte qu’Alírio a fait parler les autres musiciens de ce qu’ils ressentaient, sans qu’ils s’en aperçoivent. Il a ensuite écrit des paroles inspirées de chacun.",
+   "sources": [
+    "saan",
+    "sabr",
+    "sawm"
+   ]
+  },
   "origins": {
    "titre": "Origins",
    "artiste": "shaman",
@@ -162,13 +175,15 @@ const DATA={
    "titre": "Reason",
    "artiste": "shaman",
    "annee": 2005,
-   "info": "Deuxième album studio",
+   "info": "Deuxième album studio, sous le nom Shaaman",
    "couleur": "#b9a48a",
    "sources": [
     "rndc",
     "rnig",
-    "rnit"
-   ]
+    "rnit",
+    "reci"
+   ],
+   "texte": "En 2005, le groupe ajoute un « a » à son nom et devient Shaaman. Selon Andre Matos, c’est une précaution : plusieurs sociétés s’appelaient déjà Shaman. Le nom se prononce pareil. Le groupe redevient Shaman en 2007 avec Immortal, mais seul le batteur Ricardo Confessori est encore là."
   },
   "ritual": {
    "titre": "Ritual",
@@ -1973,12 +1988,12 @@ const DATA={
    "titre": "La mort d’Andre Matos",
    "genre": "Événements",
    "info": "8 juin 2019",
-   "mini": "Andre Matos était le premier chanteur d’Angra, de 1991 à 2000. Il est mort d’une crise cardiaque à São Paulo, à 47 ans.",
+   "mini": "Andre Matos a été le premier chanteur d’Angra, de 1991 à 2000, puis celui de Shaman. Il est mort d’une crise cardiaque à São Paulo, à 47 ans, pendant la tournée de retrouvailles de Shaman.",
    "lire": [
     "sur Wikipédia (en anglais)",
     "https://en.wikipedia.org/wiki/Andre_Matos"
    ],
-   "texte": "Andre Matos était le premier chanteur d’Angra, de 1991 à 2000. Il est mort d’une crise cardiaque à São Paulo, à 47 ans."
+   "texte": "Andre Matos a été le premier chanteur d’Angra, de 1991 à 2000, puis celui de Shaman. Il est mort d’une crise cardiaque à São Paulo, à 47 ans, pendant la tournée de retrouvailles de Shaman."
   },
   "covidbresil": {
    "titre": "La pandémie de Covid-19 au Brésil",
@@ -2254,6 +2269,61 @@ const DATA={
     "https://en.wikipedia.org/wiki/Kurenai_(song)"
    ],
    "texte": "L’une des chansons les plus connues de X Japan, un groupe de metal japonais. Elle est écrite par Yoshiki, le batteur et pianiste. Le titre veut dire « rouge cramoisi »."
+  },
+  "etapesdeuil": {
+   "titre": "Les étapes du deuil",
+   "genre": "Sciences",
+   "info": "Élisabeth Kübler-Ross · 1969",
+   "mini": "Selon cette psychiatre suisse, une personne qui va mourir peut passer par cinq étapes : le refus d’y croire, la colère, le marchandage, la tristesse et l’acceptation. On a ensuite appliqué l’idée au deuil. Elle est célèbre, mais beaucoup de chercheurs la critiquent : chacun vit son deuil à sa façon.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Mod%C3%A8le_de_K%C3%BCbler-Ross"
+   ],
+   "texte": "Selon cette psychiatre suisse, une personne qui va mourir peut passer par cinq étapes : le refus d’y croire, la colère, le marchandage, la tristesse et l’acceptation. On a ensuite appliqué l’idée au deuil. Elle est célèbre, mais beaucoup de chercheurs la critiquent : chacun vit son deuil à sa façon."
+  },
+  "bootson": {
+   "titre": "Die with your boots on",
+   "genre": "Langues",
+   "info": "Expression anglaise",
+   "mini": "« Mourir avec ses bottes aux pieds ». L’expression vient de l’Ouest américain. Elle veut dire mourir debout, en se battant jusqu’au bout. Iron Maiden en a fait le titre d’une chanson en 1983.",
+   "lire": [
+    "sur Songfacts (en anglais)",
+    "https://www.songfacts.com/facts/iron-maiden/die-with-your-boots-on"
+   ],
+   "texte": "« Mourir avec ses bottes aux pieds ». L’expression vient de l’Ouest américain. Elle veut dire mourir debout, en se battant jusqu’au bout. Iron Maiden en a fait le titre d’une chanson en 1983."
+  },
+  "carryonangra": {
+   "titre": "« Carry On » d’Angra",
+   "genre": "Musique",
+   "info": "Andre Matos · 1993",
+   "mini": "Une chanson d’Angels Cry, le premier album d’Angra. Andre Matos en a écrit les paroles. Elle encourage à continuer malgré la solitude et les épreuves.",
+   "lire": [
+    "sur la page de la chanson",
+    "#chanson-carry-on"
+   ],
+   "texte": "Une chanson d’Angels Cry, le premier album d’Angra. Andre Matos en a écrit les paroles. Elle encourage à continuer malgré la solitude et les épreuves."
+  },
+  "fairytaleshaman": {
+   "titre": "« Fairy Tale » de Shaman",
+   "genre": "Musique",
+   "info": "Andre Matos · 2002",
+   "mini": "Une chanson de Ritual, le premier album de Shaman, et l’un de ses plus grands succès. Andre Matos y raconte l’attente d’une dame dont l’amour ne reviendra pas.",
+   "lire": [
+    "sur la page de la chanson",
+    "#chanson-fairy-tale"
+   ],
+   "texte": "Une chanson de Ritual, le premier album de Shaman, et l’un de ses plus grands succès. Andre Matos y raconte l’attente d’une dame dont l’amour ne reviendra pas."
+  },
+  "rescuematos": {
+   "titre": "« Rescue » d’Andre Matos",
+   "genre": "Musique",
+   "info": "2007",
+   "mini": "Une chanson de Time to Be Free, le premier album qu’Andre Matos sort sous son propre nom, après la séparation du groupe. Il l’a composée avec les frères Hugo et Luis Mariutti.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Time_to_Be_Free"
+   ],
+   "texte": "Une chanson de Time to Be Free, le premier album qu’Andre Matos sort sous son propre nom, après la séparation du groupe. Il l’a composée avec les frères Hugo et Luis Mariutti."
   }
  },
  "elements": {
@@ -3434,9 +3504,372 @@ const DATA={
    "groupe": "Musique",
    "role": "L’original de X Japan",
    "reference": "kurenai"
+  },
+  "samort": {
+   "nom": "La mort d’Andre Matos",
+   "type": "événement",
+   "groupe": "Événement",
+   "role": "Le deuil derrière l’album",
+   "reference": "mortmatos"
+  },
+  "sadeui": {
+   "nom": "Les étapes du deuil",
+   "type": "théorie de psychologie",
+   "groupe": "Idée",
+   "role": "Le thème des paroles",
+   "reference": "etapesdeuil"
+  },
+  "sacham": {
+   "nom": "Le chamanisme",
+   "type": "croyance",
+   "groupe": "Croyance",
+   "role": "Le chaman qui veille",
+   "reference": "chamanisme"
+  },
+  "sacarr": {
+   "nom": "« Carry On » d’Angra",
+   "type": "chanson",
+   "groupe": "Musique",
+   "role": "Un titre glissé dans les paroles",
+   "reference": "carryonangra"
+  },
+  "safair": {
+   "nom": "« Fairy Tale » de Shaman",
+   "type": "chanson",
+   "groupe": "Musique",
+   "role": "Un titre glissé dans les paroles",
+   "reference": "fairytaleshaman"
+  },
+  "saboot": {
+   "nom": "Die with your boots on",
+   "type": "expression",
+   "groupe": "Culture",
+   "role": "Une expression dans les paroles",
+   "reference": "bootson"
+  },
+  "saresc": {
+   "nom": "« Rescue » d’Andre Matos",
+   "type": "chanson",
+   "groupe": "Musique",
+   "role": "Le même mot dans le titre",
+   "reference": "rescuematos"
   }
  },
  "chansons": [
+  {
+   "id": "tribute",
+   "titre": "Tribute",
+   "album": "rescue",
+   "no": 1,
+   "paroles": "Musique : Shaman",
+   "duree": "3:17",
+   "bref": "L’hommage",
+   "texte": "Un morceau instrumental qui ouvre l’album. « Tribute » veut dire « hommage » en anglais.",
+   "video": "5xCSWwKlR_c",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "samort",
+     "statut": "s",
+     "ok": "Selon un critique",
+     "note": "Pour un critique brésilien, il ne fait aucun doute que cet hommage s’adresse à Andre Matos.",
+     "sources": [
+      "sabr",
+      "samat"
+     ]
+    }
+   ],
+   "no_paroles": 1,
+   "sources": [
+    "sabr",
+    "sadc"
+   ]
+  },
+  {
+   "id": "time-is-running-out",
+   "titre": "Time Is Running Out",
+   "album": "rescue",
+   "no": 2,
+   "paroles": "Paroles et musique : Shaman",
+   "duree": "5:27",
+   "bref": "Réveille-toi",
+   "texte": "La guerre, la misère, et un nouveau messie que les gens suivent les yeux fermés. Ils répètent ses mensonges comme s’ils y croyaient. Une voix propose même du poison en promettant mieux que la vie. Le refrain avertit : la mort est partout, le temps presse, tu pourrais être le prochain. Réveille-toi. Selon un critique, le premier solo est joué au violon, par Marcus Viana.",
+   "video": "aID2TDso_e0",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "sabr",
+    "sa2",
+    "sadc"
+   ]
+  },
+  {
+   "id": "the-i-inside",
+   "titre": "The “I” Inside",
+   "album": "rescue",
+   "no": 3,
+   "paroles": "Paroles et musique : Shaman",
+   "duree": "6:11",
+   "bref": "Le moi à l’intérieur",
+   "texte": "Nous sommes des bombes prêtes à exploser, et nous sommes tombés amoureux de l’image que nous montrons aux autres. Nous préférons les mensonges confortables et nous restons cachés. Le refrain invite à fermer les yeux, à affronter ses démons et à retrouver son vrai « je », celui qui est à l’intérieur.",
+   "video": "Syd4BjKu6i8",
+   "video_type": "clip",
+   "liens": [],
+   "sources": [
+    "sacl",
+    "sa3",
+    "sadc"
+   ]
+  },
+  {
+   "id": "dont-let-it-rain",
+   "titre": "Don’t Let It Rain",
+   "album": "rescue",
+   "no": 4,
+   "paroles": "Paroles et musique : Shaman",
+   "duree": "3:44",
+   "bref": "Après la pluie",
+   "texte": "Le ciel est gris et on attend la chaleur. Quelqu’un parle à un proche qui souffre : ne cache pas tes cicatrices, elles montrent que tu vivras encore. Avec le temps, la douleur s’apaise. Lui aussi a perdu ceux qu’il aimait, mais il continue. Selon un critique, la musique était prévue pour un album solo d’Andre Matos.",
+   "video": null,
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "sabr",
+    "sa4",
+    "sadc"
+   ]
+  },
+  {
+   "id": "where-are-you-now",
+   "titre": "Where Are You Now?",
+   "album": "rescue",
+   "no": 5,
+   "paroles": "Paroles et musique : Shaman",
+   "duree": "5:32",
+   "bref": "Aucune réponse",
+   "texte": "Quelqu’un parle à une personne qui n’est plus là. Serais-tu fier de moi ? Me pardonnerais-tu ? Il n’y a eu ni derniers mots, ni réponse. Ceux qui restent se sentent à peine vivants, et la question revient sans cesse : où es-tu maintenant ?",
+   "video": null,
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "samort",
+     "statut": "s",
+     "ok": "Selon un critique",
+     "note": "Un critique brésilien pense que c’est la première de quatre chansons d’affilée en hommage à Andre Matos. Les paroles ne donnent pas de nom.",
+     "sources": [
+      "sabr",
+      "sa5",
+      "samat"
+     ]
+    }
+   ],
+   "sources": [
+    "sabr",
+    "sa5",
+    "sadc"
+   ]
+  },
+  {
+   "id": "the-spirit",
+   "titre": "The Spirit",
+   "album": "rescue",
+   "no": 6,
+   "paroles": "Paroles et musique : Shaman",
+   "duree": "5:09",
+   "bref": "Le chaman veille",
+   "texte": "Quelqu’un prend le train vers un nouveau départ, avec la peur de se tromper. Par la fenêtre, il voit une personne qui le regarde. Mérite-t-il de garder le feu allumé ? Il voudrait qu’elle lui tienne la main et le guide jusqu’au bout. À la fin, l’esprit a la réponse, et le chaman veille sans abandonner.",
+   "video": "KMYXAVHwMKw",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "sacham",
+     "statut": "n",
+     "note": "Le mot « chaman » est dans les paroles. C’est aussi le nom du groupe.",
+     "sources": [
+      "sa6",
+      "sachm"
+     ]
+    }
+   ],
+   "sources": [
+    "sa6",
+    "sadc"
+   ]
+  },
+  {
+   "id": "gone-too-soon",
+   "titre": "Gone Too Soon",
+   "album": "rescue",
+   "no": 7,
+   "paroles": "Paroles : Alírio Netto",
+   "duree": "4:23",
+   "bref": "Parti trop tôt",
+   "texte": "Alírio Netto s’adresse à un chanteur disparu, qu’il appelle son frère. Plus personne ne chante comme lui. Il promet de continuer pour lui et lui demande de l’aider à le laisser partir. Selon un critique, Alírio avait commencé cette chanson pour son premier album solo, sorti en 2016, sans la terminer.",
+   "video": "xCQmJL01Voc",
+   "video_type": "clip",
+   "liens": [
+    {
+     "element": "samort",
+     "statut": "g",
+     "ok": "Confirmé par le groupe",
+     "note": "Alírio Netto a écrit cette chanson en hommage à Andre Matos. Le guitariste Hugo Mariutti raconte qu’elle a ému tout le groupe pendant l’enregistrement.",
+     "sources": [
+      "sawm",
+      "samat"
+     ]
+    },
+    {
+     "element": "sacarr",
+     "statut": "t",
+     "ok": "Mêmes mots, relevés par un critique",
+     "note": "Les mots « carry on », c’est-à-dire « continuer », sont dans la promesse faite à Andre.",
+     "sources": [
+      "sa7",
+      "sabr",
+      "saacr"
+     ]
+    },
+    {
+     "element": "safair",
+     "statut": "t",
+     "ok": "Mêmes mots, relevés par un critique",
+     "note": "Alírio se dit prêt à vivre le « fairy tale » d’Andre, son conte de fées.",
+     "sources": [
+      "sa7",
+      "sabr",
+      "sarit"
+     ]
+    }
+   ],
+   "sources": [
+    "sabr",
+    "sa7",
+    "sadc"
+   ]
+  },
+  {
+   "id": "the-boundaries-of-heaven",
+   "titre": "The Boundaries of Heaven",
+   "album": "rescue",
+   "no": 8,
+   "paroles": "Paroles et musique : Shaman",
+   "duree": "5:19",
+   "bref": "Les limites du ciel",
+   "texte": "Quelqu’un regarde une autre personne quitter la Terre dans un vaisseau spatial. Entend-elle encore ? Peut-elle toucher les étoiles ? Redeviendront-ils un jour comme avant ? Les saisons changent et rien ne reste pareil. Celui qui parle ne croit pas aux anges, car c’est nous qui défions les limites du ciel.",
+   "video": "GejkMXMxxB0",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "sa8",
+    "sadc"
+   ]
+  },
+  {
+   "id": "brand-new-me",
+   "titre": "Brand New Me",
+   "album": "rescue",
+   "no": 9,
+   "paroles": "Paroles : Alírio Netto",
+   "duree": "5:16",
+   "bref": "Renaître",
+   "texte": "Quelqu’un sort du noir et montre une nouvelle version de lui-même. La douleur aide parfois à devenir entier, et le temps guérit. Rien ne dure, ni les larmes ni les sourires, alors il faut vraiment vivre. C’est la première chanson du groupe avec Alírio Netto, sortie dès 2020. Selon lui, elle parle de renaissance, comme celle du groupe.",
+   "video": "AbYNgyj1UXM",
+   "video_type": "clip",
+   "liens": [
+    {
+     "element": "saboot",
+     "statut": "t",
+     "ok": "Mêmes mots",
+     "note": "Les paroles conseillent de mourir « avec ses bottes aux pieds » plutôt que de vivre dans le mensonge.",
+     "sources": [
+      "sa9",
+      "sabot"
+     ]
+    }
+   ],
+   "sources": [
+    "sacb",
+    "sabr",
+    "sa9",
+    "sadc"
+   ]
+  },
+  {
+   "id": "what-if",
+   "titre": "What If?",
+   "album": "rescue",
+   "no": 10,
+   "paroles": "Paroles et musique : Shaman",
+   "duree": "5:06",
+   "bref": "Et si ?",
+   "texte": "Quelqu’un semble avoir perdu un proche et refuse d’y croire : ce serait une mauvaise blague. Il ne veut pas d’explication. L’autre est-il mieux là-bas, enfin libre ? Il imagine leurs retrouvailles, avec les mêmes rires et les mêmes larmes. Il a l’impression que l’autre est encore là, mais la douleur reste.",
+   "video": null,
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "sadeui",
+     "statut": "a",
+     "ok": "Thème de l’album",
+     "note": "Alírio Netto dit que les paroles de l’album parlent des étapes du deuil. Il ne précise pas quelle chanson va avec quelle étape. Ici, le début ressemble à la première : refuser d’y croire.",
+     "sources": [
+      "saan",
+      "sa10",
+      "sadeu"
+     ]
+    }
+   ],
+   "sources": [
+    "sa10",
+    "sadc"
+   ]
+  },
+  {
+   "id": "the-final-rescue",
+   "titre": "The Final Rescue",
+   "album": "rescue",
+   "no": 11,
+   "paroles": "Musique : Shaman",
+   "duree": "1:03",
+   "bref": "L’adieu au violon",
+   "texte": "Un morceau instrumental d’une minute, porté par le violon. Il ferme l’album, juste avant la chanson bonus.",
+   "video": null,
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "saresc",
+     "statut": "t",
+     "ok": "Un mot en commun",
+     "note": "Selon un critique, des gens ont cru à une nouvelle version de la chanson d’Andre Matos. Il ajoute que « Rescue » devait déjà être le titre d’un disque court de Shaman, vers 2005 ou 2006.",
+     "sources": [
+      "sabr",
+      "satbf"
+     ]
+    }
+   ],
+   "no_paroles": 1,
+   "sources": [
+    "sabr",
+    "sadc"
+   ]
+  },
+  {
+   "id": "resilience",
+   "titre": "Resilience",
+   "album": "rescue",
+   "no": 12,
+   "paroles": "Paroles et musique : Shaman",
+   "duree": "3:41",
+   "bref": "Plus que mes cicatrices",
+   "texte": "Les souvenirs durent plus longtemps que les larmes et les rires. Celui qui a survécu se sent à peine vivant et respire mal dans sa nouvelle réalité. Mais il est plus que ses cicatrices, et il est plus fort maintenant. Il se compare à la lune face à la nuit. C’est une chanson bonus, acoustique.",
+   "video": "oOyM3EdaegQ",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "sabr",
+    "sa12",
+    "sadc"
+   ]
+  },
   {
    "id": "origins-the-day-i-died",
    "titre": "Origins (The Day I Died)",
@@ -12144,6 +12577,150 @@ const DATA={
    "court": "Wikipédia (en)",
    "titre": "Kurenai, la chanson de X Japan, Wikipédia (en anglais)",
    "url": "https://en.wikipedia.org/wiki/Kurenai_(song)",
+   "album": ""
+  },
+  "reci": {
+   "court": "Cifra Club (2005)",
+   "titre": "Shaman change de nom (Cifra Club, 2005, en portugais)",
+   "url": "https://www.cifraclub.com.br/blog/shaman-muda-de-nome-para-evitar-problemas-de-patente/",
+   "album": "reason"
+  },
+  "sadc": {
+   "court": "crédits du disque",
+   "titre": "Crédits du disque (Discogs, en anglais)",
+   "url": "https://www.discogs.com/release/22880378-Shaman-Rescue",
+   "album": "rescue"
+  },
+  "saan": {
+   "court": "site d’Alírio Netto",
+   "titre": "Présentation de l’album (site d’Alírio Netto, 2022, en portugais)",
+   "url": "https://alirionetto.com/website/shaman-lanca-novo-album-rescue-ouca-agora/",
+   "album": "rescue"
+  },
+  "sabr": {
+   "court": "Big Rock N’ Roll (2022)",
+   "titre": "Critique de l’album, chanson par chanson (Big Rock N’ Roll, 2022, en portugais)",
+   "url": "https://www.bigrockandroll.com/2022/04/album-reviews-shaman-rescue-2022.html",
+   "album": "rescue"
+  },
+  "sacb": {
+   "court": "Correio Braziliense (2020)",
+   "titre": "Alírio Netto sur Brand New Me (Correio Braziliense, 2020, en portugais)",
+   "url": "https://www.correiobraziliense.com.br/app/noticia/diversao-e-arte/2020/03/13/interna_diversao_arte,834113/alirio-netto-shaman-brand-new-me.shtml",
+   "album": "rescue"
+  },
+  "sawm": {
+   "court": "Wikimetal (2022)",
+   "titre": "L’hommage à Andre Matos dans Gone Too Soon (Wikimetal, 2022, en anglais)",
+   "url": "https://www.wikimetal.com.br/en/shaman-video-clip-gone-to-soon/",
+   "album": "rescue"
+  },
+  "sacl": {
+   "court": "site de R. Confessori",
+   "titre": "Le clip de The “I” Inside (site de Ricardo Confessori, 2022, en portugais)",
+   "url": "https://www.ricardoconfessori.com/site/shaman-lanca-musica-e-videoclipe-de-the-i-inside/",
+   "album": "rescue"
+  },
+  "sa2": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Time Is Running Out (Letras)",
+   "url": "https://www.letras.com.br/shaman/time-is-running-out",
+   "album": "rescue"
+  },
+  "sa3": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de The “I” Inside (Letras)",
+   "url": "https://www.letras.com.br/shaman/the-i-inside",
+   "album": "rescue"
+  },
+  "sa4": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Don’t Let It Rain (Letras)",
+   "url": "https://www.letras.com.br/shaman/dont-let-it-rain",
+   "album": "rescue"
+  },
+  "sa5": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Where Are You Now? (Letras)",
+   "url": "https://www.letras.com.br/shaman/where-are-you-now",
+   "album": "rescue"
+  },
+  "sa6": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de The Spirit (Letras)",
+   "url": "https://www.letras.com.br/shaman/the-spirit",
+   "album": "rescue"
+  },
+  "sa7": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Gone Too Soon (Letras)",
+   "url": "https://www.letras.com.br/shaman/gone-too-soon",
+   "album": "rescue"
+  },
+  "sa8": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de The Boundaries of Heaven (Letras)",
+   "url": "https://www.letras.com.br/shaman/the-boundaries-of-heaven",
+   "album": "rescue"
+  },
+  "sa9": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Brand New Me (Letras)",
+   "url": "https://www.letras.com.br/shaman/brand-new-me",
+   "album": "rescue"
+  },
+  "sa10": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de What If? (Letras)",
+   "url": "https://www.letras.com.br/shaman/what-if",
+   "album": "rescue"
+  },
+  "sa12": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Resilience (Letras)",
+   "url": "https://www.letras.com.br/shaman/resilience",
+   "album": "rescue"
+  },
+  "samat": {
+   "court": "Wikipédia (en)",
+   "titre": "Andre Matos, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Andre_Matos",
+   "album": ""
+  },
+  "sachm": {
+   "court": "Wikipédia",
+   "titre": "Chamanisme, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Chamanisme",
+   "album": ""
+  },
+  "sadeu": {
+   "court": "Wikipédia",
+   "titre": "Modèle de Kübler-Ross, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Mod%C3%A8le_de_K%C3%BCbler-Ross",
+   "album": ""
+  },
+  "sabot": {
+   "court": "Songfacts",
+   "titre": "L’expression « die with your boots on » et la chanson d’Iron Maiden (Songfacts, en anglais)",
+   "url": "https://www.songfacts.com/facts/iron-maiden/die-with-your-boots-on",
+   "album": ""
+  },
+  "saacr": {
+   "court": "Wikipédia (en)",
+   "titre": "Angels Cry, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Angels_Cry_(album)",
+   "album": ""
+  },
+  "sarit": {
+   "court": "Wikipédia (en)",
+   "titre": "Ritual, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Ritual_(Shaman_album)",
+   "album": ""
+  },
+  "satbf": {
+   "court": "Wikipédia (en)",
+   "titre": "Time to Be Free, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Time_to_Be_Free",
    "album": ""
   }
  },
