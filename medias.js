@@ -1,5 +1,45 @@
 // Images libres (Wikimedia Commons)
 const IMAGES={
+ "moresisters": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Oberheim_DMX_with_factory_MIDI.jpg/960px-Oberheim_DMX_with_factory_MIDI.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Oberheim_DMX_with_factory_MIDI.jpg",
+  "leg": "Une boîte à rythmes des années 1980 (image d’ambiance)",
+  "par": "Alison",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "sitar": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Sitar_MET_259651.jpg/960px-Sitar_MET_259651.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sitar_MET_259651.jpg",
+  "leg": "Un sitar indien",
+  "par": "Metropolitan Museum of Art",
+  "lic": "CC0",
+  "licurl": "https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "angesdechus": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Alexandre_Cabanel_-_Fallen_Angel.jpg/960px-Alexandre_Cabanel_-_Fallen_Angel.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Alexandre_Cabanel_-_Fallen_Angel.jpg",
+  "leg": "L’Ange déchu, 1847",
+  "par": "Alexandre Cabanel",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "pistelarmes": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Trail_of_Tears_sign%2C_Mica_GA.jpg/960px-Trail_of_Tears_sign%2C_Mica_GA.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Trail_of_Tears_sign,_Mica_GA.jpg",
+  "leg": "Un panneau sur la route de la Piste des larmes, en Géorgie",
+  "par": "John Phelan",
+  "lic": "CC BY 4.0",
+  "licurl": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "couronneepines": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Michelangelo_Merisi%2C_called_Caravaggio_-_The_Crowning_with_Thorns_-_Google_Art_Project.jpg/960px-Michelangelo_Merisi%2C_called_Caravaggio_-_The_Crowning_with_Thorns_-_Google_Art_Project.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Michelangelo_Merisi,_called_Caravaggio_-_The_Crowning_with_Thorns_-_Google_Art_Project.jpg",
+  "leg": "Le Couronnement d’épines",
+  "par": "Caravage",
+  "lic": "domaine public",
+  "licurl": ""
+ },
  "chamanisme": {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Shamanic_ritual_pillars_at_Cape_Burhan%2C_Olkhon_Island%2C_Lake_Baikal.jpg/960px-Shamanic_ritual_pillars_at_Cape_Burhan%2C_Olkhon_Island%2C_Lake_Baikal.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Shamanic_ritual_pillars_at_Cape_Burhan,_Olkhon_Island,_Lake_Baikal.jpg",
@@ -827,6 +867,11 @@ const IMAGES={
 };
 // Vidéo officielle de l’album et image de la référence principale
 const YT={
+ "reason": [
+  "LwaWb6f_bgI",
+  "sitar",
+  "Le clip de Reason, sur la chaîne officielle du groupe."
+ ],
  "ritual": [
   "JA3vMBxLeMY?playlist=kGDOqBohozA",
   "chamanisme",

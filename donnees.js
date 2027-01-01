@@ -133,6 +133,18 @@ const DATA={
   }
  },
  "albums": {
+  "reason": {
+   "titre": "Reason",
+   "artiste": "shaman",
+   "annee": 2005,
+   "info": "Deuxième album studio",
+   "couleur": "#b9a48a",
+   "sources": [
+    "rndc",
+    "rnig",
+    "rnit"
+   ]
+  },
   "ritual": {
    "titre": "Ritual",
    "artiste": "shaman",
@@ -2074,6 +2086,61 @@ const DATA={
     "https://fr.wikipedia.org/wiki/Darbouka"
    ],
    "texte": "Un tambour en forme de vase, en terre cuite ou en métal, qu’on frappe avec les mains. C’est un des instruments de base de la musique arabe. On écrit aussi derbouka ou derbak."
+  },
+  "moresisters": {
+   "titre": "« More » de The Sisters of Mercy",
+   "genre": "Musique",
+   "info": "1990",
+   "mini": "Une chanson des Anglais de The Sisters of Mercy, un groupe très influent du rock gothique. Le groupe n’a pas de batteur : il joue avec une boîte à rythmes. Le chanteur, Andrew Eldritch, l’a écrite avec Jim Steinman, l’auteur de « Total Eclipse of the Heart ».",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/More_(The_Sisters_of_Mercy_song)"
+   ],
+   "texte": "Une chanson des Anglais de The Sisters of Mercy, un groupe très influent du rock gothique. Le groupe n’a pas de batteur : il joue avec une boîte à rythmes. Le chanteur, Andrew Eldritch, l’a écrite avec Jim Steinman, l’auteur de « Total Eclipse of the Heart »."
+  },
+  "sitar": {
+   "titre": "Le sitar",
+   "genre": "Musique",
+   "info": "Instrument indien",
+   "mini": "Un grand instrument à cordes du nord de l’Inde, avec un très long manche. On pince les cordes du dessus, et d’autres, placées dessous, vibrent toutes seules. Dans les années 1960, les Beatles l’ont utilisé dans plusieurs chansons.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Sitar"
+   ],
+   "texte": "Un grand instrument à cordes du nord de l’Inde, avec un très long manche. On pince les cordes du dessus, et d’autres, placées dessous, vibrent toutes seules. Dans les années 1960, les Beatles l’ont utilisé dans plusieurs chansons."
+  },
+  "angesdechus": {
+   "titre": "Les anges déchus",
+   "genre": "Croyances",
+   "info": "Judaïsme, christianisme, islam",
+   "mini": "Des anges chassés du paradis parce qu’ils ont désobéi à Dieu ou se sont révoltés contre lui. Le plus connu est Lucifer, qu’on a fini par confondre avec Satan.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Ange_d%C3%A9chu"
+   ],
+   "texte": "Des anges chassés du paradis parce qu’ils ont désobéi à Dieu ou se sont révoltés contre lui. Le plus connu est Lucifer, qu’on a fini par confondre avec Satan."
+  },
+  "pistelarmes": {
+   "titre": "La Piste des larmes",
+   "genre": "Événements",
+   "info": "États-Unis · années 1830",
+   "mini": "Les États-Unis chassent de leurs terres plusieurs peuples autochtones, dont les Cherokees, pour donner ces terres à des colons. Ils les forcent à partir à l’ouest du fleuve Mississippi. Des milliers de personnes meurent en chemin. En anglais, on dit Trail of Tears.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Piste_des_larmes"
+   ],
+   "texte": "Les États-Unis chassent de leurs terres plusieurs peuples autochtones, dont les Cherokees, pour donner ces terres à des colons. Ils les forcent à partir à l’ouest du fleuve Mississippi. Des milliers de personnes meurent en chemin. En anglais, on dit Trail of Tears."
+  },
+  "couronneepines": {
+   "titre": "La couronne d’épines",
+   "genre": "Croyances",
+   "info": "Christianisme",
+   "mini": "Dans les Évangiles, des soldats romains posent une couronne d’épines sur la tête de Jésus avant de le crucifier. Ils veulent se moquer de lui, parce qu’il se dirait roi des Juifs.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Sainte_Couronne"
+   ],
+   "texte": "Dans les Évangiles, des soldats romains posent une couronne d’épines sur la tête de Jésus avant de le crucifier. Ils veulent se moquer de lui, parce qu’il se dirait roi des Juifs."
   }
  },
  "elements": {
@@ -3121,9 +3188,273 @@ const DATA={
    "groupe": "Musique",
    "role": "Jouée dans la chanson",
    "reference": "darbouka"
+  },
+  "rnmore": {
+   "nom": "« More » de The Sisters of Mercy",
+   "type": "chanson",
+   "groupe": "Musique",
+   "role": "L’original",
+   "reference": "moresisters"
+  },
+  "rnsita": {
+   "nom": "Le sitar",
+   "type": "instrument",
+   "groupe": "Musique",
+   "role": "Joué dans la chanson",
+   "reference": "sitar"
+  },
+  "rnange": {
+   "nom": "Les anges déchus",
+   "type": "symbole",
+   "groupe": "Croyance",
+   "role": "Nommés dans les paroles",
+   "reference": "angesdechus"
+  },
+  "rnpist": {
+   "nom": "La Piste des larmes",
+   "type": "événement",
+   "groupe": "Histoire",
+   "role": "Les mots du titre",
+   "reference": "pistelarmes"
+  },
+  "rncour": {
+   "nom": "La couronne d’épines",
+   "type": "symbole",
+   "groupe": "Croyance",
+   "role": "Nommée dans les paroles",
+   "reference": "couronneepines"
   }
  },
  "chansons": [
+  {
+   "id": "turn-away",
+   "titre": "Turn Away",
+   "album": "reason",
+   "no": 1,
+   "paroles": "Paroles : Andre Matos",
+   "duree": "4:21",
+   "bref": "Ne te détourne pas",
+   "texte": "Quelqu’un s’est brûlé, puis a touché quelqu’un d’autre. Il court après le succès et reste coincé dans le mensonge. Celui qui lui parle lui demande de ne pas s’en prendre à lui et de ne pas se détourner. Mais il se sent utilisé, et finit par demander qu’on le laisse tranquille.",
+   "video": "Ahp2IDC-g1g",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "rn1",
+    "rndc"
+   ]
+  },
+  {
+   "id": "reason",
+   "titre": "Reason",
+   "album": "reason",
+   "no": 2,
+   "paroles": "Paroles : Andre Matos",
+   "duree": "4:40",
+   "bref": "La chance d’être en vie",
+   "texte": "Les fleurs de l’été sont tombées tard, comme de la neige. Quelqu’un repense au passé et supplie la seule personne qui compte pour lui de rester et de le sauver. Au milieu, une femme parle. À la fin, il se dit qu’un jour tout le monde partira, et qu’être en vie est déjà une chance.",
+   "video": "LwaWb6f_bgI",
+   "video_type": "clip",
+   "liens": [],
+   "sources": [
+    "rn2",
+    "rndc"
+   ]
+  },
+  {
+   "id": "more-shaman",
+   "titre": "More",
+   "album": "reason",
+   "no": 3,
+   "paroles": "Paroles : Andrew Eldritch",
+   "duree": "4:02",
+   "bref": "Toujours plus",
+   "texte": "Certains se contentent d’un peu de compréhension. Lui veut de l’amour, toujours plus, et il prendra tout ce qu’il peut. C’est une reprise de The Sisters of Mercy.",
+   "video": "xTDBW2MwyY0",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "rnmore",
+     "statut": "k",
+     "ok": "Crédité sur le disque",
+     "note": "C’est une reprise. Andre Matos raconte que le producteur, Sascha Paeth, lui en a parlé un matin. Le même jour, le batteur est arrivé avec cette chanson et a proposé de la reprendre, sans rien savoir.",
+     "sources": [
+      "rndc",
+      "rnit",
+      "rnmor",
+      "rnsom",
+      "rntot"
+     ]
+    }
+   ],
+   "sources": [
+    "rn3",
+    "rndc"
+   ]
+  },
+  {
+   "id": "innocence",
+   "titre": "Innocence",
+   "album": "reason",
+   "no": 4,
+   "paroles": "Paroles : Andre Matos",
+   "duree": "4:37",
+   "bref": "Après la pluie",
+   "texte": "Quelqu’un se réveille au milieu de ses rêves, sous une pluie sans couleurs, et voit son monde s’écrouler. Peu à peu, la pluie lave son passé et il sèche ses larmes. Il a perdu son innocence. Il part à travers un désert pour retrouver ce qu’il avait chassé de son cœur.",
+   "video": "ujLVDPSyl_Q",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "rnig",
+    "rn4",
+    "rndc"
+   ]
+  },
+  {
+   "id": "scarred-forever",
+   "titre": "Scarred Forever",
+   "album": "reason",
+   "no": 5,
+   "paroles": "Paroles : Andre Matos",
+   "duree": "5:20",
+   "bref": "Un adieu",
+   "texte": "Deux personnes se séparent et tout s’effondre. L’une promet à l’autre qu’un jour elle ne pleurera plus. Le moment de se dire adieu est venu, et elle lui souhaite du bien. Mais la beauté, elle, restera marquée pour toujours.",
+   "video": "nj2e23bE54E",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "rn5",
+    "rndc"
+   ]
+  },
+  {
+   "id": "in-the-night",
+   "titre": "In the Night",
+   "album": "reason",
+   "no": 6,
+   "paroles": "Paroles : Andre Matos",
+   "duree": "5:54",
+   "bref": "Là où les rêves sont vrais",
+   "texte": "La nuit, au pays des rêves, des villes de lumière brillent là-haut, près des sommets. Une voix promet que les rêves vont devenir réels. Elle invite à quitter un monde bâti sur le chagrin, sans retour possible, et à suivre un long tunnel jusqu’à la lumière.",
+   "video": "U-9ahYNxaQI",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "rn6",
+    "rndc"
+   ]
+  },
+  {
+   "id": "rough-stone",
+   "titre": "Rough Stone",
+   "album": "reason",
+   "no": 7,
+   "paroles": "Paroles : Andre Matos",
+   "duree": "4:56",
+   "bref": "La vie est une pierre brute",
+   "texte": "L’eau coule, le printemps revient, le soleil se couche. La vie, elle, est une pierre brute, dure et pas encore taillée. Sommes-nous seulement faits pour disparaître ? La chanson invite à affronter l’inconnu : un jour, la vérité viendra nous trouver. La mort reste un mystère, peut-être le début d’une autre vie.",
+   "video": "PngyyKYxxIw",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "rnsita",
+     "statut": "k",
+     "note": "Helder Araujo est crédité au sitar sur l’album. Un critique français l’entend dans cette chanson, mélangé aux guitares lourdes de Hugo Mariutti.",
+     "sources": [
+      "rndc",
+      "rnch",
+      "rnsit"
+     ]
+    }
+   ],
+   "sources": [
+    "rn7",
+    "rndc"
+   ]
+  },
+  {
+   "id": "iron-soul",
+   "titre": "Iron Soul",
+   "album": "reason",
+   "no": 8,
+   "paroles": "Paroles : Andre Matos",
+   "duree": "5:24",
+   "bref": "Retrouver l’espoir",
+   "texte": "Une voix demande à quelqu’un de regarder autour de lui, d’arrêter de se mentir et de choisir vite. Elle lui promet qu’on viendra le relever. Elle se souvient d’un monde uni et de champs verts, puis demande s’il existe une cause pour laquelle mourir. La foi perdue, il devra la retrouver seul.",
+   "video": "GbQDPINzR94",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "rnange",
+     "statut": "n",
+     "note": "Au début, la chanson parle de toutes les âmes restées seules, puis d’anges déchus. L’image semble les désigner.",
+     "sources": [
+      "rn8",
+      "rnang"
+     ]
+    }
+   ],
+   "sources": [
+    "rn8",
+    "rndc"
+   ]
+  },
+  {
+   "id": "trail-of-tears",
+   "titre": "Trail of Tears",
+   "album": "reason",
+   "no": 9,
+   "paroles": "Paroles : Andre Matos",
+   "duree": "3:47",
+   "bref": "Qui te pardonnera ?",
+   "texte": "Quelqu’un est seul et insatisfait depuis longtemps, et sa vie lui échappe. Il est attiré par l’amour, et entend des voix qui le ramènent toujours au point de départ. La chanson lui demande qui va lui pardonner cette piste de larmes.",
+   "video": "3mKjhJlOO8A",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "rnpist",
+     "statut": "t",
+     "ok": "Mêmes mots que le titre",
+     "note": "Le titre et les paroles reprennent le nom anglais de cet événement. Les paroles, elles, n’en parlent pas : elles parlent d’une seule personne.",
+     "sources": [
+      "rn9",
+      "rnpis"
+     ]
+    }
+   ],
+   "sources": [
+    "rnig",
+    "rn9",
+    "rndc"
+   ]
+  },
+  {
+   "id": "born-to-be",
+   "titre": "Born to Be",
+   "album": "reason",
+   "no": 10,
+   "paroles": "Paroles : Andre Matos",
+   "duree": "6:00",
+   "bref": "Naître une deuxième fois",
+   "texte": "Quelqu’un regarde en lui-même pour faire cesser la douleur. Il est né dans la solitude. Il a marché dans l’ombre, sous la pluie et dans un désert, et il en ressort comme neuf. Il se sent enfin libre, et comprend ce qui était caché au fond de lui.",
+   "video": "UdqXAAx7qfU",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "rncour",
+     "statut": "n",
+     "note": "La solitude l’a crucifié, et il porte une couronne d’épines. Ce sont les souffrances de Jésus, utilisées ici pour parler des siennes.",
+     "sources": [
+      "rn10",
+      "rncou"
+     ]
+    }
+   ],
+   "sources": [
+    "rnig",
+    "rn10",
+    "rndc"
+   ]
+  },
   {
    "id": "ancient-winds",
    "titre": "Ancient Winds",
@@ -10599,6 +10930,132 @@ const DATA={
    "court": "Wikipédia (en)",
    "titre": "Wheel of Fortune (medieval), Wikipédia (en anglais)",
    "url": "https://en.wikipedia.org/wiki/Wheel_of_Fortune_(medieval)",
+   "album": ""
+  },
+  "rndc": {
+   "court": "crédits du disque",
+   "titre": "Crédits du disque (Discogs, en anglais)",
+   "url": "https://www.discogs.com/release/595024-Shaman-Reason",
+   "album": "reason"
+  },
+  "rnig": {
+   "court": "Igor Miranda (2025)",
+   "titre": "L’histoire de l’album (Igor Miranda, 2025, en portugais)",
+   "url": "https://igormiranda.com.br/2025/05/shaman-reason-album-historia/",
+   "album": "reason"
+  },
+  "rnit": {
+   "court": "Matos (2005)",
+   "titre": "Andre Matos sur l’album (Metal.it, 2005, en italien)",
+   "url": "https://www.metal.it/interview.aspx/17/shaaman-andre-matos-vocals/",
+   "album": "reason"
+  },
+  "rnch": {
+   "court": "Chromatique (2005)",
+   "titre": "Critique de l’album (Chromatique, 2005)",
+   "url": "http://chromatique.net/chroniques/item/661-Reason",
+   "album": "reason"
+  },
+  "rn1": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Turn Away (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/shaman-turn-away-96400",
+   "album": "reason"
+  },
+  "rn2": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Reason (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/shaman-reason-96401",
+   "album": "reason"
+  },
+  "rn3": {
+   "court": "paroles",
+   "titre": "Paroles de More (Letras)",
+   "url": "https://www.letras.mus.br/shaman/more/",
+   "album": "reason"
+  },
+  "rn4": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Innocence (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/shaman-innocence-96403",
+   "album": "reason"
+  },
+  "rn5": {
+   "court": "paroles",
+   "titre": "Paroles de Scarred Forever (Letras)",
+   "url": "https://www.letras.mus.br/shaman/143676/",
+   "album": "reason"
+  },
+  "rn6": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de In the Night (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/shaman-in-the-night-96405",
+   "album": "reason"
+  },
+  "rn7": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Rough Stone (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/shaman-rough-stone-96406",
+   "album": "reason"
+  },
+  "rn8": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Iron Soul (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/shaman-iron-soul-96407",
+   "album": "reason"
+  },
+  "rn9": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Trail of Tears (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/shaman-trail-of-tears-96408",
+   "album": "reason"
+  },
+  "rn10": {
+   "court": "paroles",
+   "titre": "Paroles de Born to Be (Letras)",
+   "url": "https://www.letras.mus.br/shaman/143670/",
+   "album": "reason"
+  },
+  "rnmor": {
+   "court": "Wikipédia (en)",
+   "titre": "More (The Sisters of Mercy), Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/More_(The_Sisters_of_Mercy_song)",
+   "album": ""
+  },
+  "rnsom": {
+   "court": "Wikipédia",
+   "titre": "The Sisters of Mercy, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/The_Sisters_of_Mercy",
+   "album": ""
+  },
+  "rntot": {
+   "court": "Wikipédia (en)",
+   "titre": "Total Eclipse of the Heart, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Total_Eclipse_of_the_Heart",
+   "album": ""
+  },
+  "rnsit": {
+   "court": "Wikipédia",
+   "titre": "Sitar, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Sitar",
+   "album": ""
+  },
+  "rnang": {
+   "court": "Wikipédia",
+   "titre": "Ange déchu, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Ange_d%C3%A9chu",
+   "album": ""
+  },
+  "rnpis": {
+   "court": "Wikipédia",
+   "titre": "Piste des larmes, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Piste_des_larmes",
+   "album": ""
+  },
+  "rncou": {
+   "court": "Wikipédia",
+   "titre": "Sainte Couronne, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Sainte_Couronne",
    "album": ""
   }
  },
