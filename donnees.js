@@ -149,6 +149,19 @@ const DATA={
   }
  },
  "albums": {
+  "metalopera2": {
+   "titre": "The Metal Opera Part II",
+   "artiste": "avantasia",
+   "annee": 2002,
+   "info": "Deuxième album studio",
+   "couleur": "#5f8fb5",
+   "texte": "La suite et la fin de l’histoire commencée sur The Metal Opera. On est toujours en 1602. Gabriel, le jeune religieux, a volé un sceau au pape pour sauver le monde d’Avantasia. Mais Anna, sa sœur par alliance, est encore en prison à Mayence. Gabriel veut comprendre, puis libérer des âmes prisonnières sous Rome, avant de la retrouver. Tobias Sammet chante Gabriel. Un nouveau personnage arrive : l’Arbre de la connaissance, chanté par Bob Catley, du groupe Magnum.",
+   "sources": [
+    "awde",
+    "awwp",
+    "awa2"
+   ]
+  },
   "metalopera": {
    "titre": "The Metal Opera",
    "artiste": "avantasia",
@@ -2581,6 +2594,39 @@ const DATA={
     "https://en.wikipedia.org/wiki/Kingdom_of_Madness_(Edguy_album)"
    ],
    "texte": "Une chanson de plus de 18 minutes, qui ferme l’album Kingdom of Madness. Edguy est le premier groupe de Tobias Sammet, fondé quand il était adolescent."
+  },
+  "arbreconnaissance": {
+   "titre": "L’arbre de la connaissance",
+   "genre": "Textes sacrés",
+   "info": "Bible · Livre de la Genèse",
+   "mini": "Dans la Bible, un arbre du jardin d’Éden dont Dieu interdit de manger le fruit. Un serpent convainc Ève d’y goûter, et elle en donne à Adam. Dieu les chasse alors du paradis.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Arbre_de_la_connaissance_du_bien_et_du_mal"
+   ],
+   "texte": "Dans la Bible, un arbre du jardin d’Éden dont Dieu interdit de manger le fruit. Un serpent convainc Ève d’y goûter, et elle en donne à Adam. Dieu les chasse alors du paradis."
+  },
+  "pachelbel": {
+   "titre": "Le Canon de Pachelbel",
+   "genre": "Musique",
+   "info": "Johann Pachelbel · vers 1680",
+   "mini": "Une pièce pour trois violons et basse. Les violons jouent la même mélodie, mais en décalé, au-dessus de quelques notes graves qui se répètent. Des chansons pop et rock reprennent sa suite d’accords, comme Basket Case de Green Day.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Canon_de_Pachelbel"
+   ],
+   "texte": "Une pièce pour trois violons et basse. Les violons jouent la même mélodie, mais en décalé, au-dessus de quelques notes graves qui se répètent. Des chansons pop et rock reprennent sa suite d’accords, comme Basket Case de Green Day."
+  },
+  "paysimaginaire": {
+   "titre": "Le Pays imaginaire de Peter Pan",
+   "genre": "Théâtre",
+   "info": "J. M. Barrie · 1904",
+   "mini": "« Neverland », en anglais. C’est l’île où vit Peter Pan, le garçon qui ne veut pas grandir, avec des fées et des pirates. J. M. Barrie l’a inventée pour sa pièce de théâtre, puis en a fait un roman.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Pays_imaginaire_(Peter_Pan)"
+   ],
+   "texte": "« Neverland », en anglais. C’est l’île où vit Peter Pan, le garçon qui ne veut pas grandir, avec des fées et des pirates. J. M. Barrie l’a inventée pour sa pièce de théâtre, puis en a fait un roman."
   }
  },
  "elements": {
@@ -3980,9 +4026,454 @@ const DATA={
    "groupe": "Événement",
    "role": "Le monde d’aujourd’hui derrière l’histoire",
    "reference": "kosovo"
+  },
+  "awange": {
+   "nom": "Les sept anges",
+   "type": "passage de la Bible",
+   "groupe": "Texte",
+   "role": "Les messagers de la fin du monde",
+   "reference": "apocalypse",
+   "mini": "Dans l’Apocalypse, le dernier livre de la Bible, sept anges soufflent chacun leur tour dans une trompette. À chaque fois, un malheur frappe la terre."
+  },
+  "awbaby": {
+   "nom": "La prostituée de Babylone",
+   "type": "figure de la Bible",
+   "groupe": "Texte",
+   "role": "Le mal déguisé en richesse",
+   "reference": "apocalypse",
+   "mini": "Dans l’Apocalypse, le dernier livre de la Bible, une femme couverte d’or et de rouge, qui représente une ville corrompue. Beaucoup y voient Rome. Des protestants y ont vu l’Église catholique."
+  },
+  "awcano": {
+   "nom": "Le Canon de Pachelbel",
+   "type": "pièce de musique classique",
+   "groupe": "Musique",
+   "role": "La musique classique glissée à la fin",
+   "reference": "pachelbel"
+  },
+  "awarbr": {
+   "nom": "L’arbre de la connaissance",
+   "type": "symbole de la Bible",
+   "groupe": "Texte",
+   "role": "Celui qui répond à Gabriel",
+   "reference": "arbreconnaissance"
+  },
+  "aweden": {
+   "nom": "Le jardin d’Éden",
+   "type": "lieu de la Bible",
+   "groupe": "Texte",
+   "role": "Le paradis que cherche l’évêque",
+   "reference": "arbreconnaissance",
+   "mini": "Dans la Bible, le jardin où vivent Adam et Ève, les premiers humains. Dieu les en chasse parce qu’ils ont mangé le fruit défendu."
+  },
+  "awalch": {
+   "nom": "L’alchimie",
+   "type": "ancêtre de la chimie",
+   "groupe": "Culture",
+   "role": "Une fausse piste",
+   "reference": "alchimie"
+  },
+  "awlacf": {
+   "nom": "Le lac de feu",
+   "type": "image de la Bible",
+   "groupe": "Texte",
+   "role": "Les âmes qui brûlent",
+   "reference": "apocalypse",
+   "mini": "Dans l’Apocalypse, le dernier livre de la Bible, un lac de feu et de soufre attend le diable, et les humains condamnés au dernier jugement."
+  },
+  "awneve": {
+   "nom": "Le Pays imaginaire de Peter Pan",
+   "type": "lieu de théâtre",
+   "groupe": "Texte",
+   "role": "Le même mot, en version cauchemar",
+   "reference": "paysimaginaire"
+  },
+  "awcata": {
+   "nom": "Les catacombes de Rome",
+   "type": "cimetières souterrains",
+   "groupe": "Lieu",
+   "role": "La cachette du calice",
+   "reference": "catacombes"
+  },
+  "awbete": {
+   "nom": "La marque de la Bête",
+   "type": "passage de la Bible",
+   "groupe": "Texte",
+   "role": "Le signe du diable",
+   "reference": "apocalypse",
+   "mini": "Dans l’Apocalypse, le dernier livre de la Bible, un monstre appelé la Bête fait marquer les gens sur la main ou sur le front. Son nombre est 666."
+  },
+  "awbala": {
+   "nom": "Les procès de sorcières",
+   "type": "événement",
+   "groupe": "Événement",
+   "role": "Ce que Falk a sur la conscience",
+   "reference": "processorcieres"
   }
  },
  "chansons": [
+  {
+   "id": "the-seven-angels",
+   "titre": "The Seven Angels",
+   "album": "metalopera2",
+   "no": 1,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "14:17",
+   "bref": "Le jugement",
+   "texte": "Presque tous les personnages chantent dans ce morceau de 14 minutes. Gabriel a volé le sceau, et chacun réagit. Une foule de croyants annonce la fin du monde. Le pape et l’évêque ont échoué et craignent la colère de Dieu. Dans la tour, la voix réclame son bien et menace de brûler ceux qui ne lui obéissent pas. À la fin, le ton devient doux : Regrin le nain et Elderane l’elfe réconfortent Gabriel, seul et loin d’Anna.",
+   "video": "kuQCeNyFr5c",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "awange",
+     "statut": "t",
+     "note": "Dans le refrain, ils se présentent eux-mêmes : ils apportent le jugement du ciel.",
+     "sources": [
+      "aw1",
+      "awde",
+      "avapo"
+     ]
+    },
+    {
+     "element": "awbaby",
+     "statut": "n",
+     "note": "Gabriel voit en elle une prophétie qui se réalise.",
+     "sources": [
+      "aw1",
+      "awde",
+      "awbab"
+     ]
+    },
+    {
+     "element": "fcarma",
+     "statut": "n",
+     "note": "La foule des croyants dit que cette bataille approche.",
+     "sources": [
+      "aw1",
+      "avapo"
+     ]
+    },
+    {
+     "element": "awcano",
+     "statut": "m",
+     "ok": "Musique reconnue dans la chanson",
+     "note": "On l’entend dans la dernière partie du morceau.",
+     "sources": [
+      "awde",
+      "awcan"
+     ]
+    }
+   ],
+   "sources": [
+    "aw1",
+    "awde",
+    "awa2",
+    "awwp"
+   ]
+  },
+  {
+   "id": "no-return",
+   "titre": "No Return",
+   "album": "metalopera2",
+   "no": 2,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "4:29",
+   "bref": "Vouloir en savoir plus",
+   "texte": "Avantasia est sauvée pour l’instant, et Gabriel pourrait rentrer. Mais Lugaid, le druide, lui dit qu’il reste beaucoup à apprendre. Gabriel veut poser les questions qu’il n’a jamais osé poser, même s’il ne peut plus revenir en arrière. Elderane l’avertit que la vérité peut coûter cher, puis l’envoie voir un arbre très particulier.",
+   "video": "rqebhllNMqM",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "awarbr",
+     "statut": "n",
+     "note": "Elderane conseille à Gabriel d’aller le voir pour se libérer.",
+     "sources": [
+      "aw2",
+      "awarb"
+     ]
+    },
+    {
+     "element": "avgnos",
+     "statut": "n",
+     "note": "Gabriel lui demande de le guider.",
+     "sources": [
+      "aw2",
+      "avgno"
+     ]
+    }
+   ],
+   "sources": [
+    "aw2",
+    "awde",
+    "awa2",
+    "awwp"
+   ]
+  },
+  {
+   "id": "the-looking-glass",
+   "titre": "The Looking Glass",
+   "album": "metalopera2",
+   "no": 3,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "4:53",
+   "bref": "Face au miroir",
+   "texte": "Gabriel a trouvé l’Arbre de la connaissance. Il espère des réponses. Dans un miroir, quelqu’un le regarde, et il se demande ce que cet autre voit. L’arbre parle, et il se moque un peu de lui. Il le prévient : chercher à tout savoir a rendu fous bien des génies, et personne ne saura jamais tout.",
+   "video": null,
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "awarbr",
+     "statut": "k",
+     "ok": "Personnage de l’album",
+     "note": "Ici, l’arbre est un personnage. Bob Catley lui prête sa voix. Dans la Bible, goûter à son fruit donne le savoir, mais fait perdre le paradis.",
+     "sources": [
+      "aw3",
+      "awwp",
+      "awarb"
+     ]
+    }
+   ],
+   "sources": [
+    "aw3",
+    "awde",
+    "awa2",
+    "awwp"
+   ]
+  },
+  {
+   "id": "in-quest-for",
+   "titre": "In Quest For",
+   "album": "metalopera2",
+   "no": 4,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "3:54",
+   "bref": "Le secret, c’est de chercher",
+   "texte": "La conversation continue. L’arbre dit à Gabriel qu’il vient d’un monde où l’on enferme les esprits : on lui demande de croire sans voir, et celui qui veut vérifier est traité d’hérétique. Gabriel est perdu, car plus il essaie de comprendre, moins il y arrive. L’arbre lui répond que le secret, c’est de chercher. Cette quête n’a pas de fin.",
+   "video": null,
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "awarbr",
+     "statut": "k",
+     "ok": "Personnage de l’album",
+     "note": "C’est toujours lui qui répond à Gabriel.",
+     "sources": [
+      "aw4",
+      "awwp",
+      "awarb"
+     ]
+    },
+    {
+     "element": "awalch",
+     "statut": "n",
+     "note": "L’arbre conseille à Gabriel de l’oublier et d’arrêter de tout analyser.",
+     "sources": [
+      "aw4",
+      "awalc"
+     ]
+    }
+   ],
+   "sources": [
+    "aw4",
+    "awde",
+    "awa2",
+    "awwp"
+   ]
+  },
+  {
+   "id": "the-final-sacrifice",
+   "titre": "The Final Sacrifice",
+   "album": "metalopera2",
+   "no": 5,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "5:02",
+   "bref": "Les âmes du lac",
+   "texte": "Près de l’arbre, un lac se met à bouillir. Gabriel y voit des âmes qui hurlent dans les flammes. Il reconnaît l’une d’elles : c’est Jakob, son ancien maître, mais beaucoup plus jeune. Jakob le supplie de le sortir de là. Une partie de son âme lui aurait été volée peu à peu, il y a des années. Elle est retenue sous Rome.",
+   "video": "6MOQ3mNxPiw",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "awlacf",
+     "statut": "m",
+     "note": "Gabriel voit des âmes souffrir dans des vagues de feu. Le refrain parle aussi de soufre.",
+     "sources": [
+      "aw5",
+      "awde",
+      "awlac"
+     ]
+    },
+    {
+     "element": "avhade",
+     "statut": "n",
+     "note": "Gabriel et Jakob appellent ainsi l’endroit où brûlent les âmes.",
+     "sources": [
+      "aw5",
+      "avhad"
+     ]
+    }
+   ],
+   "sources": [
+    "aw5",
+    "awde",
+    "awa2",
+    "awpa",
+    "awwp"
+   ]
+  },
+  {
+   "id": "neverland",
+   "titre": "Neverland",
+   "album": "metalopera2",
+   "no": 6,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "5:00",
+   "bref": "Perdus nulle part",
+   "texte": "Le pape, l’évêque et Jakob sont coincés à Avantasia. Ils errent sans but dans des terres désolées, à la recherche du voleur. L’évêque ne comprend pas quelle faute ils ont commise et supplie qu’on les ramène à Rome. Pour eux, c’est une sorte d’enfer. Gabriel remarque que d’autres appellent cet endroit un paradis.",
+   "video": "Q13pXa4SB2I",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "awneve",
+     "statut": "t",
+     "ok": "Même mot",
+     "note": "Dans Peter Pan, c’est une île magique, pleine d’aventures. Ici, c’est un endroit où l’on tourne en rond, et d’où l’on voudrait sortir.",
+     "sources": [
+      "aw6",
+      "awnev",
+      "awpet"
+     ]
+    },
+    {
+     "element": "aweden",
+     "statut": "n",
+     "note": "L’évêque demande qu’on les y conduise.",
+     "sources": [
+      "aw6",
+      "awarb"
+     ]
+    },
+    {
+     "element": "awbaby",
+     "statut": "m",
+     "note": "Babylone n’est pas nommée, mais Gabriel lance une insulte proche à Rome, la ville du pape.",
+     "sources": [
+      "aw6",
+      "awbab"
+     ]
+    }
+   ],
+   "sources": [
+    "aw6",
+    "awde",
+    "awa2",
+    "awwp"
+   ]
+  },
+  {
+   "id": "anywhere",
+   "titre": "Anywhere",
+   "album": "metalopera2",
+   "no": 7,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "5:29",
+   "bref": "Loin d’Anna",
+   "texte": "Une ballade chantée par Gabriel seul. Anna lui manque et il voudrait rentrer la retrouver. Mais il a décidé d’aider d’abord Jakob, dont l’âme est prisonnière. Il attend un jour meilleur et se demande si Anna est encore là, quelque part.",
+   "video": null,
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "aw7",
+    "awde",
+    "awa2",
+    "awwp"
+   ]
+  },
+  {
+   "id": "chalice-of-agony",
+   "titre": "Chalice of Agony",
+   "album": "metalopera2",
+   "no": 8,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "6:00",
+   "bref": "Le calice d’or",
+   "texte": "Sous Rome, un grand calice d’or retient des âmes volées, et une bête de pierre le garde. Elderane trouve l’idée trop dangereuse, mais Gabriel part quand même avec Regrin, qui a peur. D’après le récit de l’album, ils renversent le calice et les âmes s’échappent. La bête se réveille alors et tue Regrin. Gabriel réussit à s’enfuir.",
+   "video": "TJ7uOY8yTSQ",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "awcata",
+     "statut": "k",
+     "ok": "Dans l’histoire de l’album",
+     "note": "Les paroles parlent de couloirs sous Rome. Selon le résumé de Wikipédia, ce sont les catacombes, et le calice s’y trouve.",
+     "sources": [
+      "awde",
+      "avcat"
+     ]
+    }
+   ],
+   "sources": [
+    "aw8",
+    "awde",
+    "awa2",
+    "awwp"
+   ]
+  },
+  {
+   "id": "memory",
+   "titre": "Memory",
+   "album": "metalopera2",
+   "no": 9,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "5:44",
+   "bref": "Les cauchemars de Falk",
+   "texte": "Falk von Kronberg, l’officier de justice qui faisait torturer les accusées, n’ose plus dormir. Dans ses cauchemars, une femme vient se venger avec un poignard. Il se réveille en criant, et elle est là, avec le visage de Jakob. De son côté, Gabriel se demande combien d’âmes il a libérées. Il espère que Jakob parlera à Falk en faveur d’Anna.",
+   "video": "ofBUsqpz3cQ",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "awbala",
+     "statut": "m",
+     "note": "La femme du cauchemar vole sur un balai, comme les sorcières des légendes. Dans le premier album, Falk interroge une femme accusée de sorcellerie et la fait torturer.",
+     "sources": [
+      "aw9",
+      "av4",
+      "avful"
+     ]
+    },
+    {
+     "element": "awbete",
+     "statut": "n",
+     "note": "Dans le cauchemar de Falk, la femme arrive avec cette marque et une odeur de soufre.",
+     "sources": [
+      "aw9",
+      "avapo"
+     ]
+    }
+   ],
+   "sources": [
+    "aw9",
+    "awde",
+    "awwp"
+   ]
+  },
+  {
+   "id": "into-the-unknown",
+   "titre": "Into the Unknown",
+   "album": "metalopera2",
+   "no": 10,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "4:29",
+   "bref": "La fin de l’histoire",
+   "texte": "Pour faire évader Anna, Lugaid s’introduit la nuit dans la prison. Jakob est déjà là pour la même raison, car il a changé. Falk les surprend, et Lugaid est tué. La suite change selon les résumés : pour Wikipédia, Jakob tue Falk ; pour un autre, c’est Falk qui tue Jakob. Anna, elle, s’échappe. Elle retrouve Gabriel, pleure la mort du druide, et ils partent ensemble sans savoir où. Gabriel se dit qu’un rêve survit toujours à celui qui l’a rêvé.",
+   "video": "OhUh99cuzLk",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "aw10",
+    "awde",
+    "awpa",
+    "awwp"
+   ]
+  },
   {
    "id": "prelude",
    "titre": "Prelude",
@@ -13958,6 +14449,132 @@ const DATA={
    "court": "Wikipédia (en)",
    "titre": "Kingdom of Madness, Wikipédia (en anglais)",
    "url": "https://en.wikipedia.org/wiki/Kingdom_of_Madness_(Edguy_album)",
+   "album": ""
+  },
+  "awwp": {
+   "court": "Wikipédia (en)",
+   "titre": "The Metal Opera Part II : chanteurs et personnages, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/The_Metal_Opera_Part_II",
+   "album": "metalopera2"
+  },
+  "awde": {
+   "court": "Wikipédia (de)",
+   "titre": "The Metal Opera Part II : l’histoire et ses sources, Wikipédia (en allemand)",
+   "url": "https://de.wikipedia.org/wiki/The_Metal_Opera_Part_II",
+   "album": "metalopera2"
+  },
+  "awa2": {
+   "court": "récit de l’album",
+   "titre": "Le récit de l’acte 2, scène par scène (Angelfire, en anglais)",
+   "url": "https://www.angelfire.com/trek/hmlyrics/avantasia/act2two.htm",
+   "album": "metalopera2"
+  },
+  "awpa": {
+   "court": "Pub Azzurro",
+   "titre": "L’histoire complète des deux albums (Pub Azzurro, en espagnol)",
+   "url": "http://www.pubazzurro.com/avantasia-la-opera-del-metal/",
+   "album": "metalopera2"
+  },
+  "aw1": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de The Seven Angels (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-the-seven-angels-2340",
+   "album": "metalopera2"
+  },
+  "aw2": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de No Return (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-no-return-2341",
+   "album": "metalopera2"
+  },
+  "aw3": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de The Looking Glass (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-the-looking-glass-2342",
+   "album": "metalopera2"
+  },
+  "aw4": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de In Quest For (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-in-quest-for-2343",
+   "album": "metalopera2"
+  },
+  "aw5": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de The Final Sacrifice (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-the-final-sacrifice-2344",
+   "album": "metalopera2"
+  },
+  "aw6": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Neverland (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-neverland-2345",
+   "album": "metalopera2"
+  },
+  "aw7": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Anywhere (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-anywhere-2346",
+   "album": "metalopera2"
+  },
+  "aw8": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Chalice of Agony (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-chalice-of-agony-2347",
+   "album": "metalopera2"
+  },
+  "aw9": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Memory (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-memory-2348",
+   "album": "metalopera2"
+  },
+  "aw10": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Into the Unknown (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-into-the-unknown-2349",
+   "album": "metalopera2"
+  },
+  "awbab": {
+   "court": "Wikipédia (en)",
+   "titre": "Whore of Babylon, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Whore_of_Babylon",
+   "album": ""
+  },
+  "awlac": {
+   "court": "Wikipédia (en)",
+   "titre": "Lake of fire, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Lake_of_fire",
+   "album": ""
+  },
+  "awcan": {
+   "court": "Wikipédia",
+   "titre": "Canon de Pachelbel, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Canon_de_Pachelbel",
+   "album": ""
+  },
+  "awarb": {
+   "court": "Wikipédia",
+   "titre": "Arbre de la connaissance du bien et du mal, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Arbre_de_la_connaissance_du_bien_et_du_mal",
+   "album": ""
+  },
+  "awnev": {
+   "court": "Wikipédia",
+   "titre": "Pays imaginaire (Peter Pan), Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Pays_imaginaire_(Peter_Pan)",
+   "album": ""
+  },
+  "awpet": {
+   "court": "Wikipédia",
+   "titre": "Peter Pan, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Peter_Pan",
+   "album": ""
+  },
+  "awalc": {
+   "court": "Wikipédia",
+   "titre": "Alchimie, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Alchimie",
    "album": ""
   }
  },

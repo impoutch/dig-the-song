@@ -16,6 +16,30 @@ const IMAGES={
   "lic": "domaine public",
   "licurl": ""
  },
+ "arbreconnaissance": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Lucas_Cranach_d.%C3%84._-_Adam_und_Eva_(Courtauld_Institute_of_Art).jpg/960px-Lucas_Cranach_d.%C3%84._-_Adam_und_Eva_(Courtauld_Institute_of_Art).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.Ä._-_Adam_und_Eva_(Courtauld_Institute_of_Art).jpg",
+  "leg": "Adam et Ève sous l’arbre, tableau de 1526",
+  "par": "Lucas Cranach l’Ancien",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "pachelbel": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Pachelbel%27s_Canon_-_Mus.MS_16481-8_Page_1.jpg/960px-Pachelbel%27s_Canon_-_Mus.MS_16481-8_Page_1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pachelbel's_Canon_-_Mus.MS_16481-8_Page_1.jpg",
+  "leg": "La première page d’une copie ancienne du Canon",
+  "par": "Copiste inconnu, Bibliothèque d’État de Berlin",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "paysimaginaire": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Peter_pan_1911_pipes.jpg/960px-Peter_pan_1911_pipes.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Peter_pan_1911_pipes.jpg",
+  "leg": "Peter Pan sur son île, le « Never Never Land », dessin du roman de 1911",
+  "par": "Francis Donkin Bedford",
+  "lic": "domaine public",
+  "licurl": ""
+ },
  "malleus": {
   "src": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Malleus_maleficarum,_K%C3%B6ln_1520,_Titelseite.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Malleus_maleficarum,_Köln_1520,_Titelseite.jpg",
@@ -1131,6 +1155,11 @@ const IMAGES={
 };
 // Vidéo officielle de l’album et image de la référence principale
 const YT={
+ "metalopera2": [
+  "kuQCeNyFr5c",
+  "arbreconnaissance",
+  "La piste officielle de The Seven Angels. YouTube la bloque dans certains pays."
+ ],
  "metalopera": [
   "JumE_BqD_7o",
   "malleus",
