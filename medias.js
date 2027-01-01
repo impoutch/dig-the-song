@@ -1,5 +1,21 @@
 // Images libres (Wikimedia Commons)
 const IMAGES={
+ "quichua": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Quito_Panorama_of_the_historic_center_from_Casa_Bella_Vista_02.jpg/960px-Quito_Panorama_of_the_historic_center_from_Casa_Bella_Vista_02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Quito_Panorama_of_the_historic_center_from_Casa_Bella_Vista_02.jpg",
+  "leg": "Quito, la capitale de l’Équateur",
+  "par": "Ymblanter",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "magicienoz": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Cowardly_lion2.jpg/960px-Cowardly_lion2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cowardly_lion2.jpg",
+  "leg": "Dorothy et ses amis sur la route de briques jaunes, dans le livre de 1900",
+  "par": "W. W. Denslow",
+  "lic": "domaine public",
+  "licurl": ""
+ },
  "moresisters": {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Oberheim_DMX_with_factory_MIDI.jpg/960px-Oberheim_DMX_with_factory_MIDI.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Oberheim_DMX_with_factory_MIDI.jpg",
@@ -867,6 +883,11 @@ const IMAGES={
 };
 // Vidéo officielle de l’album et image de la référence principale
 const YT={
+ "immortal": [
+  "L9frs5Jco9c",
+  "magicienoz",
+  "Le clip d’In the Dark, sur la chaîne officielle du chanteur."
+ ],
  "reason": [
   "LwaWb6f_bgI",
   "sitar",

@@ -133,6 +133,18 @@ const DATA={
   }
  },
  "albums": {
+  "immortal": {
+   "titre": "Immortal",
+   "artiste": "shaman",
+   "annee": 2007,
+   "info": "Troisième album studio",
+   "couleur": "#d9652b",
+   "texte": "Plusieurs chansons parlent du chamanisme. Le batteur, Ricardo Confessori, y tient : c’est pour ça qu’il a voulu garder le nom Shaman. La chanson Immortal, dit-il, affirme que notre volonté est immortelle : quand on met toute son énergie dans une pensée, elle résonne pour toujours dans l’univers.",
+   "sources": [
+    "imit",
+    "imdc"
+   ]
+  },
   "reason": {
    "titre": "Reason",
    "artiste": "shaman",
@@ -2141,6 +2153,28 @@ const DATA={
     "https://fr.wikipedia.org/wiki/Sainte_Couronne"
    ],
    "texte": "Dans les Évangiles, des soldats romains posent une couronne d’épines sur la tête de Jésus avant de le crucifier. Ils veulent se moquer de lui, parce qu’il se dirait roi des Juifs."
+  },
+  "quichua": {
+   "titre": "Le quichua",
+   "genre": "Langues",
+   "info": "Équateur et pays voisins",
+   "mini": "Une langue autochtone des Andes et de l’Amazonie, parlée surtout en Équateur. Elle est très proche du quechua, la langue officielle de l’Empire inca au 15e siècle. On écrit aussi kichwa.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Kichwa"
+   ],
+   "texte": "Une langue autochtone des Andes et de l’Amazonie, parlée surtout en Équateur. Elle est très proche du quechua, la langue officielle de l’Empire inca au 15e siècle. On écrit aussi kichwa."
+  },
+  "magicienoz": {
+   "titre": "Le Magicien d’Oz",
+   "genre": "Romans et nouvelles",
+   "info": "L. Frank Baum · 1900",
+   "mini": "Une tornade emporte la petite Dorothy au pays d’Oz. Pour rentrer chez elle, elle doit suivre une route de briques jaunes jusqu’à la Cité d’Émeraude, où vit le magicien. On connaît surtout cette route par le film de 1939, avec Judy Garland.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Le_Magicien_d%27Oz"
+   ],
+   "texte": "Une tornade emporte la petite Dorothy au pays d’Oz. Pour rentrer chez elle, elle doit suivre une route de briques jaunes jusqu’à la Cité d’Émeraude, où vit le magicien. On connaît surtout cette route par le film de 1939, avec Judy Garland."
   }
  },
  "elements": {
@@ -3223,9 +3257,307 @@ const DATA={
    "groupe": "Croyance",
    "role": "Nommée dans les paroles",
    "reference": "couronneepines"
+  },
+  "imcham": {
+   "nom": "Le chamanisme",
+   "type": "croyance",
+   "groupe": "Croyance",
+   "role": "Le thème de plusieurs chansons",
+   "reference": "chamanisme"
+  },
+  "imquic": {
+   "nom": "Le quichua",
+   "type": "langue",
+   "groupe": "Culture",
+   "role": "La langue du chaman",
+   "reference": "quichua"
+  },
+  "imandi": {
+   "nom": "La musique andine",
+   "type": "style musical",
+   "groupe": "Musique",
+   "role": "Des instruments joués sur l’album",
+   "reference": "musiqueandine"
+  },
+  "imcave": {
+   "nom": "La caverne de Platon",
+   "type": "récit d’un philosophe",
+   "groupe": "Texte",
+   "role": "Sortir de la grotte",
+   "reference": "caverne"
+  },
+  "imozro": {
+   "nom": "Le Magicien d’Oz",
+   "type": "roman",
+   "groupe": "Livre",
+   "role": "La route de briques jaunes",
+   "reference": "magicienoz"
   }
  },
  "chansons": [
+  {
+   "id": "renovatti",
+   "titre": "Renovatti",
+   "album": "immortal",
+   "no": 1,
+   "paroles": "Musique : Fabrizio Di Sarno",
+   "duree": "2:59",
+   "bref": "L’ouverture",
+   "texte": "Un morceau instrumental qui ouvre l’album. Il est composé par Fabrizio Di Sarno, qui joue tous les claviers du disque et dirige l’orchestre. Un critique espagnol y entend des airs arabes.",
+   "video": null,
+   "video_type": "piste",
+   "liens": [],
+   "no_paroles": 1,
+   "sources": [
+    "imra",
+    "imdc"
+   ]
+  },
+  {
+   "id": "inside-chains",
+   "titre": "Inside Chains",
+   "album": "immortal",
+   "no": 2,
+   "paroles": "Paroles : Léo Mancini, Ricardo Confessori et Thiago Bianchi",
+   "duree": "4:23",
+   "bref": "Briser ses chaînes",
+   "texte": "Quelqu’un tombe dans un puits de ténèbres. Des voix hurlent dans sa tête, et la haine lui empoisonne le cœur. On lui dit de chercher la lumière et de recommencer. Ses chaînes sont en lui : c’est à lui de les briser.",
+   "video": null,
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "imcave",
+     "statut": "m",
+     "ok": "Même idée, non confirmée par le groupe",
+     "note": "Des chaînes, l’obscurité, puis l’appel à sortir de la grotte et à chercher la lumière : cela rappelle l’histoire de Platon. Mais ici, les chaînes sont à l’intérieur de soi.",
+     "sources": [
+      "im2",
+      "imcav"
+     ]
+    }
+   ],
+   "sources": [
+    "im2",
+    "imdc"
+   ]
+  },
+  {
+   "id": "tribal-by-blood",
+   "titre": "Tribal by Blood",
+   "album": "immortal",
+   "no": 3,
+   "paroles": "Paroles : Thiago Bianchi",
+   "duree": "4:17",
+   "bref": "À l’affût",
+   "texte": "Un chasseur rampe et attend en silence. Il se sent lié à la terre, se fond dans la brume et devient autre chose. Il vise, prêt à attaquer. Ricardo Confessori raconte que la chanson parle de cet instant où tous les sens se concentrent pour abattre une proie.",
+   "video": null,
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "imcham",
+     "statut": "s",
+     "ok": "Confirmé par Ricardo Confessori",
+     "note": "Ricardo Confessori la cite parmi les chansons liées au chamanisme, auxquelles il tient.",
+     "sources": [
+      "imit",
+      "imchm"
+     ]
+    }
+   ],
+   "sources": [
+    "im3",
+    "imdc"
+   ]
+  },
+  {
+   "id": "immortal",
+   "titre": "Immortal",
+   "album": "immortal",
+   "no": 4,
+   "paroles": "Paroles : Thiago Bianchi",
+   "duree": "5:53",
+   "bref": "Ma volonté est immortelle",
+   "texte": "Quelqu’un répond à une personne qui le déteste et l’a souvent blessé. Cette haine le rend plus fort. Il ne se cachera plus. Il prie pour que l’autre change, et dit que rien n’arrêtera sa volonté. Avant la dernière prière, un chaman prend la parole.",
+   "video": "ezzPTur6Y5M",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "imquic",
+     "statut": "k",
+     "note": "Le chaman qu’on entend est un vrai chaman. Selon les crédits du disque, il vient de Quito, en Équateur, et parle en quichua.",
+     "sources": [
+      "imdc",
+      "imwh",
+      "imkic"
+     ]
+    },
+    {
+     "element": "imcham",
+     "statut": "s",
+     "ok": "Confirmé par Ricardo Confessori",
+     "note": "Ricardo Confessori la cite parmi les chansons liées au chamanisme. Dans son discours, le chaman prie pour l’âme de l’autre. Il parle d’une force toujours présente et d’une volonté immortelle.",
+     "sources": [
+      "imit",
+      "im4",
+      "imchm"
+     ]
+    }
+   ],
+   "sources": [
+    "im4",
+    "imdc"
+   ]
+  },
+  {
+   "id": "one-life",
+   "titre": "One Life",
+   "album": "immortal",
+   "no": 5,
+   "paroles": "Paroles : Thiago Bianchi",
+   "duree": "5:03",
+   "bref": "Une seule vie",
+   "texte": "Le soleil se lève, et quelque chose appelle et guérit celui qui parle. Pourquoi certains entendent-ils cette petite voix, même très faible ? Toutes les formes de vie sont les mêmes et n’en forment qu’une. Ricardo Confessori le résume ainsi : dans la vie, tout est lié.",
+   "video": "7foNHAaQT7g",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "imandi",
+     "statut": "k",
+     "ok": "Crédité sur le disque",
+     "note": "Ademar Farinha joue des flûtes de Pan andines et du charango sur l’album. Un critique brésilien remarque la flûte au début de cette chanson.",
+     "sources": [
+      "imdc",
+      "imwh",
+      "imand"
+     ]
+    },
+    {
+     "element": "imcham",
+     "statut": "s",
+     "ok": "Confirmé par Ricardo Confessori",
+     "note": "Ricardo Confessori la cite parmi les chansons liées au chamanisme, auxquelles il tient.",
+     "sources": [
+      "imit",
+      "imchm"
+     ]
+    }
+   ],
+   "sources": [
+    "imit",
+    "im5",
+    "imdc"
+   ]
+  },
+  {
+   "id": "in-the-dark",
+   "titre": "In the Dark",
+   "album": "immortal",
+   "no": 6,
+   "paroles": "Paroles : Thiago Bianchi",
+   "duree": "4:18",
+   "bref": "Sans toi",
+   "texte": "La personne qu’il aime n’est plus là. Il vit dans le noir, repasse ses souvenirs et souffre de son absence. Il refuse que leur histoire s’arrête et promet d’être là. C’est le premier single de l’album.",
+   "video": "L9frs5Jco9c",
+   "video_type": "clip",
+   "liens": [
+    {
+     "element": "imcham",
+     "statut": "s",
+     "ok": "Confirmé par Ricardo Confessori",
+     "note": "Ricardo Confessori explique que la chanson parle du lien entre la vie et la mort, et de ce que fait un chaman pendant ses rituels. Les paroles, elles, ne parlent pas clairement de mort.",
+     "sources": [
+      "imit",
+      "imchm"
+     ]
+    }
+   ],
+   "sources": [
+    "imhb",
+    "im6",
+    "imdc"
+   ]
+  },
+  {
+   "id": "strength",
+   "titre": "Strength",
+   "album": "immortal",
+   "no": 7,
+   "paroles": "Paroles : Ricardo Confessori et Thiago Bianchi",
+   "duree": "4:17",
+   "bref": "Tenir bon",
+   "texte": "Quelqu’un n’arrive ni à dormir ni à penser clairement. Il prie Dieu de l’aider à faire tout le chemin. Chaque matin, il est sûr que ce jour va décider de sa vie. Un rêve lui a montré sa route, et aucune perte ne l’arrêtera.",
+   "video": "Wbhrg7kdTf8",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "im7",
+    "imdc"
+   ]
+  },
+  {
+   "id": "freedom",
+   "titre": "Freedom",
+   "album": "immortal",
+   "no": 8,
+   "paroles": "Paroles : Thiago Bianchi",
+   "duree": "4:43",
+   "bref": "Vivre en cage",
+   "texte": "Quelqu’un étouffe dans une relation, sans doute un couple. L’autre n’a jamais cru en lui. Il sent une chaîne autour de son cou et rêve d’ouvrir ses ailes. On ne peut pas revenir en arrière, dit-il. Il se demande ce qu’est vraiment la liberté.",
+   "video": "bJnYOWs55LI",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "im8",
+    "imdc"
+   ]
+  },
+  {
+   "id": "never-yield",
+   "titre": "Never Yield!",
+   "album": "immortal",
+   "no": 9,
+   "paroles": "Paroles : Thiago Bianchi",
+   "duree": "4:47",
+   "bref": "Ne jamais céder",
+   "texte": "Personne ne peut vivre notre vie à notre place. Ce qu’on fait dit qui on est, et la peur ne doit pas décider pour nous. Il faut se battre pour ses droits et ne jamais céder. Mais on reste tout petit dans l’univers, et l’orgueil ne sert à rien.",
+   "video": "1_5t79XbRqI",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "im9",
+    "imdc"
+   ]
+  },
+  {
+   "id": "the-yellow-brick-road",
+   "titre": "The Yellow Brick Road",
+   "album": "immortal",
+   "no": 10,
+   "paroles": "Paroles : Thiago Bianchi",
+   "duree": "8:18",
+   "bref": "Suis la route",
+   "texte": "Seul sous les étoiles, quelqu’un repense à sa vie. Il se sent de plus en plus fier, laisse aller ce qu’il a perdu et se sent en paix. Il conseille de suivre la route de briques jaunes : au bout, il y a tout ce qu’on a toujours voulu.",
+   "video": "BxDN_2kGFLw",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "imozro",
+     "statut": "t",
+     "ok": "Mêmes mots",
+     "note": "Le refrain reprend le titre d’une chanson du film de 1939, qui dit à Dorothy de suivre la route de briques jaunes. Ici, la route semble être celle de la vie et de l’amour.",
+     "sources": [
+      "im10",
+      "imoz",
+      "imybr",
+      "imflm"
+     ]
+    }
+   ],
+   "sources": [
+    "im10",
+    "imdc"
+   ]
+  },
   {
    "id": "turn-away",
    "titre": "Turn Away",
@@ -11056,6 +11388,138 @@ const DATA={
    "court": "Wikipédia",
    "titre": "Sainte Couronne, Wikipédia",
    "url": "https://fr.wikipedia.org/wiki/Sainte_Couronne",
+   "album": ""
+  },
+  "imdc": {
+   "court": "crédits du disque",
+   "titre": "Crédits du disque (Discogs, en anglais)",
+   "url": "https://www.discogs.com/release/13409967-Shaman-Immortal",
+   "album": "immortal"
+  },
+  "imit": {
+   "court": "Confessori (2007)",
+   "titre": "Ricardo Confessori sur l’album (Metalitalia, 2007, en italien)",
+   "url": "https://metalitalia.com/intervista/shaman-la-rinascita-degli-sciamani/",
+   "album": "immortal"
+  },
+  "imwh": {
+   "court": "Whiplash (2008)",
+   "titre": "Critique de l’album (Whiplash, 2008, en portugais)",
+   "url": "https://whiplash.net/materias/cds/077124-shaman.html",
+   "album": "immortal"
+  },
+  "imra": {
+   "court": "Rafabasa (2007)",
+   "titre": "Critique de l’album (Rafabasa, 2007, en espagnol)",
+   "url": "https://www.rafabasa.com/2007/12/18/shaman-immortal/",
+   "album": "immortal"
+  },
+  "im2": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Inside Chains (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/shaman-inside-chains-168488",
+   "album": "immortal"
+  },
+  "im3": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Tribal by Blood (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/shaman-tribal-by-blood-168489",
+   "album": "immortal"
+  },
+  "im4": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Immortal (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/shaman-immortal-168490",
+   "album": "immortal"
+  },
+  "im5": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de One Life (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/shaman-one-life-168491",
+   "album": "immortal"
+  },
+  "im6": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de In the Dark (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/shaman-in-the-dark-168492",
+   "album": "immortal"
+  },
+  "im7": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Strength (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/shaman-strenght-168493",
+   "album": "immortal"
+  },
+  "im8": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Freedom (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/shaman-freedom-168494",
+   "album": "immortal"
+  },
+  "im9": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Never Yield! (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/shaman-never-yield-168495",
+   "album": "immortal"
+  },
+  "im10": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de The Yellow Brick Road (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/shaman-the-yellow-brick-road-168496",
+   "album": "immortal"
+  },
+  "imhb": {
+   "court": "Headbangers News (2023)",
+   "titre": "Le premier single de l’album (Headbangers News, 2023, en portugais)",
+   "url": "https://www.headbangersnews.com.br/noticias/finally-home-apos-15-anos-bianchi-quesada-mancini-e-di-sarno-se-reunem-para-relembrar-musicas-de-immortal-e-origins-do-shaman-em-lancamento-acustico/",
+   "album": "immortal"
+  },
+  "imflm": {
+   "court": "Wikipédia (en)",
+   "titre": "The Wizard of Oz, le film de 1939, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/The_Wizard_of_Oz_(1939_film)",
+   "album": ""
+  },
+  "imkic": {
+   "court": "Wikipédia",
+   "titre": "Kichwa, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Kichwa",
+   "album": ""
+  },
+  "imque": {
+   "court": "Wikipédia",
+   "titre": "Quechua, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Quechua",
+   "album": ""
+  },
+  "imchm": {
+   "court": "Wikipédia",
+   "titre": "Chamanisme, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Chamanisme",
+   "album": ""
+  },
+  "imand": {
+   "court": "Wikipédia",
+   "titre": "Musique andine, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Musique_andine",
+   "album": ""
+  },
+  "imcav": {
+   "court": "Wikipédia",
+   "titre": "Allégorie de la caverne, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/All%C3%A9gorie_de_la_caverne",
+   "album": ""
+  },
+  "imoz": {
+   "court": "Wikipédia",
+   "titre": "Le Magicien d’Oz, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Le_Magicien_d%27Oz",
+   "album": ""
+  },
+  "imybr": {
+   "court": "Wikipédia (en)",
+   "titre": "Yellow brick road, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Yellow_brick_road",
    "album": ""
   }
  },
