@@ -264,6 +264,86 @@ const IMAGES={
   "lic": "domaine public",
   "licurl": ""
  },
+ "passion": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Valenciennes-stage-bnf-ms-fr-12536-f1v-2.jpg/960px-Valenciennes-stage-bnf-ms-fr-12536-f1v-2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Valenciennes-stage-bnf-ms-fr-12536-f1v-2.jpg",
+  "leg": "La scène d’un mystère de la Passion à Valenciennes, du paradis à l’enfer, 16e siècle",
+  "par": "Hubert Cailleau",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "feuxfollets": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Will-o-the-wisp_and_snake_by_Hermann_Hendrich_1823.jpg/960px-Will-o-the-wisp_and_snake_by_Hermann_Hendrich_1823.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Will-o-the-wisp_and_snake_by_Hermann_Hendrich_1823.jpg",
+  "leg": "Des feux follets près d’un cimetière, tableau",
+  "par": "Hermann Hendrich",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "opposes": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Nicholas_of_Cusa.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nicholas_of_Cusa.jpg",
+  "leg": "Nicolas de Cues, détail d’un tableau du 15e siècle",
+  "par": "Maître de la Vie de Marie",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "dracon": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Draco_engraving_from_1833_%28cropped%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Draco_engraving_from_1833_(cropped).jpg",
+  "leg": "Dracon, gravure de 1833",
+  "par": "Livre de Max Karl Baldamus",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "rockofages": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Rock_of_Ages%2C_Burrington_Combe_-_geograph.org.uk_-_6961650.jpg/960px-Rock_of_Ages%2C_Burrington_Combe_-_geograph.org.uk_-_6961650.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rock_of_Ages,_Burrington_Combe_-_geograph.org.uk_-_6961650.jpg",
+  "leg": "Les rochers de Burrington Combe, en Angleterre, où la légende place l’histoire",
+  "par": "Kevin Pearson",
+  "lic": "CC BY-SA 2.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "anciendesjours": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Europe_a_Prophecy_copy_K_plate_01.jpg/960px-Europe_a_Prophecy_copy_K_plate_01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Europe_a_Prophecy_copy_K_plate_01.jpg",
+  "leg": "L’Ancien des jours mesure le monde, gravure peinte",
+  "par": "William Blake",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "vampires": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Burne-Jones-le-Vampire.jpg/960px-Burne-Jones-le-Vampire.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Burne-Jones-le-Vampire.jpg",
+  "leg": "Le Vampire, tableau de 1897",
+  "par": "Philip Burne-Jones",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "sacrecoeur": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/SacredHeartBatoni.jpg/960px-SacredHeartBatoni.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:SacredHeartBatoni.jpg",
+  "leg": "Jésus montre son cœur, tableau du 18e siècle",
+  "par": "Pompeo Batoni",
+  "lic": "CC0",
+  "licurl": "https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "eurovision": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Globen_aug_1988.jpg/960px-Globen_aug_1988.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Globen_aug_1988.jpg",
+  "leg": "La grande salle ronde de Stockholm où a eu lieu l’édition 2016, photographiée en 1988",
+  "par": "Holger Ellgaard",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "orarcenciel": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/5/58/Leprechaun_engraving_1900.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Leprechaun_engraving_1900.jpg",
+  "leg": "Un leprechaun et ses pièces d’or, gravure de 1900",
+  "par": "Auteur inconnu",
+  "lic": "domaine public",
+  "licurl": ""
+ },
  "malleus": {
   "src": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Malleus_maleficarum,_K%C3%B6ln_1520,_Titelseite.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Malleus_maleficarum,_Köln_1520,_Titelseite.jpg",
@@ -1379,6 +1459,11 @@ const IMAGES={
 };
 // Vidéo officielle de l’album et image de la référence principale
 const YT={
+ "ghostlights": [
+  "4w_58CQWHFQ",
+  "feuxfollets",
+  "Le clip officiel de Mystery of a Blood Red Rose."
+ ],
  "mysteryoftime": [
   "5oeuqm5j2aA",
   "tourbabel",

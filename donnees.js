@@ -149,6 +149,20 @@ const DATA={
   }
  },
  "albums": {
+  "ghostlights": {
+   "titre": "Ghostlights",
+   "artiste": "avantasia",
+   "annee": 2016,
+   "info": "Septième album studio",
+   "couleur": "#6f8fb5",
+   "texte": "La fin de l’histoire commencée sur The Mystery of Time. Aaron Blackwell, un jeune scientifique du 19e siècle, a rejoint un groupe de savants. Ils veulent changer la façon dont les gens sentent passer le temps, pour que tout le monde se comprenne mieux. Mais leur chef cherche en fait à contrôler la société. Chaque chanson est une étape du voyage d’Aaron, toujours partagé entre la science et la foi. Tobias Sammet chante Aaron. Les invités jouent des savants, un horloger ou des voix comme la Tentation et le Cauchemar. La fin reste ouverte : Sammet laisse chacun l’imaginer.",
+   "sources": [
+    "ghwp",
+    "ghnb",
+    "ghmg",
+    "bvwp"
+   ]
+  },
   "mysteryoftime": {
    "titre": "The Mystery of Time",
    "artiste": "avantasia",
@@ -3091,6 +3105,160 @@ const DATA={
     "https://fr.wikipedia.org/wiki/Boule_de_cristal"
    ],
    "texte": "Une boule de verre ou de cristal. Les voyants la fixent pour y voir l’avenir ou des choses cachées."
+  },
+  "passion": {
+   "titre": "Les mystères de la Passion",
+   "genre": "Théâtre",
+   "info": "Théâtre religieux · depuis le Moyen Âge",
+   "mini": "De grands spectacles qui racontent le procès, les souffrances et la mort de Jésus. Au Moyen Âge, les habitants d’une ville jouaient eux-mêmes les rôles. Le village d’Oberammergau, en Allemagne, en joue encore un tous les dix ans.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Passion_Play"
+   ],
+   "texte": "De grands spectacles qui racontent le procès, les souffrances et la mort de Jésus. Au Moyen Âge, les habitants d’une ville jouaient eux-mêmes les rôles. Le village d’Oberammergau, en Allemagne, en joue encore un tous les dix ans."
+  },
+  "meatloaf": {
+   "titre": "Meat Loaf",
+   "genre": "Musique",
+   "info": "Chanteur américain · mort en 2022",
+   "mini": "Une énorme voix et des chansons de rock très longues, jouées comme des scènes de théâtre. Son album Bat Out of Hell, sorti en 1977, est l’un des plus vendus de l’histoire.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Meat_Loaf"
+   ],
+   "texte": "Une énorme voix et des chansons de rock très longues, jouées comme des scènes de théâtre. Son album Bat Out of Hell, sorti en 1977, est l’un des plus vendus de l’histoire."
+  },
+  "eurovision": {
+   "titre": "L’Eurovision",
+   "genre": "Événements",
+   "info": "Concours de chansons · édition 2016 à Stockholm",
+   "mini": "Un grand concours à la télévision, où chaque pays présente une chanson. Avant, beaucoup de pays organisent leur propre finale pour choisir la leur.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2016"
+   ],
+   "texte": "Un grand concours à la télévision, où chaque pays présente une chanson. Avant, beaucoup de pays organisent leur propre finale pour choisir la leur."
+  },
+  "feuxfollets": {
+   "titre": "Les feux follets",
+   "genre": "Croyances",
+   "info": "Légendes de nombreux pays",
+   "mini": "De petites lueurs qui flottent la nuit au-dessus des marais ou des cimetières. Autrefois, on y voyait des esprits qui cherchaient à égarer les voyageurs. Ce serait plutôt du gaz qui prend feu au contact de l’air.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Feu_follet"
+   ],
+   "texte": "De petites lueurs qui flottent la nuit au-dessus des marais ou des cimetières. Autrefois, on y voyait des esprits qui cherchaient à égarer les voyageurs. Ce serait plutôt du gaz qui prend feu au contact de l’air."
+  },
+  "attrapeenfants": {
+   "titre": "Le voleur d’enfants de Chitty Chitty Bang Bang",
+   "genre": "Films",
+   "info": "Film de Ken Hughes · 1968",
+   "mini": "Dans ce film musical, un méchant attrape les enfants dans la rue pour les enfermer. Il travaille pour un baron et une baronne. Il n’existe pas dans le livre dont le film est tiré.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Child_Catcher"
+   ],
+   "texte": "Dans ce film musical, un méchant attrape les enfants dans la rue pour les enfermer. Il travaille pour un baron et une baronne. Il n’existe pas dans le livre dont le film est tiré."
+  },
+  "blackdog": {
+   "titre": "« Black Dog » de Led Zeppelin",
+   "genre": "Musique",
+   "info": "Led Zeppelin · 1971",
+   "mini": "Une chanson de rock où la voix et les guitares se répondent à tour de rôle. Son titre vient d’un labrador noir qui traînait autour du studio. Elle ne parle pas du tout de chien.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Black_Dog_(Led_Zeppelin_song)"
+   ],
+   "texte": "Une chanson de rock où la voix et les guitares se répondent à tour de rôle. Son titre vient d’un labrador noir qui traînait autour du studio. Elle ne parle pas du tout de chien."
+  },
+  "opposes": {
+   "titre": "La coïncidence des opposés",
+   "genre": "Philosophie",
+   "info": "Nicolas de Cues · 1440",
+   "mini": "L’idée que les contraires vont ensemble. Le chaud n’a de sens que parce que le froid existe. Une route en pente monte et descend à la fois. Nicolas de Cues, un savant allemand, a utilisé cette idée pour parler de Dieu.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Coincidentia_oppositorum"
+   ],
+   "texte": "L’idée que les contraires vont ensemble. Le chaud n’a de sens que parce que le froid existe. Une route en pente monte et descend à la fois. Nicolas de Cues, un savant allemand, a utilisé cette idée pour parler de Dieu."
+  },
+  "tillich": {
+   "titre": "Dieu, « fondement de l’être »",
+   "genre": "Philosophie",
+   "info": "Paul Tillich · 20e siècle",
+   "mini": "Pour ce penseur chrétien, né en Allemagne et devenu américain, Dieu n’est pas une personne cachée quelque part. Il est la base sur laquelle tout existe. En anglais, il l’appelle « ground of being ».",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Paul_Tillich"
+   ],
+   "texte": "Pour ce penseur chrétien, né en Allemagne et devenu américain, Dieu n’est pas une personne cachée quelque part. Il est la base sur laquelle tout existe. En anglais, il l’appelle « ground of being »."
+  },
+  "dracon": {
+   "titre": "Dracon",
+   "genre": "Personnes",
+   "info": "Athènes · 7e siècle avant J.-C.",
+   "mini": "Un homme chargé d’écrire les lois d’Athènes. Elles étaient si dures que son nom est resté : on dit encore « draconien » pour parler d’une règle très sévère.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Dracon"
+   ],
+   "texte": "Un homme chargé d’écrire les lois d’Athènes. Elles étaient si dures que son nom est resté : on dit encore « draconien » pour parler d’une règle très sévère."
+  },
+  "rockofages": {
+   "titre": "« Rock of Ages »",
+   "genre": "Musique",
+   "info": "Chant religieux anglais · Augustus Toplady, 18e siècle",
+   "mini": "Un chant très connu dans les églises de langue anglaise. Jésus y est comparé à un rocher où l’on peut s’abriter. Une légende dit que l’auteur a eu l’idée en se cachant d’un orage dans une fente de rocher, mais les spécialistes n’y croient guère.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Rock_of_Ages_(Christian_hymn)"
+   ],
+   "texte": "Un chant très connu dans les églises de langue anglaise. Jésus y est comparé à un rocher où l’on peut s’abriter. Une légende dit que l’auteur a eu l’idée en se cachant d’un orage dans une fente de rocher, mais les spécialistes n’y croient guère."
+  },
+  "anciendesjours": {
+   "titre": "L’Ancien des jours",
+   "genre": "Textes sacrés",
+   "info": "Bible · livre de Daniel, chapitre 7",
+   "mini": "Un nom donné à Dieu dans la Bible, pour dire qu’il existe depuis toujours. Le prophète Daniel le voit en rêve : un vieillard aux cheveux blancs, assis sur un trône de feu.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Ancient_of_Days"
+   ],
+   "texte": "Un nom donné à Dieu dans la Bible, pour dire qu’il existe depuis toujours. Le prophète Daniel le voit en rêve : un vieillard aux cheveux blancs, assis sur un trône de feu."
+  },
+  "vampires": {
+   "titre": "Les vampires",
+   "genre": "Croyances",
+   "info": "Folklore d’Europe de l’Est, puis romans",
+   "mini": "Des morts qui sortent de leur tombe pour boire le sang des vivants. Au 18e siècle, des histoires venues de Serbie font peur à toute l’Europe. Le roman Dracula, en 1897, les rend célèbres partout.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Vampire"
+   ],
+   "texte": "Des morts qui sortent de leur tombe pour boire le sang des vivants. Au 18e siècle, des histoires venues de Serbie font peur à toute l’Europe. Le roman Dracula, en 1897, les rend célèbres partout."
+  },
+  "orarcenciel": {
+   "titre": "L’or au pied de l’arc-en-ciel",
+   "genre": "Croyances",
+   "info": "Légende irlandaise",
+   "mini": "En Irlande, on raconte que de petits lutins, les leprechauns, cachent un chaudron plein d’or au pied de l’arc-en-ciel. Mais personne n’atteint jamais le bout d’un arc-en-ciel.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Leprechaun"
+   ],
+   "texte": "En Irlande, on raconte que de petits lutins, les leprechauns, cachent un chaudron plein d’or au pied de l’arc-en-ciel. Mais personne n’atteint jamais le bout d’un arc-en-ciel."
+  },
+  "sacrecoeur": {
+   "titre": "Le Sacré-Cœur",
+   "genre": "Croyances",
+   "info": "Religion catholique",
+   "mini": "Le cœur de Jésus, que des catholiques prient comme le symbole de son amour pour les humains. On le dessine souvent entouré d’épines, avec des flammes.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Sacr%C3%A9-C%C5%93ur"
+   ],
+   "texte": "Le cœur de Jésus, que des catholiques prient comme le symbole de son amour pour les humains. On le dessine souvent entouré d’épines, avec des flammes."
   }
  },
  "elements": {
@@ -4925,9 +5093,573 @@ const DATA={
    "groupe": "Objet",
    "role": "Regarder l’avenir",
    "reference": "bouledecristal"
+  },
+  "ghpass": {
+   "nom": "Le mystère de la Passion",
+   "type": "théâtre religieux",
+   "groupe": "Culture",
+   "role": "Un rôle imposé depuis l’enfance",
+   "reference": "passion"
+  },
+  "ghmeat": {
+   "nom": "Meat Loaf",
+   "type": "chanteur",
+   "groupe": "Musique",
+   "role": "La voix imaginée au départ",
+   "reference": "meatloaf"
+  },
+  "gheuro": {
+   "nom": "L’Eurovision",
+   "type": "concours de chansons",
+   "groupe": "Événement",
+   "role": "Troisième en finale allemande",
+   "reference": "eurovision"
+  },
+  "ghfeux": {
+   "nom": "Les feux follets",
+   "type": "légende",
+   "groupe": "Croyance",
+   "role": "Des lumières qui attirent Aaron",
+   "reference": "feuxfollets"
+  },
+  "ghtwil": {
+   "nom": "The Twilight Zone",
+   "type": "série télé",
+   "groupe": "Film",
+   "role": "Le rendez-vous du Cauchemar",
+   "reference": "twilightzone"
+  },
+  "ghatta": {
+   "nom": "Le voleur d’enfants",
+   "type": "personnage de film",
+   "groupe": "Personnage",
+   "role": "Le modèle du Cauchemar",
+   "reference": "attrapeenfants"
+  },
+  "ghblac": {
+   "nom": "« Black Dog » de Led Zeppelin",
+   "type": "chanson",
+   "groupe": "Musique",
+   "role": "La première idée de la chanson",
+   "reference": "blackdog"
+  },
+  "ghoppo": {
+   "nom": "La coïncidence des opposés",
+   "type": "idée philosophique",
+   "groupe": "Idée",
+   "role": "Les contraires réunis",
+   "reference": "opposes"
+  },
+  "ghtill": {
+   "nom": "Le fondement de l’être",
+   "type": "idée philosophique",
+   "groupe": "Idée",
+   "role": "Ce que le Mystique veut montrer",
+   "reference": "tillich"
+  },
+  "ghdrac": {
+   "nom": "Dracon",
+   "type": "auteur de lois",
+   "groupe": "Personnage",
+   "role": "L’homme derrière le mot du titre",
+   "reference": "dracon"
+  },
+  "ghrock": {
+   "nom": "« Rock of Ages »",
+   "type": "chant religieux",
+   "groupe": "Musique",
+   "role": "Le rocher où s’abriter",
+   "reference": "rockofages"
+  },
+  "ghanci": {
+   "nom": "L’Ancien des jours",
+   "type": "nom de Dieu dans la Bible",
+   "groupe": "Divinité",
+   "role": "L’Horloger se prend pour Dieu",
+   "reference": "anciendesjours"
+  },
+  "ghbaby": {
+   "nom": "Babylone",
+   "type": "ville de l’Antiquité",
+   "groupe": "Lieu",
+   "role": "La ville qui brûle",
+   "reference": "babylone"
+  },
+  "ghvamp": {
+   "nom": "Les vampires",
+   "type": "légende",
+   "groupe": "Mythe",
+   "role": "Les créatures du titre",
+   "reference": "vampires"
+  },
+  "ghorar": {
+   "nom": "L’or au pied de l’arc-en-ciel",
+   "type": "légende",
+   "groupe": "Mythe",
+   "role": "Une richesse qu’on n’atteint pas",
+   "reference": "orarcenciel"
+  },
+  "ghluci": {
+   "nom": "Lucifer",
+   "type": "ange déchu",
+   "groupe": "Personnage",
+   "role": "L’étoile tombée du ciel",
+   "reference": "lucifer"
+  },
+  "ghsacr": {
+   "nom": "Le Sacré-Cœur",
+   "type": "symbole religieux",
+   "groupe": "Croyance",
+   "role": "La prière d’Aaron",
+   "reference": "sacrecoeur"
+  },
+  "ghange": {
+   "nom": "Les anges déchus",
+   "type": "êtres célestes",
+   "groupe": "Personnage",
+   "role": "Des voix qui appellent dans la nuit",
+   "reference": "angesdechus"
   }
  },
  "chansons": [
+  {
+   "id": "mystery-of-a-blood-red-rose",
+   "titre": "Mystery of a Blood Red Rose",
+   "album": "ghostlights",
+   "no": 1,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "3:51",
+   "bref": "Saisir la nuit",
+   "texte": "Depuis l’enfance, chacun joue un rôle que les autres ont choisi pour lui. Aaron ne veut plus perdre une minute. Il se laisse attirer par une rose rouge sang, belle et dangereuse, sans savoir où elle le mène. Tobias Sammet chante seul.",
+   "video": "4w_58CQWHFQ",
+   "video_type": "clip",
+   "liens": [
+    {
+     "element": "ghpass",
+     "statut": "n",
+     "note": "Aaron compare la vie à ce théâtre : on y joue un rôle imposé.",
+     "sources": [
+      "gh1",
+      "ghpas"
+     ]
+    },
+    {
+     "element": "ghmeat",
+     "statut": "g",
+     "note": "Tobias Sammet voulait que Meat Loaf la chante, mais cela n’a pas pu se faire.",
+     "sources": [
+      "ghmg",
+      "ghro",
+      "ghmea"
+     ]
+    },
+    {
+     "element": "gheuro",
+     "statut": "s",
+     "ok": "Fait établi",
+     "note": "La chanson a participé à la finale allemande de 2016. Elle a fini troisième.",
+     "sources": [
+      "ghro",
+      "ghmg",
+      "gheur"
+     ]
+    }
+   ],
+   "sources": [
+    "gh1",
+    "ghro",
+    "ghwp"
+   ]
+  },
+  {
+   "id": "let-the-storm-descend-upon-you",
+   "titre": "Let the Storm Descend Upon You",
+   "album": "ghostlights",
+   "no": 2,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "12:09",
+   "bref": "La Tentation entre en scène",
+   "texte": "Aaron ressent des choses qu’il ne peut ni voir ni toucher. Il se demande s’il y a une vie après la mort. Le Magicien, lui, demande si Dieu n’est qu’une image dans notre tête. La Tentation lui promet des réponses s’il ose regarder le noir en face. Un savant s’en mêle aussi. Jørn Lande chante la Tentation, Ronnie Atkins le Magicien et Robert Mason le savant.",
+   "video": "Y-1WfBflkB8",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "ghfeux",
+     "statut": "n",
+     "note": "La chanson parle de ces lumières fantômes, qui donnent aussi son titre à l’album. On ne sait pas si elles guident ou si elles trompent.",
+     "sources": [
+      "gh2",
+      "ghagl",
+      "ghfeu"
+     ]
+    }
+   ],
+   "sources": [
+    "gh2",
+    "ghwp"
+   ]
+  },
+  {
+   "id": "the-haunting",
+   "titre": "The Haunting",
+   "album": "ghostlights",
+   "no": 3,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "4:42",
+   "bref": "Quelqu’un près du lit",
+   "texte": "Un esprit s’installe la nuit à côté d’Aaron. Il l’appelle par son nom et lui souhaite de beaux rêves, mais il ne partira pas. Aaron ne sait plus d’où viennent ces images. Il espère que c’est son imagination. Dee Snider, du groupe Twisted Sister, chante le Cauchemar.",
+   "video": "ihnQx7QQOjU",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "ghtwil",
+     "statut": "n",
+     "note": "Le Cauchemar y donne rendez-vous à Aaron.",
+     "sources": [
+      "gh3",
+      "ghtwi"
+     ]
+    },
+    {
+     "element": "ghatta",
+     "statut": "g",
+     "note": "Tobias Sammet cherchait une voix de théâtre qui fasse penser à ce personnage.",
+     "sources": [
+      "ghwp",
+      "ghbw",
+      "ghchi"
+     ]
+    }
+   ],
+   "sources": [
+    "gh3",
+    "ghbw",
+    "ghwp"
+   ]
+  },
+  {
+   "id": "seduction-of-decay",
+   "titre": "Seduction of Decay",
+   "album": "ghostlights",
+   "no": 4,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "7:18",
+   "bref": "Au bord de la folie",
+   "texte": "Un autre savant se présente comme l’ange du déclin. Il veut emporter Aaron avec lui et lui vider la tête. La chanson parle aussi d’un petit groupe d’élus promis au sacrifice. Aaron sent qu’il glisse vers la folie. Geoff Tate, l’ancien chanteur de Queensrÿche, joue ce savant.",
+   "video": "YU4fH-zUNlY",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "ghblac",
+     "statut": "g",
+     "note": "Au départ, Tobias Sammet imaginait une version géante de cette chanson, avec la voix du jeune Robert Plant.",
+     "sources": [
+      "ghwp",
+      "ghbla"
+     ]
+    },
+    {
+     "element": "ghoppo",
+     "statut": "n",
+     "note": "La chanson cite cette idée par son nom.",
+     "sources": [
+      "gh4",
+      "ghcus"
+     ]
+    }
+   ],
+   "sources": [
+    "gh4",
+    "ghwp"
+   ]
+  },
+  {
+   "id": "ghostlights",
+   "titre": "Ghostlights",
+   "album": "ghostlights",
+   "no": 5,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "5:43",
+   "bref": "Suivre les lumières",
+   "texte": "Aaron est ébloui par des lumières étranges, et il veut sortir de ce labyrinthe. Il n’a plus confiance en ses yeux. Pour lui, tout vient peut-être de sa tête, même si d’autres y verront Dieu. Le Mystique parle de quitter les rouages du temps et l’envoie chercher au fond des choses. La Tentation, elle, lui dit que la réalité n’est qu’un reflet. Michael Kiske chante le Mystique et Jørn Lande la Tentation.",
+   "video": "GH3kyXAEJHo",
+   "video_type": "video",
+   "liens": [
+    {
+     "element": "ghfeux",
+     "statut": "n",
+     "note": "Le titre parle de ces lumières. Pour Tobias Sammet, l’album raconte tout ce qui nous détourne de ce que l’on cherche vraiment.",
+     "sources": [
+      "gh5",
+      "ghmg",
+      "ghagl",
+      "ghfeu"
+     ]
+    },
+    {
+     "element": "ghtill",
+     "statut": "t",
+     "note": "Le Mystique envoie Aaron vers ce fondement, avec les mots de Paul Tillich.",
+     "sources": [
+      "gh5",
+      "ghtil"
+     ]
+    }
+   ],
+   "sources": [
+    "gh5",
+    "ghmg",
+    "ghwp"
+   ]
+  },
+  {
+   "id": "draconian-love",
+   "titre": "Draconian Love",
+   "album": "ghostlights",
+   "no": 6,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "4:58",
+   "bref": "Un amour trop dur",
+   "texte": "Aaron aime quelqu’un qui ne lui rend pas son amour. Il se sent perdu et abandonné, et il se demande pourquoi il devrait attendre. Une voix très grave demande quand Dieu expliquera un amour aussi cruel. Herbie Langhans la chante, dans le rôle de l’Éclipse. Son ton grave donne à la chanson un côté gothique.",
+   "video": "hGYfpDCBJ4A",
+   "video_type": "clip",
+   "liens": [
+    {
+     "element": "ghdrac",
+     "statut": "n",
+     "ok": "Le mot du titre vient de son nom",
+     "note": "« Draconian » vient de son nom. Ici, le mot parle d’un amour sans pitié.",
+     "sources": [
+      "gh6",
+      "ghdra"
+     ]
+    }
+   ],
+   "sources": [
+    "gh6",
+    "ghmg",
+    "ghwp"
+   ]
+  },
+  {
+   "id": "master-of-the-pendulum",
+   "titre": "Master of the Pendulum",
+   "album": "ghostlights",
+   "no": 7,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "5:01",
+   "bref": "Le maître des horloges",
+   "texte": "Aaron s’accroche à un pendule et sent que quelqu’un l’observe. C’est l’Horloger, celui qui découpe le temps et pousse tout le monde à courir. Il se présente comme un appui solide, mais il veut surtout posséder Aaron. Marko Hietala, qui jouait alors dans Nightwish, chante l’Horloger.",
+   "video": "X8zHwhLEecw",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "ghrock",
+     "statut": "t",
+     "note": "L’Horloger se présente avec les mots de ce chant.",
+     "sources": [
+      "gh7",
+      "ghroa"
+     ]
+    },
+    {
+     "element": "ghanci",
+     "statut": "n",
+     "note": "L’Horloger se donne ce nom de Dieu.",
+     "sources": [
+      "gh7",
+      "ghanc"
+     ]
+    }
+   ],
+   "sources": [
+    "gh7",
+    "ghwp"
+   ]
+  },
+  {
+   "id": "isle-of-evermore",
+   "titre": "Isle of Evermore",
+   "album": "ghostlights",
+   "no": 8,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "4:28",
+   "bref": "Vers une île lointaine",
+   "texte": "La Muse veut quitter un monde froid où elle est seule. Aaron la suit en bateau vers une île qui n’aurait pas de fin. La côte disparaît derrière eux. Ils se disent bien réveillés. Pourtant, la Muse se demande si ce qu’elle voit est vrai. Sharon den Adel, du groupe Within Temptation, chante la Muse.",
+   "video": "ANDVRKRDNY8",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "gh8",
+    "ghwp"
+   ]
+  },
+  {
+   "id": "babylon-vampyres",
+   "titre": "Babylon Vampyres",
+   "album": "ghostlights",
+   "no": 9,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "7:09",
+   "bref": "La ville en feu",
+   "texte": "Aaron refuse de suivre les règles, de peur de finir comme un trophée sur une étagère. Autour de lui, une foule sans tête en veut toujours plus. Un savant parle d’une chose sans nom qui s’installe dans le cerveau. Au loin, une ville brille dans la nuit : c’est Babylone qui brûle. Robert Mason chante le savant.",
+   "video": "AH8Jn1P9zGQ",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "ghbaby",
+     "statut": "n",
+     "note": "Dans le refrain, elle brûle et on la voit briller de loin.",
+     "sources": [
+      "gh9",
+      "ghbab"
+     ]
+    },
+    {
+     "element": "ghvamp",
+     "statut": "n",
+     "note": "Ils sont seulement dans le titre, écrit avec un y à l’ancienne.",
+     "sources": [
+      "gh9",
+      "ghvam"
+     ]
+    },
+    {
+     "element": "ghorar",
+     "statut": "n",
+     "note": "Un rêveur croit l’avoir vu.",
+     "sources": [
+      "gh9",
+      "ghlep"
+     ]
+    }
+   ],
+   "sources": [
+    "gh9",
+    "ghwp"
+   ]
+  },
+  {
+   "id": "lucifer",
+   "titre": "Lucifer",
+   "album": "ghostlights",
+   "no": 10,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "3:48",
+   "bref": "L’étoile tombée",
+   "texte": "La Tentation parle comme l’ange chassé du ciel. Elle raconte sa chute, causée par l’orgueil, et elle parle aussi d’envie. Aaron entend des cris dans le noir. Pourtant, il appelle l’ange de lumière et se laisse tenter par les flammes. Jørn Lande chante la Tentation.",
+   "video": "1WU70jQuZiE",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "ghluci",
+     "statut": "n",
+     "note": "C’est le titre. Aaron y appelle l’étoile du matin, et la Tentation raconte sa chute du ciel.",
+     "sources": [
+      "gh10",
+      "ghluc"
+     ]
+    }
+   ],
+   "sources": [
+    "gh10",
+    "ghwp"
+   ]
+  },
+  {
+   "id": "unchain-the-light",
+   "titre": "Unchain the Light",
+   "album": "ghostlights",
+   "no": 11,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "5:03",
+   "bref": "Enchaîner la lumière",
+   "texte": "Aaron cherche une réponse et ne sait plus à qui parler. Le Magicien pousse à prendre le ciel par la force. Le titre parle de libérer la lumière, mais dans le refrain, ils veulent l’enchaîner. Aaron rêve de s’en servir pour éclairer ce qui est mauvais, et de ne plus avoir peur du temps qui passe. Le Mystique conseille de regarder le monde autrement. Ronnie Atkins chante le Magicien et Michael Kiske le Mystique.",
+   "video": "uPsZdOk9yGM",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "ghfeux",
+     "statut": "n",
+     "note": "Le Magicien parle de « spook lights », un autre nom des lumières fantômes.",
+     "sources": [
+      "gh11",
+      "ghagl",
+      "ghfeu"
+     ]
+    }
+   ],
+   "sources": [
+    "gh11",
+    "ghwp"
+   ]
+  },
+  {
+   "id": "a-restless-heart-and-obsidian-skies",
+   "titre": "A Restless Heart and Obsidian Skies",
+   "album": "ghostlights",
+   "no": 12,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "5:53",
+   "bref": "Continuer à marcher",
+   "texte": "Aaron avance dans la nuit, sous un ciel noir et une lune rouge. Il prie pour être guidé. Il promet de marcher devant avec une lanterne et de ramener tout le monde à la maison. L’Esprit lui dit que la vérité, c’est ce que l’on ressent. Les lumières l’appellent encore, et il continue sa route. L’histoire s’arrête là, sans dire ce qu’il devient. Bob Catley, du groupe Magnum, chante l’Esprit, et on entend aussi Sharon den Adel.",
+   "video": "gSTKRPfRqDI",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "ghsacr",
+     "statut": "n",
+     "note": "Aaron lui demande de le guider.",
+     "sources": [
+      "gh12",
+      "ghsac"
+     ]
+    },
+    {
+     "element": "ghfeux",
+     "statut": "n",
+     "note": "Aaron les voit percer les nuages. Pour l’Esprit, est vrai ce que l’on ressent.",
+     "sources": [
+      "gh12",
+      "ghagl",
+      "ghfeu"
+     ]
+    }
+   ],
+   "sources": [
+    "gh12",
+    "ghmg",
+    "ghwp"
+   ]
+  },
+  {
+   "id": "wake-up-to-the-moon",
+   "titre": "Wake Up to the Moon",
+   "album": "ghostlights",
+   "no": 13,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "4:43",
+   "bref": "L’appel de la nuit",
+   "texte": "Une chanson en plus, sur l’édition spéciale. Le soleil se couche, et Aaron voit dans les étoiles ce que d’autres refusent de voir. Des voix disent de suivre son cœur, de s’abriter du jour et d’attendre la lune, loin de ceux qui veulent mettre tout le monde dans le même moule. Ronnie Atkins, Michael Kiske, Jørn Lande, Bob Catley et Robert Mason chantent avec Tobias Sammet.",
+   "video": "Nsng08O7LzQ",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "ghange",
+     "statut": "n",
+     "note": "Dans le refrain, des anges qui tombent appellent celui qui écoute.",
+     "sources": [
+      "gh13",
+      "ghang"
+     ]
+    }
+   ],
+   "sources": [
+    "gh13",
+    "gh13b",
+    "ghwp"
+   ]
+  },
   {
    "id": "spectres",
    "titre": "Spectres",
@@ -17417,6 +18149,234 @@ const DATA={
    "court": "Wikipédia",
    "titre": "Boule de cristal, Wikipédia",
    "url": "https://fr.wikipedia.org/wiki/Boule_de_cristal",
+   "album": ""
+  },
+  "ghwp": {
+   "court": "Wikipédia (en)",
+   "titre": "Ghostlights : chanteurs, personnages, histoire et durées, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Ghostlights",
+   "album": "ghostlights"
+  },
+  "ghnb": {
+   "court": "Nuclear Blast (2016)",
+   "titre": "Tobias Sammet résume l’histoire (Nuclear Blast, 2016, en anglais)",
+   "url": "https://www.nuclearblast.com/fr/album/ghostlights",
+   "album": "ghostlights"
+  },
+  "ghmg": {
+   "court": "Myglobalmind (2016)",
+   "titre": "Entretien avec Tobias Sammet (Myglobalmind, 2016, en anglais)",
+   "url": "https://myglobalmind.com/2016/01/27/exclusive-interview-with-tobias-sammet-avantasia-edguy/",
+   "album": "ghostlights"
+  },
+  "ghbw": {
+   "court": "BraveWords (2016)",
+   "titre": "Tobias Sammet parle de The Haunting (BraveWords, 2016, en anglais)",
+   "url": "https://bravewords.com/news/avantasia-frontman-tobias-sammet-on-upcoming-ghostlights-world-tour-its-gonna-be-the-last-time-in-a-very-long-time/",
+   "album": "ghostlights"
+  },
+  "ghro": {
+   "court": "Wikipédia (en)",
+   "titre": "Mystery of a Blood Red Rose : Meat Loaf et l’Eurovision, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Mystery_of_a_Blood_Red_Rose",
+   "album": "ghostlights"
+  },
+  "gh1": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Mystery of a Blood Red Rose (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-mystery-of-a-blood-red-rose-131232",
+   "album": "ghostlights"
+  },
+  "gh2": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Let the Storm Descend Upon You (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-let-the-storm-descend-upon-you-131233",
+   "album": "ghostlights"
+  },
+  "gh3": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de The Haunting (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-the-haunting-131234",
+   "album": "ghostlights"
+  },
+  "gh4": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Seduction of Decay (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-seduction-of-decay-131235",
+   "album": "ghostlights"
+  },
+  "gh5": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Ghostlights (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-ghostlights-131236",
+   "album": "ghostlights"
+  },
+  "gh6": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Draconian Love (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-draconian-love-131237",
+   "album": "ghostlights"
+  },
+  "gh7": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Master of the Pendulum (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-master-of-the-pendulum-131238",
+   "album": "ghostlights"
+  },
+  "gh8": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Isle of Evermore (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-isle-of-evermore-131239",
+   "album": "ghostlights"
+  },
+  "gh9": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Babylon Vampyres (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-babylon-vampyres-131240",
+   "album": "ghostlights"
+  },
+  "gh10": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Lucifer (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-lucifer-131241",
+   "album": "ghostlights"
+  },
+  "gh11": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Unchain the Light (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-unchain-the-light-131242",
+   "album": "ghostlights"
+  },
+  "gh12": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de A Restless Heart and Obsidian Skies (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-a-restless-heart-and-obsidian-skies-131243",
+   "album": "ghostlights"
+  },
+  "gh13": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Wake Up to the Moon (LyricsTranslate)",
+   "url": "https://lyricstranslate.com/en/avantasia-wake-moon-lyrics.html",
+   "album": "ghostlights"
+  },
+  "gh13b": {
+   "court": "paroles avec les rôles",
+   "titre": "Paroles de Wake Up to the Moon avec le nom des personnages (site de traduction, en russe)",
+   "url": "https://translatedlyrics.ru/avantasia/wake_up_to_the_moon.html",
+   "album": "ghostlights"
+  },
+  "ghpas": {
+   "court": "Wikipédia (en)",
+   "titre": "Passion Play, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Passion_Play",
+   "album": ""
+  },
+  "ghmea": {
+   "court": "Wikipédia",
+   "titre": "Meat Loaf, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Meat_Loaf",
+   "album": ""
+  },
+  "gheur": {
+   "court": "Wikipédia (en)",
+   "titre": "Eurovision Song Contest 2016, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2016",
+   "album": ""
+  },
+  "ghfeu": {
+   "court": "Wikipédia",
+   "titre": "Feu follet, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Feu_follet",
+   "album": ""
+  },
+  "ghagl": {
+   "court": "Wikipédia (en)",
+   "titre": "Atmospheric ghost lights, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Atmospheric_ghost_lights",
+   "album": ""
+  },
+  "ghtwi": {
+   "court": "Wikipédia",
+   "titre": "La Quatrième Dimension (série télévisée), Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/La_Quatri%C3%A8me_Dimension_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e)",
+   "album": ""
+  },
+  "ghchi": {
+   "court": "Wikipédia (en)",
+   "titre": "Child Catcher, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Child_Catcher",
+   "album": ""
+  },
+  "ghbla": {
+   "court": "Wikipédia (en)",
+   "titre": "Black Dog (Led Zeppelin song), Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Black_Dog_(Led_Zeppelin_song)",
+   "album": ""
+  },
+  "ghcus": {
+   "court": "Wikipédia (en)",
+   "titre": "Coincidentia oppositorum, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Coincidentia_oppositorum",
+   "album": ""
+  },
+  "ghtil": {
+   "court": "Wikipédia (en)",
+   "titre": "Paul Tillich, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Paul_Tillich",
+   "album": ""
+  },
+  "ghdra": {
+   "court": "Wikipédia",
+   "titre": "Dracon, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Dracon",
+   "album": ""
+  },
+  "ghroa": {
+   "court": "Wikipédia (en)",
+   "titre": "Rock of Ages (Christian hymn), Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Rock_of_Ages_(Christian_hymn)",
+   "album": ""
+  },
+  "ghanc": {
+   "court": "Wikipédia (en)",
+   "titre": "Ancient of Days, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Ancient_of_Days",
+   "album": ""
+  },
+  "ghbab": {
+   "court": "Wikipédia",
+   "titre": "Babylone, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Babylone",
+   "album": ""
+  },
+  "ghvam": {
+   "court": "Wikipédia",
+   "titre": "Vampire, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Vampire",
+   "album": ""
+  },
+  "ghlep": {
+   "court": "Wikipédia",
+   "titre": "Leprechaun, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Leprechaun",
+   "album": ""
+  },
+  "ghluc": {
+   "court": "Wikipédia",
+   "titre": "Lucifer, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Lucifer",
+   "album": ""
+  },
+  "ghsac": {
+   "court": "Wikipédia",
+   "titre": "Sacré-Cœur, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Sacr%C3%A9-C%C5%93ur",
+   "album": ""
+  },
+  "ghang": {
+   "court": "Wikipédia",
+   "titre": "Ange déchu, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Ange_d%C3%A9chu",
    "album": ""
   }
  },
