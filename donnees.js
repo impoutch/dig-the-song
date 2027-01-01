@@ -149,6 +149,58 @@ const DATA={
   }
  },
  "albums": {
+  "lostinspace1": {
+   "titre": "Lost in Space (Part I)",
+   "artiste": "avantasia",
+   "annee": 2007,
+   "info": "Mini-album",
+   "couleur": "#5a6fa8",
+   "texte": "",
+   "autres": [
+    {
+     "no": 1,
+     "id": "lost-in-space",
+     "duree": "3:52"
+    },
+    {
+     "no": 3,
+     "id": "another-angel-down",
+     "duree": "5:42"
+    }
+   ],
+   "sources": [
+    "lawp"
+   ]
+  },
+  "lostinspace2": {
+   "titre": "Lost in Space (Part II)",
+   "artiste": "avantasia",
+   "annee": 2007,
+   "info": "Mini-album",
+   "couleur": "#8a5aa8",
+   "texte": "",
+   "autres": [
+    {
+     "no": 1,
+     "id": "lost-in-space",
+     "duree": "3:52"
+    },
+    {
+     "no": 2,
+     "id": "promised-land",
+     "duree": "4:52"
+    },
+    {
+     "no": 6,
+     "id": "lost-in-space",
+     "titre": "Lost in Space (en direct du studio)",
+     "duree": "4:36"
+    }
+   ],
+   "sources": [
+    "lbwp"
+   ]
+  },
   "herebedragons": {
    "titre": "Here Be Dragons",
    "artiste": "avantasia",
@@ -3641,6 +3693,72 @@ const DATA={
     "https://en.wikipedia.org/wiki/Betty_Ford_Center"
    ],
    "texte": "Une clinique pour les gens dépendants de l’alcool ou des drogues. Betty Ford, l’épouse de l’ancien président américain Gerald Ford, l’a cofondée après avoir vaincu sa propre dépendance."
+  },
+  "abbalay": {
+   "titre": "« Lay All Your Love on Me » d’ABBA",
+   "genre": "Musique",
+   "info": "ABBA · 1980",
+   "mini": "Une chanson du groupe suédois, écrite par Benny Andersson et Björn Ulvaeus. Au refrain, une partie des voix est transformée par une machine pour imiter une foule qui chante à l’église. On l’entend aussi dans la comédie musicale Mamma Mia !",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Lay_All_Your_Love_on_Me"
+   ],
+   "texte": "Une chanson du groupe suédois, écrite par Benny Andersson et Björn Ulvaeus. Au refrain, une partie des voix est transformée par une machine pour imiter une foule qui chante à l’église. On l’entend aussi dans la comédie musicale Mamma Mia !"
+  },
+  "luciferride": {
+   "titre": "« Ride the Sky » de Lucifer’s Friend",
+   "genre": "Musique",
+   "info": "Lucifer’s Friend · enregistrée en 1970",
+   "mini": "La première chanson du premier album de ce groupe de rock allemand, chantée par John Lawton. On y entend un cor d’harmonie, un instrument de cuivre que l’on trouve surtout dans les orchestres classiques.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Lucifer%27s_Friend_(album)"
+   ],
+   "texte": "La première chanson du premier album de ce groupe de rock allemand, chantée par John Lawton. On y entend un cor d’harmonie, un instrument de cuivre que l’on trouve surtout dans les orchestres classiques."
+  },
+  "ultravoxdancing": {
+   "titre": "« Dancing with Tears in My Eyes » d’Ultravox",
+   "genre": "Musique",
+   "info": "Ultravox · 1984",
+   "mini": "Un succès du groupe britannique. Le clip montre un homme qui rentre vite chez lui pour passer ses derniers instants avec sa famille, avant l’explosion d’une centrale nucléaire.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Dancing_with_Tears_in_My_Eyes"
+   ],
+   "texte": "Un succès du groupe britannique. Le clip montre un homme qui rentre vite chez lui pour passer ses derniers instants avec sa famille, avant l’explosion d’une centrale nucléaire."
+  },
+  "dernierrivage": {
+   "titre": "Le Dernier Rivage",
+   "genre": "Romans et nouvelles",
+   "info": "Nevil Shute · 1957",
+   "mini": "Après une guerre nucléaire, plus personne n’est vivant dans la moitié nord de la Terre. En Australie, des gens savent que les poussières radioactives vont bientôt les atteindre. Chacun choisit comment passer le temps qui lui reste. Le titre anglais est « On the Beach ».",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/On_the_Beach_(novel)"
+   ],
+   "texte": "Après une guerre nucléaire, plus personne n’est vivant dans la moitié nord de la Terre. En Australie, des gens savent que les poussières radioactives vont bientôt les atteindre. Chacun choisit comment passer le temps qui lui reste. Le titre anglais est « On the Beach »."
+  },
+  "ispy": {
+   "titre": "Le jeu « I spy »",
+   "genre": "Langues",
+   "info": "Jeu d’enfants en anglais",
+   "mini": "Un joueur choisit en secret un objet que tout le monde peut voir. Il dit « I spy… », « j’aperçois… », et donne la première lettre. Les autres doivent deviner. On y joue souvent en voiture.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/I_spy"
+   ],
+   "texte": "Un joueur choisit en secret un objet que tout le monde peut voir. Il dit « I spy… », « j’aperçois… », et donne la première lettre. Les autres doivent deviner. On y joue souvent en voiture."
+  },
+  "timemusical": {
+   "titre": "Time",
+   "genre": "Comédies musicales",
+   "info": "Dave Clark, David Soames et Jeff Daniels · Londres · 1986",
+   "mini": "Un chanteur de rock et son groupe sont emmenés devant un tribunal de l’univers. Ils doivent y défendre la Terre. Le spectacle a été joué pendant deux ans à Londres.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Time_(musical)"
+   ],
+   "texte": "Un chanteur de rock et son groupe sont emmenés devant un tribunal de l’univers. Ils doivent y défendre la Terre. Le spectacle a été joué pendant deux ans à Londres."
   }
  },
  "elements": {
@@ -5909,9 +6027,247 @@ const DATA={
    "groupe": "Lieu",
    "role": "Peut-être une blague sur l’alcool",
    "reference": "bettyford"
+  },
+  "laabba": {
+   "nom": "« Lay All Your Love on Me » d’ABBA",
+   "type": "chanson",
+   "groupe": "Musique",
+   "role": "La chanson d’origine",
+   "reference": "abbalay"
+  },
+  "lalucr": {
+   "nom": "« Ride the Sky » de Lucifer’s Friend",
+   "type": "chanson",
+   "groupe": "Musique",
+   "role": "La chanson d’origine",
+   "reference": "luciferride"
+  },
+  "lbultr": {
+   "nom": "« Dancing with Tears in My Eyes » d’Ultravox",
+   "type": "chanson",
+   "groupe": "Musique",
+   "role": "La chanson d’origine",
+   "reference": "ultravoxdancing"
+  },
+  "lbriva": {
+   "nom": "Le Dernier Rivage",
+   "type": "roman",
+   "groupe": "Livre",
+   "role": "Le livre qui a inspiré les paroles",
+   "reference": "dernierrivage"
+  },
+  "lbispy": {
+   "nom": "Le jeu « I spy »",
+   "type": "jeu d’enfants",
+   "groupe": "Culture",
+   "role": "La première phrase de la chanson",
+   "reference": "ispy"
+  },
+  "lbtime": {
+   "nom": "Time",
+   "type": "comédie musicale",
+   "groupe": "Musique",
+   "role": "Le spectacle d’où vient la chanson",
+   "reference": "timemusical"
   }
  },
  "chansons": [
+  {
+   "id": "lay-all-your-love-on-me",
+   "titre": "Lay All Your Love on Me",
+   "album": "lostinspace1",
+   "no": 2,
+   "paroles": "Paroles et musique : Benny Andersson et Björn Ulvaeus",
+   "duree": "4:23",
+   "bref": "Jaloux malgré lui",
+   "texte": "Une reprise d’ABBA. Quelqu’un est tombé amoureux si vite qu’il ne comprend pas ce qui lui arrive. Il ne se croyait pas jaloux, mais il voit maintenant des rivaux partout. Il supplie la personne qu’il aime de lui garder tout son amour. Tobias Sammet chante seul.",
+   "video": "4sPPvtLG_Go",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "laabba",
+     "statut": "k",
+     "ok": "Reprise",
+     "note": "C’est une reprise : Avantasia joue ici la chanson d’ABBA.",
+     "sources": [
+      "lawp",
+      "laabb"
+     ]
+    }
+   ],
+   "sources": [
+    "la2",
+    "lawp"
+   ]
+  },
+  {
+   "id": "the-story-aint-over",
+   "titre": "The Story Ain’t Over",
+   "album": "lostinspace1",
+   "no": 4,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "4:59",
+   "bref": "Ce n’est pas fini",
+   "texte": "Un homme s’est endormi en pleurant. Il attend un signe du ciel, et il a l’impression de ne plus avoir d’avenir. La femme qu’il aime est partie avant lui, pour un moment. Mais le refrain invite à regarder les étoiles : l’histoire n’est pas finie. Bob Catley et Amanda Somerville chantent avec Tobias Sammet.",
+   "video": "OOck2kHDii8",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "la4",
+    "lawp"
+   ]
+  },
+  {
+   "id": "return-to-avantasia",
+   "titre": "Return to Avantasia",
+   "album": "lostinspace1",
+   "no": 5,
+   "paroles": "Musique : Tobias Sammet",
+   "duree": "0:47",
+   "bref": "Retour au début",
+   "texte": "Un très court morceau instrumental. Le clavier y rejoue l’air de guitare de Reach Out for the Light, une chanson du premier album. Cinq ans après The Metal Opera Part II, Avantasia est de retour.",
+   "video": "P-kV7i8WFqc",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "avaval",
+     "statut": "n",
+     "ok": "Dans le titre",
+     "note": "Le nom « Avantasia », dans le titre, mélange « Avalon » et « fantasia », l’imagination.",
+     "sources": [
+      "avnom",
+      "laava"
+     ]
+    }
+   ],
+   "no_paroles": 1,
+   "sources": [
+    "lamt",
+    "lawp"
+   ]
+  },
+  {
+   "id": "ride-the-sky",
+   "titre": "Ride the Sky",
+   "album": "lostinspace1",
+   "no": 6,
+   "paroles": "Paroles et musique : John Lawton et Peter Hesslein",
+   "duree": "2:55",
+   "bref": "Partir dans le ciel",
+   "texte": "Une reprise d’un vieux morceau de rock allemand. Quelqu’un quitte un monde trop sombre et décide de s’envoler la nuit même. Mars, Vénus et les étoiles n’ont pas l’air d’accord. Cette fois, c’est le batteur du disque qui chante : Eric Singer, connu comme batteur du groupe Kiss.",
+   "video": "lak0rs0_FHs",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "lalucr",
+     "statut": "k",
+     "ok": "Reprise",
+     "note": "C’est une reprise : Avantasia joue ici la chanson de Lucifer’s Friend.",
+     "sources": [
+      "lawp",
+      "laluc"
+     ]
+    }
+   ],
+   "sources": [
+    "la6",
+    "lamt",
+    "lawp"
+   ]
+  },
+  {
+   "id": "dancing-with-tears-in-my-eyes",
+   "titre": "Dancing with Tears in My Eyes",
+   "album": "lostinspace2",
+   "no": 3,
+   "paroles": "Paroles et musique : Midge Ure, Chris Cross, Warren Cann et Billy Currie",
+   "duree": "3:53",
+   "bref": "Une dernière danse",
+   "texte": "Une reprise d’Ultravox. Un homme rentre chez lui en voiture et sait que c’est la dernière fois. À la radio, l’animateur pleure. Alors il danse avec la femme qu’il aime, sur leur chanson préférée, en attendant la fin. Tobias Sammet chante seul.",
+   "video": "qTZRhSvpGvA",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "lbultr",
+     "statut": "k",
+     "ok": "Reprise",
+     "note": "C’est une reprise : Avantasia joue ici la chanson d’Ultravox.",
+     "sources": [
+      "lbwp",
+      "lbult"
+     ]
+    },
+    {
+     "element": "lbriva",
+     "statut": "g",
+     "note": "Midge Ure, le chanteur d’Ultravox, dit que ce livre a inspiré les paroles.",
+     "sources": [
+      "lbult",
+      "lbriv"
+     ]
+    }
+   ],
+   "sources": [
+    "lb3",
+    "lbwp"
+   ]
+  },
+  {
+   "id": "scary-eyes",
+   "titre": "Scary Eyes",
+   "album": "lostinspace2",
+   "no": 4,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "3:32",
+   "bref": "On nous regarde",
+   "texte": "Quelqu’un entend des murmures et voit des choses ramper sur les murs. Des yeux suivent tout ce que nous faisons. Un extraterrestre le suit partout, mais cela ne le dérange pas. Par contre, s’il en parle, on le prendra pour un fou. Tobias Sammet chante seul.",
+   "video": "WYn7GIB-b1A",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "lbispy",
+     "statut": "n",
+     "ok": "Mots repris dans la chanson",
+     "note": "La chanson commence par les mots du jeu, « I spy », qui veulent dire « j’aperçois ».",
+     "sources": [
+      "lb4",
+      "lbspy"
+     ]
+    }
+   ],
+   "sources": [
+    "lb4",
+    "lbwp"
+   ]
+  },
+  {
+   "id": "in-my-defence",
+   "titre": "In My Defence",
+   "album": "lostinspace2",
+   "no": 5,
+   "paroles": "Paroles et musique : Dave Clark, David Soames et Jeff Daniels",
+   "duree": "3:58",
+   "bref": "Je ne suis qu’un chanteur",
+   "texte": "Une reprise d’une chanson de Freddie Mercury. Un homme doit se défendre, et il ne sait pas par où commencer. Le monde qu’il aime s’écroule, et il n’est qu’un chanteur : il ne peut pas réparer les erreurs des humains. Il finit par demander l’aide de Dieu. Tobias Sammet chante seul.",
+   "video": "-upMGMIxHpw",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "lbtime",
+     "statut": "k",
+     "ok": "Reprise d’une chanson du spectacle",
+     "note": "La chanson a été écrite pour ce spectacle. Freddie Mercury, le chanteur de Queen, l’a chantée sur l’album tiré de Time, en 1986.",
+     "sources": [
+      "lbdef",
+      "lbtim"
+     ]
+    }
+   ],
+   "sources": [
+    "lb5",
+    "lbwp"
+   ]
+  },
   {
    "id": "creepshow",
    "titre": "Creepshow",
@@ -20759,6 +21115,108 @@ const DATA={
    "court": "Wikipédia (en)",
    "titre": "Betty Ford Center, Wikipédia (en anglais)",
    "url": "https://en.wikipedia.org/wiki/Betty_Ford_Center",
+   "album": ""
+  },
+  "lawp": {
+   "court": "Wikipédia (en)",
+   "titre": "Lost in Space Part I : chanteurs et durées, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Lost_in_Space_Part_I",
+   "album": "lostinspace1"
+  },
+  "lbwp": {
+   "court": "Wikipédia (en)",
+   "titre": "Lost in Space Part II : chanteurs et durées, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Lost_in_Space_Part_II",
+   "album": "lostinspace2"
+  },
+  "lamt": {
+   "court": "Metal Temple (2007)",
+   "titre": "Critique des deux mini-albums (Metal Temple, 2007, en anglais)",
+   "url": "http://www.metal-temple.com/site/catalogues/entry/reviews/cd_3/a_2/avantasia_-_lost_in.htm",
+   "album": "lostinspace1"
+  },
+  "la4": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de The Story Ain’t Over (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-the-story-ain't-over-132342",
+   "album": "lostinspace1"
+  },
+  "la2": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Lay All Your Love on Me (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-lay-all-your-love-on-me-(abba-cover)-132340",
+   "album": "lostinspace1"
+  },
+  "la6": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Ride the Sky (Letras)",
+   "url": "https://www.letras.com/lucifers-friend/1332533/",
+   "album": "lostinspace1"
+  },
+  "lb3": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Dancing with Tears in My Eyes (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-dancing-with-tears-in-my-eyes-%28ultravox-cover%29-132335",
+   "album": "lostinspace2"
+  },
+  "lb4": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Scary Eyes (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-scary-eyes-132336",
+   "album": "lostinspace2"
+  },
+  "lb5": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de In My Defence (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-in-my-defence-%28freddie-mercury-cover%29-132337",
+   "album": "lostinspace2"
+  },
+  "laabb": {
+   "court": "Wikipédia (en)",
+   "titre": "Lay All Your Love on Me, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Lay_All_Your_Love_on_Me",
+   "album": ""
+  },
+  "laava": {
+   "court": "Wikipédia",
+   "titre": "Avalon, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Avalon",
+   "album": ""
+  },
+  "laluc": {
+   "court": "Wikipédia (en)",
+   "titre": "Lucifer’s Friend (album), Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Lucifer%27s_Friend_(album)",
+   "album": ""
+  },
+  "lbult": {
+   "court": "Wikipédia (en)",
+   "titre": "Dancing with Tears in My Eyes, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Dancing_with_Tears_in_My_Eyes",
+   "album": ""
+  },
+  "lbriv": {
+   "court": "Wikipédia (en)",
+   "titre": "On the Beach, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/On_the_Beach_(novel)",
+   "album": ""
+  },
+  "lbspy": {
+   "court": "Wikipédia (en)",
+   "titre": "I spy, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/I_spy",
+   "album": ""
+  },
+  "lbdef": {
+   "court": "Wikipédia (en)",
+   "titre": "In My Defence, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/In_My_Defence",
+   "album": ""
+  },
+  "lbtim": {
+   "court": "Wikipédia (en)",
+   "titre": "Time (musical), Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Time_(musical)",
    "album": ""
   }
  },

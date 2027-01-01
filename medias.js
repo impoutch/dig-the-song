@@ -536,6 +536,22 @@ const IMAGES={
   "lic": "domaine public",
   "licurl": ""
  },
+ "dernierrivage": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Castle_Romeo.jpg/960px-Castle_Romeo.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Castle_Romeo.jpg",
+  "leg": "Un essai de bombe nucléaire américaine en 1954",
+  "par": "Département de l’Énergie des États-Unis",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "timemusical": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Dominion_Theatre_(4422983693).jpg/960px-Dominion_Theatre_(4422983693).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dominion_Theatre_(4422983693).jpg",
+  "leg": "Le Dominion Theatre de Londres, où le spectacle a été joué",
+  "par": "Mario Sánchez Prada",
+  "lic": "CC BY-SA 2.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
  "malleus": {
   "src": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Malleus_maleficarum,_K%C3%B6ln_1520,_Titelseite.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Malleus_maleficarum,_Köln_1520,_Titelseite.jpg",
@@ -1651,6 +1667,16 @@ const IMAGES={
 };
 // Vidéo officielle de l’album et image de la référence principale
 const YT={
+ "lostinspace1": [
+  "o26SlmROH5Q",
+  "avalon",
+  "Le clip officiel de Lost in Space."
+ ],
+ "lostinspace2": [
+  "qTZRhSvpGvA",
+  "dernierrivage",
+  "La reprise d’Ultravox, en version officielle."
+ ],
  "herebedragons": [
   "SNEdqMFkXO4",
   "icidragons",
