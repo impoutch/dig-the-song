@@ -1,5 +1,45 @@
 // Images libres (Wikimedia Commons)
 const IMAGES={
+ "auroralivre": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/2/22/Aurora_consurgens_zurich_048_f-23v-48_firebird.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Aurora_consurgens_zurich_048_f-23v-48_firebird.jpg",
+  "leg": "Une peinture du manuscrit de Zurich, du 15e siècle",
+  "par": "auteur inconnu",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "jung": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/ETH-BIB-Jung%2C_Carl_Gustav_%281875-1961%29-Portrait-Portr_14163_%28cropped%29.tif/lossy-page1-960px-ETH-BIB-Jung%2C_Carl_Gustav_%281875-1961%29-Portrait-Portr_14163_%28cropped%29.tif.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Jung,_Carl_Gustav_(1875-1961)-Portrait-Portr_14163_(cropped).tif",
+  "leg": "Carl Jung",
+  "par": "ETH-Bibliothek Zürich",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "berimbau": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/9/97/Capoeira-three-berimbau-one-pandeiro.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Capoeira-three-berimbau-one-pandeiro.jpg",
+  "leg": "Trois berimbaus et un tambourin accompagnent la capoeira",
+  "par": "Sam Fentress",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "marcospontes": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Marcos_Pontes_in_Zvezda.jpg/960px-Marcos_Pontes_in_Zvezda.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Marcos_Pontes_in_Zvezda.jpg",
+  "leg": "Marcos Pontes dans la Station spatiale internationale",
+  "par": "NASA",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "billebleue": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/960px-The_Earth_seen_from_Apollo_17.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg",
+  "leg": "La Terre photographiée par Apollo 17",
+  "par": "NASA",
+  "lic": "domaine public",
+  "licurl": ""
+ },
  "carcara": {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Polyborus_plancus_perched.jpg/960px-Polyborus_plancus_perched.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Polyborus_plancus_perched.jpg",
@@ -571,6 +611,11 @@ const IMAGES={
 };
 // Vidéo officielle de l’album et image de la référence principale
 const YT={
+ "auroraconsurgens": [
+  "0sSH_eP9zwk?playlist=7sxPCgPwOmc,O1Ca0BK8fZM,aca47S_j-1k,qgKxLOnwiXY,WNGdpPYa-5U,ztEKvbVe970,Vb_LeHfMNnc",
+  "auroralivre",
+  "Des chansons de l’album, sur la chaîne officielle du groupe."
+ ],
  "huntersandprey": [
   "-peXQou3joQ?list=OLAK5uy_ndK3HSKsNFDj8rFR29g_-BL5pFu4LEazY",
   "provchasse",

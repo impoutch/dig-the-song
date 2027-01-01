@@ -117,6 +117,20 @@ const DATA={
   }
  },
  "albums": {
+  "auroraconsurgens": {
+   "titre": "Aurora Consurgens",
+   "artiste": "angra",
+   "annee": 2006,
+   "info": "Sixième album studio",
+   "couleur": "#d98e3f",
+   "texte": "La plupart des chansons parlent de ce qui se passe dans la tête : la peur, la tristesse, la folie. L’album ne raconte pas une seule histoire. Son titre et l’image de sa pochette viennent d’un vieux livre d’alchimie.",
+   "sources": [
+    "acurb",
+    "acubl",
+    "acwh",
+    "acuwe"
+   ]
+  },
   "huntersandprey": {
    "titre": "Hunters and Prey",
    "artiste": "angra",
@@ -3809,6 +3823,259 @@ const DATA={
      "note": "En anglais"
     }
    ]
+  },
+  "auroralivre": {
+   "titre": "Aurora consurgens",
+   "genre": "Textes sacrés",
+   "info": "Traité d’alchimie · 15e siècle",
+   "texte": "Un livre en latin, plein d’images étranges. Son titre veut dire « l’aube qui se lève ».",
+   "sources": [
+    "aur1",
+    "aur2"
+   ],
+   "sections": [
+    {
+     "t": "De quoi parle-t-il ?",
+     "x": "D’alchimie, l’ancêtre de la chimie, qui rêvait de fabriquer de l’or. Dans ses peintures (environ 37), les produits sont des personnages et des animaux : l’or est un soleil, l’argent une lune, le mercure un serpent."
+    },
+    {
+     "t": "Qui l’a écrit ?",
+     "x": "On ne sait pas. On l’a longtemps attribué à Thomas d’Aquin, un grand penseur de l’Église, mais beaucoup de spécialistes en doutent."
+    },
+    {
+     "t": "Comment on l’a retrouvé",
+     "x": "Au 20e siècle, le psychiatre Carl Jung en redécouvre un manuscrit et le fait connaître. Sa collaboratrice Marie-Louise von Franz le traduit et l’explique."
+    }
+   ],
+   "mots": [
+    [
+     "L’alchimie",
+     "L’ancêtre de la chimie, mélangée de magie et de croyances.",
+     "https://fr.wikipedia.org/wiki/Alchimie"
+    ],
+    [
+     "Thomas d’Aquin",
+     "Un religieux et philosophe du 13e siècle.",
+     "https://fr.wikipedia.org/wiki/Thomas_d%27Aquin"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Aurora consurgens, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Aurora_consurgens",
+     "note": "En français"
+    }
+   ]
+  },
+  "jung": {
+   "titre": "Carl Jung",
+   "genre": "Personnes",
+   "info": "Psychiatre suisse · 1875-1961",
+   "texte": "Un médecin qui cherchait dans les rêves ce que l’esprit nous cache.",
+   "sources": [
+    "jun1",
+    "aur1"
+   ],
+   "sections": [
+    {
+     "t": "Ses idées",
+     "x": "Il a d’abord travaillé avec Sigmund Freud, puis ils se sont fâchés. Pour Jung, nous avons tous au fond de nous les mêmes grandes images, comme le héros ou la mère. On les retrouve dans les rêves, les mythes et les religions."
+    },
+    {
+     "t": "Et l’alchimie ?",
+     "x": "Il pensait que les dessins des alchimistes racontaient, sans le savoir, ce qui se passe dans l’esprit humain. C’est pour ça que le livre Aurora consurgens l’intéressait."
+    }
+   ],
+   "mots": [
+    [
+     "L’inconscient",
+     "La partie de notre esprit dont on ne se rend pas compte.",
+     "https://fr.wikipedia.org/wiki/Inconscient"
+    ],
+    [
+     "Sigmund Freud",
+     "Le médecin autrichien qui a inventé la psychanalyse.",
+     "https://fr.wikipedia.org/wiki/Sigmund_Freud"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Carl Gustav Jung, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Carl_Gustav_Jung",
+     "note": "En français"
+    }
+   ]
+  },
+  "troublesmentaux": {
+   "titre": "Les troubles psychiques",
+   "genre": "Sciences",
+   "info": "Près d’une personne sur sept dans le monde",
+   "texte": "Des maladies qui touchent les pensées, les émotions ou le comportement. Elles se soignent.",
+   "sources": [
+    "oms1"
+   ],
+   "sections": [
+    {
+     "t": "Quelques exemples",
+     "x": "La dépression : une tristesse ou un vide qui dure et empêche de vivre. Le trouble bipolaire : l’humeur monte très haut, puis descend très bas. La schizophrénie : on peut entendre des voix ou croire des choses qui n’existent pas."
+    },
+    {
+     "t": "Ça se soigne ?",
+     "x": "Oui. Des thérapies, des médicaments et l’aide des proches améliorent la vie des malades. Mais beaucoup de gens n’ont pas accès à ces soins, ou n’osent pas en parler."
+    },
+    {
+     "t": "Si ça te parle",
+     "x": "Si tu vas mal ou si tu as des idées noires, parles-en à quelqu’un de confiance ou à un médecin. Tu peux aussi appeler le 3114 en France ou le 9-8-8 au Canada, jour et nuit."
+    }
+   ],
+   "mots": [
+    [
+     "Un psychiatre",
+     "Un médecin qui soigne les maladies de l’esprit.",
+     "https://fr.wikipedia.org/wiki/Psychiatre"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Les troubles mentaux (OMS)",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/mental-disorders",
+     "note": "En français"
+    }
+   ]
+  },
+  "berimbau": {
+   "titre": "Le berimbau",
+   "genre": "Musique",
+   "info": "Instrument du Brésil, venu d’Afrique",
+   "texte": "Un arc avec une seule corde, qui mène la danse de la capoeira.",
+   "sources": [
+    "ber1"
+   ],
+   "sections": [
+    {
+     "t": "Comment ça marche ?",
+     "x": "On frappe la corde en métal avec une baguette. Une calebasse, un gros fruit vidé et séché, fait résonner le son contre le ventre. En appuyant une pièce sur la corde, on change la note."
+    },
+    {
+     "t": "La capoeira",
+     "x": "C’est un art martial brésilien qui ressemble à une danse, né chez les Africains réduits en esclavage au Brésil et leurs descendants. Le berimbau donne le rythme aux combattants."
+    }
+   ],
+   "mots": [
+    [
+     "La capoeira",
+     "Un art martial brésilien, mélange de combat, de danse et d’acrobaties.",
+     "https://fr.wikipedia.org/wiki/Capoeira"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Berimbau, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Berimbau",
+     "note": "En français"
+    }
+   ]
+  },
+  "marchandsable": {
+   "titre": "Le marchand de sable",
+   "genre": "Croyances",
+   "info": "Folklore du nord de l’Europe",
+   "texte": "Le personnage qui endort les enfants en leur jetant du sable dans les yeux.",
+   "sources": [
+    "mds1",
+    "mds2"
+   ],
+   "sections": [
+    {
+     "t": "La légende",
+     "x": "Il vient le soir. Son sable ferme les yeux des enfants et leur apporte des rêves. Le matin, on dit que les petites saletés au coin des yeux viennent de lui."
+    },
+    {
+     "t": "Gentil ou effrayant ?",
+     "x": "Dans un conte d’Andersen, un personnage qui lui ressemble raconte de belles histoires. Dans une nouvelle d’Hoffmann, L’Homme au sable, il est terrifiant."
+    }
+   ],
+   "mots": [
+    [
+     "Le folklore",
+     "Les histoires et les traditions que les gens se transmettent.",
+     "https://fr.wikipedia.org/wiki/Folklore"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Marchand de sable, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Marchand_de_sable",
+     "note": "En français"
+    }
+   ]
+  },
+  "marcospontes": {
+   "titre": "Marcos Pontes",
+   "genre": "Personnes",
+   "info": "Astronaute brésilien · né en 1963",
+   "texte": "Le premier Brésilien à aller dans l’espace.",
+   "sources": [
+    "pon1",
+    "acmp"
+   ],
+   "sections": [
+    {
+     "t": "Son voyage",
+     "x": "En mars 2006, une fusée russe l’emmène vers la Station spatiale internationale. Il y fait des expériences scientifiques et revient sur Terre après environ dix jours."
+    },
+    {
+     "t": "Ensuite",
+     "x": "Il est entré en politique. Il a été ministre des Sciences du Brésil de 2019 à 2022, puis a été élu sénateur."
+    }
+   ],
+   "mots": [
+    [
+     "La Station spatiale internationale",
+     "Un laboratoire qui tourne autour de la Terre, où vivent des astronautes.",
+     "https://fr.wikipedia.org/wiki/Station_spatiale_internationale"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Marcos Pontes, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Marcos_Pontes",
+     "note": "En français"
+    }
+   ]
+  },
+  "billebleue": {
+   "titre": "La Bille bleue",
+   "genre": "Sciences",
+   "info": "Photo de la mission Apollo 17 · 1972",
+   "texte": "Une des photos les plus célèbres de la Terre vue de l’espace.",
+   "sources": [
+    "bil1"
+   ],
+   "sections": [
+    {
+     "t": "La photo",
+     "x": "En route vers la Lune, les astronautes d’Apollo 17 photographient la Terre en entier, éclairée par le Soleil. De là-haut, elle ressemble à une bille de verre. En anglais, on l’appelle « The Blue Marble »."
+    },
+    {
+     "t": "Ce qu’elle a changé",
+     "x": "Elle montre une planète seule dans le noir, et fragile. Elle est devenue un symbole pour ceux qui défendent l’environnement."
+    }
+   ],
+   "mots": [
+    [
+     "Apollo 17",
+     "La dernière mission à avoir posé des hommes sur la Lune, en 1972.",
+     "https://fr.wikipedia.org/wiki/Apollo_17"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "La Bille bleue, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/La_Bille_bleue",
+     "note": "En français"
+    }
+   ]
   }
  },
  "elements": {
@@ -4589,9 +4856,331 @@ const DATA={
    "groupe": "Musique",
    "role": "D’où vient le rire",
    "reference": "themessage"
+  },
+  "aculiv": {
+   "nom": "Aurora consurgens",
+   "type": "livre d’alchimie",
+   "groupe": "Livre",
+   "role": "Le titre de l’album",
+   "reference": "auroralivre"
+  },
+  "acujung": {
+   "nom": "Carl Jung",
+   "type": "psychiatre suisse",
+   "groupe": "Personnage",
+   "role": "Celui qui a fait connaître le livre",
+   "reference": "jung"
+  },
+  "acupsy": {
+   "nom": "Les troubles psychiques",
+   "type": "maladies",
+   "groupe": "Science",
+   "role": "Le thème de l’album",
+   "reference": "troublesmentaux"
+  },
+  "acuber": {
+   "nom": "Le berimbau",
+   "type": "instrument du Brésil",
+   "groupe": "Musique",
+   "role": "Le son du début",
+   "reference": "berimbau"
+  },
+  "acusab": {
+   "nom": "Le marchand de sable",
+   "type": "personnage du folklore",
+   "groupe": "Personnage",
+   "role": "Le maître des rêves",
+   "reference": "marchandsable"
+  },
+  "acupon": {
+   "nom": "Marcos Pontes",
+   "type": "astronaute",
+   "groupe": "Personnage",
+   "role": "L’homme qui regarde la Terre",
+   "reference": "marcospontes"
+  },
+  "acubil": {
+   "nom": "La Bille bleue",
+   "type": "photo de la Terre",
+   "groupe": "Science",
+   "role": "La Terre vue de loin",
+   "reference": "billebleue"
   }
  },
  "chansons": [
+  {
+   "id": "the-course-of-nature",
+   "titre": "The Course of Nature",
+   "album": "auroraconsurgens",
+   "no": 1,
+   "paroles": "Paroles : Edu Falaschi",
+   "duree": "4:30",
+   "bref": "Un éclair",
+   "texte": "Le monde change depuis toujours et dérive dans l’espace. Une vie humaine y passe aussi vite qu’un éclair. Le temps file, et la nature suit son cours sans nous attendre.",
+   "video": "0sSH_eP9zwk",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "acuber",
+     "statut": "m",
+     "ok": "On l’entend dans la chanson",
+     "note": "Sur l’album, la chanson s’ouvre sur un solo de berimbau. Le clip commence juste après.",
+     "sources": [
+      "accn"
+     ]
+    },
+    {
+     "element": "aculiv",
+     "statut": "s",
+     "ok": "Titre de l’album",
+     "note": "Ce livre donne son nom à tout l’album, et la pochette reprend une de ses peintures.",
+     "sources": [
+      "acwh",
+      "acuwe"
+     ]
+    },
+    {
+     "element": "acujung",
+     "statut": "s",
+     "ok": "Cité à la sortie de l’album",
+     "note": "À la sortie, la presse expliquait que Jung s’était servi du livre pour relier les rêves aux états de l’esprit.",
+     "sources": [
+      "acwh",
+      "aur1"
+     ]
+    }
+   ],
+   "sources": [
+    "accn",
+    "ac1"
+   ]
+  },
+  {
+   "id": "the-voice-commanding-you",
+   "titre": "The Voice Commanding You",
+   "album": "auroraconsurgens",
+   "no": 2,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "5:27",
+   "bref": "La voix dans la tête",
+   "texte": "Quelqu’un se bat seul dans son esprit et attend le matin. Une voix intérieure lui donne des ordres et dit qu’elle fait la loi. Mais elle lui dit aussi de ne pas laisser la folie gagner.",
+   "video": "7sxPCgPwOmc",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "acupsy",
+     "statut": "a",
+     "ok": "Thème de l’album",
+     "note": "La chanson se passe dans la tête de quelqu’un qui entend une voix et lutte contre la folie.",
+     "sources": [
+      "acurb",
+      "ac2"
+     ]
+    }
+   ],
+   "sources": [
+    "ac2"
+   ]
+  },
+  {
+   "id": "ego-painted-grey",
+   "titre": "Ego Painted Grey",
+   "album": "auroraconsurgens",
+   "no": 3,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "5:38",
+   "bref": "Tout devient gris",
+   "texte": "Quelqu’un souffre mais cache ses larmes. Il compte les jours, ne dort plus et attend un signe de Dieu. Sa colère monte et il appelle à l’aide.",
+   "video": null,
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "acupsy",
+     "statut": "a",
+     "ok": "Thème de l’album",
+     "note": "La chanson décrit une tristesse qui ne s’arrête pas et un appel à l’aide.",
+     "sources": [
+      "acurb",
+      "ac3"
+     ]
+    }
+   ],
+   "sources": [
+    "ac3"
+   ]
+  },
+  {
+   "id": "breaking-ties",
+   "titre": "Breaking Ties",
+   "album": "auroraconsurgens",
+   "no": 4,
+   "paroles": "Paroles : Felipe Andreoli",
+   "duree": "3:29",
+   "bref": "Couper les liens",
+   "texte": "Quelqu’un repense à une histoire d’amour où il a menti, et se sent coupable. Maintenant que c’est fini, il revoit le soleil et décide de tourner la page.",
+   "video": "O1Ca0BK8fZM",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "ac4"
+   ]
+  },
+  {
+   "id": "salvation-suicide",
+   "titre": "Salvation: Suicide",
+   "album": "auroraconsurgens",
+   "no": 5,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "4:21",
+   "bref": "Contre la dépression",
+   "texte": "Quelqu’un a perdu espoir et lutte contre la dépression. L’idée du suicide le hante. Une partie de la chanson lui demande pourquoi se détruire et lui dit de tenir bon, mais la fin reste sombre. Le suicide n’est pas une solution, et la dépression se soigne. Si tu as des idées noires, parles-en à quelqu’un de confiance, ou appelle le 3114 en France ou le 9-8-8 au Canada.",
+   "video": null,
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "acupsy",
+     "statut": "a",
+     "ok": "Thème de l’album",
+     "note": "Le mot « dépression » est dans la chanson. C’est une maladie, et elle se soigne.",
+     "sources": [
+      "acurb",
+      "ac5",
+      "oms1"
+     ]
+    }
+   ],
+   "sources": [
+    "ac5"
+   ]
+  },
+  {
+   "id": "window-to-nowhere",
+   "titre": "Window to Nowhere",
+   "album": "auroraconsurgens",
+   "no": 6,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "6:02",
+   "bref": "Quelle porte ouvrir ?",
+   "texte": "Chaque porte franchie oblige à faire un nouveau choix. Quelqu’un a fait un long chemin et se retrouve devant le vide, sans savoir où aller. Il demande qu’on lui tienne la main.",
+   "video": "aca47S_j-1k",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "ac6"
+   ]
+  },
+  {
+   "id": "so-near-so-far",
+   "titre": "So Near So Far",
+   "album": "auroraconsurgens",
+   "no": 7,
+   "paroles": "Paroles : Kiko Loureiro",
+   "duree": "7:09",
+   "bref": "Si près, si loin",
+   "texte": "Un garçon devenu homme prie un père et lui demande de la bonté et de la sagesse. La vie est courte, dit-il, alors il faut guérir les blessures. Il l’aime chaque jour un peu plus. On ne sait pas si ce père est le sien ou Dieu.",
+   "video": "qgKxLOnwiXY",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "ac7"
+   ]
+  },
+  {
+   "id": "passing-by",
+   "titre": "Passing By",
+   "album": "auroraconsurgens",
+   "no": 8,
+   "paroles": "Paroles : Felipe Andreoli",
+   "duree": "6:32",
+   "bref": "Le temps passe",
+   "texte": "Quelqu’un rentre le soir et cache ses larmes. Mais ses yeux le trahissent : on voit qu’il ment. Il faut laisser les souvenirs au vent et revivre.",
+   "video": "WNGdpPYa-5U",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "ac8"
+   ]
+  },
+  {
+   "id": "scream-your-heart-out",
+   "titre": "Scream Your Heart Out",
+   "album": "auroraconsurgens",
+   "no": 9,
+   "paroles": "Paroles : Kiko Loureiro",
+   "duree": "4:25",
+   "bref": "Crier pour se libérer",
+   "texte": "Quelqu’un sort d’un long cauchemar en tremblant. Il doit crier, chasser sa peur et trouver sa propre vérité. Les rêves peuvent apprendre à vivre.",
+   "video": "ztEKvbVe970",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "acusab",
+     "statut": "n",
+     "note": "Au milieu des cauchemars, la chanson parle de la douleur du « sandman », le marchand de sable en anglais.",
+     "sources": [
+      "ac9",
+      "mds1"
+     ]
+    }
+   ],
+   "sources": [
+    "ac9"
+   ]
+  },
+  {
+   "id": "abandoned-fate",
+   "titre": "Abandoned Fate",
+   "album": "auroraconsurgens",
+   "no": 10,
+   "paroles": "Paroles : Kiko Loureiro",
+   "duree": "3:09",
+   "bref": "Seul dans le noir",
+   "texte": "Quelqu’un est seul dans une pièce froide, après une histoire d’amour qui va mal. Il ne veut pas perdre sa liberté. Il essaie de continuer à rêver et se demande qui peut l’aider.",
+   "video": "Vb_LeHfMNnc",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "ac10"
+   ]
+  },
+  {
+   "id": "out-of-this-world",
+   "titre": "Out of This World",
+   "album": "auroraconsurgens",
+   "no": 11,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "4:36",
+   "bref": "La Terre vue d’en haut",
+   "texte": "Un homme file dans l’espace et regarde la Terre, minuscule. En bas, les gens sont perdus et abîment leur monde, alors qu’il n’y en a pas de meilleur. C’est un bonus de l’édition japonaise, chanté par Rafael Bittencourt lui-même.",
+   "video": null,
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "acupon",
+     "statut": "g",
+     "note": "Bittencourt dit avoir écrit la chanson pour lui. L’astronaute venait de faire son voyage.",
+     "sources": [
+      "acmp",
+      "pon1"
+     ]
+    },
+    {
+     "element": "acubil",
+     "statut": "m",
+     "note": "La chanson compare la Terre à une bille bleue. C’est le surnom rendu célèbre par cette photo.",
+     "sources": [
+      "ac11",
+      "bil1"
+     ]
+    }
+   ],
+   "sources": [
+    "acmp",
+    "acudc",
+    "acuwe",
+    "ac11"
+   ]
+  },
   {
    "id": "live-and-learn",
    "titre": "Live and Learn",
@@ -9751,6 +10340,168 @@ const DATA={
    "court": "Wikipédia (en)",
    "titre": "The Message, Wikipédia (en anglais)",
    "url": "https://en.wikipedia.org/wiki/The_Message_(Grandmaster_Flash_and_the_Furious_Five_song)",
+   "album": ""
+  },
+  "acubl": {
+   "court": "Blabbermouth (2006)",
+   "titre": "Annonce de l’album (Blabbermouth, 2006, en anglais)",
+   "url": "https://blabbermouth.net/news/angra-new-album-will-be-much-heavier-than-previous-efforts",
+   "album": "auroraconsurgens"
+  },
+  "acuwe": {
+   "court": "Wikipédia (en)",
+   "titre": "L’album Aurora Consurgens, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Aurora_Consurgens_(album)",
+   "album": "auroraconsurgens"
+  },
+  "mds2": {
+   "court": "Wikipédia (en)",
+   "titre": "Sandman, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Sandman",
+   "album": ""
+  },
+  "acudc": {
+   "court": "crédits du disque",
+   "titre": "Crédits de l’édition japonaise de 2006 (Discogs)",
+   "url": "https://www.discogs.com/release/2183407-Angra-Aurora-Consurgens",
+   "album": "auroraconsurgens"
+  },
+  "acurb": {
+   "court": "Bittencourt (2006)",
+   "titre": "Rafael Bittencourt à la présentation de l’album (Metal Revolution, 2006, en portugais)",
+   "url": "http://metalrevolution.net/entrevistas/Angra.htm",
+   "album": "auroraconsurgens"
+  },
+  "acwh": {
+   "court": "Whiplash (2006)",
+   "titre": "L’album et le livre mystérieux (Whiplash, 2006, en portugais)",
+   "url": "https://whiplash.net/materias/news_907/044505-angra.html",
+   "album": "auroraconsurgens"
+  },
+  "accn": {
+   "court": "Wikipédia (pt)",
+   "titre": "The Course of Nature, Wikipédia (en portugais)",
+   "url": "https://pt.wikipedia.org/wiki/The_Course_of_Nature",
+   "album": "auroraconsurgens"
+  },
+  "acmp": {
+   "court": "Bittencourt (2024)",
+   "titre": "Rafael Bittencourt sur Out of This World (Whiplash, 2024, en portugais)",
+   "url": "https://whiplash.net/materias/news_693/362626-angra.html",
+   "album": "auroraconsurgens"
+  },
+  "ac1": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de The Course of Nature (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/the-course-of-nature.html",
+   "album": "auroraconsurgens"
+  },
+  "ac2": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de The Voice Commanding You (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/the-voice-commanding-you.html",
+   "album": "auroraconsurgens"
+  },
+  "ac3": {
+   "court": "paroles",
+   "titre": "Transcription des paroles d’Ego Painted Grey (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/ego-painted-grey.html",
+   "album": "auroraconsurgens"
+  },
+  "ac4": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Breaking Ties (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/breaking-ties.html",
+   "album": "auroraconsurgens"
+  },
+  "ac5": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Salvation: Suicide (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/salvation-suicide.html",
+   "album": "auroraconsurgens"
+  },
+  "ac6": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Window to Nowhere (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/window-to-nowhere.html",
+   "album": "auroraconsurgens"
+  },
+  "ac7": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de So Near So Far (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/so-near-so-far.html",
+   "album": "auroraconsurgens"
+  },
+  "ac8": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Passing By (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/angra-passing-by-3771",
+   "album": "auroraconsurgens"
+  },
+  "ac9": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Scream Your Heart Out (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/angra-scream-your-heart-out-3772",
+   "album": "auroraconsurgens"
+  },
+  "ac10": {
+   "court": "paroles",
+   "titre": "Transcription des paroles d’Abandoned Fate (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/abandoned-fate.html",
+   "album": "auroraconsurgens"
+  },
+  "ac11": {
+   "court": "paroles",
+   "titre": "Transcription des paroles d’Out of This World (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/out-of-this-world.html",
+   "album": "auroraconsurgens"
+  },
+  "aur1": {
+   "court": "Wikipédia",
+   "titre": "Aurora consurgens, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Aurora_consurgens",
+   "album": ""
+  },
+  "aur2": {
+   "court": "Wikipédia (en)",
+   "titre": "Aurora consurgens, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Aurora_consurgens",
+   "album": ""
+  },
+  "jun1": {
+   "court": "Wikipédia",
+   "titre": "Carl Gustav Jung, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Carl_Gustav_Jung",
+   "album": ""
+  },
+  "oms1": {
+   "court": "OMS",
+   "titre": "Les troubles mentaux (Organisation mondiale de la Santé)",
+   "url": "https://www.who.int/fr/news-room/fact-sheets/detail/mental-disorders",
+   "album": ""
+  },
+  "ber1": {
+   "court": "Wikipédia",
+   "titre": "Berimbau, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Berimbau",
+   "album": ""
+  },
+  "mds1": {
+   "court": "Wikipédia",
+   "titre": "Marchand de sable, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Marchand_de_sable",
+   "album": ""
+  },
+  "pon1": {
+   "court": "Wikipédia (en)",
+   "titre": "Marcos Pontes, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Marcos_Pontes",
+   "album": ""
+  },
+  "bil1": {
+   "court": "Wikipédia",
+   "titre": "La Bille bleue, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/La_Bille_bleue",
    "album": ""
   }
  },
