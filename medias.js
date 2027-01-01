@@ -1,5 +1,77 @@
 // Images libres (Wikimedia Commons)
 const IMAGES={
+ "icare": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Herbert_Draper_-_The_Lament_for_Icarus_-_Google_Art_Project.jpg/960px-Herbert_Draper_-_The_Lament_for_Icarus_-_Google_Art_Project.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Herbert_Draper_-_The_Lament_for_Icarus_-_Google_Art_Project.jpg",
+  "leg": "La chute d’Icare, pleurée par des nymphes",
+  "par": "Herbert James Draper",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "gladiateurs": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Jean-Leon_Gerome_Pollice_Verso.jpg/960px-Jean-Leon_Gerome_Pollice_Verso.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jean-Leon_Gerome_Pollice_Verso.jpg",
+  "leg": "Un gladiateur attend le verdict de la foule, imaginé par un peintre du 19e siècle",
+  "par": "Jean-Léon Gérôme",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "selisbonne": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/West_facade_of_Lisbon_Cathedral_%28retouched%29.jpg/960px-West_facade_of_Lisbon_Cathedral_%28retouched%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:West_facade_of_Lisbon_Cathedral_%28retouched%29.jpg",
+  "leg": "La façade de la cathédrale",
+  "par": "Diego Delso",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "fado": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/0/01/Jose_malhoa_fado.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jose_malhoa_fado.jpg",
+  "leg": "Le fado, peint en 1910",
+  "par": "José Malhoa",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "boncombat": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Valentin_de_Boulogne_-_Saint_Paul_Writing_His_Epistles_-_BF.1991.4_-_Museum_of_Fine_Arts.jpg/960px-Valentin_de_Boulogne_-_Saint_Paul_Writing_His_Epistles_-_BF.1991.4_-_Museum_of_Fine_Arts.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Valentin_de_Boulogne_-_Saint_Paul_Writing_His_Epistles_-_BF.1991.4_-_Museum_of_Fine_Arts.jpg",
+  "leg": "Paul écrit ses lettres, imaginé par un peintre du 17e siècle",
+  "par": "Valentin de Boulogne",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "feuartifice": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Rio_New_Year_Fireworks.jpg/960px-Rio_New_Year_Fireworks.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rio_New_Year_Fireworks.jpg",
+  "leg": "Le feu d’artifice du Nouvel An à Rio de Janeiro",
+  "par": "Porto Bay Hotels &amp; Resorts",
+  "lic": "CC BY 2.0",
+  "licurl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "flightoficarus": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Iron_Maiden_en_Costa_Rica_%283041790671%29.jpg/960px-Iron_Maiden_en_Costa_Rica_%283041790671%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Iron_Maiden_en_Costa_Rica_%283041790671%29.jpg",
+  "leg": "Bruce Dickinson avec Iron Maiden au Costa Rica, en 2008",
+  "par": "adels",
+  "lic": "CC BY 2.0",
+  "licurl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "vitesselumiere": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Einstein_1921_by_F_Schmutzer_-_restoration.jpg/960px-Einstein_1921_by_F_Schmutzer_-_restoration.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Einstein_1921_by_F_Schmutzer_-_restoration.jpg",
+  "leg": "Albert Einstein en 1921",
+  "par": "Ferdinand Schmutzer",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "alchimie": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Joseph_Wright_of_Derby_The_Alchemist.jpg/960px-Joseph_Wright_of_Derby_The_Alchemist.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Joseph_Wright_of_Derby_The_Alchemist.jpg",
+  "leg": "Un alchimiste au travail, imaginé par un peintre du 18e siècle",
+  "par": "Joseph Wright of Derby",
+  "lic": "domaine public",
+  "licurl": ""
+ },
  "esclavagebresil": {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Slaves_in_coffee_farm_by_marc_ferrez_1885.jpg/960px-Slaves_in_coffee_farm_by_marc_ferrez_1885.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Slaves_in_coffee_farm_by_marc_ferrez_1885.jpg",
@@ -363,6 +435,11 @@ const IMAGES={
 };
 // Vidéo officielle de l’album et image de la référence principale
 const YT={
+ "fireworks": [
+  "txMKLjEVS3c?playlist=RJqJxcxRMuk,oJn3sfAD3JA,t7W6IbyrLfw,5HhuS-PmRNs,1EabS717e-M,Hiw89fMHGHw,VUYDCrJ56XU,Qfa1oiTEjBM,ImBlEZw8vFM",
+  "feuartifice",
+  "Les chansons de l’album, sur la chaîne officielle du groupe."
+ ],
  "freedomcall": [
   "dy31tcSGNXQ?list=OLAK5uy_lhkjJIazBuP_OWuqiNt0d4Ne-2vmHlCHc",
   "esclavagebresil",

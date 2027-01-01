@@ -117,6 +117,18 @@ const DATA={
   }
  },
  "albums": {
+  "fireworks": {
+   "titre": "Fireworks",
+   "artiste": "angra",
+   "annee": 1998,
+   "info": "Troisième album studio",
+   "couleur": "#e2a13a",
+   "sources": [
+    "fwdc",
+    "fwim",
+    "fwrf"
+   ]
+  },
   "freedomcall": {
    "titre": "Freedom Call",
    "artiste": "angra",
@@ -2743,6 +2755,347 @@ const DATA={
      "note": "En français"
     }
    ]
+  },
+  "boncombat": {
+   "titre": "Le « bon combat »",
+   "genre": "Textes sacrés",
+   "info": "Lettres à Timothée, dans la Bible",
+   "texte": "Une expression venue de la Bible, devenue courante en anglais.",
+   "sources": [
+    "bon3",
+    "bon1",
+    "bon2"
+   ],
+   "sections": [
+    {
+     "t": "D’où vient-elle ?",
+     "x": "Dans deux lettres du Nouveau Testament, Timothée, un compagnon de Paul, reçoit des conseils de l’apôtre. L’un d’eux est de « combattre le bon combat », c’est-à-dire de tenir bon dans sa foi."
+    },
+    {
+     "t": "Qui a écrit ces lettres ?",
+     "x": "Elles portent le nom de Paul. Mais beaucoup de spécialistes pensent qu’un de ses disciples les a écrites plus tard."
+    },
+    {
+     "t": "Aujourd’hui",
+     "x": "En anglais, « fight the good fight » se dit de quelqu’un qui se bat pour une cause juste, même sans parler de religion."
+    }
+   ],
+   "mots": [
+    [
+     "Une épître",
+     "Une lettre. Le mot désigne surtout celles de la Bible.",
+     "https://fr.wikipedia.org/wiki/%C3%89p%C3%AEtre"
+    ],
+    [
+     "Paul",
+     "Un apôtre qui a répandu le christianisme au 1er siècle.",
+     "https://fr.wikipedia.org/wiki/Paul_de_Tarse"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Première épître à Timothée, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Premi%C3%A8re_%C3%A9p%C3%AEtre_%C3%A0_Timoth%C3%A9e",
+     "note": "En français"
+    }
+   ]
+  },
+  "selisbonne": {
+   "titre": "La cathédrale de Lisbonne",
+   "genre": "Lieux",
+   "info": "Portugal · 12e siècle",
+   "texte": "La plus vieille église de Lisbonne, qu’on appelle là-bas la Sé.",
+   "sources": [
+    "lis1",
+    "lis2"
+   ],
+   "sections": [
+    {
+     "t": "Son histoire",
+     "x": "Sa construction commence en 1147, quand le premier roi du Portugal prend la ville aux Maures. Elle s’élève à la place d’une mosquée."
+    },
+    {
+     "t": "Le grand séisme",
+     "x": "En 1755, un terrible tremblement de terre ravage Lisbonne. Il détruit la grande chapelle de la cathédrale et abîme son cloître. Elle est ensuite en partie reconstruite."
+    }
+   ],
+   "mots": [
+    [
+     "Les Maures",
+     "Le nom donné autrefois aux musulmans d’Espagne, du Portugal et d’Afrique du Nord.",
+     "https://fr.wikipedia.org/wiki/Maures"
+    ],
+    [
+     "Le séisme de 1755",
+     "Un tremblement de terre qui a tué des dizaines de milliers de personnes.",
+     "https://fr.wikipedia.org/wiki/Tremblement_de_terre_de_Lisbonne_de_1755"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "La cathédrale sur Visit Portugal",
+     "url": "https://www.visitportugal.com/fr/node/137259",
+     "note": "En français"
+    }
+   ]
+  },
+  "fado": {
+   "titre": "Le fado",
+   "genre": "Musique",
+   "info": "Portugal · depuis le 19e siècle",
+   "texte": "Un chant né à Lisbonne, souvent triste.",
+   "sources": [
+    "fad1",
+    "fad2"
+   ],
+   "sections": [
+    {
+     "t": "De quoi ça parle ?",
+     "x": "D’amours perdues, d’exil, de pauvreté et surtout de saudade, un mot portugais pour dire le manque de ce qu’on a aimé."
+    },
+    {
+     "t": "Comment ça sonne ?",
+     "x": "Une voix, une guitare portugaise à douze cordes au son clair, et une guitare classique. Il est né dans les quartiers populaires de Lisbonne."
+    }
+   ],
+   "mots": [
+    [
+     "La saudade",
+     "Une nostalgie douce et triste à la fois.",
+     "https://fr.wikipedia.org/wiki/Saudade"
+    ],
+    [
+     "Amália Rodrigues",
+     "La plus célèbre chanteuse de fado.",
+     "https://fr.wikipedia.org/wiki/Am%C3%A1lia_Rodrigues"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Fado, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Fado",
+     "note": "En français"
+    }
+   ]
+  },
+  "icare": {
+   "titre": "Icare",
+   "genre": "Croyances",
+   "info": "Mythologie grecque",
+   "texte": "Le garçon qui a volé trop près du soleil.",
+   "sources": [
+    "ica1"
+   ],
+   "sections": [
+    {
+     "t": "L’histoire",
+     "x": "Dédale et son fils Icare sont prisonniers dans le labyrinthe, en Crète. Le père fabrique des ailes avec des plumes et de la cire, et prévient son fils : ne monte pas trop haut. Grisé par le vol, Icare s’approche du soleil. La cire fond et il tombe dans la mer."
+    },
+    {
+     "t": "Ce qu’on en retient",
+     "x": "Icare est devenu l’image de celui qui veut trop, trop vite, et qui se brûle les ailes."
+    }
+   ],
+   "mots": [
+    [
+     "Dédale",
+     "Un inventeur de génie. C’est lui qui avait construit le labyrinthe.",
+     "https://fr.wikipedia.org/wiki/D%C3%A9dale"
+    ],
+    [
+     "Ovide",
+     "Un poète romain qui a raconté l’histoire d’Icare.",
+     "https://fr.wikipedia.org/wiki/Ovide"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Icare, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Icare",
+     "note": "En français"
+    }
+   ]
+  },
+  "flightoficarus": {
+   "titre": "« Flight of Icarus » d’Iron Maiden",
+   "genre": "Musique",
+   "info": "1983",
+   "texte": "Un classique d’Iron Maiden, tiré du même mythe.",
+   "sources": [
+    "foi1",
+    "fwim"
+   ],
+   "sections": [
+    {
+     "t": "La chanson",
+     "x": "Elle change un peu l’histoire d’Icare : le jeune homme s’envole vers le soleil, ses ailes brûlent, et il comprend qu’il y a eu une trahison."
+    },
+    {
+     "t": "Le jour où Angra l’a jouée",
+     "x": "Le 16 janvier 1999, à Paris, Bruce Dickinson monte sur scène avec Angra pour la chanter. Il avait quitté Iron Maiden en 1993, et son retour est annoncé peu après ce concert."
+    }
+   ],
+   "mots": [
+    [
+     "Iron Maiden",
+     "Un groupe anglais, un des plus grands du heavy metal.",
+     "https://fr.wikipedia.org/wiki/Iron_Maiden"
+    ],
+    [
+     "Bruce Dickinson",
+     "Le chanteur d’Iron Maiden. Il est aussi pilote d’avion.",
+     "https://fr.wikipedia.org/wiki/Bruce_Dickinson"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Flight of Icarus, Wikipédia",
+     "url": "https://en.wikipedia.org/wiki/Flight_of_Icarus",
+     "note": "En anglais"
+    }
+   ]
+  },
+  "gladiateurs": {
+   "titre": "Les gladiateurs",
+   "genre": "Événements",
+   "info": "Rome antique",
+   "texte": "Des combattants qui risquaient leur vie devant un public.",
+   "sources": [
+    "gla1"
+   ],
+   "sections": [
+    {
+     "t": "Qui étaient-ils ?",
+     "x": "Au début, surtout des esclaves et des prisonniers de guerre. Plus tard, des hommes libres mais pauvres s’engageaient aussi, pour l’argent. Ils s’entraînaient dans des écoles."
+    },
+    {
+     "t": "Mouraient-ils toujours ?",
+     "x": "Non. Un gladiateur vaincu pouvait demander grâce, la foule donnait son avis et l’organisateur décidait. Au début de l’Empire romain, on estime le risque de mourir à environ un sur dix par combat."
+    },
+    {
+     "t": "La fin",
+     "x": "Les combats disparaissent à Rome au 5e siècle."
+    }
+   ],
+   "mots": [
+    [
+     "Le Colisée",
+     "La plus grande arène de Rome.",
+     "https://fr.wikipedia.org/wiki/Colis%C3%A9e"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Gladiateur, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Gladiateur",
+     "note": "En français"
+    }
+   ]
+  },
+  "feuartifice": {
+   "titre": "Les feux d’artifice",
+   "genre": "Sciences",
+   "info": "Chine, il y a environ mille ans",
+   "texte": "Une invention chinoise qui fête aujourd’hui la nouvelle année dans beaucoup de pays.",
+   "sources": [
+    "feu1",
+    "feu2"
+   ],
+   "sections": [
+    {
+     "t": "L’invention",
+     "x": "Les Chinois découvrent la poudre noire, qui explose quand on l’allume. Ils en font des pétards, puis des fusées. L’Europe les connaît quelques siècles plus tard."
+    },
+    {
+     "t": "D’où viennent les couleurs ?",
+     "x": "De produits chimiques qui contiennent des métaux. Ceux au strontium donnent du rouge, ceux au baryum du vert. Avant le 19e siècle, les feux étaient surtout jaunes ou blancs."
+    }
+   ],
+   "mots": [
+    [
+     "La poudre noire",
+     "Un mélange de soufre, de charbon et de salpêtre.",
+     "https://fr.wikipedia.org/wiki/Poudre_noire"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Feu d’artifice, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Feu_d%27artifice",
+     "note": "En français"
+    }
+   ]
+  },
+  "vitesselumiere": {
+   "titre": "La vitesse de la lumière",
+   "genre": "Sciences",
+   "info": "Environ 300 000 km par seconde",
+   "texte": "Rien ne peut voyager plus vite dans l’espace.",
+   "sources": [
+    "lum1"
+   ],
+   "sections": [
+    {
+     "t": "C’est rapide comment ?",
+     "x": "En une seconde, la lumière ferait plus de sept fois le tour de la Terre. Celle du Soleil met environ huit minutes à nous arriver."
+    },
+    {
+     "t": "Une limite",
+     "x": "Depuis Albert Einstein, en 1905, on pense qu’aucun objet ne peut aller plus vite."
+    }
+   ],
+   "mots": [
+    [
+     "Albert Einstein",
+     "Un physicien né en Allemagne, un des plus célèbres de l’histoire.",
+     "https://fr.wikipedia.org/wiki/Albert_Einstein"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Vitesse de la lumière, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Vitesse_de_la_lumi%C3%A8re",
+     "note": "En français"
+    }
+   ]
+  },
+  "alchimie": {
+   "titre": "L’alchimie",
+   "genre": "Croyances",
+   "info": "De l’Antiquité au 18e siècle",
+   "texte": "L’ancêtre de la chimie, mélangée de magie et de croyances.",
+   "sources": [
+    "alc1",
+    "phi1"
+   ],
+   "sections": [
+    {
+     "t": "Le rêve des alchimistes",
+     "x": "Ils cherchent la pierre philosophale, une matière capable de changer un métal ordinaire en or. Elle devait aussi guérir les maladies et allonger la vie."
+    },
+    {
+     "t": "L’ont-ils trouvée ?",
+     "x": "Non. Mais en faisant des mélanges et des expériences, les alchimistes ont aidé la chimie à naître."
+    },
+    {
+     "t": "Dans les histoires",
+     "x": "En anglais, le premier Harry Potter s’appelle « Harry Potter et la pierre philosophale ». En français, c’est « Harry Potter à l’école des sorciers »."
+    }
+   ],
+   "mots": [
+    [
+     "La pierre philosophale",
+     "La pierre magique qui devait changer les métaux en or.",
+     "https://fr.wikipedia.org/wiki/Pierre_philosophale"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Alchimie, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Alchimie",
+     "note": "En français"
+    }
+   ]
   }
  },
  "elements": {
@@ -3320,9 +3673,338 @@ const DATA={
    "groupe": "Musique",
    "role": "De Francisco Manuel da Silva",
    "reference": "hymnebresil"
+  },
+  "fwbon": {
+   "nom": "Le « bon combat »",
+   "type": "expression de la Bible",
+   "groupe": "Croyance",
+   "role": "Se battre pour une cause juste",
+   "reference": "boncombat"
+  },
+  "fwse": {
+   "nom": "La cathédrale de Lisbonne",
+   "type": "lieu",
+   "groupe": "Lieu",
+   "role": "Là où tout a commencé",
+   "reference": "selisbonne"
+  },
+  "fwfado": {
+   "nom": "Le fado",
+   "type": "musique portugaise",
+   "groupe": "Musique",
+   "role": "L’air du début",
+   "reference": "fado"
+  },
+  "fwica": {
+   "nom": "Icare",
+   "type": "personnage de la mythologie grecque",
+   "groupe": "Personnage",
+   "role": "Les ailes brûlées",
+   "reference": "icare"
+  },
+  "fwfoi": {
+   "nom": "« Flight of Icarus » d’Iron Maiden",
+   "type": "chanson",
+   "groupe": "Musique",
+   "role": "Le groupe salué",
+   "reference": "flightoficarus"
+  },
+  "fwgla": {
+   "nom": "Les gladiateurs",
+   "type": "Rome antique",
+   "groupe": "Époque",
+   "role": "Le sang comme spectacle",
+   "reference": "gladiateurs"
+  },
+  "fwfeu": {
+   "nom": "Les feux d’artifice",
+   "type": "invention",
+   "groupe": "Objet",
+   "role": "Le ciel du Nouvel An",
+   "reference": "feuartifice"
+  },
+  "fwlum": {
+   "nom": "La vitesse de la lumière",
+   "type": "science",
+   "groupe": "Science",
+   "role": "La course de la pensée",
+   "reference": "vitesselumiere"
+  },
+  "fwphi": {
+   "nom": "L’alchimie",
+   "type": "ancienne science",
+   "groupe": "Croyance",
+   "role": "Fabriquer de l’or",
+   "reference": "alchimie"
   }
  },
  "chansons": [
+  {
+   "id": "wings-of-reality",
+   "titre": "Wings of Reality",
+   "album": "fireworks",
+   "no": 1,
+   "paroles": "Paroles : Andre Matos",
+   "duree": "5:54",
+   "bref": "Trouver sa route",
+   "texte": "Les jours passent, et beaucoup attendent l’aube pour guérir une vieille douleur. Quelqu’un demande à être porté plus haut : il a trouvé son chemin et se sent plus fort chaque jour.",
+   "video": "txMKLjEVS3c",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "fw1"
+   ]
+  },
+  {
+   "id": "petrified-eyes",
+   "titre": "Petrified Eyes",
+   "album": "fireworks",
+   "no": 2,
+   "paroles": "Paroles : Chris Tsangarides et Rafael Bittencourt",
+   "duree": "6:05",
+   "bref": "Le prix d’un guerrier",
+   "texte": "Une armée va attaquer une cité. Les compagnons tombent, et celui qui raconte a les yeux pétrifiés devant la bataille perdue. Il se demande ce que coûte la vie d’un guerrier. Le combat semble aussi se passer dans sa tête.",
+   "video": "RJqJxcxRMuk",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "fwbon",
+     "statut": "t",
+     "vers": "fight the good fight",
+     "ref": "Première lettre à Timothée, chapitre 6, verset 12, dans la Bible en anglais",
+     "trad": "combattre le bon combat",
+     "exact": 1,
+     "note": "Dans la chanson, des peuples entiers attendent de mener ce combat.",
+     "sources": [
+      "fw2",
+      "bon1"
+     ]
+    }
+   ],
+   "sources": [
+    "fw2"
+   ]
+  },
+  {
+   "id": "lisbon",
+   "titre": "Lisbon",
+   "album": "fireworks",
+   "no": 3,
+   "paroles": "Paroles : Andre Matos",
+   "duree": "5:13",
+   "bref": "La mendiante de Lisbonne",
+   "texte": "Une personne que tout le monde ignore prie chaque soir et demande à Dieu de lui montrer le chemin. Après un concert à Lisbonne, Matos avait rencontré une mendiante devant la cathédrale. Il a raconté que les paroles viennent d’elle : de ce qu’elle lui a dit, selon une entrevue, ou de ce qu’elle chantait, selon une autre.",
+   "video": "oJn3sfAD3JA",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "fwse",
+     "statut": "g",
+     "note": "C’est là que la mendiante demandait la charité.",
+     "sources": [
+      "fwma",
+      "fwim"
+     ]
+    },
+    {
+     "element": "fwfado",
+     "statut": "g",
+     "note": "Matos disait que la chanson commence par un petit air de fado. Plus tard, il a raconté que la mélodie de clavier du début lui venait aussi de la sonnerie agaçante d’un réveil.",
+     "sources": [
+      "fwma",
+      "fwim"
+     ]
+    }
+   ],
+   "sources": [
+    "fwma",
+    "fwim",
+    "fw3"
+   ]
+  },
+  {
+   "id": "metal-icarus",
+   "titre": "Metal Icarus",
+   "album": "fireworks",
+   "no": 4,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "6:23",
+   "bref": "Trop près du soleil",
+   "texte": "Quelqu’un se souvient d’une personne qu’il admirait et qui s’est brûlé les ailes au soleil. Il n’a rien pu faire, sinon la regarder mourir. Ce temps est fini, mais lui vole encore la nuit.",
+   "video": "t7W6IbyrLfw",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "fwica",
+     "statut": "n",
+     "note": "La personne perdue est appelée « Icare de métal ».",
+     "sources": [
+      "fw4"
+     ]
+    },
+    {
+     "element": "fwfoi",
+     "statut": "m",
+     "ok": "Même mythe, et hommage au groupe raconté par le parolier",
+     "note": "Bittencourt explique que l’album salue les groupes qui ont marqué Angra. Pour Iron Maiden, il cite « Metal Icarus ». Il ne nomme pas de chanson précise, mais Iron Maiden en a une sur le même mythe.",
+     "sources": [
+      "fwrf"
+     ]
+    }
+   ],
+   "sources": [
+    "fw4"
+   ]
+  },
+  {
+   "id": "paradise",
+   "titre": "Paradise",
+   "album": "fireworks",
+   "no": 5,
+   "paroles": "Paroles : Andre Matos",
+   "duree": "7:37",
+   "bref": "Le public applaudit",
+   "texte": "Autrefois, la foule applaudissait le sang des gladiateurs. Aujourd’hui, l’arène est toujours pleine, mais certains y courent après un ballon, d’autres montent sur scène. On rêve du paradis en restant en enfer.",
+   "video": "5HhuS-PmRNs",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "fwgla",
+     "statut": "n",
+     "note": "La chanson compare leurs combats aux spectacles d’aujourd’hui.",
+     "sources": [
+      "fw5"
+     ]
+    }
+   ],
+   "sources": [
+    "fw5"
+   ]
+  },
+  {
+   "id": "mystery-machine",
+   "titre": "Mystery Machine",
+   "album": "fireworks",
+   "no": 6,
+   "paroles": "Paroles : Chris Tsangarides et Ricardo Confessori",
+   "duree": "4:11",
+   "bref": "L’orage arrive",
+   "texte": "Le soleil se lève sur la mer, puis l’orage approche, et on ne peut pas le fuir. Des millions de voix chantent. Les mystères de la vie se dévoilent, et la machine mystérieuse continue d’avancer.",
+   "video": "1EabS717e-M",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "fw6"
+   ]
+  },
+  {
+   "id": "fireworks-angra",
+   "titre": "Fireworks",
+   "album": "fireworks",
+   "no": 7,
+   "paroles": "Paroles : Andre Matos",
+   "duree": "6:20",
+   "bref": "Bonne année",
+   "texte": "C’est le jour de l’An. Au-dessus d’une baie, on attend le feu d’artifice main dans la main. Quelqu’un manque au chanteur, mais l’espoir revient avec les lumières.",
+   "video": "Hiw89fMHGHw",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "fwfeu",
+     "statut": "n",
+     "note": "Ils éclairent la nuit du Nouvel An, et les rêves montent avec eux.",
+     "sources": [
+      "fw7"
+     ]
+    }
+   ],
+   "sources": [
+    "fw7"
+   ]
+  },
+  {
+   "id": "extreme-dream",
+   "titre": "Extreme Dream",
+   "album": "fireworks",
+   "no": 8,
+   "paroles": "Paroles : Andre Matos",
+   "duree": "4:15",
+   "bref": "Un rêve sans fin",
+   "texte": "Quelqu’un marche dans un rêve. Il reconnaît un lieu et des visages, alors qu’il n’y est jamais allé. Tout est très intense, et le rêve semble sans fin.",
+   "video": "VUYDCrJ56XU",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "fw8"
+   ]
+  },
+  {
+   "id": "gentle-change",
+   "titre": "Gentle Change",
+   "album": "fireworks",
+   "no": 9,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "5:35",
+   "bref": "Grandir",
+   "texte": "Quelqu’un se souvient du temps où il était pressé de vieillir. Il fait semblant d’aller bien alors qu’il craque. Pour que tout recommence, il faut d’abord que les murs tombent.",
+   "video": "Qfa1oiTEjBM",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "fw9"
+   ]
+  },
+  {
+   "id": "speed",
+   "titre": "Speed",
+   "album": "fireworks",
+   "no": 10,
+   "paroles": "Paroles : Andre Matos",
+   "duree": "5:55",
+   "bref": "Dans la tête",
+   "texte": "Les pensées vont si vite qu’on ne peut plus les attraper. On se perd entre le présent et le passé, et tout devient une question de patience.",
+   "video": "ImBlEZw8vFM",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "fwlum",
+     "statut": "n",
+     "note": "La chanson imagine d’aller plus vite que la lumière pour échapper à sa conscience.",
+     "sources": [
+      "fw10"
+     ]
+    }
+   ],
+   "sources": [
+    "fw10"
+   ]
+  },
+  {
+   "id": "rainy-nights",
+   "titre": "Rainy Nights",
+   "album": "fireworks",
+   "no": 11,
+   "paroles": "Paroles : Andre Matos",
+   "duree": "5:02",
+   "bref": "Prise par les promesses",
+   "texte": "Les jours d’une femme se ressemblent, puis des promesses l’attirent et un feu la brûle peu à peu. Elle s’y consume, mais elle apporte l’espoir et l’amour. Sur l’album, la chanson n’apparaît qu’en bonus de l’édition japonaise.",
+   "video": null,
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "fwphi",
+     "statut": "m",
+     "note": "Dans la chanson, des pensées changent des pierres en or. Cela rappelle le grand rêve des alchimistes : fabriquer de l’or.",
+     "sources": [
+      "fw11"
+     ]
+    }
+   ],
+   "sources": [
+    "fwdc",
+    "fw11"
+   ]
+  },
   {
    "id": "freedom-call",
    "titre": "Freedom Call",
@@ -7144,6 +7826,186 @@ const DATA={
    "court": "Wikipédia (en)",
    "titre": "Hymne national du Brésil, Wikipédia (en anglais)",
    "url": "https://en.wikipedia.org/wiki/Brazilian_National_Anthem",
+   "album": ""
+  },
+  "fwdc": {
+   "court": "crédits du disque",
+   "titre": "Crédits de l’édition japonaise de 1998 (Discogs)",
+   "url": "https://www.discogs.com/release/2183298-Angra-Fireworks",
+   "album": "fireworks"
+  },
+  "fwim": {
+   "court": "Miranda (2023)",
+   "titre": "Igor Miranda, l’histoire de Fireworks, avec des propos du groupe (2023, en portugais)",
+   "url": "https://igormiranda.com.br/2023/07/angra-fireworks-album-historia/",
+   "album": "fireworks"
+  },
+  "fwma": {
+   "court": "Matos (1998)",
+   "titre": "Andre Matos sur Lisbon, entrevue de 1998 (Whiplash, en portugais)",
+   "url": "https://whiplash.net/materias/news_682/370708-angra.html",
+   "album": "fireworks"
+  },
+  "fwrf": {
+   "court": "Bittencourt (2024)",
+   "titre": "Rafael Bittencourt sur les groupes salués dans Fireworks (Whiplash, 2024, en portugais)",
+   "url": "https://whiplash.net/materias/news_697/359169-angra.html",
+   "album": "fireworks"
+  },
+  "fw1": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Wings of Reality (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/wings-of-reality.html",
+   "album": "fireworks"
+  },
+  "fw2": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Petrified Eyes (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/petrified-eyes.html",
+   "album": "fireworks"
+  },
+  "fw3": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Lisbon (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/lisbon.html",
+   "album": "fireworks"
+  },
+  "fw4": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Metal Icarus (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/metal-icarus.html",
+   "album": "fireworks"
+  },
+  "fw5": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Paradise (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/paradise.html",
+   "album": "fireworks"
+  },
+  "fw6": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Mystery Machine (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/mystery-machine.html",
+   "album": "fireworks"
+  },
+  "fw7": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Fireworks (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/fireworks.html",
+   "album": "fireworks"
+  },
+  "fw8": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Extreme Dream (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/extreme-dream.html",
+   "album": "fireworks"
+  },
+  "fw9": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Gentle Change (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/gentle-change.html",
+   "album": "fireworks"
+  },
+  "fw10": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Speed (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/speed.html",
+   "album": "fireworks"
+  },
+  "fw11": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Rainy Nights (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/rainy-nights.html",
+   "album": "fireworks"
+  },
+  "bon1": {
+   "court": "Phrase Finder",
+   "titre": "L’origine de l’expression « Fight the good fight » (Phrase Finder, en anglais)",
+   "url": "https://phrases.org.uk/meanings/136600.html",
+   "album": ""
+  },
+  "bon2": {
+   "court": "Wikipédia",
+   "titre": "Première épître à Timothée, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Premi%C3%A8re_%C3%A9p%C3%AEtre_%C3%A0_Timoth%C3%A9e",
+   "album": ""
+  },
+  "lis1": {
+   "court": "Visit Portugal",
+   "titre": "La cathédrale de Lisbonne (Visit Portugal)",
+   "url": "https://www.visitportugal.com/fr/node/137259",
+   "album": ""
+  },
+  "fad1": {
+   "court": "Wikipédia",
+   "titre": "Fado, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Fado",
+   "album": ""
+  },
+  "ica1": {
+   "court": "Wikipédia",
+   "titre": "Icare, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Icare",
+   "album": ""
+  },
+  "foi1": {
+   "court": "Wikipédia (en)",
+   "titre": "Flight of Icarus, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Flight_of_Icarus",
+   "album": ""
+  },
+  "gla1": {
+   "court": "Wikipédia",
+   "titre": "Gladiateur, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Gladiateur",
+   "album": ""
+  },
+  "feu1": {
+   "court": "Wikipédia",
+   "titre": "Feu d’artifice, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Feu_d%27artifice",
+   "album": ""
+  },
+  "lum1": {
+   "court": "Wikipédia",
+   "titre": "Vitesse de la lumière, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Vitesse_de_la_lumi%C3%A8re",
+   "album": ""
+  },
+  "alc1": {
+   "court": "Wikipédia",
+   "titre": "Alchimie, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Alchimie",
+   "album": ""
+  },
+  "feu2": {
+   "court": "Wikipédia (en)",
+   "titre": "Fireworks, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Fireworks",
+   "album": ""
+  },
+  "lis2": {
+   "court": "Wikipédia (en)",
+   "titre": "Lisbon Cathedral, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Lisbon_Cathedral",
+   "album": ""
+  },
+  "fad2": {
+   "court": "Wikipédia",
+   "titre": "Guitare portugaise, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Guitare_portugaise",
+   "album": ""
+  },
+  "bon3": {
+   "court": "la Bible",
+   "titre": "Première lettre à Timothée, chapitre 6, verset 12 (TopBible)",
+   "url": "https://topbible.topchretien.com/1-timothee.6.12/S21/",
+   "album": ""
+  },
+  "phi1": {
+   "court": "Wikipédia",
+   "titre": "Pierre philosophale, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Pierre_philosophale",
    "album": ""
   }
  },
