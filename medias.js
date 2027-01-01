@@ -40,6 +40,46 @@ const IMAGES={
   "lic": "domaine public",
   "licurl": ""
  },
+ "nefdesfous": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Jheronimus_Bosch_011.jpg/960px-Jheronimus_Bosch_011.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jheronimus_Bosch_011.jpg",
+  "leg": "La Nef des fous, tableau de Jérôme Bosch, vers 1500",
+  "par": "Jérôme Bosch",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "alice": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/6/69/Alice_par_John_Tenniel_25.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Alice_par_John_Tenniel_25.png",
+  "leg": "Alice et le thé chez les fous, dessin de 1865",
+  "par": "John Tenniel",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "diablebeffroi": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Poe_the_devil_in_the_belfry.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Poe_the_devil_in_the_belfry.JPG",
+  "leg": "Le diable attaque le gardien du beffroi, gravure pour la nouvelle",
+  "par": "Wogel",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "terrepromise": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Carl_Ludwig_Kuhbeil_-_Gott_zeigt_Moses_das_gelobte_Land_(1818).jpg/960px-Carl_Ludwig_Kuhbeil_-_Gott_zeigt_Moses_das_gelobte_Land_(1818).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Carl_Ludwig_Kuhbeil_-_Gott_zeigt_Moses_das_gelobte_Land_(1818).jpg",
+  "leg": "Dieu montre la Terre promise à Moïse, tableau de 1818",
+  "par": "Carl Ludwig Kuhbeil",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "babylone": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Processional_Way,_Babylon_-_Google_Art_Project.jpg/960px-Processional_Way,_Babylon_-_Google_Art_Project.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Processional_Way,_Babylon_-_Google_Art_Project.jpg",
+  "leg": "Un lion en briques colorées, sur la grande voie de Babylone",
+  "par": "Artiste inconnu",
+  "lic": "domaine public",
+  "licurl": ""
+ },
  "malleus": {
   "src": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Malleus_maleficarum,_K%C3%B6ln_1520,_Titelseite.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Malleus_maleficarum,_Köln_1520,_Titelseite.jpg",
@@ -1155,6 +1195,11 @@ const IMAGES={
 };
 // Vidéo officielle de l’album et image de la référence principale
 const YT={
+ "scarecrow": [
+  "aC-FqllS6Ls",
+  "faust",
+  "Le clip officiel de Carry Me Over."
+ ],
  "metalopera2": [
   "kuQCeNyFr5c",
   "arbreconnaissance",

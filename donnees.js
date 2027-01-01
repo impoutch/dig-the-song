@@ -149,6 +149,20 @@ const DATA={
   }
  },
  "albums": {
+  "scarecrow": {
+   "titre": "The Scarecrow",
+   "artiste": "avantasia",
+   "annee": 2008,
+   "info": "Troisième album studio",
+   "couleur": "#d8a548",
+   "texte": "Une nouvelle histoire, sans lien avec The Metal Opera. Un jeune homme ne perçoit pas le monde comme les autres. Il grandit seul et coupé des autres : c’est lui, l’Épouvantail. La femme qu’il aime ne l’aime pas en retour. Alors il crée de la musique pour se faire aimer. Il devient célèbre, mais plus il monte, plus il s’approche de la tentation. Tobias Sammet chante l’Épouvantail. L’histoire continue sur deux autres albums, The Wicked Symphony et Angel of Babylon.",
+   "sources": [
+    "bsmr",
+    "bsbb",
+    "bswp",
+    "bsgr"
+   ]
+  },
   "metalopera2": {
    "titre": "The Metal Opera Part II",
    "artiste": "avantasia",
@@ -2627,6 +2641,105 @@ const DATA={
     "https://fr.wikipedia.org/wiki/Pays_imaginaire_(Peter_Pan)"
    ],
    "texte": "« Neverland », en anglais. C’est l’île où vit Peter Pan, le garçon qui ne veut pas grandir, avec des fées et des pirates. J. M. Barrie l’a inventée pour sa pièce de théâtre, puis en a fait un roman."
+  },
+  "edward": {
+   "titre": "Edward aux mains d’argent",
+   "genre": "Films",
+   "info": "Tim Burton · 1990",
+   "mini": "Edward est un jeune homme fabriqué par un inventeur, mort avant d’avoir fini son travail. Il a des ciseaux à la place des mains. Son talent plaît d’abord à tout le monde, puis les gens le rejettent.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Edward_aux_mains_d%27argent"
+   ],
+   "texte": "Edward est un jeune homme fabriqué par un inventeur, mort avant d’avoir fini son travail. Il a des ciseaux à la place des mains. Son talent plaît d’abord à tout le monde, puis les gens le rejettent."
+  },
+  "nefdesfous": {
+   "titre": "La nef des fous",
+   "genre": "Romans et nouvelles",
+   "info": "Sébastien Brant · 1494",
+   "mini": "Un bateau rempli de fous, sans personne de sérieux pour le diriger. Sébastien Brant en a fait un livre pour se moquer des défauts des humains. L’image est encore plus ancienne : on la trouve déjà chez le philosophe grec Platon.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Ship_of_fools"
+   ],
+   "texte": "Un bateau rempli de fous, sans personne de sérieux pour le diriger. Sébastien Brant en a fait un livre pour se moquer des défauts des humains. L’image est encore plus ancienne : on la trouve déjà chez le philosophe grec Platon."
+  },
+  "corinthiens13": {
+   "titre": "L’hymne à l’amour de saint Paul",
+   "genre": "Textes sacrés",
+   "info": "Bible · Première lettre aux Corinthiens, chapitre 13",
+   "mini": "Un texte de la Bible souvent lu aux mariages. Paul y écrit qu’on peut parler toutes les langues, même celle des anges : sans amour, cela ne vaut rien.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/1_Corinthians_13"
+   ],
+   "texte": "Un texte de la Bible souvent lu aux mariages. Paul y écrit qu’on peut parler toutes les langues, même celle des anges : sans amour, cela ne vaut rien."
+  },
+  "nuitorage": {
+   "titre": "« C’était une nuit sombre et orageuse »",
+   "genre": "Romans et nouvelles",
+   "info": "Edward Bulwer-Lytton · 1830",
+   "mini": "Le début du roman anglais Paul Clifford. Cette phrase est devenue une blague : elle sert d’exemple de mauvais début d’histoire. Snoopy l’utilise souvent quand il écrit ses romans.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/It_was_a_dark_and_stormy_night"
+   ],
+   "texte": "Le début du roman anglais Paul Clifford. Cette phrase est devenue une blague : elle sert d’exemple de mauvais début d’histoire. Snoopy l’utilise souvent quand il écrit ses romans."
+  },
+  "rockyhorror": {
+   "titre": "The Rocky Horror Picture Show",
+   "genre": "Films",
+   "info": "Jim Sharman · 1975",
+   "mini": "Un film musical drôle et bizarre, tiré d’un spectacle. Un couple tombe en panne et se réfugie dans le château d’un savant excentrique. D’abord un échec, il est devenu un film culte.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/The_Rocky_Horror_Picture_Show"
+   ],
+   "texte": "Un film musical drôle et bizarre, tiré d’un spectacle. Un couple tombe en panne et se réfugie dans le château d’un savant excentrique. D’abord un échec, il est devenu un film culte."
+  },
+  "alice": {
+   "titre": "Alice au pays des merveilles",
+   "genre": "Romans et nouvelles",
+   "info": "Lewis Carroll · 1865",
+   "mini": "En suivant un lapin blanc, une petite fille tombe dans un terrier. Elle arrive dans un monde absurde, le pays des merveilles : « Wonderland », en anglais.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Les_Aventures_d%27Alice_au_pays_des_merveilles"
+   ],
+   "texte": "En suivant un lapin blanc, une petite fille tombe dans un terrier. Elle arrive dans un monde absurde, le pays des merveilles : « Wonderland », en anglais."
+  },
+  "diablebeffroi": {
+   "titre": "Le Diable dans le beffroi",
+   "genre": "Romans et nouvelles",
+   "info": "Edgar Allan Poe · 1839",
+   "mini": "Une petite ville vit au rythme de son horloge, toujours à l’heure. Un jour, un étranger diabolique entre dans le beffroi, la tour de l’horloge, et lui fait sonner treize coups. C’est la panique.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/The_Devil_in_the_Belfry"
+   ],
+   "texte": "Une petite ville vit au rythme de son horloge, toujours à l’heure. Un jour, un étranger diabolique entre dans le beffroi, la tour de l’horloge, et lui fait sonner treize coups. C’est la panique."
+  },
+  "terrepromise": {
+   "titre": "La Terre promise",
+   "genre": "Textes sacrés",
+   "info": "Bible · Ancien Testament",
+   "mini": "Dans la Bible, le pays que Dieu promet à Abraham et à ses descendants. Moïse guide son peuple jusqu’à ses portes. L’expression désigne aussi un endroit idéal, où tout ira enfin mieux.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Terre_promise"
+   ],
+   "texte": "Dans la Bible, le pays que Dieu promet à Abraham et à ses descendants. Moïse guide son peuple jusqu’à ses portes. L’expression désigne aussi un endroit idéal, où tout ira enfin mieux."
+  },
+  "babylone": {
+   "titre": "Babylone",
+   "genre": "Lieux",
+   "info": "Irak actuel · Antiquité",
+   "mini": "Une des plus grandes villes de l’Antiquité, au bord de l’Euphrate. La Bible en parle surtout en mal : elle y devient le symbole de la richesse et du vice.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Babylone"
+   ],
+   "texte": "Une des plus grandes villes de l’Antiquité, au bord de l’Euphrate. La Bible en parle surtout en mal : elle y devient le symbole de la richesse et du vice."
   }
  },
  "elements": {
@@ -4108,9 +4221,461 @@ const DATA={
    "groupe": "Événement",
    "role": "Ce que Falk a sur la conscience",
    "reference": "processorcieres"
+  },
+  "bsedwa": {
+   "nom": "Edward aux mains d’argent",
+   "type": "film",
+   "groupe": "Film",
+   "role": "Un garçon doué, mais différent",
+   "reference": "edward"
+  },
+  "bsfaus": {
+   "nom": "Faust et Méphistophélès",
+   "type": "pièce de théâtre",
+   "groupe": "Livre",
+   "role": "Le démon qui tente le héros",
+   "reference": "faust"
+  },
+  "bsicar": {
+   "nom": "Icare",
+   "type": "personnage de la mythologie grecque",
+   "groupe": "Mythe",
+   "role": "Monter trop haut",
+   "reference": "icare"
+  },
+  "bsange": {
+   "nom": "Les anges déchus",
+   "type": "symbole",
+   "groupe": "Croyance",
+   "role": "La chute",
+   "reference": "angesdechus"
+  },
+  "bsneff": {
+   "nom": "La nef des fous",
+   "type": "image ancienne",
+   "groupe": "Livre",
+   "role": "Le bateau où l’on embarque",
+   "reference": "nefdesfous"
+  },
+  "bscori": {
+   "nom": "La langue des anges",
+   "type": "passage de la Bible",
+   "groupe": "Texte",
+   "role": "Une voix à l’intérieur de nous",
+   "reference": "corinthiens13"
+  },
+  "bsnuit": {
+   "nom": "« Une nuit sombre et orageuse »",
+   "type": "début de roman",
+   "groupe": "Livre",
+   "role": "Le décor",
+   "reference": "nuitorage"
+  },
+  "bsrock": {
+   "nom": "The Rocky Horror Picture Show",
+   "type": "film musical",
+   "groupe": "Film",
+   "role": "Le chœur après le solo",
+   "reference": "rockyhorror"
+  },
+  "bsalic": {
+   "nom": "Le pays des merveilles",
+   "type": "lieu de roman",
+   "groupe": "Livre",
+   "role": "Le monde du Maître des jouets",
+   "reference": "alice"
+  },
+  "bsgraa": {
+   "nom": "Le Graal",
+   "type": "objet de légende",
+   "groupe": "Objet",
+   "role": "Ce que tout le monde cherche",
+   "reference": "graal"
+  },
+  "bspoed": {
+   "nom": "Le Diable dans le beffroi",
+   "type": "nouvelle",
+   "groupe": "Livre",
+   "role": "Le titre de la chanson",
+   "reference": "diablebeffroi"
+  },
+  "bsmess": {
+   "nom": "Le messie",
+   "type": "figure religieuse",
+   "groupe": "Croyance",
+   "role": "Une vedette accueillie comme un sauveur",
+   "reference": "christ",
+   "mini": "Dans la religion juive, l’envoyé de Dieu qui doit venir sauver son peuple. Pour les chrétiens, c’est Jésus. On le dit aussi d’une personne que tout le monde attend comme un sauveur."
+  },
+  "bsterr": {
+   "nom": "La Terre promise",
+   "type": "lieu de la Bible",
+   "groupe": "Lieu",
+   "role": "L’endroit où l’on ne souffre plus",
+   "reference": "terrepromise"
+  },
+  "bsbaby": {
+   "nom": "Babylone",
+   "type": "ville de l’Antiquité",
+   "groupe": "Lieu",
+   "role": "La ville de tous les excès",
+   "reference": "babylone"
   }
  },
  "chansons": [
+  {
+   "id": "twisted-mind",
+   "titre": "Twisted Mind",
+   "album": "scarecrow",
+   "no": 1,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "6:14",
+   "bref": "Chez le psychiatre",
+   "texte": "L’Épouvantail est examiné par un psychiatre, chanté par Roy Khan. On lui répète qu’il n’est comme personne et qu’il finira enfermé. Mais la chanson pose aussi une question : qui a le droit de décider qu’un autre est fou ?",
+   "video": "djL9Bf2cd1Y",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "bsedwa",
+     "statut": "a",
+     "note": "Tobias Sammet dit qu’il y a un peu de ce film dans son histoire. Les deux héros ont un don, mais les gens les trouvent bizarres.",
+     "sources": [
+      "bsbb",
+      "bsmr",
+      "bsedw"
+     ]
+    }
+   ],
+   "sources": [
+    "bs1",
+    "bspe",
+    "bswp"
+   ]
+  },
+  {
+   "id": "the-scarecrow",
+   "titre": "The Scarecrow",
+   "album": "scarecrow",
+   "no": 2,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "11:12",
+   "bref": "La tentation",
+   "texte": "L’Épouvantail se voit comme un perdant en amour et rêve de trouver quelqu’un. Des voix lui parlent, et il essaie de retenir le démon qu’il a en lui. Méphistophélès, chanté par Jørn Lande, lui répond et l’invite à jouer avec lui. Le refrain promet la gloire : l’heure est venue de s’envoler. On entend aussi Michael Kiske.",
+   "video": "Dp78bQ3NAn8",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "bsfaus",
+     "statut": "a",
+     "ok": "Comparaison faite par le parolier",
+     "note": "Méphistophélès est le démon de Faust. Des fans donnent ce nom au personnage chanté par Jørn Lande. Tobias Sammet, lui, dit qu’il y a un peu de Faust dans son histoire.",
+     "sources": [
+      "bsbb",
+      "bsgr",
+      "bsrl",
+      "bspe",
+      "bsfau"
+     ]
+    },
+    {
+     "element": "bsicar",
+     "statut": "a",
+     "note": "Tobias Sammet parle d’une histoire à la Icare : plus le héros monte, plus il s’approche de la tentation.",
+     "sources": [
+      "bsbb",
+      "bswp",
+      "bsica"
+     ]
+    },
+    {
+     "element": "bsange",
+     "statut": "n",
+     "note": "Un ange déchu attend sa proie, et le diable vient chercher les plus faibles.",
+     "sources": [
+      "bsrl",
+      "bs2",
+      "bsang"
+     ]
+    }
+   ],
+   "sources": [
+    "bs2",
+    "bspe",
+    "bswp"
+   ]
+  },
+  {
+   "id": "shelter-from-the-rain",
+   "titre": "Shelter from the Rain",
+   "album": "scarecrow",
+   "no": 3,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "6:08",
+   "bref": "La musique comme abri",
+   "texte": "L’Épouvantail découvre ce qui le rend heureux : les sons. Même par une nuit froide, il n’a plus peur et il suit une musique qui le protège, comme un abri contre la pluie. Deux voix l’encouragent : son mentor, chanté par Michael Kiske, et sa bonne conscience, chantée par Bob Catley.",
+   "video": null,
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "bsneff",
+     "statut": "t",
+     "note": "Un soleil l’appelle vers ce bateau.",
+     "sources": [
+      "bs3",
+      "bsnef"
+     ]
+    },
+    {
+     "element": "bscori",
+     "statut": "t",
+     "note": "C’est le nom donné ici à une force que l’on sent en soi quand on crée. Elle aide à surmonter les moments durs.",
+     "sources": [
+      "bs3",
+      "bscor"
+     ]
+    },
+    {
+     "element": "bsnuit",
+     "statut": "t",
+     "note": "Une voix dit qu’elle est toujours là pour guider. La nuit est décrite avec les mêmes mots que dans le roman.",
+     "sources": [
+      "bs3",
+      "bsnui"
+     ]
+    }
+   ],
+   "sources": [
+    "bs3",
+    "bspe",
+    "bswp"
+   ]
+  },
+  {
+   "id": "carry-me-over",
+   "titre": "Carry Me Over",
+   "album": "scarecrow",
+   "no": 4,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "3:52",
+   "bref": "Un amour à sens unique",
+   "texte": "L’Épouvantail aime une femme qui ne le remarque pas. Il pense à elle partout et attend sous la pluie, sur un toit, juste pour apercevoir son visage. Même quand elle est tout près, il se sent invisible.",
+   "video": "aC-FqllS6Ls",
+   "video_type": "clip",
+   "liens": [],
+   "sources": [
+    "bs4",
+    "bspe",
+    "bswp"
+   ]
+  },
+  {
+   "id": "what-kind-of-love",
+   "titre": "What Kind of Love",
+   "album": "scarecrow",
+   "no": 5,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "4:55",
+   "bref": "Un amour qui fait mal",
+   "texte": "Une ballade avec Amanda Somerville, la voix de la femme que l’Épouvantail aime, et Michael Kiske, son mentor. Un amour qui fait aussi mal, est-ce vraiment de l’amour ? La fin donne un conseil : accepter la douleur pour guérir, et en faire une chanson.",
+   "video": null,
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "bs5",
+    "bspe",
+    "bswp"
+   ]
+  },
+  {
+   "id": "another-angel-down",
+   "titre": "Another Angel Down",
+   "album": "scarecrow",
+   "no": 6,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "5:41",
+   "bref": "Jouer pour gagner",
+   "texte": "L’Épouvantail se sent abandonné, même par Dieu. Il ne veut plus gaspiller son amour. La fortune et la gloire sont à portée de main, et il est temps de tout risquer. Jørn Lande, la voix de Méphistophélès, chante avec lui. Le refrain annonce qu’un ange de plus vient de tomber.",
+   "video": "7hlaONJgFjE",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "bsange",
+     "statut": "m",
+     "note": "Le refrain annonce la chute d’un ange, sans dire qui il est. On peut y voir l’Épouvantail, qui choisit la gloire.",
+     "sources": [
+      "bs6",
+      "bsang"
+     ]
+    }
+   ],
+   "sources": [
+    "bs6",
+    "bspe",
+    "bswp"
+   ]
+  },
+  {
+   "id": "the-toy-master",
+   "titre": "The Toy Master",
+   "album": "scarecrow",
+   "no": 7,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "6:20",
+   "bref": "Le marchand de rêves",
+   "texte": "Ici, c’est le Maître des jouets qui parle. Il est chanté par Alice Cooper. Dans l’histoire de l’Épouvantail, c’est un homme d’affaires qui vend du rêve aux malheureux. Il promet la joie et de quoi ne plus sentir la douleur. En réalité, il se moque des foules, qui attendent un héros et qui suivent sans réfléchir.",
+   "video": null,
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "bsrock",
+     "statut": "g",
+     "ok": "Comparaison faite par le parolier",
+     "note": "Après le solo de guitare, un chœur chante un peu comme dans ce film. Tobias Sammet y voit de l’humour noir.",
+     "sources": [
+      "bsbb",
+      "bsroc"
+     ]
+    },
+    {
+     "element": "bsalic",
+     "statut": "t",
+     "ok": "Même mot",
+     "note": "Le Maître des jouets invite les gens dans son monde avec le même mot : « Wonderland ».",
+     "sources": [
+      "bs7",
+      "bsali"
+     ]
+    },
+    {
+     "element": "bsgraa",
+     "statut": "n",
+     "note": "Il se présente lui-même comme le Graal.",
+     "sources": [
+      "bs7",
+      "bsgra"
+     ]
+    }
+   ],
+   "sources": [
+    "bs7",
+    "bspe",
+    "bswp"
+   ]
+  },
+  {
+   "id": "devil-in-the-belfry",
+   "titre": "Devil in the Belfry",
+   "album": "scarecrow",
+   "no": 8,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "4:41",
+   "bref": "La gloire et la vengeance",
+   "texte": "L’Épouvantail est devenu une vedette. Le monde entier crie son nom, sauf la femme qui ne l’a pas aimé. Il ne lui pardonne pas : il veut hanter ses nuits et assombrir sa vie. Il se présente comme le diable dans le clocher, que tout le monde doit admirer. Jørn Lande, la voix de Méphistophélès, chante avec lui.",
+   "video": null,
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "bspoed",
+     "statut": "t",
+     "ok": "Même titre",
+     "note": "Le titre de la nouvelle en anglais est exactement celui de la chanson. Dans les entretiens consultés, Tobias Sammet ne parle pas de Poe.",
+     "sources": [
+      "bs8",
+      "bspoe"
+     ]
+    },
+    {
+     "element": "bsmess",
+     "statut": "n",
+     "note": "On demande au public de l’admirer comme un messie. Tobias Sammet décrit son héros comme un messie des temps modernes.",
+     "sources": [
+      "bs8",
+      "bsbb",
+      "bsgr",
+      "bsmes"
+     ]
+    }
+   ],
+   "sources": [
+    "bs8",
+    "bspe",
+    "bswp"
+   ]
+  },
+  {
+   "id": "cry-just-a-little",
+   "titre": "Cry Just a Little",
+   "album": "scarecrow",
+   "no": 9,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "5:15",
+   "bref": "Quand les projecteurs s’éteignent",
+   "texte": "Après le spectacle, l’Épouvantail se retrouve seul. Il a eu du succès, mais pas l’amour. Il voudrait que la femme qu’il aime pleure un peu pour lui. Bob Catley, la voix de sa conscience, chante avec lui.",
+   "video": null,
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "bsterr",
+     "statut": "n",
+     "note": "Il a vu d’autres gens partir vers elle pour ne plus souffrir.",
+     "sources": [
+      "bs9",
+      "bster"
+     ]
+    }
+   ],
+   "sources": [
+    "bs9",
+    "bspe",
+    "bswp"
+   ]
+  },
+  {
+   "id": "i-dont-believe-in-your-love",
+   "titre": "I Don’t Believe in Your Love",
+   "album": "scarecrow",
+   "no": 10,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "5:33",
+   "bref": "Le choix de l’ombre",
+   "texte": "L’Épouvantail en a assez d’attendre une femme qui lui a fait tant de mal. Il ne croit plus à son amour et veut l’oublier. Il demande à l’ange de la tentation de lui ouvrir la porte. Oliver Hartmann est la voix qui l’attire vers le côté sombre de la vie.",
+   "video": null,
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "bsbaby",
+     "statut": "n",
+     "note": "C’est là que l’Épouvantail dit qu’il s’en va, prêt à se battre.",
+     "sources": [
+      "bs10",
+      "bsbab"
+     ]
+    }
+   ],
+   "sources": [
+    "bs10",
+    "bspe",
+    "bswp"
+   ]
+  },
+  {
+   "id": "lost-in-space",
+   "titre": "Lost in Space",
+   "album": "scarecrow",
+   "no": 11,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "3:52",
+   "bref": "Perdu pour toujours",
+   "texte": "L’Épouvantail a passé la porte, et personne n’était là pour le retenir. Il dérive comme dans l’espace, sans fin. Amanda Somerville chante avec lui. Comment aurait-il pu savoir que ce serait pour toujours ? L’album s’arrête là, mais l’histoire continue sur le suivant.",
+   "video": "o26SlmROH5Q",
+   "video_type": "clip",
+   "liens": [],
+   "sources": [
+    "bs11",
+    "bspe",
+    "bswp"
+   ]
+  },
   {
    "id": "the-seven-angels",
    "titre": "The Seven Angels",
@@ -14575,6 +15140,192 @@ const DATA={
    "court": "Wikipédia",
    "titre": "Alchimie, Wikipédia",
    "url": "https://fr.wikipedia.org/wiki/Alchimie",
+   "album": ""
+  },
+  "bswp": {
+   "court": "Wikipédia (en)",
+   "titre": "The Scarecrow : chanteurs, durées et idée de départ, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/The_Scarecrow_(album)",
+   "album": "scarecrow"
+  },
+  "bsbb": {
+   "court": "BallBuster (2008)",
+   "titre": "Entretien avec Tobias Sammet (BallBuster Music, 2008, en anglais)",
+   "url": "https://ballbustermusic.com/2008/02/08/interview-avantasias-tobias-sammet/",
+   "album": "scarecrow"
+  },
+  "bsmr": {
+   "court": "Metal-Rules (2008)",
+   "titre": "Entretien avec Tobias Sammet (Metal-Rules, 2008, en anglais)",
+   "url": "https://www.metal-rules.com/2008/03/27/avantasia-tobias-sammet/",
+   "album": "scarecrow"
+  },
+  "bsgr": {
+   "court": "La Grosse Radio",
+   "titre": "Entretien avec Tobias Sammet sur la suite de l’histoire (La Grosse Radio)",
+   "url": "https://www.lagrosseradio.com/webzine-metal/p2668-tobias-sammet-leader-du-projet-avantasia/",
+   "album": "scarecrow"
+  },
+  "bspe": {
+   "court": "site de fans",
+   "titre": "Les personnages et leurs chanteurs (site de fans, en anglais)",
+   "url": "https://tobiassammet-edguyavantasia.tumblr.com/TheScarecrow",
+   "album": "scarecrow"
+  },
+  "bsrl": {
+   "court": "rôles",
+   "titre": "Les paroles de The Scarecrow avec les rôles (Lyrics Translate, en anglais)",
+   "url": "https://lyricstranslate.com/en/avantasia-scarecrow-lyrics.html",
+   "album": "scarecrow"
+  },
+  "bs1": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Twisted Mind (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-twisted-mind-2319",
+   "album": "scarecrow"
+  },
+  "bs2": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de The Scarecrow (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-the-scarecrow-2320",
+   "album": "scarecrow"
+  },
+  "bs3": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Shelter from the Rain (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-shelter-from-the-rain-2321",
+   "album": "scarecrow"
+  },
+  "bs4": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Carry Me Over (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-carry-me-over-2322",
+   "album": "scarecrow"
+  },
+  "bs5": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de What Kind of Love (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-what-kind-of-love-2323",
+   "album": "scarecrow"
+  },
+  "bs6": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Another Angel Down (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-another-angel-down-2324",
+   "album": "scarecrow"
+  },
+  "bs7": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de The Toy Master (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-the-toy-master-2325",
+   "album": "scarecrow"
+  },
+  "bs8": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Devil in the Belfry (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-devil-in-the-belfry-2326",
+   "album": "scarecrow"
+  },
+  "bs9": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Cry Just a Little (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-cry-just-a-little-2327",
+   "album": "scarecrow"
+  },
+  "bs10": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de I Don’t Believe in Your Love (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-i-dont-believe-in-your-love-2328",
+   "album": "scarecrow"
+  },
+  "bs11": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Lost in Space (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-lost-in-space-2329",
+   "album": "scarecrow"
+  },
+  "bsfau": {
+   "court": "Wikipédia",
+   "titre": "Faust (Goethe), Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Faust_(Goethe)",
+   "album": ""
+  },
+  "bsica": {
+   "court": "Wikipédia",
+   "titre": "Icare, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Icare",
+   "album": ""
+  },
+  "bsang": {
+   "court": "Wikipédia",
+   "titre": "Ange déchu, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Ange_d%C3%A9chu",
+   "album": ""
+  },
+  "bsedw": {
+   "court": "Wikipédia",
+   "titre": "Edward aux mains d’argent, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Edward_aux_mains_d%27argent",
+   "album": ""
+  },
+  "bsnef": {
+   "court": "Wikipédia (en)",
+   "titre": "Ship of fools, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Ship_of_fools",
+   "album": ""
+  },
+  "bscor": {
+   "court": "Wikipédia (en)",
+   "titre": "1 Corinthians 13, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/1_Corinthians_13",
+   "album": ""
+  },
+  "bsnui": {
+   "court": "Wikipédia (en)",
+   "titre": "It was a dark and stormy night, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/It_was_a_dark_and_stormy_night",
+   "album": ""
+  },
+  "bsroc": {
+   "court": "Wikipédia",
+   "titre": "The Rocky Horror Picture Show, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/The_Rocky_Horror_Picture_Show",
+   "album": ""
+  },
+  "bsali": {
+   "court": "Wikipédia",
+   "titre": "Les Aventures d’Alice au pays des merveilles, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Les_Aventures_d%27Alice_au_pays_des_merveilles",
+   "album": ""
+  },
+  "bsgra": {
+   "court": "Wikipédia",
+   "titre": "Graal, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Graal",
+   "album": ""
+  },
+  "bspoe": {
+   "court": "Wikipédia (en)",
+   "titre": "The Devil in the Belfry, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/The_Devil_in_the_Belfry",
+   "album": ""
+  },
+  "bsmes": {
+   "court": "Wikipédia",
+   "titre": "Messie, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Messie",
+   "album": ""
+  },
+  "bster": {
+   "court": "Wikipédia",
+   "titre": "Terre promise, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Terre_promise",
+   "album": ""
+  },
+  "bsbab": {
+   "court": "Wikipédia",
+   "titre": "Babylone, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Babylone",
    "album": ""
   }
  },
