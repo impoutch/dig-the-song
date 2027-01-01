@@ -117,6 +117,17 @@ const DATA={
   }
  },
  "albums": {
+  "huntersandprey": {
+   "titre": "Hunters and Prey",
+   "artiste": "angra",
+   "annee": 2002,
+   "info": "EP, un disque plus court qu’un album",
+   "couleur": "#8fae4b",
+   "sources": [
+    "hpdc",
+    "hpdd"
+   ]
+  },
   "rebirth": {
    "titre": "Rebirth",
    "artiste": "angra",
@@ -3540,6 +3551,264 @@ const DATA={
      "note": "En anglais"
     }
    ]
+  },
+  "baiao": {
+   "titre": "Le baião",
+   "genre": "Musique",
+   "info": "Nordeste du Brésil",
+   "texte": "Une musique et une danse de la campagne, souvent jouées à l’accordéon.",
+   "sources": [
+    "bai1"
+   ],
+   "sections": [
+    {
+     "t": "Avec quoi ça se joue ?",
+     "x": "Un accordéon, un triangle et un gros tambour à deux peaux, la zabumba. C’est elle qui donne le rythme."
+    },
+    {
+     "t": "Comment tout le Brésil l’a connu",
+     "x": "On le dansait déjà dans le Nordeste au 19e siècle. Dans les années 1940, le chanteur Luiz Gonzaga en fait un succès à la radio."
+    }
+   ],
+   "mots": [
+    [
+     "Luiz Gonzaga",
+     "Un chanteur et accordéoniste brésilien, surnommé « le roi du baião ».",
+     "https://fr.wikipedia.org/wiki/Luiz_Gonzaga"
+    ],
+    [
+     "Le Nordeste",
+     "La région du nord-est du Brésil. L’intérieur des terres y est très sec.",
+     "https://fr.wikipedia.org/wiki/R%C3%A9gion_Nord-Est_(Br%C3%A9sil)"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Baião, Wikipédia",
+     "url": "https://en.wikipedia.org/wiki/Bai%C3%A3o_(music)",
+     "note": "En anglais"
+    }
+   ]
+  },
+  "carcara": {
+   "titre": "Le carcará",
+   "genre": "Croyances",
+   "info": "Oiseau d’Amérique du Sud",
+   "texte": "Un oiseau de proie, cousin des faucons, devenu un symbole au Brésil.",
+   "sources": [
+    "car1",
+    "car2",
+    "car3"
+   ],
+   "sections": [
+    {
+     "t": "L’oiseau",
+     "x": "Il mesure 50 à 60 cm et mange presque de tout : serpents, grenouilles, vers, animaux morts. Son nom vient de la langue tupi et imite son cri."
+    },
+    {
+     "t": "La chanson de João do Vale",
+     "x": "Au Brésil, « Carcará » est aussi une chanson célèbre de João do Vale et José Cândido. L’oiseau y représente la lutte pour survivre dans le Nordeste. En 1965, la jeune Maria Bethânia la chante à Rio dans un spectacle qui critique la dictature militaire, et devient connue. On ne sait pas si Angra pensait à cette chanson."
+    }
+   ],
+   "mots": [
+    [
+     "Maria Bethânia",
+     "Une des grandes chanteuses du Brésil.",
+     "https://fr.wikipedia.org/wiki/Maria_Beth%C3%A2nia"
+    ],
+    [
+     "La dictature militaire",
+     "De 1964 à 1985, l’armée a dirigé le Brésil.",
+     "https://fr.wikipedia.org/wiki/Dictature_militaire_au_Br%C3%A9sil_(1964-1985)"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Carcará, Wikipédia",
+     "url": "https://pt.wikipedia.org/wiki/Carcar%C3%A1",
+     "note": "En portugais"
+    }
+   ]
+  },
+  "provchasse": {
+   "titre": "« Un jour pour la proie, un jour pour le chasseur »",
+   "genre": "Croyances",
+   "info": "Proverbe en portugais",
+   "texte": "Un dicton courant au Brésil et au Portugal : la chance tourne.",
+   "sources": [
+    "pro1",
+    "pro2"
+   ],
+   "sections": [
+    {
+     "t": "Ce que ça veut dire",
+     "x": "En portugais : « Um dia é da caça, outro do caçador ». Parfois on gagne, parfois on perd. Si aujourd’hui s’est mal passé, demain peut être meilleur."
+    },
+    {
+     "t": "Et en français ?",
+     "x": "On dit plutôt « un jour tu gagnes, un jour tu perds » ou « la roue tourne »."
+    }
+   ],
+   "mots": [
+    [
+     "Un proverbe",
+     "Une phrase courte et connue de tous, qui donne un conseil.",
+     "https://fr.wikipedia.org/wiki/Proverbe"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Dictons brésiliens expliqués",
+     "url": "https://www.maioresemelhores.com/ditados-populares-mais-utilizados-no-brasil/",
+     "note": "En portugais"
+    }
+   ]
+  },
+  "christ": {
+   "titre": "Jésus-Christ",
+   "genre": "Croyances",
+   "info": "Christianisme · 1er siècle",
+   "texte": "Pour les chrétiens, le fils de Dieu, venu sauver les humains.",
+   "sources": [
+    "chr1"
+   ],
+   "sections": [
+    {
+     "t": "Qui est-ce ?",
+     "x": "Un homme juif du 1er siècle, qui parlait de Dieu aux foules. La Bible raconte sa vie dans les quatre évangiles : il soigne des malades, défend les pauvres, est mis en croix, puis ressuscite."
+    },
+    {
+     "t": "Que veut dire « Christ » ?",
+     "x": "Ce n’est pas un nom de famille. Le mot vient du grec et traduit « messie », celui que Dieu a choisi. Pour les musulmans, Jésus est un prophète important."
+    }
+   ],
+   "mots": [
+    [
+     "Le messie",
+     "Dans la Bible, le sauveur envoyé par Dieu.",
+     "https://fr.wikipedia.org/wiki/Messie"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Jésus-Christ, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/J%C3%A9sus-Christ",
+     "note": "En français"
+    }
+   ]
+  },
+  "mamagenesis": {
+   "titre": "« Mama » de Genesis",
+   "genre": "Musique",
+   "info": "1983",
+   "texte": "Une chanson inquiétante, un des plus grands succès de Genesis en Angleterre.",
+   "sources": [
+    "mam1",
+    "mam2",
+    "mam3"
+   ],
+   "sections": [
+    {
+     "t": "De quoi parle-t-elle ?",
+     "x": "Un très jeune homme est obsédé par une prostituée plus âgée, qu’il a croisée par hasard. Il l’appelle « Mama ». Elle ne partage pas ses sentiments."
+    },
+    {
+     "t": "Le rire",
+     "x": "Dans le refrain, Phil Collins lâche un ricanement qui fait froid dans le dos. L’idée lui vient d’un disque de rap, « The Message »."
+    }
+   ],
+   "mots": [
+    [
+     "Genesis",
+     "Un groupe de rock anglais formé dans les années 1960.",
+     "https://fr.wikipedia.org/wiki/Genesis_(groupe)"
+    ],
+    [
+     "Phil Collins",
+     "Le batteur de Genesis, devenu aussi son chanteur.",
+     "https://fr.wikipedia.org/wiki/Phil_Collins"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Mama, Wikipédia",
+     "url": "https://en.wikipedia.org/wiki/Mama_(Genesis_song)",
+     "note": "En anglais"
+    }
+   ]
+  },
+  "niven": {
+   "titre": "The Moon’s a Balloon",
+   "genre": "Romans et nouvelles",
+   "info": "David Niven · 1971",
+   "texte": "Les souvenirs drôles et tristes d’un acteur anglais.",
+   "sources": [
+    "niv1",
+    "niv2",
+    "mam2"
+   ],
+   "sections": [
+    {
+     "t": "Le livre",
+     "x": "Ce n’est pas un roman : David Niven raconte ses souvenirs, parfois arrangés pour faire rire. Le livre a été un gros succès."
+    },
+    {
+     "t": "Le lien avec « Mama »",
+     "x": "Niven y parle de son histoire, très jeune, avec une prostituée plus âgée que lui. Phil Collins y a comparé la situation de la chanson."
+    }
+   ],
+   "mots": [
+    [
+     "David Niven",
+     "Un acteur anglais. Il joue Phileas Fogg dans Le Tour du monde en quatre-vingts jours (1956).",
+     "https://fr.wikipedia.org/wiki/David_Niven"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "The Moon’s a Balloon, Wikipédia",
+     "url": "https://en.wikipedia.org/wiki/The_Moon%27s_a_Balloon",
+     "note": "En anglais"
+    }
+   ]
+  },
+  "themessage": {
+   "titre": "« The Message »",
+   "genre": "Musique",
+   "info": "Grandmaster Flash and the Furious Five · 1982",
+   "texte": "Un des premiers grands raps à parler de la misère dans les villes.",
+   "sources": [
+    "msg1"
+   ],
+   "sections": [
+    {
+     "t": "De quoi parle-t-il ?",
+     "x": "De la vie dure dans un quartier pauvre de New York : la saleté, le bruit, la peur, et les jeunes qui finissent en prison."
+    },
+    {
+     "t": "Son importance",
+     "x": "Jusque-là, le groupe rappait surtout pour faire la fête et se vanter. En 2002, c’est le premier rap choisi par la Bibliothèque du Congrès, aux États-Unis, parmi les enregistrements à conserver."
+    }
+   ],
+   "mots": [
+    [
+     "Le rap",
+     "Une façon de dire des paroles en rythme, née à New York dans les années 1970.",
+     "https://fr.wikipedia.org/wiki/Rap"
+    ],
+    [
+     "Grandmaster Flash",
+     "Un DJ de New York, un des premiers du hip-hop.",
+     "https://fr.wikipedia.org/wiki/Grandmaster_Flash"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "The Message, Wikipédia",
+     "url": "https://en.wikipedia.org/wiki/The_Message_(Grandmaster_Flash_and_the_Furious_Five_song)",
+     "note": "En anglais"
+    }
+   ]
   }
  },
  "elements": {
@@ -4271,9 +4540,274 @@ const DATA={
    "groupe": "Musique",
    "role": "La mélodie de la chanson",
    "reference": "chopin20"
+  },
+  "hpbai": {
+   "nom": "Le baião",
+   "type": "musique du Brésil",
+   "groupe": "Musique",
+   "role": "Le rythme de la chanson",
+   "reference": "baiao"
+  },
+  "hpcar": {
+   "nom": "Le carcará",
+   "type": "oiseau de proie du Brésil",
+   "groupe": "Objet",
+   "role": "L’oiseau qui chasse",
+   "reference": "carcara"
+  },
+  "hppro": {
+   "nom": "« Un jour pour la proie, un jour pour le chasseur »",
+   "type": "proverbe en portugais",
+   "groupe": "Croyance",
+   "role": "L’idée derrière le titre",
+   "reference": "provchasse"
+  },
+  "hpchr": {
+   "nom": "Jésus-Christ",
+   "type": "personnage de la Bible",
+   "groupe": "Personnage",
+   "role": "Le regard du titre",
+   "reference": "christ"
+  },
+  "hpmam": {
+   "nom": "« Mama » de Genesis",
+   "type": "chanson",
+   "groupe": "Musique",
+   "role": "L’original",
+   "reference": "mamagenesis"
+  },
+  "hpniv": {
+   "nom": "The Moon’s a Balloon",
+   "type": "livre de souvenirs",
+   "groupe": "Livre",
+   "role": "L’histoire derrière l’original",
+   "reference": "niven"
+  },
+  "hpmsg": {
+   "nom": "« The Message »",
+   "type": "rap",
+   "groupe": "Musique",
+   "role": "D’où vient le rire",
+   "reference": "themessage"
   }
  },
  "chansons": [
+  {
+   "id": "live-and-learn",
+   "titre": "Live and Learn",
+   "album": "huntersandprey",
+   "no": 1,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "4:12",
+   "bref": "Ne pas rester seul",
+   "texte": "Quelqu’un promet de rester là, la nuit comme le jour, même si l’autre ferme sa porte. Ils avancent ensemble, comme deux frères, et apprennent en vivant. Une première version date de 1995, à l’époque de Holy Land, d’après des critiques de 2002.",
+   "video": "-peXQou3joQ",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "hp1",
+    "hpmr"
+   ]
+  },
+  {
+   "id": "bleeding-heart-ep",
+   "titre": "Bleeding Heart",
+   "album": "huntersandprey",
+   "no": 2,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "4:04",
+   "bref": "Une rupture",
+   "texte": "Une histoire d’amour se termine, et celui qui reste finit par l’accepter. La chanson était d’abord un bonus japonais de Rebirth. En 2003, le groupe Calcinha Preta en a fait une version en portugais, « Agora Estou Sofrendo », devenue un succès du forró, une musique à danser du Nordeste du Brésil.",
+   "video": "D5egqmK7EsM",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "hp2",
+    "hpbh"
+   ]
+  },
+  {
+   "id": "hunters-and-prey",
+   "titre": "Hunters and Prey",
+   "album": "huntersandprey",
+   "no": 3,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "6:29",
+   "bref": "Chasseurs et proies",
+   "texte": "Un chasseur solitaire survole les collines, guette et attaque. C’est tuer ou mourir. Puis quelqu’un dit que personne ne connaît les secrets d’une âme. Il attend des réponses, mais le temps ne revient pas en arrière.",
+   "video": "rEEF791APf8",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "hpbai",
+     "statut": "m",
+     "ok": "Relevé par un critique",
+     "note": "Le critique Daniel Dutra y entend des musiques du Nordeste du Brésil, comme le baião.",
+     "sources": [
+      "hpdd"
+     ]
+    }
+   ],
+   "sources": [
+    "hp3",
+    "hpdd"
+   ]
+  },
+  {
+   "id": "eyes-of-christ",
+   "titre": "Eyes of Christ",
+   "album": "huntersandprey",
+   "no": 4,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "4:15",
+   "bref": "Fermer les yeux",
+   "texte": "Un enfant des rues fouille les poubelles, pendant qu’une fille riche porte des diamants. Le monde tourne et rien ne change. Pour la chanson, prendre soin des autres compte plus que les beaux mots de la Bible.",
+   "video": "4gkx7P5MRfE",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "hpchr",
+     "statut": "n",
+     "note": "Dans le refrain, on voit les yeux du Christ sur le visage du diable.",
+     "sources": [
+      "hp4"
+     ]
+    }
+   ],
+   "sources": [
+    "hp4"
+   ]
+  },
+  {
+   "id": "rebirth-acoustic",
+   "titre": "Rebirth (acoustique)",
+   "album": "huntersandprey",
+   "no": 5,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "3:35",
+   "bref": "Renaître, en douceur",
+   "texte": "La chanson de Rebirth, raccourcie et rejouée en acoustique. Un homme repense à son passé, regrette, puis retrouve l’espoir.",
+   "video": "6rZxUhDqw5M",
+   "video_type": "piste",
+   "liens": [],
+   "recherche": "Angra Rebirth",
+   "sources": [
+    "hpdc",
+    "re7"
+   ]
+  },
+  {
+   "id": "heroes-of-sand-acoustic",
+   "titre": "Heroes of Sand (acoustique)",
+   "album": "huntersandprey",
+   "no": 6,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "3:50",
+   "bref": "Des châteaux sur le sable",
+   "texte": "La chanson de Rebirth, rejouée en acoustique. Des héros tombent, et leurs rêves sont fragiles comme des châteaux de sable.",
+   "video": "5tvrS3zK1Sg",
+   "video_type": "piste",
+   "liens": [],
+   "recherche": "Angra Heroes of Sand",
+   "sources": [
+    "hpdc",
+    "re5"
+   ]
+  },
+  {
+   "id": "mama-angra",
+   "titre": "Mama",
+   "album": "huntersandprey",
+   "no": 7,
+   "paroles": "Paroles et musique : Tony Banks, Phil Collins et Mike Rutherford",
+   "duree": "5:19",
+   "bref": "Une obsession",
+   "texte": "Un jeune homme est obsédé par une femme plus âgée, qu’il appelle « Mama ». C’est une reprise de Genesis.",
+   "video": null,
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "hpmam",
+     "statut": "k",
+     "ok": "Crédité sur le disque",
+     "note": "Angra reprend cette chanson sortie en 1983.",
+     "sources": [
+      "hpdc",
+      "mam1"
+     ]
+    },
+    {
+     "element": "hpniv",
+     "statut": "s",
+     "ok": "Raconté par Phil Collins",
+     "note": "Phil Collins a rapproché l’histoire de la chanson d’un passage de ce livre.",
+     "sources": [
+      "mam2",
+      "mam1"
+     ]
+    },
+    {
+     "element": "hpmsg",
+     "statut": "s",
+     "ok": "Raconté par Genesis",
+     "note": "Le rire inquiétant de Phil Collins dans l’original vient de ce rap.",
+     "sources": [
+      "mam1",
+      "msg1"
+     ]
+    }
+   ],
+   "recherche": "Angra Mama",
+   "sources": [
+    "hpdc",
+    "mam1"
+   ]
+  },
+  {
+   "id": "caca-e-cacador",
+   "titre": "Caça e Caçador",
+   "album": "huntersandprey",
+   "no": 8,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "6:30",
+   "bref": "Proie ou chasseur ?",
+   "texte": "« Hunters and Prey » en portugais. Ce n’est pas une simple traduction : cette version nomme le carcará, un oiseau de proie du Brésil. Quelqu’un suit le fleuve sans savoir s’il est la proie ou le chasseur.",
+   "video": null,
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "hpcar",
+     "statut": "n",
+     "note": "Son nom revient plusieurs fois entre les vers.",
+     "sources": [
+      "hp8",
+      "car1"
+     ]
+    },
+    {
+     "element": "hpbai",
+     "statut": "m",
+     "ok": "Relevé par un chercheur",
+     "note": "D’après Nilton Silva Jardim Junior, le tambourin lance un rythme de baião, puis tout le groupe le suit.",
+     "sources": [
+      "hpjj"
+     ]
+    },
+    {
+     "element": "hppro",
+     "statut": "m",
+     "note": "La chanson demande si le jour a été celui de la proie ou celui du chasseur, comme dans le proverbe.",
+     "sources": [
+      "hp8",
+      "pro1"
+     ]
+    }
+   ],
+   "sources": [
+    "hp8",
+    "hpdc"
+   ]
+  },
   {
    "id": "in-excelsis",
    "titre": "In Excelsis",
@@ -9079,6 +9613,144 @@ const DATA={
    "court": "Wikipédia (en)",
    "titre": "Prélude op. 28 nº 20 de Chopin, Wikipédia (en anglais)",
    "url": "https://en.wikipedia.org/wiki/Prelude,_Op._28,_No._20_(Chopin)",
+   "album": ""
+  },
+  "hpdc": {
+   "court": "crédits du disque",
+   "titre": "Crédits de Hunters and Prey, édition de 2003 (Discogs)",
+   "url": "https://www.discogs.com/release/14666566-Angra-Hunters-And-Prey",
+   "album": "huntersandprey"
+  },
+  "hpdd": {
+   "court": "Dutra (2002)",
+   "titre": "Critique de Daniel Dutra (Resenhando, 2002, en portugais)",
+   "url": "http://resenhando.com.br/angra-hunters-and-prey/",
+   "album": "huntersandprey"
+  },
+  "hpmr": {
+   "court": "Johnsrud (2002)",
+   "titre": "Critique de Frode Johnsrud (Metal Express Radio, 2002, en anglais)",
+   "url": "https://www.metalexpressradio.com/2002/04/24/angra-hunters-and-prey/",
+   "album": "huntersandprey"
+  },
+  "hpjj": {
+   "court": "Jardim Junior",
+   "titre": "Maracatu Metálico, article de Nilton Silva Jardim Junior (2005, en portugais)",
+   "url": "https://periodicos.ufes.br/snpgcs/article/download/1478/1074",
+   "album": "huntersandprey"
+  },
+  "hpbh": {
+   "court": "Rolling Stone Brasil",
+   "titre": "L’histoire de Bleeding Heart et de sa version forró (Rolling Stone Brasil, en portugais)",
+   "url": "https://rollingstone.com.br/musica/angra-canta-versao-do-calcinha-preta-para-bleeding-heart-em-sp-veja-video/",
+   "album": "huntersandprey"
+  },
+  "hp1": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Live and Learn (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/live-and-learn.html",
+   "album": "huntersandprey"
+  },
+  "hp2": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Bleeding Heart (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/bleeding-heart.html",
+   "album": "huntersandprey"
+  },
+  "hp3": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Hunters and Prey (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/hunters-and-prey.html",
+   "album": "huntersandprey"
+  },
+  "hp4": {
+   "court": "paroles",
+   "titre": "Transcription des paroles d’Eyes of Christ (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/eyes-of-christ.html",
+   "album": "huntersandprey"
+  },
+  "hp8": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Caça e Caçador (Letras)",
+   "url": "https://www.letras.mus.br/angra/69402/",
+   "album": "huntersandprey"
+  },
+  "bai1": {
+   "court": "Wikipédia (en)",
+   "titre": "Baião, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Bai%C3%A3o_(music)",
+   "album": ""
+  },
+  "car1": {
+   "court": "Wikipédia (pt)",
+   "titre": "Carcará, Wikipédia (en portugais)",
+   "url": "https://pt.wikipedia.org/wiki/Carcar%C3%A1",
+   "album": ""
+  },
+  "car2": {
+   "court": "Rolling Stone Brasil",
+   "titre": "La chanson Carcará (Rolling Stone Brasil, en portugais)",
+   "url": "https://rollingstone.com.br/artigo/noticia-4015/",
+   "album": ""
+  },
+  "car3": {
+   "court": "Fondation Perseu Abramo",
+   "titre": "Maria Bethânia et le spectacle Opinião (en portugais)",
+   "url": "https://fpabramo.org.br/?p=70604",
+   "album": ""
+  },
+  "pro1": {
+   "court": "Maiores e Melhores",
+   "titre": "Les dictons brésiliens les plus utilisés (en portugais)",
+   "url": "https://www.maioresemelhores.com/ditados-populares-mais-utilizados-no-brasil/",
+   "album": ""
+  },
+  "pro2": {
+   "court": "NCultura",
+   "titre": "30 proverbes portugais expliqués (en portugais)",
+   "url": "https://ncultura.pt/30-dos-melhores-proverbios-portugueses",
+   "album": ""
+  },
+  "chr1": {
+   "court": "Wikipédia",
+   "titre": "Jésus-Christ, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/J%C3%A9sus-Christ",
+   "album": ""
+  },
+  "mam1": {
+   "court": "Wikipédia (en)",
+   "titre": "Mama, de Genesis, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Mama_(Genesis_song)",
+   "album": ""
+  },
+  "mam2": {
+   "court": "Far Out",
+   "titre": "Le livre derrière Mama (Far Out, en anglais)",
+   "url": "https://faroutmagazine.co.uk/book-inspired-genesis-mama/",
+   "album": ""
+  },
+  "mam3": {
+   "court": "Songfacts",
+   "titre": "Mama, de Genesis (Songfacts, en anglais)",
+   "url": "https://www.songfacts.com/facts/genesis/mama",
+   "album": ""
+  },
+  "niv2": {
+   "court": "Budapest Times",
+   "titre": "David Niven derrière ses anecdotes (The Budapest Times, en anglais)",
+   "url": "https://www.budapesttimes.hu/books/darker-reality-behind-the-bonhomie/",
+   "album": ""
+  },
+  "niv1": {
+   "court": "Wikipédia (en)",
+   "titre": "The Moon’s a Balloon, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/The_Moon%27s_a_Balloon",
+   "album": ""
+  },
+  "msg1": {
+   "court": "Wikipédia (en)",
+   "titre": "The Message, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/The_Message_(Grandmaster_Flash_and_the_Furious_Five_song)",
    "album": ""
   }
  },

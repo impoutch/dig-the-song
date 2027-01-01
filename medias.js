@@ -1,5 +1,61 @@
 // Images libres (Wikimedia Commons)
 const IMAGES={
+ "carcara": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Polyborus_plancus_perched.jpg/960px-Polyborus_plancus_perched.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Polyborus_plancus_perched.jpg",
+  "leg": "Un carcará",
+  "par": "Jim Winstead",
+  "lic": "CC BY 2.0",
+  "licurl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "baiao": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Caruaru-S%C3%A3o-Jo%C3%A3o-2005-Trio-forr%C3%B3.jpg/960px-Caruaru-S%C3%A3o-Jo%C3%A3o-2005-Trio-forr%C3%B3.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Caruaru-S%C3%A3o-Jo%C3%A3o-2005-Trio-forr%C3%B3.jpg",
+  "leg": "Des statues de musiciens à Caruaru, au Brésil, avec la zabumba, l’accordéon et le triangle",
+  "par": "Patrick",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "provchasse": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg/960px-Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg",
+  "leg": "Des chasseurs rentrent presque les mains vides, peints en 1565 (image d’ambiance)",
+  "par": "Pieter Bruegel l’Ancien",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "christ": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Spas_vsederzhitel_sinay.jpg/960px-Spas_vsederzhitel_sinay.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Spas_vsederzhitel_sinay.jpg",
+  "leg": "Une des plus vieilles images du Christ, au monastère du Sinaï, en Égypte",
+  "par": "auteur inconnu",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "mamagenesis": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/2/27/Phil_Collins_1981.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Phil_Collins_1981.jpg",
+  "leg": "Phil Collins en concert avec Genesis, en 1981",
+  "par": "Philippe Roos",
+  "lic": "CC BY-SA 2.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "niven": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/David_Niven_Allan_Warren.jpg/960px-David_Niven_Allan_Warren.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:David_Niven_Allan_Warren.jpg",
+  "leg": "David Niven",
+  "par": "Allan Warren",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "themessage": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Grandmaster_Flash_%40_Paradiso%2C_Amsterdam.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Grandmaster_Flash_@_Paradiso,_Amsterdam.jpg",
+  "leg": "Grandmaster Flash en concert à Amsterdam",
+  "par": "Iain Buchanan",
+  "lic": "CC BY 2.0",
+  "licurl": "https://creativecommons.org/licenses/by/2.0"
+ },
  "gloria": {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Loughrea_St._Brendan%27s_Cathedral_East_Transept_Nativity_by_Sarah_Purser_and_Alfred_Ernest_Child_Detail_Centre_Light_Upper_Scene_2019_09_05.jpg/960px-Loughrea_St._Brendan%27s_Cathedral_East_Transept_Nativity_by_Sarah_Purser_and_Alfred_Ernest_Child_Detail_Centre_Light_Upper_Scene_2019_09_05.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Loughrea_St._Brendan%27s_Cathedral_East_Transept_Nativity_by_Sarah_Purser_and_Alfred_Ernest_Child_Detail_Centre_Light_Upper_Scene_2019_09_05.jpg",
@@ -515,6 +571,11 @@ const IMAGES={
 };
 // Vidéo officielle de l’album et image de la référence principale
 const YT={
+ "huntersandprey": [
+  "-peXQou3joQ?list=OLAK5uy_ndK3HSKsNFDj8rFR29g_-BL5pFu4LEazY",
+  "carcara",
+  "Le disque complet, sur la chaîne officielle du groupe."
+ ],
  "rebirth": [
   "RLPNmD88f3E?playlist=tDU-G4o0XV8,w7x73ZN2IWw,QKolvVB9lGE,kMxThvH-6Tw,NBJPtRlgHYI,UEI32VzuzBI,oH8iUGQZAKM,UNOkg6Ffzb0,D5egqmK7EsM",
   "phenix",
