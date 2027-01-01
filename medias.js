@@ -1,5 +1,85 @@
 // Images libres (Wikimedia Commons)
 const IMAGES={
+ "gloria": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Loughrea_St._Brendan%27s_Cathedral_East_Transept_Nativity_by_Sarah_Purser_and_Alfred_Ernest_Child_Detail_Centre_Light_Upper_Scene_2019_09_05.jpg/960px-Loughrea_St._Brendan%27s_Cathedral_East_Transept_Nativity_by_Sarah_Purser_and_Alfred_Ernest_Child_Detail_Centre_Light_Upper_Scene_2019_09_05.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Loughrea_St._Brendan%27s_Cathedral_East_Transept_Nativity_by_Sarah_Purser_and_Alfred_Ernest_Child_Detail_Centre_Light_Upper_Scene_2019_09_05.jpg",
+  "leg": "Un vitrail irlandais inspiré de cette prière",
+  "par": "Andreas F. Borchert",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "phenix": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Phoenix-Fabelwesen.jpg/960px-Phoenix-Fabelwesen.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Phoenix-Fabelwesen.jpg",
+  "leg": "Le phénix dans un livre pour enfants, vers 1800",
+  "par": "Friedrich Justin Bertuch",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "an2000": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Bug_de_l%27an_2000.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bug_de_l%27an_2000.jpg",
+  "leg": "Un panneau touché par le bug : en janvier 2000, il affiche 1900",
+  "par": "Bug de l’an 2000",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "pluieacide": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Acid_rain_woods1.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Acid_rain_woods1.JPG",
+  "leg": "Une forêt abîmée par les pluies acides, en République tchèque",
+  "par": "Lovecz",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "sanctus": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Christus_en_Serafijnen_Titelpagina_voor_Cornelius_a_Lapide%2C_Commentaria_in_quatuor_prophetas_maiores%2C_1622%2C_RP-P-2016-722.jpg/960px-Christus_en_Serafijnen_Titelpagina_voor_Cornelius_a_Lapide%2C_Commentaria_in_quatuor_prophetas_maiores%2C_1622%2C_RP-P-2016-722.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Christus_en_Serafijnen_Titelpagina_voor_Cornelius_a_Lapide,_Commentaria_in_quatuor_prophetas_maiores,_1622,_RP-P-2016-722.jpg",
+  "leg": "Le Christ entouré de séraphins, sur un livre de 1622",
+  "par": "Rijksmuseum",
+  "lic": "CC0",
+  "licurl": "https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "maracatu": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Maracatu_Na%C3%A7%C3%A3o_-_Recife%2C_Pernambuco%2C_Brazil.jpg/960px-Maracatu_Na%C3%A7%C3%A3o_-_Recife%2C_Pernambuco%2C_Brazil.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Maracatu_Na%C3%A7%C3%A3o_-_Recife,_Pernambuco,_Brazil.jpg",
+  "leg": "Un maracatu dans le Pernambouc",
+  "par": "Prefeitura de Olinda",
+  "lic": "CC BY 2.0",
+  "licurl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "notrepere": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Brooklyn_Museum_-_The_Lord%27s_Prayer_%28Le_Pater_Noster%29_-_James_Tissot.jpg/960px-Brooklyn_Museum_-_The_Lord%27s_Prayer_%28Le_Pater_Noster%29_-_James_Tissot.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Lord%27s_Prayer_(Le_Pater_Noster)_-_James_Tissot.jpg",
+  "leg": "Jésus apprend la prière à ses disciples",
+  "par": "James Tissot",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "pardonneleur": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Karl_Wilhelm_Diefenbach_Vater_verzeih_Ihnen_1887.jpg/960px-Karl_Wilhelm_Diefenbach_Vater_verzeih_Ihnen_1887.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Karl_Wilhelm_Diefenbach_Vater_verzeih_Ihnen_1887.jpg",
+  "leg": "Un tableau de 1887 qui porte cette phrase pour titre",
+  "par": "Karl Wilhelm Diefenbach",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "departmatos": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/1/17/Rafael_Bittencourt.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Rafael_Bittencourt.png",
+  "leg": "Rafael Bittencourt, resté dans le groupe, en 2019",
+  "par": "Kiko Loureiro",
+  "lic": "CC BY 3.0",
+  "licurl": "https://creativecommons.org/licenses/by/3.0"
+ },
+ "chopin20": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Frederic_Chopin_photo.jpeg/960px-Frederic_Chopin_photo.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:Frederic_Chopin_photo.jpeg",
+  "leg": "Frédéric Chopin en 1849, une de ses rares photos",
+  "par": "Louis-Auguste Bisson",
+  "lic": "domaine public",
+  "licurl": ""
+ },
  "icare": {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Herbert_Draper_-_The_Lament_for_Icarus_-_Google_Art_Project.jpg/960px-Herbert_Draper_-_The_Lament_for_Icarus_-_Google_Art_Project.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Herbert_Draper_-_The_Lament_for_Icarus_-_Google_Art_Project.jpg",
@@ -435,6 +515,11 @@ const IMAGES={
 };
 // Vidéo officielle de l’album et image de la référence principale
 const YT={
+ "rebirth": [
+  "RLPNmD88f3E?playlist=tDU-G4o0XV8,w7x73ZN2IWw,QKolvVB9lGE,kMxThvH-6Tw,NBJPtRlgHYI,UEI32VzuzBI,oH8iUGQZAKM,UNOkg6Ffzb0,D5egqmK7EsM",
+  "phenix",
+  "Les chansons de l’album, sur la chaîne officielle du groupe."
+ ],
  "fireworks": [
   "txMKLjEVS3c?playlist=RJqJxcxRMuk,oJn3sfAD3JA,t7W6IbyrLfw,5HhuS-PmRNs,1EabS717e-M,Hiw89fMHGHw,VUYDCrJ56XU,Qfa1oiTEjBM,ImBlEZw8vFM",
   "feuartifice",

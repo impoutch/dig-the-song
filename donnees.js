@@ -117,6 +117,19 @@ const DATA={
   }
  },
  "albums": {
+  "rebirth": {
+   "titre": "Rebirth",
+   "artiste": "angra",
+   "annee": 2001,
+   "info": "Quatrième album studio",
+   "couleur": "#6fb1d6",
+   "texte": "Une histoire racontée à l’envers. Le monde a été détruit, et les survivants le reconstruisent. Elle commence avec la dernière chanson, « Visions Prelude », et se termine avec « Nova Era ». C’est aussi l’histoire du groupe, qui venait de perdre trois musiciens sur cinq.",
+   "sources": [
+    "rewh",
+    "rers",
+    "rera"
+   ]
+  },
   "fireworks": {
    "titre": "Fireworks",
    "artiste": "angra",
@@ -3096,6 +3109,437 @@ const DATA={
      "note": "En français"
     }
    ]
+  },
+  "gloria": {
+   "titre": "Gloria in excelsis Deo",
+   "genre": "Textes sacrés",
+   "info": "Prière chrétienne en latin",
+   "texte": "« Gloire à Dieu au plus haut des cieux » : le chant des anges à Noël.",
+   "sources": [
+    "glo1"
+   ],
+   "sections": [
+    {
+     "t": "D’où vient-il ?",
+     "x": "Dans la Bible, l’évangile de Luc raconte que des anges apparaissent à des bergers la nuit où Jésus naît. Ils chantent la gloire de Dieu. Ces mots ouvrent une très vieille prière, chantée à la messe."
+    },
+    {
+     "t": "« In excelsis »",
+     "x": "En latin, ces deux mots veulent dire « au plus haut des cieux ». On les connaît aussi par le refrain du chant de Noël « Les anges dans nos campagnes »."
+    }
+   ],
+   "mots": [
+    [
+     "Un évangile",
+     "Un des quatre livres de la Bible qui racontent la vie de Jésus.",
+     "https://fr.wikipedia.org/wiki/%C3%89vangile"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Gloria in excelsis Deo, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Gloria_in_excelsis_Deo",
+     "note": "En français"
+    }
+   ]
+  },
+  "phenix": {
+   "titre": "Le phénix",
+   "genre": "Croyances",
+   "info": "Mythologie grecque",
+   "texte": "L’oiseau qui renaît de ses cendres.",
+   "sources": [
+    "phe1"
+   ],
+   "sections": [
+    {
+     "t": "La légende",
+     "x": "Il n’existe qu’un seul phénix à la fois. Il vit plusieurs siècles. Dans la version la plus connue, il brûle ensuite dans un nid de bois parfumés. Un jeune phénix sort alors de ses cendres."
+    },
+    {
+     "t": "Aujourd’hui",
+     "x": "On dit de quelqu’un qu’il « renaît de ses cendres » quand il repart après un échec. L’oiseau de Dumbledore, dans Harry Potter, est un phénix."
+    }
+   ],
+   "mots": [
+    [
+     "Hérodote",
+     "Un historien grec qui parlait déjà du phénix il y a environ 2 500 ans.",
+     "https://fr.wikipedia.org/wiki/H%C3%A9rodote"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Phénix, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Ph%C3%A9nix",
+     "note": "En français"
+    }
+   ]
+  },
+  "an2000": {
+   "titre": "Le passage à l’an 2000",
+   "genre": "Événements",
+   "info": "1999-2001",
+   "texte": "Un nouveau millénaire, avec ses fêtes et ses peurs.",
+   "sources": [
+    "bug1"
+   ],
+   "sections": [
+    {
+     "t": "Le bug de l’an 2000",
+     "x": "Beaucoup d’ordinateurs notaient l’année avec deux chiffres : 99 pour 1999. À minuit, ils risquaient de lire 00 et de se croire en 1900. On craignait des pannes d’électricité ou de transports. Après d’énormes corrections, il n’y a pas eu de gros incident."
+    },
+    {
+     "t": "2000 ou 2001 ?",
+     "x": "Notre calendrier n’a pas d’année zéro. Le troisième millénaire a donc commencé le 1er janvier 2001, l’année de l’album."
+    }
+   ],
+   "mots": [
+    [
+     "Un millénaire",
+     "Une période de mille ans.",
+     "https://fr.wikipedia.org/wiki/Mill%C3%A9naire"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Passage informatique à l’an 2000, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Passage_informatique_%C3%A0_l%27an_2000",
+     "note": "En français"
+    }
+   ]
+  },
+  "pluieacide": {
+   "titre": "Les pluies acides",
+   "genre": "Sciences",
+   "info": "Pollution de l’air",
+   "texte": "Une pluie polluée qui abîme les forêts, les lacs et les monuments.",
+   "sources": [
+    "plu1"
+   ],
+   "sections": [
+    {
+     "t": "Comment ça arrive ?",
+     "x": "Les usines, les centrales à charbon et les voitures rejettent des gaz. Dans l’air, ces gaz se changent en acides, qui retombent avec la pluie."
+    },
+    {
+     "t": "Les dégâts",
+     "x": "Des forêts dépérissent, des poissons ne se reproduisent plus, la pierre des monuments s’use."
+    },
+    {
+     "t": "Et maintenant ?",
+     "x": "Des filtres sur les usines et des règles sur les carburants l’ont beaucoup réduite en Europe depuis les années 1980."
+    }
+   ],
+   "mots": [
+    [
+     "Un acide",
+     "Un produit qui peut ronger la pierre ou le métal. Le jus de citron en contient un, très doux.",
+     "https://fr.wikipedia.org/wiki/Acide"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Pluie acide, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Pluie_acide",
+     "note": "En français"
+    }
+   ]
+  },
+  "sanctus": {
+   "titre": "Le Sanctus",
+   "genre": "Textes sacrés",
+   "info": "Prière de la messe en latin",
+   "texte": "Une prière qui dit trois fois que Dieu est saint.",
+   "sources": [
+    "san1"
+   ],
+   "sections": [
+    {
+     "t": "Ce qu’elle dit",
+     "x": "Elle commence par « Sanctus, Sanctus, Sanctus Dominus Deus Sabaoth » : « Saint, saint, saint, le Seigneur, Dieu de l’univers ». « Sabaoth » vient de l’hébreu et veut dire « des armées », surtout celles du ciel."
+    },
+    {
+     "t": "D’où vient-elle ?",
+     "x": "Son début vient du livre d’Isaïe, dans la Bible. Le prophète voit des anges à six ailes, les séraphins, qui chantent autour de Dieu."
+    }
+   ],
+   "mots": [
+    [
+     "Isaïe",
+     "Un prophète de la Bible.",
+     "https://fr.wikipedia.org/wiki/Isa%C3%AFe"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Sanctus, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Sanctus",
+     "note": "En français"
+    }
+   ]
+  },
+  "maracatu": {
+   "titre": "Le maracatu",
+   "genre": "Musique",
+   "info": "Pernambouc, Brésil",
+   "texte": "Un défilé royal au son de gros tambours.",
+   "sources": [
+    "mar1"
+   ],
+   "sections": [
+    {
+     "t": "D’où vient-il ?",
+     "x": "Au temps de l’esclavage, des Africains et leurs descendants couronnaient au Brésil leurs propres « rois du Congo ». Le maracatu vient de ces cérémonies. Il est né à Recife, dans l’État du Pernambouc."
+    },
+    {
+     "t": "À quoi ça ressemble ?",
+     "x": "Un roi et une reine défilent sous un grand parasol, avec leur cour. Derrière, un orchestre fait seulement de percussions. On le voit surtout au carnaval."
+    }
+   ],
+   "mots": [
+    [
+     "Le Pernambouc",
+     "Un État du nord-est du Brésil.",
+     "https://fr.wikipedia.org/wiki/Pernambouc_(%C3%89tat)"
+    ],
+    [
+     "Recife",
+     "La capitale du Pernambouc, au bord de la mer.",
+     "https://fr.wikipedia.org/wiki/Recife"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Maracatu, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Maracatu",
+     "note": "En français"
+    }
+   ]
+  },
+  "notrepere": {
+   "titre": "Le Notre Père",
+   "genre": "Textes sacrés",
+   "info": "Prière chrétienne · Bible",
+   "texte": "La prière la plus connue des chrétiens.",
+   "sources": [
+    "pat1"
+   ],
+   "sections": [
+    {
+     "t": "D’où vient-elle ?",
+     "x": "Dans la Bible, Jésus l’apprend à ses disciples. On la trouve dans les évangiles de Matthieu et de Luc."
+    },
+    {
+     "t": "Ce qu’elle demande",
+     "x": "Que le règne de Dieu vienne, que sa volonté soit faite, du pain pour chaque jour et le pardon des fautes, « comme nous pardonnons aussi » aux autres."
+    }
+   ],
+   "mots": [
+    [
+     "Un disciple",
+     "Quelqu’un qui suit l’enseignement d’un maître.",
+     "https://fr.wikipedia.org/wiki/Disciple"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Notre Père, Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Notre_P%C3%A8re",
+     "note": "En français"
+    }
+   ]
+  },
+  "pardonneleur": {
+   "titre": "« Pardonne-leur, car ils ne savent pas ce qu’ils font »",
+   "genre": "Textes sacrés",
+   "info": "Évangile de Luc, dans la Bible",
+   "texte": "Une phrase de Jésus sur la croix.",
+   "sources": [
+    "luc3"
+   ],
+   "sections": [
+    {
+     "t": "Le moment",
+     "x": "Selon l’évangile de Luc, Jésus vient d’être cloué à la croix. Au lieu de maudire ses bourreaux, il demande à Dieu de leur pardonner."
+    },
+    {
+     "t": "Aujourd’hui",
+     "x": "On la cite quand des gens font du mal sans s’en rendre compte."
+    }
+   ],
+   "mots": [
+    [
+     "La crucifixion",
+     "Une mise à mort pratiquée entre autres par les Romains : le condamné était attaché ou cloué à une croix.",
+     "https://fr.wikipedia.org/wiki/Crucifiement"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Le passage sur TopBible",
+     "url": "https://topbible.topchretien.com/luc.23.34/S21/",
+     "note": "En français"
+    }
+   ]
+  },
+  "tupa": {
+   "titre": "Tupã",
+   "genre": "Croyances",
+   "info": "Peuples tupi et guarani, Amérique du Sud",
+   "texte": "Une force divine liée au tonnerre, aussi appelée Tupana.",
+   "sources": [
+    "tup1",
+    "tup2"
+   ],
+   "sections": [
+    {
+     "t": "Qui est-ce ?",
+     "x": "Pour les peuples tupi et guarani, Tupã se manifeste dans le tonnerre et les éclairs. Dans un mythe guarani, il crée le monde et les premiers humains."
+    },
+    {
+     "t": "Un nom repris par les prêtres",
+     "x": "Quand les missionnaires européens arrivent au Brésil, ils emploient ce nom pour parler du Dieu chrétien."
+    }
+   ],
+   "mots": [
+    [
+     "Les Tupis",
+     "Des peuples autochtones du Brésil.",
+     "https://fr.wikipedia.org/wiki/Tupis"
+    ],
+    [
+     "Les Guaranis",
+     "Des peuples autochtones d’Amérique du Sud, surtout du Paraguay et du Brésil.",
+     "https://fr.wikipedia.org/wiki/Guaranis"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Tupã, Wikipédia",
+     "url": "https://en.wikipedia.org/wiki/Tup%C3%A3_(mythology)",
+     "note": "En anglais"
+    }
+   ]
+  },
+  "peinedemort": {
+   "titre": "La peine de mort",
+   "genre": "Événements",
+   "info": "Encore appliquée dans certains pays",
+   "texte": "Une condamnation où l’État tue le condamné.",
+   "sources": [
+    "pdm1",
+    "pdm2",
+    "pdm3"
+   ],
+   "sections": [
+    {
+     "t": "Dans le monde",
+     "x": "En 2025, 113 pays l’avaient abolie pour tous les crimes. Amnesty International a compté des exécutions dans 17 pays cette année-là."
+    },
+    {
+     "t": "Et au Brésil ?",
+     "x": "Le pays d’Angra l’a abolie, sauf pour des crimes commis en temps de guerre."
+    },
+    {
+     "t": "Le débat",
+     "x": "Ceux qui la défendent parlent de justice pour les victimes et d’exemple. Ceux qui s’y opposent rappellent le droit à la vie et le risque de tuer un innocent."
+    }
+   ],
+   "mots": [
+    [
+     "Abolir",
+     "Supprimer une loi ou une pratique.",
+     "https://fr.wikipedia.org/wiki/Abolition"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "La peine de mort dans le monde",
+     "url": "https://www.vie-publique.fr/eclairage/19492-la-peine-de-mort-dans-le-monde",
+     "note": "Vie publique, en français"
+    }
+   ]
+  },
+  "departmatos": {
+   "titre": "Le départ d’Andre Matos",
+   "genre": "Événements",
+   "info": "Août 2000",
+   "texte": "Le moment où Angra a perdu trois de ses cinq musiciens.",
+   "sources": [
+    "mat1",
+    "sha1",
+    "rera",
+    "rers"
+   ],
+   "sections": [
+    {
+     "t": "Ce qui s’est passé",
+     "x": "En août 2000, le chanteur Andre Matos, le bassiste Luis Mariutti et le batteur Ricardo Confessori quittent Angra. Ils ne s’entendent plus avec les deux guitaristes sur la gestion du groupe. Ils fondent ensuite Shaman, avec le guitariste Hugo Mariutti."
+    },
+    {
+     "t": "La suite",
+     "x": "Rafael Bittencourt et Kiko Loureiro recrutent en 2001 le chanteur Edu Falaschi, le bassiste Felipe Andreoli et le batteur Aquiles Priester. Rebirth, « renaissance » en anglais, est leur premier album ensemble."
+    },
+    {
+     "t": "Andre Matos",
+     "x": "Il est mort en juin 2019, à 47 ans."
+    }
+   ],
+   "mots": [
+    [
+     "Andre Matos",
+     "Le premier chanteur d’Angra, aussi pianiste et compositeur.",
+     "https://fr.wikipedia.org/wiki/Andre_Matos"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Andre Matos, Wikipédia",
+     "url": "https://en.wikipedia.org/wiki/Andre_Matos",
+     "note": "En anglais"
+    }
+   ]
+  },
+  "chopin20": {
+   "titre": "Le Prélude nº 20 de Chopin",
+   "genre": "Musique",
+   "info": "Frédéric Chopin · publié en 1839",
+   "texte": "Une page de piano très courte, lente et triste.",
+   "sources": [
+    "cho1",
+    "cho2",
+    "cho3"
+   ],
+   "sections": [
+    {
+     "t": "Le morceau",
+     "x": "Il ne compte que treize mesures. La mesure est la petite unité qui découpe la musique. De gros accords avancent lentement, comme un cortège. Le chef d’orchestre Hans von Bülow l’a surnommé « Marche funèbre »."
+    },
+    {
+     "t": "Une mélodie souvent reprise",
+     "x": "Le pianiste russe Rachmaninov en a tiré une série de variations. Barry Manilow en a fait une chanson à succès, « Could It Be Magic »."
+    }
+   ],
+   "mots": [
+    [
+     "Frédéric Chopin",
+     "Un pianiste et compositeur polonais du 19e siècle, qui a vécu à Paris.",
+     "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Chopin"
+    ],
+    [
+     "Un prélude",
+     "Une courte pièce de musique.",
+     "https://fr.wikipedia.org/wiki/Pr%C3%A9lude"
+    ]
+   ],
+   "liens": [
+    {
+     "titre": "Le Prélude nº 20, Wikipédia",
+     "url": "https://en.wikipedia.org/wiki/Prelude,_Op._28,_No._20_(Chopin)",
+     "note": "En anglais"
+    }
+   ]
   }
  },
  "elements": {
@@ -3736,9 +4180,434 @@ const DATA={
    "groupe": "Croyance",
    "role": "Fabriquer de l’or",
    "reference": "alchimie"
+  },
+  "reex": {
+   "nom": "Gloria in excelsis Deo",
+   "type": "prière en latin",
+   "groupe": "Croyance",
+   "role": "Les deux mots du titre",
+   "reference": "gloria"
+  },
+  "rephe": {
+   "nom": "Le phénix",
+   "type": "oiseau mythologique",
+   "groupe": "Personnage",
+   "role": "Renaître de ses cendres",
+   "reference": "phenix"
+  },
+  "rean": {
+   "nom": "Le passage à l’an 2000",
+   "type": "événement",
+   "groupe": "Événement",
+   "role": "La fin d’un siècle",
+   "reference": "an2000"
+  },
+  "replu": {
+   "nom": "Les pluies acides",
+   "type": "pollution",
+   "groupe": "Science",
+   "role": "La pluie qui brûle",
+   "reference": "pluieacide"
+  },
+  "resanc": {
+   "nom": "Le Sanctus",
+   "type": "prière en latin",
+   "groupe": "Croyance",
+   "role": "Le chœur du début",
+   "reference": "sanctus"
+  },
+  "remar": {
+   "nom": "Le maracatu",
+   "type": "musique et danse du Brésil",
+   "groupe": "Musique",
+   "role": "Le chant du début",
+   "reference": "maracatu"
+  },
+  "retup": {
+   "nom": "Tupã",
+   "type": "croyance des peuples tupi et guarani",
+   "groupe": "Croyance",
+   "role": "Le nom répété dans l’intro",
+   "reference": "tupa"
+  },
+  "repat": {
+   "nom": "Le Notre Père",
+   "type": "prière chrétienne",
+   "groupe": "Croyance",
+   "role": "La prière détournée",
+   "reference": "notrepere"
+  },
+  "repar": {
+   "nom": "« Pardonne-leur, car ils ne savent pas ce qu’ils font »",
+   "type": "parole de Jésus dans la Bible",
+   "groupe": "Croyance",
+   "role": "L’excuse des guerriers",
+   "reference": "pardonneleur"
+  },
+  "repdm": {
+   "nom": "La peine de mort",
+   "type": "condamnation",
+   "groupe": "Événement",
+   "role": "Un condamné attend son heure",
+   "reference": "peinedemort"
+  },
+  "rejug": {
+   "nom": "Le Jugement dernier",
+   "type": "croyance religieuse",
+   "groupe": "Croyance",
+   "role": "Le jour du titre",
+   "reference": "jugementdernier"
+  },
+  "remat": {
+   "nom": "Le départ d’Andre Matos",
+   "type": "événement",
+   "groupe": "Événement",
+   "role": "Un départ raconté en images",
+   "reference": "departmatos"
+  },
+  "recho": {
+   "nom": "Le Prélude nº 20 de Chopin",
+   "type": "pièce pour piano",
+   "groupe": "Musique",
+   "role": "La mélodie de la chanson",
+   "reference": "chopin20"
   }
  },
  "chansons": [
+  {
+   "id": "in-excelsis",
+   "titre": "In Excelsis",
+   "album": "rebirth",
+   "no": 1,
+   "paroles": "Musique : Kiko Loureiro",
+   "duree": "1:03",
+   "bref": "L’ouverture",
+   "texte": "Une courte introduction sans paroles, qui s’enchaîne avec « Nova Era ». Dans l’histoire de l’album, une force venue du ciel aide les survivants à reconstruire le monde.",
+   "video": "RLPNmD88f3E",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "reex",
+     "statut": "t",
+     "vers": "in excelsis",
+     "ref": "Gloria in excelsis Deo, prière de la messe en latin",
+     "trad": "au plus haut des cieux",
+     "exact": 1,
+     "note": "Le titre reprend deux mots de cette prière.",
+     "sources": [
+      "rewh",
+      "glo1"
+     ]
+    }
+   ],
+   "sources": [
+    "rewh"
+   ],
+   "no_paroles": 1
+  },
+  {
+   "id": "nova-era",
+   "titre": "Nova Era",
+   "album": "rebirth",
+   "no": 2,
+   "paroles": "Paroles : Felipe Andreoli et Rafael Bittencourt",
+   "duree": "4:52",
+   "bref": "La fin de l’histoire",
+   "texte": "Le titre veut dire « nouvelle ère » en portugais. Les gens retrouvent l’espoir, et les anges tombés se relèvent. Ces anges qui reviennent à la vie, c’est aussi l’esprit des débuts d’Angra qui revient, selon le site Whiplash.",
+   "video": "tDU-G4o0XV8",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "rephe",
+     "statut": "m",
+     "note": "Dans la chanson, la nouvelle ère ramène les cendres à la vie. C’est l’image du phénix, mais l’oiseau n’est pas nommé.",
+     "sources": [
+      "re2",
+      "phe1"
+     ]
+    }
+   ],
+   "sources": [
+    "rewh",
+    "re2"
+   ]
+  },
+  {
+   "id": "millennium-sun",
+   "titre": "Millennium Sun",
+   "album": "rebirth",
+   "no": 3,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "5:11",
+   "bref": "Un siècle se termine",
+   "texte": "Un siècle s’achève, avec ses tensions et ses foules endormies par la télévision. Quelqu’un demande au soleil du nouveau millénaire de revenir et de montrer le chemin. Ce soleil représente l’espoir dans l’avenir.",
+   "video": "w7x73ZN2IWw",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "rean",
+     "statut": "n",
+     "note": "La chanson parle de la fin du siècle et du nouveau millénaire. L’album est sorti en 2001.",
+     "sources": [
+      "re3",
+      "rewh"
+     ]
+    }
+   ],
+   "sources": [
+    "rewh",
+    "re3"
+   ]
+  },
+  {
+   "id": "acid-rain",
+   "titre": "Acid Rain",
+   "album": "rebirth",
+   "no": 4,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "6:07",
+   "bref": "Les survivants",
+   "texte": "Le monde a été détruit par des catastrophes, et il ne reste que quelques personnes. Une pluie acide leur brûle les yeux. L’une d’elles appelle dans le vide pour savoir si elle est seule.",
+   "video": "QKolvVB9lGE",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "replu",
+     "statut": "n",
+     "note": "C’est le titre de la chanson. Elle fait partie des catastrophes qui ont détruit le monde dans l’histoire.",
+     "sources": [
+      "re4",
+      "rewh"
+     ]
+    },
+    {
+     "element": "resanc",
+     "statut": "t",
+     "vers": "Sabaoth",
+     "ref": "Sanctus, prière de la messe en latin",
+     "trad": "(Dieu) des armées",
+     "exact": 1,
+     "note": "Le chœur du début chante dans un latin déformé. On y entend « sanctus » (saint) et « Deo Sabaoth », des mots de cette prière.",
+     "sources": [
+      "re4",
+      "san1"
+     ]
+    }
+   ],
+   "sources": [
+    "rewh",
+    "re4"
+   ]
+  },
+  {
+   "id": "heroes-of-sand",
+   "titre": "Heroes of Sand",
+   "album": "rebirth",
+   "no": 5,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "4:39",
+   "bref": "Des châteaux sur le sable",
+   "texte": "Des héros tombent et versent leur sang. Leurs rêves sont fragiles, comme des châteaux de sable. Ces héros peuvent être n’importe qui, selon le site Whiplash.",
+   "video": "kMxThvH-6Tw",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "rewh",
+    "re5"
+   ]
+  },
+  {
+   "id": "unholy-wars",
+   "titre": "Unholy Wars",
+   "album": "rebirth",
+   "no": 6,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "8:13",
+   "bref": "Des guerres pas si saintes",
+   "texte": "La nuit, quelqu’un a peur et lutte pour rentrer chez lui pendant que la guerre divise les terres. Le titre veut dire « guerres profanes », le contraire de « guerres saintes ». La chanson critique les guerres qu’on dit saintes. L’album était prêt avant les attentats du 11 septembre 2001. Bittencourt raconte pourtant qu’il avait rêvé d’une scène qui leur ressemblait.",
+   "video": "NBJPtRlgHYI",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "remar",
+     "statut": "n",
+     "note": "Mestre Dinho et le groupe Woyekê chantent le début en portugais. Ils parlent d’un maracatu de la couronne impériale, lié au Pernambouc et au Portugal.",
+     "sources": [
+      "re6",
+      "redc",
+      "rewh"
+     ]
+    },
+    {
+     "element": "retup",
+     "statut": "n",
+     "note": "Le chœur répète « Tupana », une autre forme de ce nom.",
+     "sources": [
+      "re6",
+      "tup2"
+     ]
+    },
+    {
+     "element": "repat",
+     "statut": "t",
+     "vers": "Thy kingdom",
+     "ref": "Notre Père, Matthieu, chapitre 6, verset 10, dans la Bible en anglais",
+     "trad": "Ton règne",
+     "exact": 1,
+     "note": "La prière demande que le règne de Dieu vienne. Dans la chanson, il doit venir par les guerres saintes.",
+     "sources": [
+      "re6",
+      "pat1"
+     ]
+    },
+    {
+     "element": "repar",
+     "statut": "t",
+     "vers": "know not what",
+     "ref": "Luc, chapitre 23, verset 34, dans la Bible en anglais",
+     "trad": "ne savent pas ce que",
+     "exact": 1,
+     "note": "Jésus le dit de ses bourreaux. Ici, les pécheurs le disent d’eux-mêmes : « nous ».",
+     "sources": [
+      "re6",
+      "luc3"
+     ]
+    }
+   ],
+   "sources": [
+    "rewh",
+    "rera",
+    "re6"
+   ]
+  },
+  {
+   "id": "rebirth-angra",
+   "titre": "Rebirth",
+   "album": "rebirth",
+   "no": 7,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "5:17",
+   "bref": "Renaître",
+   "texte": "Un homme repense à son passé. Il se sent exploser, regrette, puis sa misère prend fin. Il retrouve l’espoir et s’envole. La chanson parle de la confiance en soi qui revient après une mauvaise période.",
+   "video": "UEI32VzuzBI",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "rewh",
+    "re7"
+   ]
+  },
+  {
+   "id": "judgement-day",
+   "titre": "Judgement Day",
+   "album": "rebirth",
+   "no": 8,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "5:40",
+   "bref": "Les dernières minutes",
+   "texte": "Quelqu’un est enfermé avec sa culpabilité. Les minutes passent, il a peur, et il n’a plus le temps de prier. Selon le site Whiplash, c’est un condamné à mort qui attend son heure. La chanson ne dit pas si la peine de mort est juste ou non.",
+   "video": "oH8iUGQZAKM",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "repdm",
+     "statut": "m",
+     "ok": "Selon le site Whiplash",
+     "note": "Le personnage serait un condamné à mort. Les paroles ne le disent pas clairement.",
+     "sources": [
+      "rewh"
+     ]
+    },
+    {
+     "element": "rejug",
+     "statut": "n",
+     "note": "Le titre est son nom en anglais. La chanson parle aussi de pécheurs et de saints.",
+     "sources": [
+      "re8",
+      "jug1"
+     ]
+    }
+   ],
+   "sources": [
+    "rewh",
+    "re8"
+   ]
+  },
+  {
+   "id": "running-alone",
+   "titre": "Running Alone",
+   "album": "rebirth",
+   "no": 9,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "7:14",
+   "bref": "Seul après la bataille",
+   "texte": "Un soldat fuit la guerre. Ses amis sont devenus des ennemis et le capitaine est parti avant l’aube. Il court seul, couvert de cicatrices. C’est un des premiers textes écrits pour l’album. Bittencourt y parle, avec une histoire inventée, de la renaissance d’Angra.",
+   "video": "UNOkg6Ffzb0",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "remat",
+     "statut": "g",
+     "note": "Bittencourt relie un passage de la chanson au départ du chanteur. Il se dit ému aujourd’hui en pensant qu’Andre est « parti » avant que les choses ne s’arrangent entre eux.",
+     "sources": [
+      "rera"
+     ]
+    }
+   ],
+   "sources": [
+    "rera",
+    "rewh",
+    "re9"
+   ]
+  },
+  {
+   "id": "visions-prelude",
+   "titre": "Visions Prelude",
+   "album": "rebirth",
+   "no": 10,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "4:31",
+   "bref": "Le début de l’histoire",
+   "texte": "C’est la dernière chanson du disque, mais le début de l’histoire. Après la tempête, quelqu’un découvre un pays dévasté. Une vision venue de la mer lui donne l’envie de tout reconstruire.",
+   "video": null,
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "recho",
+     "statut": "k",
+     "ok": "Crédité sur le disque",
+     "note": "Kiko Loureiro en a adapté la musique, et Bittencourt y a mis des paroles. Le disque indique « Opus 24 », mais c’est une erreur : il s’agit de l’opus 28.",
+     "sources": [
+      "redc",
+      "cho1"
+     ]
+    }
+   ],
+   "sources": [
+    "rewh",
+    "rers",
+    "re10"
+   ]
+  },
+  {
+   "id": "bleeding-heart",
+   "titre": "Bleeding Heart",
+   "album": "rebirth",
+   "no": 11,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "4:04",
+   "bref": "Une rupture",
+   "texte": "Une histoire d’amour se termine. Celui qui reste a le cœur en morceaux, puis il accepte la fin et laisse tout derrière lui. C’est un bonus de l’édition japonaise, paru en 2002 sur le disque « Hunters and Prey ».",
+   "video": "D5egqmK7EsM",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "rejp",
+    "rers",
+    "rehp",
+    "re11"
+   ]
+  },
   {
    "id": "wings-of-reality",
    "titre": "Wings of Reality",
@@ -7896,7 +8765,7 @@ const DATA={
   },
   "fw8": {
    "court": "paroles",
-   "titre": "Transcription des paroles de Extreme Dream (Vagalume)",
+   "titre": "Transcription des paroles d’Extreme Dream (Vagalume)",
    "url": "https://www.vagalume.com.br/angra/extreme-dream.html",
    "album": "fireworks"
   },
@@ -8006,6 +8875,210 @@ const DATA={
    "court": "Wikipédia",
    "titre": "Pierre philosophale, Wikipédia",
    "url": "https://fr.wikipedia.org/wiki/Pierre_philosophale",
+   "album": ""
+  },
+  "redc": {
+   "court": "crédits du disque",
+   "titre": "Crédits de l’édition allemande de 2001 (Discogs)",
+   "url": "https://www.discogs.com/release/423974-Angra-Rebirth",
+   "album": "rebirth"
+  },
+  "rewh": {
+   "court": "Whiplash",
+   "titre": "Rebirth chanson par chanson, sur le site brésilien Whiplash (en portugais)",
+   "url": "https://whiplash.net/materias/traducoes/004713-angra.html",
+   "album": "rebirth"
+  },
+  "rehp": {
+   "court": "Discogs",
+   "titre": "Crédits de Hunters and Prey, avec Bleeding Heart (Discogs)",
+   "url": "https://www.discogs.com/release/14666566-Angra-Hunters-And-Prey",
+   "album": "rebirth"
+  },
+  "rers": {
+   "court": "Rolling Stone Brasil (2026)",
+   "titre": "L’histoire de Rebirth, avec des propos du groupe (Rolling Stone Brasil, 2026, en portugais)",
+   "url": "https://rollingstone.com.br/musica/angra-rebirth-historia-entrevista/",
+   "album": "rebirth"
+  },
+  "rera": {
+   "court": "Bittencourt (2020)",
+   "titre": "Rafael Bittencourt sur Running Alone (Whiplash, 2020, en portugais)",
+   "url": "https://whiplash.net/materias/news_736/327466-angra.html",
+   "album": "rebirth"
+  },
+  "rejp": {
+   "court": "édition japonaise",
+   "titre": "L’édition japonaise de Rebirth (Victor, en japonais)",
+   "url": "https://www.jvcmusic.co.jp/-/Discography/-/VICP-61568.html",
+   "album": "rebirth"
+  },
+  "re2": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Nova Era (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/nova-era.html",
+   "album": "rebirth"
+  },
+  "re3": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Millennium Sun (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/millennium-sun.html",
+   "album": "rebirth"
+  },
+  "re4": {
+   "court": "paroles",
+   "titre": "Transcription des paroles d’Acid Rain (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/acid-rain.html",
+   "album": "rebirth"
+  },
+  "re5": {
+   "court": "paroles",
+   "titre": "Transcription des paroles d’Heroes of Sand (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/heroes-of-sand.html",
+   "album": "rebirth"
+  },
+  "re6": {
+   "court": "paroles",
+   "titre": "Transcription des paroles d’Unholy Wars (Letras)",
+   "url": "https://www.letras.mus.br/angra/1798/",
+   "album": "rebirth"
+  },
+  "re7": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Rebirth (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/rebirth.html",
+   "album": "rebirth"
+  },
+  "re8": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Judgement Day (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/judgement-day.html",
+   "album": "rebirth"
+  },
+  "re9": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Running Alone (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/running-alone.html",
+   "album": "rebirth"
+  },
+  "re10": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Visions Prelude (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/visions-prelude.html",
+   "album": "rebirth"
+  },
+  "re11": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Bleeding Heart (Vagalume)",
+   "url": "https://www.vagalume.com.br/angra/bleeding-heart.html",
+   "album": "rebirth"
+  },
+  "glo1": {
+   "court": "Wikipédia",
+   "titre": "Gloria in excelsis Deo, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Gloria_in_excelsis_Deo",
+   "album": ""
+  },
+  "phe1": {
+   "court": "Wikipédia",
+   "titre": "Phénix, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Ph%C3%A9nix",
+   "album": ""
+  },
+  "bug1": {
+   "court": "Wikipédia",
+   "titre": "Passage informatique à l’an 2000, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Passage_informatique_%C3%A0_l%27an_2000",
+   "album": ""
+  },
+  "plu1": {
+   "court": "Wikipédia",
+   "titre": "Pluie acide, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Pluie_acide",
+   "album": ""
+  },
+  "san1": {
+   "court": "Wikipédia",
+   "titre": "Sanctus, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Sanctus",
+   "album": ""
+  },
+  "mar1": {
+   "court": "Wikipédia",
+   "titre": "Maracatu, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Maracatu",
+   "album": ""
+  },
+  "pat1": {
+   "court": "Wikipédia",
+   "titre": "Notre Père, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Notre_P%C3%A8re",
+   "album": ""
+  },
+  "tup2": {
+   "court": "Wiktionnaire (en)",
+   "titre": "Tupã et sa variante tupana (d’après le Wiktionnaire, en anglais)",
+   "url": "https://kaikki.org/dictionary/All%20languages%20combined/meaning/t/tu/tup%C3%A3.html",
+   "album": ""
+  },
+  "cho2": {
+   "court": "Classical Connect",
+   "titre": "Le Prélude op. 28 nº 20 (Classical Connect, en anglais)",
+   "url": "https://www.classicalconnect.com/Piano_Music/Chopin/Prelude/3072",
+   "album": ""
+  },
+  "cho3": {
+   "court": "Wikipédia (en)",
+   "titre": "Les préludes de Chopin, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Preludes_(Chopin)",
+   "album": ""
+  },
+  "pdm3": {
+   "court": "Wikipédia",
+   "titre": "Peine de mort, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Peine_de_mort",
+   "album": ""
+  },
+  "sha1": {
+   "court": "Wikipédia (en)",
+   "titre": "Shaman, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Shaman_(band)",
+   "album": ""
+  },
+  "tup1": {
+   "court": "Wikipédia (en)",
+   "titre": "Tupã, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Tup%C3%A3_(mythology)",
+   "album": ""
+  },
+  "luc3": {
+   "court": "la Bible",
+   "titre": "Évangile de Luc, chapitre 23 (TopBible)",
+   "url": "https://topbible.topchretien.com/luc.23.34/S21/",
+   "album": ""
+  },
+  "pdm1": {
+   "court": "Vie publique",
+   "titre": "La peine de mort dans le monde (Vie publique)",
+   "url": "https://www.vie-publique.fr/eclairage/19492-la-peine-de-mort-dans-le-monde",
+   "album": ""
+  },
+  "pdm2": {
+   "court": "Amnesty (2026)",
+   "titre": "La peine de mort en 2025, faits et chiffres (Amnesty International)",
+   "url": "https://www.amnesty.org/fr/latest/news/2026/05/death-penalty-in-2025-facts-and-figures/",
+   "album": ""
+  },
+  "mat1": {
+   "court": "Wikipédia (en)",
+   "titre": "Andre Matos, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Andre_Matos",
+   "album": ""
+  },
+  "cho1": {
+   "court": "Wikipédia (en)",
+   "titre": "Prélude op. 28 nº 20 de Chopin, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Prelude,_Op._28,_No._20_(Chopin)",
    "album": ""
   }
  },
