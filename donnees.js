@@ -117,6 +117,18 @@ const DATA={
   }
  },
  "albums": {
+  "omni2018": {
+   "titre": "ØMNI",
+   "artiste": "angra",
+   "annee": 2018,
+   "info": "Neuvième album studio",
+   "couleur": "#5fb0c9",
+   "texte": "« Omni » veut dire « tout » en latin. L’album raconte de petites histoires de science-fiction qui se passent toutes en même temps, à des époques différentes. En 2046, une intelligence artificielle permet aux humains d’aujourd’hui de parler avec ceux du futur. On croise des voyageurs du temps, des hommes des cavernes et des guerriers.",
+   "sources": [
+    "oman",
+    "omot"
+   ]
+  },
   "secretgarden": {
    "titre": "Secret Garden",
    "artiste": "angra",
@@ -1758,6 +1770,116 @@ const DATA={
     "https://fr.wikipedia.org/wiki/Atabaque"
    ],
    "texte": "Un grand tambour en bois qu’on frappe avec les mains. Au Brésil, il accompagne la capoeira et les cérémonies des religions afro-brésiliennes."
+  },
+  "caverne": {
+   "titre": "La caverne de Platon",
+   "genre": "Philosophie",
+   "info": "Platon · philosophe grec",
+   "mini": "Des prisonniers vivent enchaînés au fond d’une grotte. Ils ne voient que des ombres sur un mur et croient que c’est le monde réel. L’un d’eux sort, découvre la lumière et revient le raconter, mais personne ne le croit.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/All%C3%A9gorie_de_la_caverne"
+   ],
+   "texte": "Des prisonniers vivent enchaînés au fond d’une grotte. Ils ne voient que des ombres sur un mur et croient que c’est le monde réel. L’un d’eux sort, découvre la lumière et revient le raconter, mais personne ne le croit."
+  },
+  "bigbang": {
+   "titre": "Le Big Bang",
+   "genre": "Sciences",
+   "info": "Il y a environ 13,8 milliards d’années",
+   "mini": "Au début, l’Univers était très chaud et très serré. Il a grandi d’un coup, et il grandit encore aujourd’hui. C’est l’explication des scientifiques pour les débuts de l’Univers.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Big_Bang"
+   ],
+   "texte": "Au début, l’Univers était très chaud et très serré. Il a grandi d’un coup, et il grandit encore aujourd’hui. C’est l’explication des scientifiques pour les débuts de l’Univers."
+  },
+  "veuvenoire": {
+   "titre": "La veuve noire",
+   "genre": "Sciences",
+   "info": "Araignée venimeuse",
+   "mini": "Une araignée noire avec une tache rouge en forme de sablier. Sa piqûre fait très mal, mais elle tue rarement. Son nom vient d’une croyance : la femelle mangerait toujours le mâle. En vrai, c’est rare.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Veuve_noire"
+   ],
+   "texte": "Une araignée noire avec une tache rouge en forme de sablier. Sa piqûre fait très mal, mais elle tue rarement. Son nom vient d’une croyance : la femelle mangerait toujours le mâle. En vrai, c’est rare."
+  },
+  "rush": {
+   "titre": "Rush",
+   "genre": "Musique",
+   "info": "Groupe de rock canadien",
+   "mini": "Un trio de Toronto, connu pour ses musiciens très forts et ses morceaux compliqués. Geddy Lee est à la basse et au chant, Alex Lifeson à la guitare. Leur batteur célèbre, Neil Peart, est mort en 2020.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Rush_(groupe)"
+   ],
+   "texte": "Un trio de Toronto, connu pour ses musiciens très forts et ses morceaux compliqués. Geddy Lee est à la basse et au chant, Alex Lifeson à la guitare. Leur batteur célèbre, Neil Peart, est mort en 2020."
+  },
+  "matthieu24": {
+   "titre": "La fin du monde selon Matthieu",
+   "genre": "Textes sacrés",
+   "info": "Bible · Évangile de Matthieu, chapitre 24",
+   "mini": "Assis sur le mont des Oliviers, Jésus décrit la fin du monde à ses disciples. Le soleil devient noir, les étoiles tombent, et des anges rassemblent les élus au son de la trompette.",
+   "lire": [
+    "dans la Bible en ligne",
+    "https://www.bibleserver.com/LSG.BDS/Matthieu24"
+   ],
+   "texte": "Assis sur le mont des Oliviers, Jésus décrit la fin du monde à ses disciples. Le soleil devient noir, les étoiles tombent, et des anges rassemblent les élus au son de la trompette."
+  },
+  "swaggart": {
+   "titre": "Le sermon de Jimmy Swaggart",
+   "genre": "Personnes",
+   "info": "États-Unis · 1972",
+   "mini": "Jimmy Swaggart était un pasteur américain devenu une vedette de la télévision. En 1972, il sort un disque où il prêche. Son titre parle de missiles, de bombes atomiques et du retour de Jésus.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Jimmy_Swaggart"
+   ],
+   "texte": "Jimmy Swaggart était un pasteur américain devenu une vedette de la télévision. En 1972, il sort un disque où il prêche. Son titre parle de missiles, de bombes atomiques et du retour de Jésus."
+  },
+  "premierepierre": {
+   "titre": "La première pierre",
+   "genre": "Textes sacrés",
+   "info": "Bible · Évangile de Jean, chapitre 8",
+   "mini": "On amène à Jésus une femme infidèle, qu’on veut tuer à coups de pierres. Il répond que celui qui n’a jamais rien fait de mal peut lancer la première. Tout le monde s’en va.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/J%C3%A9sus_et_la_femme_adult%C3%A8re"
+   ],
+   "texte": "On amène à Jésus une femme infidèle, qu’on veut tuer à coups de pierres. Il répond que celui qui n’a jamais rien fait de mal peut lancer la première. Tout le monde s’en va."
+  },
+  "pasdegeant": {
+   "titre": "Le premier pas sur la Lune",
+   "genre": "Événements",
+   "info": "Apollo 11 · juillet 1969",
+   "mini": "L’Américain Neil Armstrong est le premier humain à marcher sur la Lune. Il dit alors que c’est un petit pas pour un homme, mais un bond de géant pour l’humanité.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Neil_Armstrong"
+   ],
+   "texte": "L’Américain Neil Armstrong est le premier humain à marcher sur la Lune. Il dit alors que c’est un petit pas pour un homme, mais un bond de géant pour l’humanité."
+  },
+  "etoilesneutrons": {
+   "titre": "Les étoiles à neutrons",
+   "genre": "Sciences",
+   "info": "Restes d’étoiles géantes",
+   "mini": "Ce qui reste quand une étoile géante explose : une boule grande comme une ville, mais plus lourde que le Soleil. En août 2017, des scientifiques ont capté pour la première fois le signal de deux étoiles à neutrons qui se percutaient.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/%C3%89toile_%C3%A0_neutrons"
+   ],
+   "texte": "Ce qui reste quand une étoile géante explose : une boule grande comme une ville, mais plus lourde que le Soleil. En août 2017, des scientifiques ont capté pour la première fois le signal de deux étoiles à neutrons qui se percutaient."
+  },
+  "jericho": {
+   "titre": "Les murs de Jéricho",
+   "genre": "Textes sacrés",
+   "info": "Bible · Livre de Josué, chapitre 6",
+   "mini": "Pendant sept jours, le peuple de Josué fait le tour de la ville de Jéricho. Le dernier jour, ils en font sept fois le tour, les prêtres sonnent de la trompette, tout le monde crie, et les murs s’écroulent. Pour beaucoup d’historiens, c’est une légende.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Bataille_de_J%C3%A9richo"
+   ],
+   "texte": "Pendant sept jours, le peuple de Josué fait le tour de la ville de Jéricho. Le dernier jour, ils en font sept fois le tour, les prêtres sonnent de la trompette, tout le monde crie, et les murs s’écroulent. Pour beaucoup d’historiens, c’est une légende."
   }
  },
  "elements": {
@@ -2637,9 +2759,418 @@ const DATA={
    "groupe": "Musique",
    "role": "Le son du début",
    "reference": "atabaque"
+  },
+  "omcav": {
+   "nom": "La caverne de Platon",
+   "type": "récit d’un philosophe",
+   "groupe": "Texte",
+   "role": "L’homme des cavernes qui s’éveille",
+   "reference": "caverne"
+  },
+  "ombig": {
+   "nom": "Le Big Bang",
+   "type": "début de l’Univers",
+   "groupe": "Science",
+   "role": "Entre le tout et le rien",
+   "reference": "bigbang"
+  },
+  "omveu": {
+   "nom": "La veuve noire",
+   "type": "araignée",
+   "groupe": "Science",
+   "role": "L’image des réseaux sociaux",
+   "reference": "veuvenoire"
+  },
+  "omrus": {
+   "nom": "Rush",
+   "type": "groupe de rock",
+   "groupe": "Musique",
+   "role": "La basse et la batterie",
+   "reference": "rush"
+  },
+  "ommat": {
+   "nom": "La fin du monde selon Matthieu",
+   "type": "passage de la Bible",
+   "groupe": "Texte",
+   "role": "Les anges et la trompette",
+   "reference": "matthieu24"
+  },
+  "omswa": {
+   "nom": "Le sermon de Jimmy Swaggart",
+   "type": "disque d’un pasteur",
+   "groupe": "Croyance",
+   "role": "La voix de la fin",
+   "reference": "swaggart"
+  },
+  "ompie": {
+   "nom": "La première pierre",
+   "type": "histoire de la Bible",
+   "groupe": "Texte",
+   "role": "Le passage en portugais",
+   "reference": "premierepierre"
+  },
+  "ompas": {
+   "nom": "Le premier pas sur la Lune",
+   "type": "événement",
+   "groupe": "Événement",
+   "role": "Le bond de géant",
+   "reference": "pasdegeant"
+  },
+  "omneu": {
+   "nom": "Les étoiles à neutrons",
+   "type": "science",
+   "groupe": "Science",
+   "role": "L’explosion dans le ciel",
+   "reference": "etoilesneutrons"
+  },
+  "omjer": {
+   "nom": "Les murs de Jéricho",
+   "type": "histoire de la Bible",
+   "groupe": "Texte",
+   "role": "Les trompettes et les murs",
+   "reference": "jericho"
   }
  },
  "chansons": [
+  {
+   "id": "light-of-transcendence",
+   "titre": "Light of Transcendence",
+   "album": "omni2018",
+   "no": 1,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "4:36",
+   "bref": "Faire confiance à l’univers",
+   "texte": "Le monde que l’on voit serait fabriqué par notre esprit. Nos soucis sont des illusions qui nous empêchent de renaître. Il faut se détendre et faire confiance à l’univers.",
+   "video": "B-FfcCUBdTc",
+   "video_type": "clip",
+   "liens": [],
+   "sources": [
+    "omwh",
+    "omlc",
+    "om1"
+   ]
+  },
+  {
+   "id": "travelers-of-time",
+   "titre": "Travelers of Time",
+   "album": "omni2018",
+   "no": 2,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "4:27",
+   "bref": "Un guide venu du futur",
+   "texte": "Un guide venu du futur emmène quelqu’un à travers les époques. Les voyageurs du temps portent un message qui peut sauver l’humanité. Le début rappelle la musique du Nordeste, une région du Brésil.",
+   "video": "TBV56Ky_LKo",
+   "video_type": "video",
+   "liens": [
+    {
+     "element": "fwlum",
+     "statut": "n",
+     "note": "Les voyageurs disent qu’ils vont plus vite que la lumière. C’est ainsi qu’ils passent d’une époque à l’autre.",
+     "sources": [
+      "om2",
+      "lum1"
+     ]
+    }
+   ],
+   "sources": [
+    "oman",
+    "omla",
+    "om2"
+   ]
+  },
+  {
+   "id": "black-widows-web",
+   "titre": "Black Widow’s Web",
+   "album": "omni2018",
+   "no": 3,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "5:49",
+   "bref": "Le piège des réseaux sociaux",
+   "texte": "Une araignée tisse sa toile et attend. Pour Bittencourt, c’est une image des réseaux sociaux. La Brésilienne Sandy fait la voix douce, la Canadienne Alissa White-Gluz la voix féroce.",
+   "video": "4AFW_hcveQ4",
+   "video_type": "clip",
+   "liens": [
+    {
+     "element": "omveu",
+     "statut": "g",
+     "note": "Bittencourt explique que l’araignée représente les réseaux sociaux : on y livre sa vie et on publie sans arrêt en attendant des « j’aime ».",
+     "sources": [
+      "omot",
+      "veu1"
+     ]
+    }
+   ],
+   "sources": [
+    "omot",
+    "omsa"
+   ]
+  },
+  {
+   "id": "insania",
+   "titre": "Insania",
+   "album": "omni2018",
+   "no": 4,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "5:31",
+   "bref": "La porte sans retour",
+   "texte": "Un homme ordinaire passe une porte étrange. La réalité se déchire autour de lui et il ne peut plus revenir. La chanson parle de la limite entre la raison et la folie.",
+   "video": "z9AhILzH0oY",
+   "video_type": "clip",
+   "liens": [
+    {
+     "element": "omrus",
+     "statut": "s",
+     "ok": "Confirmé par le groupe",
+     "note": "Le batteur Bruno Valverde explique que la basse et la batterie rendent hommage à Rush.",
+     "sources": [
+      "omon",
+      "omla",
+      "rus1"
+     ]
+    }
+   ],
+   "sources": [
+    "om4"
+   ]
+  },
+  {
+   "id": "the-bottom-of-my-soul",
+   "titre": "The Bottom of My Soul",
+   "album": "omni2018",
+   "no": 5,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "4:19",
+   "bref": "Toucher le fond, puis se relever",
+   "texte": "C’est Rafael Bittencourt qui chante cette chanson très personnelle. Il y raconte un moment où il allait très mal. Il explique que c’est de là qu’il s’est reconstruit.",
+   "video": "xj8pQDo9Wg0",
+   "video_type": "concert",
+   "liens": [],
+   "sources": [
+    "omla",
+    "omon",
+    "om5"
+   ]
+  },
+  {
+   "id": "war-horns",
+   "titre": "War Horns",
+   "album": "omni2018",
+   "no": 6,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "4:43",
+   "bref": "La fin du monde approche",
+   "texte": "Les cors de guerre sonnent et la fin du monde arrive. La chanson cite deux passages de la Bible, un au début et un à la fin. L’ancien guitariste d’Angra, Kiko Loureiro, revient jouer le solo.",
+   "video": "Dgor7ZuG9nU",
+   "video_type": "clip",
+   "liens": [
+    {
+     "element": "tsapo",
+     "statut": "n",
+     "ok": "Cité dans la chanson",
+     "note": "Le début cite un verset de ce livre, où une femme apparaît dans le ciel, habillée de soleil, avec la lune sous ses pieds.",
+     "sources": [
+      "omon",
+      "om6"
+     ]
+    },
+    {
+     "element": "ommat",
+     "statut": "n",
+     "ok": "Cité dans la chanson",
+     "note": "La fin cite ce passage : le soleil et la lune s’éteignent, les étoiles tombent et Jésus apparaît dans les nuages.",
+     "sources": [
+      "omon",
+      "om6",
+      "mat24"
+     ]
+    },
+    {
+     "element": "omswa",
+     "statut": "n",
+     "ok": "On l’entend dans la chanson",
+     "note": "À la toute fin, une phrase parle de missiles, de bombes atomiques et du retour de Jésus. Elle vient de ce sermon.",
+     "sources": [
+      "omrc",
+      "swd1",
+      "swd2"
+     ]
+    }
+   ],
+   "sources": [
+    "om6"
+   ]
+  },
+  {
+   "id": "caveman",
+   "titre": "Caveman",
+   "album": "omni2018",
+   "no": 7,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "5:53",
+   "bref": "Le réveil de la pensée",
+   "texte": "Bittencourt y raconte le moment où les humains se sont mis à penser. Un homme des cavernes brise ses chaînes et marche vers la lumière. Un passage est chanté en portugais, sur des percussions du Nordeste, au Brésil.",
+   "video": "LH7HjokrHOo",
+   "video_type": "concert",
+   "liens": [
+    {
+     "element": "omcav",
+     "statut": "m",
+     "ok": "Relevé par un critique",
+     "note": "Comme chez Platon, il y a une grotte, des prisonniers, des chaînes et des ombres qu’on prend pour de vraies choses.",
+     "sources": [
+      "omwh",
+      "om7",
+      "cav1"
+     ]
+    },
+    {
+     "element": "ompas",
+     "statut": "t",
+     "note": "La chanson reprend les mots d’Armstrong sur le bond de géant de l’humanité. Ici, on peut y voir la sortie de la grotte.",
+     "sources": [
+      "om7",
+      "arm69"
+     ]
+    },
+    {
+     "element": "ompie",
+     "statut": "t",
+     "note": "Le passage en portugais invite à lancer la première pierre. L’expression vient de cette histoire de la Bible.",
+     "sources": [
+      "om7",
+      "pie1"
+     ]
+    }
+   ],
+   "sources": [
+    "omcv",
+    "omla",
+    "om7"
+   ]
+  },
+  {
+   "id": "magic-mirror",
+   "titre": "Magic Mirror",
+   "album": "omni2018",
+   "no": 8,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "6:58",
+   "bref": "Ce que l’autre montre de nous",
+   "texte": "Ce qui nous énerve chez les autres se trouve souvent en nous. La chanson propose de regarder par les yeux de son adversaire pour se comprendre. Dans le clip, deux vraies combattantes s’affrontent.",
+   "video": "0RvRRZeMNWc",
+   "video_type": "clip",
+   "liens": [
+    {
+     "element": "hppro",
+     "statut": "m",
+     "ok": "Relevé par un critique",
+     "note": "Il faut être à la fois le chasseur et la proie, dit la chanson. C’est proche de ce proverbe. Un critique y voit un clin d’œil à Hunters and Prey, un disque d’Angra de 2002. Un autre hésite.",
+     "sources": [
+      "omwh",
+      "omsp",
+      "om8"
+     ]
+    }
+   ],
+   "sources": [
+    "ommc",
+    "omon",
+    "om8"
+   ]
+  },
+  {
+   "id": "always-more",
+   "titre": "Always More",
+   "album": "omni2018",
+   "no": 9,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "4:43",
+   "bref": "Toujours plus à apprendre",
+   "texte": "Il reste toujours plus à apprendre, à ressentir et à aimer. Pour Bittencourt, la chanson rappelle qu’on contrôle peu de choses dans la vie. Il l’avait écrite à l’époque de l’album Secret Garden.",
+   "video": null,
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "omla",
+    "omon",
+    "om9"
+   ],
+   "recherche": "Angra Always More"
+  },
+  {
+   "id": "omni-silence-inside",
+   "titre": "ØMNI – Silence Inside",
+   "album": "omni2018",
+   "no": 10,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "8:31",
+   "bref": "Le silence au fond de soi",
+   "texte": "Au fond de nous, il y a un silence qui échappe au temps. La vie est fragile, mais elle continue, portée par l’amour. À la fin, les trompettes sonnent, les murs tombent et tout recommence.",
+   "video": "FsBm2Yv5JM8",
+   "video_type": "concert",
+   "liens": [
+    {
+     "element": "omneu",
+     "statut": "n",
+     "note": "Dans la chanson, des étoiles à neutrons se percutent et explosent dans le ciel. L’album est sorti six mois après la première collision captée par les scientifiques, mais le groupe ne dit pas si c’est lié.",
+     "sources": [
+      "om10",
+      "neu1",
+      "neu2"
+     ]
+    },
+    {
+     "element": "omjer",
+     "statut": "m",
+     "note": "Des trompettes qui sonnent et des murs qui tombent : cela fait penser à Jéricho, même si la chanson ne dit pas ce nom.",
+     "sources": [
+      "om10",
+      "jeri1"
+     ]
+    },
+    {
+     "element": "hpbai",
+     "statut": "s",
+     "ok": "Confirmé par le groupe",
+     "note": "Le batteur Bruno Valverde dit que le début mélange une musique espagnole, du baião et des rythmes latins.",
+     "sources": [
+      "omon"
+     ]
+    }
+   ],
+   "sources": [
+    "om10"
+   ]
+  },
+  {
+   "id": "omni-infinite-nothing",
+   "titre": "ØMNI – Infinite Nothing",
+   "album": "omni2018",
+   "no": 11,
+   "paroles": "Instrumental",
+   "duree": "5:14",
+   "bref": "L’adieu",
+   "texte": "Un morceau sans paroles, joué comme une musique de film. Il reprend des mélodies de l’album, dont celle de Black Widow’s Web, et ferme l’album comme un au revoir.",
+   "video": null,
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "ombig",
+     "statut": "a",
+     "note": "Bittencourt explique que le passage entre le tout et le rien crée le mouvement, l’Univers et le Big Bang. C’est l’idée de tout l’album. Ce titre, « le rien infini », y fait penser.",
+     "sources": [
+      "omot",
+      "big1"
+     ]
+    }
+   ],
+   "sources": [
+    "omwh",
+    "omla"
+   ],
+   "no_paroles": 1,
+   "recherche": "Angra Omni Infinite Nothing"
+  },
   {
    "id": "newborn-me",
    "titre": "Newborn Me",
@@ -8686,6 +9217,204 @@ const DATA={
    "court": "Wikipédia",
    "titre": "Atabaque, Wikipédia",
    "url": "https://fr.wikipedia.org/wiki/Atabaque",
+   "album": ""
+  },
+  "oman": {
+   "court": "annonce (2017)",
+   "titre": "L’histoire de l’album racontée à son annonce (Blabbermouth, 2017, en anglais)",
+   "url": "https://blabbermouth.net/news/angra-to-release-omni-album-in-february-listen-to-travelers-of-time-song",
+   "album": "omni2018"
+  },
+  "omen": {
+   "court": "Wikipédia (en)",
+   "titre": "L’album ØMNI, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/%C3%98MNI",
+   "album": "omni2018"
+  },
+  "omot": {
+   "court": "Bittencourt (2018)",
+   "titre": "Rafael Bittencourt sur l’album (O Tempo, 2018, en portugais)",
+   "url": "https://www.otempo.com.br/entretenimento/magazine/as-brasilidades-do-angra-1.1577053",
+   "album": "omni2018"
+  },
+  "omla": {
+   "court": "présentation (2018)",
+   "titre": "Le groupe présente chaque chanson (Ligado à Música, 2018, en portugais)",
+   "url": "https://ligadoamusica.com.br/angra-revela-curiosidades-sobre-o-novo-album-omni/",
+   "album": "omni2018"
+  },
+  "omon": {
+   "court": "soirée d’écoute (2018)",
+   "titre": "Le groupe commente l’album devant ses fans (Onstage, 2018, en portugais)",
+   "url": "https://onstage.mus.br/website/angra-listening-session-omni-cafe-piu-piu-100218/",
+   "album": "omni2018"
+  },
+  "omwh": {
+   "court": "Whiplash (2018)",
+   "titre": "Critique de l’album, chanson par chanson (Whiplash, 2018, en portugais)",
+   "url": "https://whiplash.net/materias/cds/278233-angra.html",
+   "album": "omni2018"
+  },
+  "omrc": {
+   "court": "Roadie Crew (2018)",
+   "titre": "Rafael Bittencourt et Felipe Andreoli sur l’album (Roadie Crew, 2018, en portugais)",
+   "url": "https://roadiecrew.com/angra-multiverso-de-criatividade/",
+   "album": "omni2018"
+  },
+  "omcv": {
+   "court": "Bittencourt (2021)",
+   "titre": "Rafael Bittencourt sur Caveman (Whiplash, 2021, en portugais)",
+   "url": "https://whiplash.net/materias/news_734/328525-angra.html",
+   "album": "omni2018"
+  },
+  "omsa": {
+   "court": "Sandy (2018)",
+   "titre": "Sandy sur la chanson et sur les réseaux sociaux (Whiplash, 2018, en portugais)",
+   "url": "https://whiplash.net/materias/news_770/278423-angra.html",
+   "album": "omni2018"
+  },
+  "omlc": {
+   "court": "Blabbermouth (2018)",
+   "titre": "Le clip de Light of Transcendence (Blabbermouth, 2018, en anglais)",
+   "url": "https://blabbermouth.net/news/angra-light-of-transcendence-video-released",
+   "album": "omni2018"
+  },
+  "ommc": {
+   "court": "Blabbermouth (2019)",
+   "titre": "Le clip de Magic Mirror (Blabbermouth, 2019, en anglais)",
+   "url": "https://blabbermouth.net/news/video-premiere-angras-magic-mirror",
+   "album": "omni2018"
+  },
+  "omsp": {
+   "court": "Sonic Perspectives (2018)",
+   "titre": "Critique de l’album (Sonic Perspectives, 2018, en anglais)",
+   "url": "https://www.sonicperspectives.com/album-reviews/angra-omni/",
+   "album": "omni2018"
+  },
+  "om1": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Light of Transcendence (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/angra-light-of-transcendence-180934",
+   "album": "omni2018"
+  },
+  "om2": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Travelers of Time (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/angra-travelers-of-time-178686",
+   "album": "omni2018"
+  },
+  "om4": {
+   "court": "paroles",
+   "titre": "Transcription des paroles d’Insania (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/angra-insania-180936",
+   "album": "omni2018"
+  },
+  "om5": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de The Bottom of My Soul (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/angra-the-bottom-of-my-soul-180937",
+   "album": "omni2018"
+  },
+  "om6": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de War Horns (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/angra-war-horns-180938",
+   "album": "omni2018"
+  },
+  "om7": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Caveman (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/angra-caveman-180939",
+   "album": "omni2018"
+  },
+  "om8": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Magic Mirror (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/angra-magic-mirror-180940",
+   "album": "omni2018"
+  },
+  "om9": {
+   "court": "paroles",
+   "titre": "Transcription des paroles d’Always More (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/angra-always-more-180941",
+   "album": "omni2018"
+  },
+  "om10": {
+   "court": "paroles",
+   "titre": "Transcription des paroles d’ØMNI – Silence Inside (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/angra-%C3%98mni-silence-inside-180942",
+   "album": "omni2018"
+  },
+  "swd1": {
+   "court": "Discogs",
+   "titre": "Le disque du sermon de 1972 (Discogs, en anglais)",
+   "url": "https://www.discogs.com/release/2795514-Evangelist-Jimmy-Swaggart-Flying-Missiles-Atomic-Bombs-And-The-Second-Coming-Of-Jesus-Christ",
+   "album": "omni2018"
+  },
+  "swd2": {
+   "court": "Wikipédia (en)",
+   "titre": "Jimmy Swaggart, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Jimmy_Swaggart",
+   "album": ""
+  },
+  "cav1": {
+   "court": "Wikipédia",
+   "titre": "Allégorie de la caverne, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/All%C3%A9gorie_de_la_caverne",
+   "album": ""
+  },
+  "big1": {
+   "court": "Wikipédia",
+   "titre": "Big Bang, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Big_Bang",
+   "album": ""
+  },
+  "veu1": {
+   "court": "Wikipédia",
+   "titre": "Veuve noire, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Veuve_noire",
+   "album": ""
+  },
+  "rus1": {
+   "court": "Wikipédia",
+   "titre": "Rush, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Rush_(groupe)",
+   "album": ""
+  },
+  "mat24": {
+   "court": "le texte",
+   "titre": "Évangile selon Matthieu, chapitre 24, traductions françaises",
+   "url": "https://www.bibleserver.com/LSG.BDS/Matthieu24",
+   "album": ""
+  },
+  "pie1": {
+   "court": "Wikipédia",
+   "titre": "Jésus et la femme adultère, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/J%C3%A9sus_et_la_femme_adult%C3%A8re",
+   "album": ""
+  },
+  "arm69": {
+   "court": "Wikipédia",
+   "titre": "Neil Armstrong, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Neil_Armstrong",
+   "album": ""
+  },
+  "neu1": {
+   "court": "Wikipédia",
+   "titre": "Étoile à neutrons, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/%C3%89toile_%C3%A0_neutrons",
+   "album": ""
+  },
+  "neu2": {
+   "court": "Wikipédia",
+   "titre": "GW170817, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/GW170817",
+   "album": ""
+  },
+  "jeri1": {
+   "court": "Wikipédia",
+   "titre": "Bataille de Jéricho, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_de_J%C3%A9richo",
    "album": ""
   }
  },

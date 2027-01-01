@@ -1,5 +1,77 @@
 // Images libres (Wikimedia Commons)
 const IMAGES={
+ "caverne": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Platon_Cave_Sanraedam_1604.jpg/960px-Platon_Cave_Sanraedam_1604.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Platon_Cave_Sanraedam_1604.jpg",
+  "leg": "La caverne de Platon, sur une gravure de 1604",
+  "par": "Jan Saenredam, d’après Cornelis van Haarlem",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "bigbang": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/CMB_Timeline300_no_WMAP.jpg/960px-CMB_Timeline300_no_WMAP.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:CMB_Timeline300_no_WMAP.jpg",
+  "leg": "L’Univers qui grandit, du Big Bang (à gauche) à aujourd’hui",
+  "par": "NASA/WMAP Science Team",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "veuvenoire": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Black_widow_spider_9854_lores.jpg/960px-Black_widow_spider_9854_lores.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Black_widow_spider_9854_lores.jpg",
+  "leg": "Une veuve noire tisse sa toile, aux États-Unis",
+  "par": "James Gathany",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "matthieu24": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/The_Inspiration_of_Saint_Matthew-Caravaggio_%281602%29.jpg/960px-The_Inspiration_of_Saint_Matthew-Caravaggio_%281602%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Inspiration_of_Saint_Matthew-Caravaggio_(1602).jpg",
+  "leg": "Un ange dicte son livre à Matthieu, peint en 1602",
+  "par": "Le Caravage",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "swaggart": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Jimmy_Swaggart_Ministries_Headquarters.jpg/960px-Jimmy_Swaggart_Ministries_Headquarters.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jimmy_Swaggart_Ministries_Headquarters.jpg",
+  "leg": "Le siège de son Église, à Baton Rouge, en Louisiane",
+  "par": "Paul Lowry",
+  "lic": "CC BY 2.0",
+  "licurl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "premierepierre": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Pieter_Bruegel_%28I%29_-_Christ_and_the_woman_taken_in_adultery.jpg/960px-Pieter_Bruegel_%28I%29_-_Christ_and_the_woman_taken_in_adultery.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_(I)_-_Christ_and_the_woman_taken_in_adultery.jpg",
+  "leg": "Jésus écrit sur le sol devant la femme accusée",
+  "par": "Pieter Bruegel l’Ancien",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "pasdegeant": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Apollo_11_bootprint.jpg/960px-Apollo_11_bootprint.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Apollo_11_bootprint.jpg",
+  "leg": "Une empreinte de Buzz Aldrin, le deuxième homme sur la Lune",
+  "par": "NASA",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "etoilesneutrons": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Eso1733v_Cataclysmic_collision.jpg/960px-Eso1733v_Cataclysmic_collision.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Eso1733v_Cataclysmic_collision.jpg",
+  "leg": "Deux étoiles à neutrons se percutent (dessin d’artiste)",
+  "par": "NSF/LIGO/Sonoma State University/A. Simonnet",
+  "lic": "CC BY 4.0",
+  "licurl": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "jericho": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Jean_Fouquet._La_Prise_de_J%C3%A9richo_par_Josu%C3%A9_%28enluminure%2C_d%C3%A9tails%29.jpg/960px-Jean_Fouquet._La_Prise_de_J%C3%A9richo_par_Josu%C3%A9_%28enluminure%2C_d%C3%A9tails%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jean_Fouquet._La_Prise_de_J%C3%A9richo_par_Josu%C3%A9_(enluminure,_d%C3%A9tails).jpg",
+  "leg": "Les murs de Jéricho s’écroulent, peints au 15e siècle",
+  "par": "Jean Fouquet",
+  "lic": "domaine public",
+  "licurl": ""
+ },
  "synchronicite": {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Goldgl%C3%A4nzender_Rosenk%C3%A4fer_%28Cetonia_aurata%29-20080817-RM-165332.jpg/960px-Goldgl%C3%A4nzender_Rosenk%C3%A4fer_%28Cetonia_aurata%29-20080817-RM-165332.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Goldgl%C3%A4nzender_Rosenk%C3%A4fer_%28Cetonia_aurata%29-20080817-RM-165332.jpg",
@@ -643,6 +715,11 @@ const IMAGES={
 };
 // Vidéo officielle de l’album et image de la référence principale
 const YT={
+ "omni2018": [
+  "B-FfcCUBdTc?playlist=TBV56Ky_LKo,4AFW_hcveQ4,z9AhILzH0oY,Dgor7ZuG9nU,0RvRRZeMNWc",
+  "etoilesneutrons",
+  "Des chansons de l’album, en version officielle."
+ ],
  "secretgarden": [
   "0wIqIRK5ynM?playlist=4VIteJzGCr8,yp1vXOiKVgk,s99o09I7jNs,-SHcPw4Rfjo,X3SHwWc4_0Q,OAcojr7WZ0o,362XpqvJiUQ,SOK5jxj0MT8,bpvkkQXyt-c",
   "synchronicite",
