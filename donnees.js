@@ -4531,7 +4531,7 @@ const DATA={
    "texte": "Superman vient d’une autre planète. Il vit à Metropolis, où il se fait passer pour un journaliste timide, Clark Kent, et il sauve les gens grâce à ses pouvoirs.",
    "lire": [
     "sur Wikipédia",
-    "https://fr.wikipedia.org/wiki/Superman_(film,_1978)"
+    "https://fr.wikipedia.org/wiki/Superman_(film)"
    ]
   }
  },
