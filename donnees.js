@@ -4529,8 +4529,8 @@ const DATA={
    "duree": "9:29",
    "bref": "Le succès à tout prix",
    "texte": "L’Épouvantail sent que le temps lui manque et que la folie approche. Il veut créer de la beauté et une musique qui dure. Deux voix se disputent son attention. Jørn Lande, la voix de Méphistophélès, est la tentation. Russell Allen, la voix de l’inspiration, lui rappelle ses buts de départ et l’avertit : ses vœux pourraient se réaliser.",
-   "video": "tFcRkTYm9NM",
-   "video_type": "fan",
+   "video": "vOyVAkMQ5oQ",
+   "video_type": "piste",
    "liens": [
     {
      "element": "btsouf",
@@ -4566,8 +4566,8 @@ const DATA={
    "duree": "4:44",
    "bref": "La rupture avec le maître",
    "texte": "La gloire passe vite, et l’Épouvantail se sent enfermé. Il ne supporte plus qu’on lui fasse la morale. Il annonce qu’il change de camp et fait ses adieux. Michael Kiske, la voix de son mentor, chante avec lui. Ceux qui vivent dans ces terres désolées ferment les yeux pour ne rien voir.",
-   "video": "JRmfjBDKCpE",
-   "video_type": "fan",
+   "video": "GDfUfdSfOvM",
+   "video_type": "piste",
    "liens": [
     {
      "element": "btfran",
@@ -4595,8 +4595,8 @@ const DATA={
    "duree": "5:03",
    "bref": "La rage",
    "texte": "Tim « Ripper » Owens chante la rage de l’Épouvantail, furieux que son mentor le désapprouve. Aveuglé par la colère, il se croit presque au paradis et se donne raison. On mène quelqu’un à l’échafaud, et la chanson dit de détourner les yeux.",
-   "video": "ka3YpRHBrCg",
-   "video_type": "fan",
+   "video": "EFkqqOpgw0g",
+   "video_type": "piste",
    "liens": [
     {
      "element": "btjust",
@@ -4641,8 +4641,8 @@ const DATA={
    "duree": "6:08",
    "bref": "Fermer les yeux",
    "texte": "Seul dans une pièce vide, l’Épouvantail a l’impression que les murs le regardent. Il a froid et il a perdu ses rêves. Il compte sur le vin pour ne plus penser. Andre Matos est la voix qui lui dit de fermer les yeux, pour ne pas avoir à se regarder en face.",
-   "video": "lk2hxl_GZBY",
-   "video_type": "fan",
+   "video": "zoaz3_uYYKk",
+   "video_type": "piste",
    "liens": [
     {
      "element": "btaced",
@@ -4679,8 +4679,8 @@ const DATA={
    "duree": "8:43",
    "bref": "Impossible de s’arrêter",
    "texte": "L’Épouvantail a donné son âme pour la gloire, et il n’est même pas sûr de le regretter. Il s’accroche à un train fou qui ne fera pas demi-tour. Trois voix l’entourent : Jørn Lande, la tentation, Michael Kiske, le mentor, et Bob Catley, la voix de sa conscience. On le prévient : il danse sur la glace, et elle va casser.",
-   "video": "gBQf1sLwrrE",
-   "video_type": "fan",
+   "video": "-cssN0hBxh4",
+   "video_type": "piste",
    "liens": [
     {
      "element": "btfaus",
@@ -4735,8 +4735,8 @@ const DATA={
    "duree": "4:03",
    "bref": "On m’observe",
    "texte": "L’Épouvantail se regarde dans le miroir et se sent perdu. Il a l’impression que des yeux l’observent partout. Une voix se présente comme la réponse à sa douleur, et à la fois comme la raison et le vice. Jørn Lande, la voix de Méphistophélès, chante avec lui. Celui qui n’en peut plus finit par tomber de haut.",
-   "video": "hNhx4fWzpIA",
-   "video_type": "fan",
+   "video": "zsqK9ATDCj0",
+   "video_type": "piste",
    "liens": [
     {
      "element": "btange",
@@ -4763,8 +4763,8 @@ const DATA={
    "duree": "5:05",
    "bref": "L’attente",
    "texte": "Les jours de l’Épouvantail se ressemblent tous. Il ne choisit ni le diable ni le salut, et il attend que quelqu’un décide à sa place. Une voix le pousse à sortir de cette vie vide. Jørn Lande, la voix de Méphistophélès, chante avec lui. À force d’attendre, « pour toujours » paraît bien long.",
-   "video": "MJLjuJJSDvE",
-   "video_type": "fan",
+   "video": "TkDyIfNjS0k",
+   "video_type": "piste",
    "liens": [],
    "sources": [
     "bt8",
@@ -4781,8 +4781,8 @@ const DATA={
    "duree": "4:39",
    "bref": "La colère qui protège",
    "texte": "Ici, c’est la colère qui parle à l’Épouvantail, avec la voix de Ralf Zdiarstek. Elle dit qu’elle vit en lui depuis toujours et qu’elle va le libérer. Elle l’abrite sous ses ailes, mais elle avoue qu’elle est aussi un poison dans ses veines.",
-   "video": "aF1UVWtfvFQ",
-   "video_type": "fan",
+   "video": "7A1wii1_qDE",
+   "video_type": "piste",
    "liens": [
     {
      "element": "bttemp",
@@ -4809,8 +4809,8 @@ const DATA={
    "duree": "3:58",
    "bref": "Tout ne fait qu’un",
    "texte": "L’Épouvantail pense à l’infini, mais il doit encore remonter sur scène, soir après soir. Russell Allen, la voix de l’inspiration, chante avec lui. Il se dit que l’amour et la haine, le plaisir et la douleur sont une seule et même chose. Mourir serait juste passer d’un état de la matière à un autre.",
-   "video": "bH8UqTMb2vU",
-   "video_type": "fan",
+   "video": "pMp42xmaBSU",
+   "video_type": "piste",
    "liens": [
     {
      "element": "btkyba",
@@ -4838,8 +4838,8 @@ const DATA={
    "duree": "4:12",
    "bref": "Au bord du vide",
    "texte": "Seul au bout de la route, l’Épouvantail n’avait pas prévu d’aller si loin. Il ne veut ni gloire ni pitié. Il se tient au bord du vide, avec l’alcool pour seule compagnie. Il regrette des mots qui n’ont jamais été dits. Le premier disque s’arrête là, et la suite est sur Angel of Babylon.",
-   "video": "pQa9DDbHcnU",
-   "video_type": "fan",
+   "video": "SmxVdmlasI8",
+   "video_type": "piste",
    "liens": [],
    "sources": [
     "bt11",
@@ -4937,8 +4937,8 @@ const DATA={
    "duree": "6:08",
    "bref": "La musique comme abri",
    "texte": "L’Épouvantail découvre ce qui le rend heureux : les sons. Même par une nuit froide, il n’a plus peur et il suit une musique qui le protège, comme un abri contre la pluie. Deux voix l’encouragent : son mentor, chanté par Michael Kiske, et sa bonne conscience, chantée par Bob Catley.",
-   "video": "kSvikFvKY1I",
-   "video_type": "fan",
+   "video": "8BLR2onLBko",
+   "video_type": "piste",
    "liens": [
     {
      "element": "bsneff",
@@ -5001,8 +5001,8 @@ const DATA={
    "duree": "4:55",
    "bref": "Un amour qui fait mal",
    "texte": "Une ballade avec Amanda Somerville, la voix de la femme que l’Épouvantail aime, et Michael Kiske, son mentor. Un amour qui fait aussi mal, est-ce vraiment de l’amour ? La fin donne un conseil : accepter la douleur pour guérir, et en faire une chanson.",
-   "video": "u9ULkQw9htQ",
-   "video_type": "fan",
+   "video": "2Dsw2mOq-aM",
+   "video_type": "piste",
    "liens": [],
    "sources": [
     "bs5",
@@ -5047,8 +5047,8 @@ const DATA={
    "duree": "6:20",
    "bref": "Le marchand de rêves",
    "texte": "Ici, c’est le Maître des jouets qui parle. Il est chanté par Alice Cooper. Dans l’histoire de l’Épouvantail, c’est un homme d’affaires qui vend du rêve aux malheureux. Il promet la joie et de quoi ne plus sentir la douleur. En réalité, il se moque des foules, qui attendent un héros et qui suivent sans réfléchir.",
-   "video": "kJhJaayK3Jk",
-   "video_type": "fan",
+   "video": "drOpkpqQqQI",
+   "video_type": "piste",
    "liens": [
     {
      "element": "bsrock",
@@ -5095,8 +5095,8 @@ const DATA={
    "duree": "4:41",
    "bref": "La gloire et la vengeance",
    "texte": "L’Épouvantail est devenu une vedette. Le monde entier crie son nom, sauf la femme qui ne l’a pas aimé. Il ne lui pardonne pas : il veut hanter ses nuits et assombrir sa vie. Il se présente comme le diable dans le clocher, que tout le monde doit admirer. Jørn Lande, la voix de Méphistophélès, chante avec lui.",
-   "video": "bzrB8pI7484",
-   "video_type": "fan",
+   "video": "muW3LMS0vkQ",
+   "video_type": "piste",
    "liens": [
     {
      "element": "bspoed",
@@ -5135,8 +5135,8 @@ const DATA={
    "duree": "5:15",
    "bref": "Quand les projecteurs s’éteignent",
    "texte": "Après le spectacle, l’Épouvantail se retrouve seul. Il a eu du succès, mais pas l’amour. Il voudrait que la femme qu’il aime pleure un peu pour lui. Bob Catley, la voix de sa conscience, chante avec lui.",
-   "video": "ZY8JBsUxz3o",
-   "video_type": "fan",
+   "video": "Fimac-FW0n4",
+   "video_type": "piste",
    "liens": [
     {
      "element": "bsterr",
@@ -5163,8 +5163,8 @@ const DATA={
    "duree": "5:33",
    "bref": "Le choix de l’ombre",
    "texte": "L’Épouvantail en a assez d’attendre une femme qui lui a fait tant de mal. Il ne croit plus à son amour et veut l’oublier. Il demande à l’ange de la tentation de lui ouvrir la porte. Oliver Hartmann est la voix qui l’attire vers le côté sombre de la vie.",
-   "video": "NV7Ex0afqDs",
-   "video_type": "fan",
+   "video": "k4wvLG3MwdE",
+   "video_type": "piste",
    "liens": [
     {
      "element": "bsbaby",
@@ -5306,8 +5306,8 @@ const DATA={
    "duree": "4:53",
    "bref": "Face au miroir",
    "texte": "Gabriel a trouvé l’Arbre de la connaissance. Il espère des réponses. Dans un miroir, quelqu’un le regarde, et il se demande ce que cet autre voit. L’arbre parle, et il se moque un peu de lui. Il le prévient : chercher à tout savoir a rendu fous bien des génies, et personne ne saura jamais tout.",
-   "video": "ibU9zsrbF5A",
-   "video_type": "fan",
+   "video": "hRYVfVn0Yzs",
+   "video_type": "piste",
    "liens": [
     {
      "element": "awarbr",
@@ -5337,8 +5337,8 @@ const DATA={
    "duree": "3:54",
    "bref": "Le secret, c’est de chercher",
    "texte": "La conversation continue. L’arbre dit à Gabriel qu’il vient d’un monde où l’on enferme les esprits : on lui demande de croire sans voir, et celui qui veut vérifier est traité d’hérétique. Gabriel est perdu, car plus il essaie de comprendre, moins il y arrive. L’arbre lui répond que le secret, c’est de chercher. Cette quête n’a pas de fin.",
-   "video": "z5Nza4LPKnI",
-   "video_type": "fan",
+   "video": "pOomQtWgOWI",
+   "video_type": "piste",
    "liens": [
     {
      "element": "awarbr",
@@ -5466,8 +5466,8 @@ const DATA={
    "duree": "5:29",
    "bref": "Loin d’Anna",
    "texte": "Une ballade chantée par Gabriel seul. Anna lui manque et il voudrait rentrer la retrouver. Mais il a décidé d’aider d’abord Jakob, dont l’âme est prisonnière. Il attend un jour meilleur et se demande si Anna est encore là, quelque part.",
-   "video": "Vg_JZErKhOA",
-   "video_type": "fan",
+   "video": "b7QBNkiyL7g",
+   "video_type": "piste",
    "liens": [],
    "sources": [
     "aw7",
@@ -6612,8 +6612,8 @@ const DATA={
    "duree": "3:36",
    "bref": "Sortir du cocon",
    "texte": "Encore une impasse. Amagat est fatigué, seul et perdu. Puis tout tremble et une brèche s’ouvre. La lumière touche son visage : le cocon est brisé. Il y était bien, mais c’est fini. Devant lui, tout est nouveau et toutes les portes sont ouvertes.",
-   "video": "v8KCSjWEjfk",
-   "video_type": "fan",
+   "video": "RxaNClzN6Qw",
+   "video_type": "piste",
    "liens": [],
    "sources": [
     "or7",
@@ -6678,8 +6678,8 @@ const DATA={
    "duree": "5:50",
    "bref": "Le retour",
    "texte": "Amagat est arrivé au bout. Ce voyage lui a tout pris, et il se sent comme un nouveau-né. Le lac et le vent sont anciens, mais le sol est nouveau et le vent souffle autrement. Son destin est accompli. Dans l’histoire, il retrouve sa tribu, qui le reçoit comme guide spirituel.",
-   "video": "fWRt6p2Z7UI",
-   "video_type": "fan",
+   "video": "MWERyhKgWn8",
+   "video_type": "piste",
    "liens": [
     {
      "element": "orsign",
@@ -6764,8 +6764,8 @@ const DATA={
    "duree": "4:23",
    "bref": "Briser ses chaînes",
    "texte": "Quelqu’un tombe dans un puits de ténèbres. Des voix hurlent dans sa tête, et la haine lui empoisonne le cœur. On lui dit de chercher la lumière et de recommencer. Ses chaînes sont en lui : c’est à lui de les briser.",
-   "video": "PztG9RqEekg",
-   "video_type": "fan",
+   "video": "2LmYhRlySdk",
+   "video_type": "piste",
    "liens": [
     {
      "element": "imcave",
@@ -6792,8 +6792,8 @@ const DATA={
    "duree": "4:17",
    "bref": "À l’affût",
    "texte": "Un chasseur rampe et attend en silence. Il se sent lié à la terre, se fond dans la brume et devient autre chose. Il vise, prêt à attaquer. Ricardo Confessori raconte que la chanson parle de cet instant où tous les sens se concentrent pour abattre une proie.",
-   "video": "A0LdZGwAQ3w",
-   "video_type": "fan",
+   "video": "KDdB2zksaFI",
+   "video_type": "piste",
    "liens": [
     {
      "element": "imcham",
@@ -8116,8 +8116,8 @@ const DATA={
    "duree": "5:14",
    "bref": "L’adieu",
    "texte": "Un morceau instrumental aux airs de musique de film. Il reprend des mélodies de l’album, dont celle de Black Widow’s Web, et ferme l’album comme un au revoir.",
-   "video": "5YLmhFh7wM4",
-   "video_type": "fan",
+   "video": "ypQm_i3jEeI",
+   "video_type": "piste",
    "liens": [
     {
      "element": "ombig",
@@ -8385,8 +8385,8 @@ const DATA={
    "duree": "4:22",
    "bref": "Partager ce qu’on a compris",
    "texte": "Morten, qui ne croyait à rien, veut maintenant partager ce qu’il a compris et le transformer en actes d’amour. Les étoiles annoncent que l’âme survit. Certains se moquent et refusent d’y croire, mais leur esprit est tout petit face à l’univers.",
-   "video": "NW7J2AqGOYI",
-   "video_type": "fan",
+   "video": "W6mOek--L68",
+   "video_type": "piste",
    "liens": [],
    "sources": [
     "sg10"
@@ -8503,8 +8503,8 @@ const DATA={
    "duree": "5:38",
    "bref": "Tout devient gris",
    "texte": "Quelqu’un souffre mais cache ses larmes. Il compte les jours, ne dort plus et attend un signe de Dieu. Sa colère monte et il appelle à l’aide.",
-   "video": "UUyUAkBFFDc",
-   "video_type": "fan",
+   "video": "b1ZEkVIbeS0",
+   "video_type": "piste",
    "liens": [
     {
      "element": "acupsy",
@@ -8546,8 +8546,8 @@ const DATA={
    "duree": "4:21",
    "bref": "Contre la dépression",
    "texte": "Quelqu’un a perdu espoir et lutte contre la dépression. L’idée du suicide le hante. Une partie de la chanson lui demande pourquoi se détruire et lui dit de tenir bon, mais la fin reste sombre. Le suicide n’est pas une solution, et la dépression se soigne. Si tu as des idées noires, parles-en à quelqu’un de confiance, ou appelle le 3114 en France ou le 9-8-8 au Canada.",
-   "video": "d0frcfvs98s",
-   "video_type": "fan",
+   "video": "j-bv5DApu_g",
+   "video_type": "piste",
    "liens": [
     {
      "element": "acupsy",
@@ -8824,8 +8824,8 @@ const DATA={
    "duree": "5:19",
    "bref": "Une obsession",
    "texte": "Un jeune homme est obsédé par une femme plus âgée, qu’il appelle « Mama ». C’est une reprise de Genesis.",
-   "video": "ns-3laL3YSk",
-   "video_type": "fan",
+   "video": "-6NxFjkw274",
+   "video_type": "piste",
    "liens": [
     {
      "element": "hpmam",
@@ -8873,8 +8873,8 @@ const DATA={
    "duree": "6:30",
    "bref": "Proie ou chasseur ?",
    "texte": "« Hunters and Prey » en portugais. Ce n’est pas une simple traduction : cette version nomme le carcará, un oiseau de proie du Brésil. Quelqu’un suit le fleuve sans savoir s’il est la proie ou le chasseur.",
-   "video": "2WWGFVUaX6M",
-   "video_type": "fan",
+   "video": "Y4tCQBKe8aA",
+   "video_type": "piste",
    "liens": [
     {
      "element": "hpcar",
@@ -9204,8 +9204,8 @@ const DATA={
    "duree": "4:31",
    "bref": "Le début de l’histoire",
    "texte": "C’est la dernière chanson du disque, mais le début de l’histoire. Après la tempête, un survivant découvre un pays dévasté. Une vision venue de la mer lui donne l’envie de tout reconstruire.",
-   "video": "-So8DACbn6Q",
-   "video_type": "fan",
+   "video": "ITsBxM3hvDY",
+   "video_type": "piste",
    "liens": [
     {
      "element": "recho",
