@@ -2203,7 +2203,7 @@ const IMAGES={
  "nosferatufilm": {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Nosferatu_(1922)_-_Count_Orlok_Standing_In_A_Wooden_Doorway_(Greyscale).png/960px-Nosferatu_(1922)_-_Count_Orlok_Standing_In_A_Wooden_Doorway_(Greyscale).png",
   "page": "https://commons.wikimedia.org/wiki/File:Nosferatu_(1922)_-_Count_Orlok_Standing_In_A_Wooden_Doorway_(Greyscale).png",
-  "leg": "Le vampire du film",
+  "leg": "Nosferatu, le vampire du film",
   "par": "F. W. Murnau",
   "lic": "domaine public",
   "licurl": ""
