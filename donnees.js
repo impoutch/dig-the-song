@@ -149,6 +149,18 @@ const DATA={
   }
  },
  "albums": {
+  "oneverystreet": {
+   "titre": "On Every Street",
+   "artiste": "direstraits",
+   "annee": 1991,
+   "info": "Sixième et dernier album studio",
+   "couleur": "#c99a5b",
+   "texte": "",
+   "sources": [
+    "oewp",
+    "oebbc"
+   ]
+  },
   "loveovergold": {
    "titre": "Love over Gold",
    "artiste": "direstraits",
@@ -4080,6 +4092,149 @@ const DATA={
     "https://fr.wikipedia.org/wiki/Tin_Pan_Alley"
    ],
    "texte": "La rue des éditeurs, qui vendaient les partitions des chansons. Le nom veut dire « l’allée des casseroles ». Il viendrait du bruit de tous leurs pianos. Le nom désigne aussi tout le commerce de la chanson."
+  },
+  "elvis": {
+   "titre": "Elvis Presley",
+   "genre": "Musique",
+   "info": "Chanteur américain · 1935 à 1977",
+   "mini": "On l’appelle « le King », le roi du rock’n’roll. Ses chansons ont rendu ce style célèbre dans le monde entier. Il meurt à 42 ans dans sa maison de Graceland. Depuis, des gens croient encore qu’il est vivant.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Elvis_Presley"
+   ],
+   "texte": "On l’appelle « le King », le roi du rock’n’roll. Ses chansons ont rendu ce style célèbre dans le monde entier. Il meurt à 42 ans dans sa maison de Graceland. Depuis, des gens croient encore qu’il est vivant."
+  },
+  "elvisleft": {
+   "titre": "« Elvis has left the building »",
+   "genre": "Langues",
+   "info": "Expression américaine · 1956",
+   "mini": "En français : Elvis a quitté le bâtiment. On le disait au micro à la fin de ses concerts, pour que les fans rentrent chez eux. Aujourd’hui, on le dit en riant quand quelqu’un est parti pour de bon.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Elvis_has_left_the_building"
+   ],
+   "texte": "En français : Elvis a quitté le bâtiment. On le disait au micro à la fin de ses concerts, pour que les fans rentrent chez eux. Aujourd’hui, on le dit en riant quand quelqu’un est parti pour de bon."
+  },
+  "thunderbirds": {
+   "titre": "Les Sentinelles de l’air",
+   "genre": "Séries télé",
+   "info": "Thunderbirds · années 1960",
+   "mini": "Une série britannique jouée par des marionnettes. Une famille de pilotes secourt des gens en danger avec des fusées et des engins du futur. Elle a été créée par Gerry et Sylvia Anderson.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Les_Sentinelles_de_l%27air"
+   ],
+   "texte": "Une série britannique jouée par des marionnettes. Une famille de pilotes secourt des gens en danger avec des fusées et des engins du futur. Elle a été créée par Gerry et Sylvia Anderson."
+  },
+  "coldheart": {
+   "titre": "« Cold, Cold Heart » de Hank Williams",
+   "genre": "Musique",
+   "info": "Hank Williams · 1951",
+   "mini": "Un classique de la musique country. Un homme souffre, car la femme qu’il aime reste froide avec lui.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Cold,_Cold_Heart"
+   ],
+   "texte": "Un classique de la musique country. Un homme souffre, car la femme qu’il aime reste froide avec lui."
+  },
+  "louisville": {
+   "titre": "Le Louisville Slugger",
+   "genre": "Objets",
+   "info": "Batte de baseball américaine",
+   "mini": "La batte de baseball la plus connue des États-Unis, fabriquée à Louisville, dans le Kentucky. De grands champions, comme Babe Ruth, l’ont utilisée.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Louisville_Slugger"
+   ],
+   "texte": "La batte de baseball la plus connue des États-Unis, fabriquée à Louisville, dans le Kentucky. De grands champions, comme Babe Ruth, l’ont utilisée."
+  },
+  "moneyamis": {
+   "titre": "Money, Money",
+   "genre": "Romans et nouvelles",
+   "info": "Martin Amis · 1984",
+   "mini": "John Self tourne des publicités et gagne beaucoup d’argent. Il boit, mange et dépense trop, entre Londres et New York. Il fonce vers la catastrophe sans rien voir venir.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Money_(novel)"
+   ],
+   "texte": "John Self tourne des publicités et gagne beaucoup d’argent. Il boit, mange et dépense trop, entre Londres et New York. Il fonce vers la catastrophe sans rien voir venir."
+  },
+  "orgreave": {
+   "titre": "La bataille d’Orgreave",
+   "genre": "Événements",
+   "info": "Angleterre · 18 juin 1984",
+   "mini": "Pendant une grande grève, des milliers de mineurs veulent bloquer une usine. Des milliers de policiers les attendent, et certains chargent à cheval. Il y a beaucoup de blessés. Le procès des mineurs s’effondre, car les preuves de la police ne sont pas fiables.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Battle_of_Orgreave"
+   ],
+   "texte": "Pendant une grande grève, des milliers de mineurs veulent bloquer une usine. Des milliers de policiers les attendent, et certains chargent à cheval. Il y a beaucoup de blessés. Le procès des mineurs s’effondre, car les preuves de la police ne sont pas fiables."
+  },
+  "blakejerusalem": {
+   "titre": "« Jerusalem » de William Blake",
+   "genre": "Poèmes",
+   "info": "Poème du début du 19e siècle · hymne en 1916",
+   "mini": "Le poète rêve de bâtir un monde meilleur en Angleterre, « ce pays vert et plaisant ». Mis en musique en 1916, le poème est devenu une des chansons préférées des Anglais.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/And_did_those_feet_in_ancient_time"
+   ],
+   "texte": "Le poète rêve de bâtir un monde meilleur en Angleterre, « ce pays vert et plaisant ». Mis en musique en 1916, le poème est devenu une des chansons préférées des Anglais."
+  },
+  "televangelistes": {
+   "titre": "Les télévangélistes",
+   "genre": "Croyances",
+   "info": "États-Unis · surtout les années 1980",
+   "mini": "Des prêcheurs qui parlent de Dieu à la télévision et demandent des dons. Certains sont devenus très riches. Dans les années 1980, de gros scandales éclatent : Jim Bakker, par exemple, est condamné pour fraude.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/T%C3%A9l%C3%A9vang%C3%A9lisme"
+   ],
+   "texte": "Des prêcheurs qui parlent de Dieu à la télévision et demandent des dons. Certains sont devenus très riches. Dans les années 1980, de gros scandales éclatent : Jim Bakker, par exemple, est condamné pour fraude."
+  },
+  "yellowribbon": {
+   "titre": "« Tie a Yellow Ribbon Round the Ole Oak Tree »",
+   "genre": "Musique",
+   "info": "Tony Orlando et Dawn · 1973",
+   "mini": "Un homme sort de prison et rentre en bus. Il a demandé à sa femme d’accrocher un ruban jaune à un arbre si elle l’aime encore. À l’arrivée, l’arbre est couvert de rubans.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Tie_a_Yellow_Ribbon_Round_the_Ole_Oak_Tree"
+   ],
+   "texte": "Un homme sort de prison et rentre en bus. Il a demandé à sa femme d’accrocher un ruban jaune à un arbre si elle l’aime encore. À l’arrivée, l’arbre est couvert de rubans."
+  },
+  "americabeautiful": {
+   "titre": "« America the Beautiful »",
+   "genre": "Musique",
+   "info": "Chant patriotique américain · 1910",
+   "mini": "Une chanson qui célèbre les paysages et la grandeur des États-Unis. Les paroles viennent d’un poème écrit en 1893 par Katharine Lee Bates.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/America_the_Beautiful"
+   ],
+   "texte": "Une chanson qui célèbre les paysages et la grandeur des États-Unis. Les paroles viennent d’un poème écrit en 1893 par Katharine Lee Bates."
+  },
+  "nouvelleorleans": {
+   "titre": "Le Vieux Carré",
+   "genre": "Lieux",
+   "info": "La Nouvelle-Orléans · Louisiane",
+   "mini": "Le plus vieux quartier de la ville, fondé par les Français au 18e siècle. Il est connu pour ses balcons en fer, ses cours cachées et ses bars. Beaucoup de rues ont gardé un nom français.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Vieux_carr%C3%A9_de_La_Nouvelle-Orl%C3%A9ans"
+   ],
+   "texte": "Le plus vieux quartier de la ville, fondé par les Français au 18e siècle. Il est connu pour ses balcons en fer, ses cours cachées et ses bars. Beaucoup de rues ont gardé un nom français."
+  },
+  "mojo": {
+   "titre": "Le mojo",
+   "genre": "Croyances",
+   "info": "Magie des Noirs américains",
+   "mini": "Un petit sac porte-bonheur, souvent rouge, rempli de racines et d’herbes. On le porte sur soi pour trouver l’amour, avoir de la chance ou se protéger. La tradition vient d’Afrique centrale.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Mojo_(African-American_culture)"
+   ],
+   "texte": "Un petit sac porte-bonheur, souvent rouge, rempli de racines et d’herbes. On le porte sur soi pour trouver l’amour, avoir de la chance ou se protéger. La tradition vient d’Afrique centrale."
   }
  },
  "elements": {
@@ -6607,9 +6762,445 @@ const DATA={
    "groupe": "Lieu",
    "role": "Là où on l’exploite",
    "reference": "tinpanalley"
+  },
+  "oeelvi": {
+   "nom": "Elvis Presley",
+   "type": "chanteur",
+   "groupe": "Musique",
+   "role": "Celui qu’on appelle",
+   "reference": "elvis"
+  },
+  "oeleft": {
+   "nom": "« Elvis has left the building »",
+   "type": "expression américaine",
+   "groupe": "Culture",
+   "role": "La question du fan",
+   "reference": "elvisleft"
+  },
+  "oethun": {
+   "nom": "Les Sentinelles de l’air",
+   "type": "série de marionnettes",
+   "groupe": "Culture",
+   "role": "Le clip",
+   "reference": "thunderbirds"
+  },
+  "oecold": {
+   "nom": "« Cold, Cold Heart »",
+   "type": "chanson de Hank Williams",
+   "groupe": "Musique",
+   "role": "Le cœur froid",
+   "reference": "coldheart"
+  },
+  "oeloui": {
+   "nom": "Le Louisville Slugger",
+   "type": "batte de baseball",
+   "groupe": "Objet",
+   "role": "Frapper ou être frappé",
+   "reference": "louisville"
+  },
+  "oemone": {
+   "nom": "Money, Money",
+   "type": "roman de Martin Amis",
+   "groupe": "Livre",
+   "role": "Le personnage de la chanson",
+   "reference": "moneyamis"
+  },
+  "oeorgr": {
+   "nom": "La bataille d’Orgreave",
+   "type": "affrontement de 1984",
+   "groupe": "Événement",
+   "role": "La charge à cheval",
+   "reference": "orgreave"
+  },
+  "oeblak": {
+   "nom": "« Jerusalem »",
+   "type": "poème de William Blake",
+   "groupe": "Texte",
+   "role": "Le « pays vert et plaisant »",
+   "reference": "blakejerusalem"
+  },
+  "oetele": {
+   "nom": "Les télévangélistes",
+   "type": "prêcheurs de la télévision",
+   "groupe": "Croyance",
+   "role": "L’homme à la bague en diamant",
+   "reference": "televangelistes"
+  },
+  "oeyell": {
+   "nom": "« Tie a Yellow Ribbon »",
+   "type": "chanson américaine",
+   "groupe": "Musique",
+   "role": "L’air de la sonnette",
+   "reference": "yellowribbon"
+  },
+  "oeamer": {
+   "nom": "« America the Beautiful »",
+   "type": "chant patriotique",
+   "groupe": "Musique",
+   "role": "L’autre air de la sonnette",
+   "reference": "americabeautiful"
+  },
+  "oeorle": {
+   "nom": "Le Vieux Carré",
+   "type": "quartier de La Nouvelle-Orléans",
+   "groupe": "Lieu",
+   "role": "Le coin de rue du rendez-vous",
+   "reference": "nouvelleorleans"
+  },
+  "oemojo": {
+   "nom": "Le mojo",
+   "type": "porte-bonheur",
+   "groupe": "Croyance",
+   "role": "Ce qu’il cache dans son costume",
+   "reference": "mojo"
   }
  },
  "chansons": [
+  {
+   "id": "calling-elvis",
+   "titre": "Calling Elvis",
+   "album": "oneverystreet",
+   "no": 1,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "6:26",
+   "bref": "Allô, Elvis ?",
+   "texte": "Un fan téléphone à Elvis et personne ne répond. Il laisse des messages et veut savoir s’il y a quelqu’un. Mark Knopfler a eu l’idée grâce à son beau-frère, qui lui a dit un jour : essayer d’appeler ta sœur, c’est comme essayer d’appeler Elvis.",
+   "video": "BUavFsfbFv8",
+   "video_type": "clip",
+   "liens": [
+    {
+     "element": "oeelvi",
+     "statut": "g",
+     "note": "La chanson glisse plusieurs titres d’Elvis : « Heartbreak Hotel », « Love Me Tender », « Don’t Be Cruel » et « Return to Sender ».",
+     "sources": [
+      "oepar",
+      "oebbc",
+      "oecal"
+     ]
+    },
+    {
+     "element": "oeleft",
+     "statut": "n",
+     "note": "Le fan demande si Elvis est chez lui ou s’il a quitté le bâtiment.",
+     "sources": [
+      "oepar",
+      "oecal",
+      "oelef"
+     ]
+    },
+    {
+     "element": "oethun",
+     "statut": "s",
+     "ok": "Dans le clip, pas dans les paroles",
+     "note": "Dans le clip, le groupe est joué par des marionnettes, avec des personnages de la série. Son créateur, Gerry Anderson, l’a réalisé avec Steve Barron.",
+     "sources": [
+      "oecal",
+      "oethu"
+     ]
+    }
+   ],
+   "sources": [
+    "oepar",
+    "oebbc",
+    "oecal",
+    "oewp"
+   ]
+  },
+  {
+   "id": "on-every-street",
+   "titre": "On Every Street",
+   "album": "oneverystreet",
+   "no": 2,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "5:04",
+   "bref": "Chercher un visage",
+   "texte": "Quelqu’un cherche une personne disparue de sa vie. Il fouille comme un détective et guette son visage dans toutes les rues. Mark Knopfler dit que la chanson parle aussi de grandir sans devenir cynique, en gardant ses rêves.",
+   "video": "P1FsnwYJ3p0",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "oepar",
+    "oebbc",
+    "oewp"
+   ]
+  },
+  {
+   "id": "when-it-comes-to-you",
+   "titre": "When It Comes to You",
+   "album": "oneverystreet",
+   "no": 3,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "5:02",
+   "bref": "Plus rien ne va",
+   "texte": "Un homme se plaint : avec celle qu’il aime, tout est toujours compliqué. Il passe pour le méchant de l’histoire. S’ils ne s’entendent plus, dit-il, il vaut mieux se séparer.",
+   "video": "WmmGXFRBu5Y",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "oecold",
+     "statut": "t",
+     "ok": "Mêmes mots, allusion probable",
+     "note": "Il se demande où elle a trouvé ce « cold, cold heart ». Ce sont les mots exacts du titre, mais Mark Knopfler n’a pas confirmé le clin d’œil.",
+     "sources": [
+      "oepar",
+      "oecol"
+     ]
+    }
+   ],
+   "sources": [
+    "oepar",
+    "oewp"
+   ]
+  },
+  {
+   "id": "fade-to-black",
+   "titre": "Fade to Black",
+   "album": "oneverystreet",
+   "no": 4,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "3:49",
+   "bref": "Fondu au noir",
+   "texte": "Un homme se demande où est son ancienne amoureuse ce soir. Il l’imagine avec quelqu’un d’autre. Le titre est un mot de cinéma : le moment où l’image s’éteint doucement, à la fin d’une scène.",
+   "video": "z_8ksxIc0sM",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "oepar",
+    "oewp"
+   ]
+  },
+  {
+   "id": "the-bug",
+   "titre": "The Bug",
+   "album": "oneverystreet",
+   "no": 5,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "4:18",
+   "bref": "Le pare-brise ou l’insecte",
+   "texte": "La vie est un drôle de jeu. Un jour tu es le pare-brise, un autre jour tu es l’insecte qui s’écrase dessus. Autant s’amuser pendant que tout va bien. Mark Knopfler dit que la chanson ne cherche pas à être profonde.",
+   "video": "GG5ghP8XLW8",
+   "video_type": "clip",
+   "liens": [
+    {
+     "element": "oeloui",
+     "statut": "n",
+     "note": "Même idée que le pare-brise : un jour tu es la batte, un autre jour tu es la balle.",
+     "sources": [
+      "oepar",
+      "oelou"
+     ]
+    }
+   ],
+   "sources": [
+    "oepar",
+    "oebbc",
+    "oewp"
+   ]
+  },
+  {
+   "id": "you-and-your-friend",
+   "titre": "You and Your Friend",
+   "album": "oneverystreet",
+   "no": 6,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "5:59",
+   "bref": "Une question sans réponse",
+   "texte": "Un homme demande à quelqu’un s’il viendra avec son ami, ou s’il va le laisser tomber. On n’en saura pas plus, et c’est voulu. Mark Knopfler pense que trop expliquer gâcherait la chanson : un appel à l’aide, une histoire d’amour, chacun choisit.",
+   "video": "kox6DUtSdAM",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "oepar",
+    "oeyou",
+    "oewp"
+   ]
+  },
+  {
+   "id": "heavy-fuel",
+   "titre": "Heavy Fuel",
+   "album": "oneverystreet",
+   "no": 7,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "4:57",
+   "bref": "Rouler au carburant lourd",
+   "texte": "Un homme vit à fond et s’en vante : alcool, cigarettes, hamburgers, argent et bagarres. Pour lui, c’est le carburant qu’il lui faut. Mark Knopfler prévient que ce n’est pas lui qui parle, mais un personnage pas très sympathique.",
+   "video": "EExahMsBoWM",
+   "video_type": "clip",
+   "liens": [
+    {
+     "element": "oemone",
+     "statut": "g",
+     "note": "Mark Knopfler dit que la chanson vient de ce roman. La phrase sur le « heavy fuel » y est déjà. À la fin, le personnage parle aussi d’une lettre d’adieu sur un billet de 100 dollars. C’est peut-être un autre clin d’œil : le sous-titre anglais du livre veut dire « une lettre d’adieu ».",
+     "sources": [
+      "oelit",
+      "oehea",
+      "oemon",
+      "oepar"
+     ]
+    }
+   ],
+   "sources": [
+    "oepar",
+    "oebbc",
+    "oelit",
+    "oewp"
+   ]
+  },
+  {
+   "id": "iron-hand",
+   "titre": "Iron Hand",
+   "album": "oneverystreet",
+   "no": 8,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "3:09",
+   "bref": "Des chevaux contre des mineurs",
+   "texte": "Des cavaliers chargent une foule et le sang coule sur l’herbe verte. On croirait une bataille de chevaliers. En fait, la scène se passe en Angleterre, pendant la grève des mineurs de 1984. Mark Knopfler l’a vue à la télévision et il a été choqué. Ce soir-là, la BBC a dit que la reine l’était aussi, et la chanson en parle.",
+   "video": "1oHfnggzIaA",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "oeorgr",
+     "statut": "g",
+     "note": "Mark Knopfler parle d’une charge à cheval pendant cette grève, qu’il trouve « médiévale ». Il ne nomme pas le lieu. Selon Wikipédia, c’est Orgreave. Il précise qu’il n’accuse pas chaque policier.",
+     "sources": [
+      "oebbc",
+      "oeiro",
+      "oeorg"
+     ]
+    },
+    {
+     "element": "oeblak",
+     "statut": "t",
+     "note": "La chanson reprend ces mots célèbres pour parler de l’Angleterre, mais au milieu d’une charge violente.",
+     "sources": [
+      "oepar",
+      "oebla"
+     ]
+    }
+   ],
+   "sources": [
+    "oepar",
+    "oebbc",
+    "oewp"
+   ]
+  },
+  {
+   "id": "ticket-to-heaven",
+   "titre": "Ticket to Heaven",
+   "album": "oneverystreet",
+   "no": 9,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "4:26",
+   "bref": "Acheter sa place au paradis",
+   "texte": "Une personne pauvre envoie tout l’argent qui lui reste à un prêcheur, même celui du chauffage. Elle est sûre d’aider des enfants et de gagner sa place au paradis. Le prêcheur, lui, porte une bague en diamant. La musique est douce, mais on sent l’ironie.",
+   "video": "TogC7bus8JM",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "oetele",
+     "statut": "m",
+     "ok": "Thème évident, sans nom cité",
+     "note": "La chanson ne nomme personne, mais elle sort quelques années après de gros scandales autour de ces prêcheurs.",
+     "sources": [
+      "oepar",
+      "oetel"
+     ]
+    }
+   ],
+   "sources": [
+    "oepar",
+    "oewp"
+   ]
+  },
+  {
+   "id": "my-parties",
+   "titre": "My Parties",
+   "album": "oneverystreet",
+   "no": 10,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "5:32",
+   "bref": "L’hôte insupportable",
+   "texte": "Un homme très fier de sa maison la fait visiter pendant une fête. Il montre tous ses gadgets, même un porte-papier de toilette avec téléphone. La planète va mal ? Il s’en moque, son congélateur est plein.",
+   "video": "-6CSa5DAsWM",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "oeamer",
+     "statut": "n",
+     "note": "Sa sonnette de porte joue cet air.",
+     "sources": [
+      "oepar",
+      "oeame"
+     ]
+    },
+    {
+     "element": "oeyell",
+     "statut": "n",
+     "note": "Elle joue aussi celui-là.",
+     "sources": [
+      "oepar",
+      "oeyel"
+     ]
+    }
+   ],
+   "sources": [
+    "oepar",
+    "oewp"
+   ]
+  },
+  {
+   "id": "planet-of-new-orleans",
+   "titre": "Planet of New Orleans",
+   "album": "oneverystreet",
+   "no": 11,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "7:47",
+   "bref": "Une ville comme une autre planète",
+   "texte": "Un homme attend une femme, Marie-Ondine, au coin d’une rue de La Nouvelle-Orléans. La nuit, la ville ressemble à une autre planète, pleine de mystères. Ils se retrouvent, et elle l’emmène dans sa cour qui sent le magnolia.",
+   "video": "EE4IIhheWkM",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "oeorle",
+     "statut": "n",
+     "note": "Le rendez-vous est au coin des rues Toulouse et Dauphine. Ce coin existe vraiment, dans ce quartier.",
+     "sources": [
+      "oepar",
+      "oevie"
+     ]
+    },
+    {
+     "element": "oemojo",
+     "statut": "n",
+     "note": "Il porte une « racine mojo » dans son costume, avec une figurine d’amour. C’est le genre de racine que l’on met dans ces petits sacs.",
+     "sources": [
+      "oepar",
+      "oemoj"
+     ]
+    }
+   ],
+   "sources": [
+    "oepar",
+    "oewp"
+   ]
+  },
+  {
+   "id": "how-long",
+   "titre": "How Long",
+   "album": "oneverystreet",
+   "no": 12,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "3:53",
+   "bref": "Combien de temps encore ?",
+   "texte": "Un homme est amoureux, et la femme qu’il aime le fait attendre. Elle l’aime bien, mais elle ne se décide pas. Il la prévient : un jour, elle se retournera et il sera parti.",
+   "video": "CiBNi0oM-e8",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "oepar",
+    "oewp"
+   ]
+  },
   {
    "id": "telegraph-road",
    "titre": "Telegraph Road",
@@ -22608,6 +23199,132 @@ const DATA={
    "court": "Wikipédia",
    "titre": "Tin Pan Alley, Wikipédia",
    "url": "https://fr.wikipedia.org/wiki/Tin_Pan_Alley",
+   "album": ""
+  },
+  "oewp": {
+   "court": "Wikipédia (en)",
+   "titre": "On Every Street : présentation de l’album, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/On_Every_Street",
+   "album": "oneverystreet"
+  },
+  "oepar": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de l’album (dire-straits.org)",
+   "url": "https://dire-straits.org/Lyrics_On_%20Every_%20Street.html",
+   "album": "oneverystreet"
+  },
+  "oebbc": {
+   "court": "BBC Radio 1 (1991)",
+   "titre": "Mark Knopfler présente l’album à Richard Skinner (transcription, en anglais)",
+   "url": "https://www.odabasi.net/dsint3.htm",
+   "album": "oneverystreet"
+  },
+  "oelit": {
+   "court": "Transatlantic Times",
+   "titre": "Les livres qui ont inspiré Mark Knopfler (Transatlantic Times, en anglais)",
+   "url": "https://transatlantictimes.substack.com/p/mark-knopflers-literary-inspirations",
+   "album": "oneverystreet"
+  },
+  "oecal": {
+   "court": "Wikipédia (en)",
+   "titre": "Calling Elvis, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Calling_Elvis",
+   "album": ""
+  },
+  "oehea": {
+   "court": "Wikipédia (en)",
+   "titre": "Heavy Fuel, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Heavy_Fuel",
+   "album": ""
+  },
+  "oeiro": {
+   "court": "Wikipédia (en)",
+   "titre": "Iron Hand, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Iron_Hand_(song)",
+   "album": ""
+  },
+  "oeyou": {
+   "court": "Wikipédia (en)",
+   "titre": "You and Your Friend, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/You_and_Your_Friend",
+   "album": ""
+  },
+  "oeelv": {
+   "court": "Wikipédia",
+   "titre": "Elvis Presley, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Elvis_Presley",
+   "album": ""
+  },
+  "oelef": {
+   "court": "Wikipédia (en)",
+   "titre": "Elvis has left the building, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Elvis_has_left_the_building",
+   "album": ""
+  },
+  "oethu": {
+   "court": "Wikipédia",
+   "titre": "Les Sentinelles de l’air, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Les_Sentinelles_de_l%27air",
+   "album": ""
+  },
+  "oecol": {
+   "court": "Wikipédia (en)",
+   "titre": "Cold, Cold Heart, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Cold,_Cold_Heart",
+   "album": ""
+  },
+  "oelou": {
+   "court": "Wikipédia (en)",
+   "titre": "Louisville Slugger, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Louisville_Slugger",
+   "album": ""
+  },
+  "oemon": {
+   "court": "Wikipédia (en)",
+   "titre": "Money, le roman de Martin Amis, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Money_(novel)",
+   "album": ""
+  },
+  "oeorg": {
+   "court": "Wikipédia (en)",
+   "titre": "La bataille d’Orgreave, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Orgreave",
+   "album": ""
+  },
+  "oebla": {
+   "court": "Wikipédia (en)",
+   "titre": "And did those feet in ancient time, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/And_did_those_feet_in_ancient_time",
+   "album": ""
+  },
+  "oetel": {
+   "court": "Wikipédia",
+   "titre": "Télévangélisme, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/T%C3%A9l%C3%A9vang%C3%A9lisme",
+   "album": ""
+  },
+  "oeyel": {
+   "court": "Wikipédia (en)",
+   "titre": "Tie a Yellow Ribbon Round the Ole Oak Tree, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Tie_a_Yellow_Ribbon_Round_the_Ole_Oak_Tree",
+   "album": ""
+  },
+  "oeame": {
+   "court": "Wikipédia (en)",
+   "titre": "America the Beautiful, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/America_the_Beautiful",
+   "album": ""
+  },
+  "oemoj": {
+   "court": "Wikipédia (en)",
+   "titre": "Mojo, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Mojo_(African-American_culture)",
+   "album": ""
+  },
+  "oevie": {
+   "court": "Wikipédia",
+   "titre": "Vieux Carré de La Nouvelle-Orléans, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Vieux_carr%C3%A9_de_La_Nouvelle-Orl%C3%A9ans",
    "album": ""
   }
  },

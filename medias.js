@@ -688,6 +688,38 @@ const IMAGES={
   "lic": "domaine public",
   "licurl": ""
  },
+ "elvis": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Elvis_Presley_promoting_Jailhouse_Rock.jpg/960px-Elvis_Presley_promoting_Jailhouse_Rock.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Elvis_Presley_promoting_Jailhouse_Rock.jpg",
+  "leg": "Elvis Presley, en 1957",
+  "par": "Metro-Goldwyn-Mayer",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "nouvelleorleans": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Toulouse_at_Dauphine_Street%2C_French_Quarter%2C_New_Orleans%2C_March_2020.jpg/960px-Toulouse_at_Dauphine_Street%2C_French_Quarter%2C_New_Orleans%2C_March_2020.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Toulouse_at_Dauphine_Street,_French_Quarter,_New_Orleans,_March_2020.jpg",
+  "leg": "Le coin des rues Toulouse et Dauphine, celui de la chanson",
+  "par": "Infrogmation of New Orleans",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "louisville": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/The_Big_Bat_at_the_Louisville_Slugger_Museum%2C_Louisville%2C_Kentucky_(97660770).jpg/960px-The_Big_Bat_at_the_Louisville_Slugger_Museum%2C_Louisville%2C_Kentucky_(97660770).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Big_Bat_at_the_Louisville_Slugger_Museum,_Louisville,_Kentucky_(97660770).jpg",
+  "leg": "La batte géante du musée, à Louisville",
+  "par": "Ken Lund",
+  "lic": "CC BY-SA 2.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "blakejerusalem": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Milton_preface.jpg/960px-Milton_preface.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Milton_preface.jpg",
+  "leg": "La page du poème, gravée par William Blake",
+  "par": "William Blake",
+  "lic": "domaine public",
+  "licurl": ""
+ },
  "malleus": {
   "src": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Malleus_maleficarum,_K%C3%B6ln_1520,_Titelseite.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Malleus_maleficarum,_Köln_1520,_Titelseite.jpg",
@@ -1803,6 +1835,11 @@ const IMAGES={
 };
 // Vidéo officielle de l’album et image de la référence principale
 const YT={
+ "oneverystreet": [
+  "BUavFsfbFv8",
+  "elvis",
+  "Le clip officiel de Calling Elvis."
+ ],
  "loveovergold": [
   "P9K27HvhDxA",
   "telegraphroad",
