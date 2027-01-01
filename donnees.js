@@ -8933,7 +8933,7 @@ const DATA={
   },
   "re5": {
    "court": "paroles",
-   "titre": "Transcription des paroles d’Heroes of Sand (Vagalume)",
+   "titre": "Transcription des paroles de Heroes of Sand (Vagalume)",
    "url": "https://www.vagalume.com.br/angra/heroes-of-sand.html",
    "album": "rebirth"
   },
