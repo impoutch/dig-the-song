@@ -284,7 +284,7 @@ const DATA={
    "titre": "Le Bloody Sunday de Derry",
    "genre": "Événements",
    "info": "30 janvier 1972 · Irlande du Nord",
-   "texte": "Des soldats britanniques tirent sur des civils pendant une marche pour les droits civiques en Irlande du Nord. Treize personnes meurent.",
+   "texte": "Le 30 janvier 1972, à Derry, en Irlande du Nord, des soldats britanniques tirent sur des gens qui manifestent pour leurs droits. Treize personnes meurent. En 2010, une enquête conclut qu’aucune des victimes ne menaçait les soldats.",
    "sources": [
     "sav",
     "sv2",
@@ -292,97 +292,10 @@ const DATA={
     "cain",
     "wbs"
    ],
-   "sections": [
-    {
-     "t": "Avant",
-     "x": "L’Irlande du Nord fait partie du Royaume-Uni. Une partie de la population veut y rester, l’autre veut rejoindre la République d’Irlande. À la fin des années 1960, la minorité catholique proteste contre des discriminations, par exemple dans le découpage électoral et l’attribution des logements publics. La violence monte et l’armée britannique est déployée en 1969. L’Irlande du Nord a alors son propre gouvernement, dominé par les unionistes. En août 1971, il commence à faire emprisonner des gens sans procès."
-    },
-    {
-     "t": "Ce jour-là",
-     "x": "Le dimanche 30 janvier 1972, des milliers de personnes marchent à Derry contre ces emprisonnements, malgré l’interdiction de manifester. Des parachutistes entrent dans le Bogside, un quartier catholique, et ouvrent le feu. Treize personnes sont tuées et au moins quinze autres sont blessées."
-    },
-    {
-     "t": "Après",
-     "x": "La colère est immense et l’IRA gagne des appuis. En mars, Londres suspend le gouvernement nord-irlandais et dirige directement la région. Une première enquête donne surtout raison aux soldats. La seconde, publiée en 2010 après douze ans de travail, conclut l’inverse : aucune des personnes touchées ne menaçait la vie des soldats. Elle relève quelques tirs de républicains, mais juge qu’ils ne justifiaient pas ceux de l’armée. Le premier ministre britannique, David Cameron, s’excuse au nom du gouvernement et du pays."
-    },
-    {
-     "t": "Le procès de 2025",
-     "x": "Un ancien parachutiste, appelé « Soldat F », est jugé à Belfast pour deux meurtres et cinq tentatives de meurtre. Il est acquitté le 23 octobre 2025. Le juge estime que les preuves contre lui ne sont pas assez fiables, tout en constatant que des soldats ont tiré sans justification sur des civils non armés."
-    }
-   ],
-   "mots": [
-    [
-     "Unionistes",
-     "Ceux qui veulent que l’Irlande du Nord reste dans le Royaume-Uni. Ce sont surtout des protestants.",
-     "https://fr.wikipedia.org/wiki/Unionisme_en_Irlande"
-    ],
-    [
-     "Nationalistes",
-     "Ceux qui veulent que toute l’île d’Irlande forme un seul pays. Ce sont surtout des catholiques.",
-     "https://fr.wikipedia.org/wiki/Nationalisme_irlandais"
-    ],
-    [
-     "Républicains",
-     "Les nationalistes les plus radicaux. Ils veulent le départ des Britanniques et une république sur toute l’île. Une partie d’entre eux a pris les armes.",
-     "https://fr.wikipedia.org/wiki/Républicanisme_irlandais"
-    ],
-    [
-     "Loyalistes",
-     "Les unionistes les plus radicaux. Une partie d’entre eux a aussi pris les armes.",
-     "https://fr.wikipedia.org/wiki/Loyalisme_d%27Ulster"
-    ],
-    [
-     "L’IRA",
-     "Groupe armé républicain et clandestin. Il a posé des bombes et tué des soldats, des policiers et aussi des civils. En face, des groupes armés loyalistes ont également tué des civils.",
-     "https://fr.wikipedia.org/wiki/Armée_républicaine_irlandaise_provisoire"
-    ],
-    [
-     "Les Troubles",
-     "Le nom donné à ce conflit, qui va de la fin des années 1960 jusqu’à l’accord de paix de 1998.",
-     "https://fr.wikipedia.org/wiki/Conflit_nord-irlandais"
-    ],
-    [
-     "Prison sans procès",
-     "À partir d’août 1971, des suspects sont enfermés sans passer devant un juge. On appelle cela l’internement. C’est contre cela que les gens marchaient.",
-     "https://fr.wikipedia.org/wiki/Opération_Demetrius"
-    ],
-    [
-     "Derry ou Londonderry",
-     "Deux noms pour la même ville. Les nationalistes disent plutôt Derry, les unionistes plutôt Londonderry.",
-     "https://fr.wikipedia.org/wiki/Londonderry"
-    ],
-    [
-     "Treize ou quatorze morts ?",
-     "Un blessé, John Johnston, meurt en juin 1972. Sa famille y voit une conséquence de cette journée, et beaucoup le comptent comme la quatorzième victime. L’enquête de 2010 conclut plutôt qu’il est mort d’une tumeur au cerveau, sans lien avec ses blessures.",
-     "https://fr.wikipedia.org/wiki/Bloody_Sunday_(1972)"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Bloody Sunday (1972), Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Bloody_Sunday_(1972)",
-     "note": "Le plus complet, en français"
-    },
-    {
-     "titre": "Museum of Free Derry",
-     "url": "https://museumoffreederry.org/learn?slide=4",
-     "note": "Le musée local, géré par une association dont font partie des proches des victimes ; en anglais"
-    },
-    {
-     "titre": "Conclusions de l’enquête de 2010",
-     "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/279167/0030.pdf",
-     "note": "Document officiel britannique, en anglais"
-    },
-    {
-     "titre": "Discours de David Cameron, 2010",
-     "url": "https://www.gov.uk/government/news/pm-statement-on-saville-inquiry",
-     "note": "Les excuses officielles, en anglais"
-    },
-    {
-     "titre": "Bloody Sunday, film de Paul Greengrass, 2002",
-     "url": "https://www.imdb.com/title/tt0280491/",
-     "note": "Reconstitution de la journée"
-    }
+   "mini": "Le 30 janvier 1972, à Derry, en Irlande du Nord, des soldats britanniques tirent sur des gens qui manifestent pour leurs droits. Treize personnes meurent. En 2010, une enquête conclut qu’aucune des victimes ne menaçait les soldats.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Bloody_Sunday_(1972)"
    ]
   },
   "tempete": {
@@ -390,50 +303,11 @@ const DATA={
    "genre": "Théâtre",
    "auteur": "shakespeare",
    "info": "Pièce · vers 1611",
-   "texte": "Un magicien exilé sur une île tient enfin ses ennemis à sa merci. Va-t-il se venger ou pardonner ?",
-   "sections": [
-    {
-     "t": "Avant la pièce",
-     "x": "Prospero était duc de Milan. Plongé dans ses livres, il laisse son frère Antonio gouverner, et celui-ci lui vole sa place avec l’aide du roi de Naples. Prospero et sa fille Miranda, encore toute petite, sont abandonnés en mer. Ils arrivent sur une île où vivent l’esprit Ariel et Caliban."
-    },
-    {
-     "t": "L’histoire",
-     "x": "Douze ans plus tard, le navire de ses ennemis passe au large. Prospero demande à Ariel de déclencher une tempête. Les naufragés se croient seuls survivants et errent sur l’île. Ferdinand, le fils du roi, tombe amoureux de Miranda. Pendant ce temps, Caliban prépare un complot contre son maître avec deux ivrognes."
-    },
-    {
-     "t": "La fin",
-     "x": "Prospero a tous ses ennemis entre les mains et choisit de pardonner. Il approuve les fiançailles de Miranda et de Ferdinand, libère Ariel, renonce à la magie et se prépare à rentrer à Milan. Dans les derniers vers, il demande au public de le libérer à son tour par ses applaudissements.",
-     "fin": 1
-    }
-   ],
-   "mots": [
-    [
-     "Un duc",
-     "Un noble de très haut rang. Dans la pièce, il dirige Milan, qui est alors un petit État à part entière.",
-     "https://fr.wikipedia.org/wiki/Duché_de_Milan"
-    ],
-    [
-     "L’épilogue",
-     "Un petit discours au public, une fois l’histoire finie.",
-     "https://fr.wikipedia.org/wiki/Épilogue"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "La Tempête, Wikisource",
-     "url": "https://fr.wikisource.org/wiki/La_Temp%C3%AAte_(Shakespeare,_trad._Hugo)",
-     "note": "Texte complet en français, gratuit (traduction du 19e siècle)"
-    },
-    {
-     "titre": "La Tempête, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/La_Tempête_(Shakespeare)",
-     "note": "Résumé détaillé, en français"
-    },
-    {
-     "titre": "The Tempest, MIT",
-     "url": "http://shakespeare.mit.edu/tempest/full.html",
-     "note": "Texte original en anglais"
-    }
+   "texte": "Une pièce de Shakespeare. Prospero, un magicien exilé sur une île avec sa fille, déclenche une tempête pour faire échouer ses ennemis chez lui. Va-t-il se venger ou pardonner ?",
+   "mini": "Une pièce de Shakespeare. Prospero, un magicien exilé sur une île avec sa fille, déclenche une tempête pour faire échouer ses ennemis chez lui. Va-t-il se venger ou pardonner ?",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/La_Temp%C3%AAte_(Shakespeare)"
    ]
   },
   "cesar": {
@@ -441,50 +315,11 @@ const DATA={
    "genre": "Théâtre",
    "auteur": "shakespeare",
    "info": "Pièce · vers 1599",
-   "texte": "Pour sauver la République, des sénateurs assassinent César. Un discours suffit à retourner tout Rome contre eux.",
-   "sections": [
-    {
-     "t": "L’histoire",
-     "x": "César rentre à Rome en vainqueur. Des sénateurs craignent qu’il devienne roi. Cassius convainc Brutus, pourtant ami de César, de se joindre au complot. César est poignardé au Sénat le jour des ides de mars."
-    },
-    {
-     "t": "Le discours",
-     "x": "Brutus explique son geste à la foule, qui l’approuve. Il laisse ensuite Marc Antoine parler à son tour. Antoine répète que Brutus est « un homme honorable », avec de plus en plus d’ironie, montre le corps et lit le testament de César. La foule se soulève. La phrase qu’Iron Maiden a prise comme titre vient du début de ce discours."
-    },
-    {
-     "t": "La fin",
-     "x": "La guerre civile éclate. Brutus et Cassius sont vaincus à Philippes et meurent. Devant le corps de Brutus, Antoine reconnaît qu’il était le plus noble de tous.",
-     "fin": 1
-    }
-   ],
-   "mots": [
-    [
-     "Les ides de mars",
-     "Le 15 mars, chez les Romains. Le vrai César a été assassiné ce jour-là, en 44 avant notre ère.",
-     "https://fr.wikipedia.org/wiki/Ides_de_mars"
-    ],
-    [
-     "La République romaine",
-     "L’époque où Rome n’avait plus de roi. Des élus et le Sénat dirigeaient.",
-     "https://fr.wikipedia.org/wiki/République_romaine"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Jules César, Projet Gutenberg",
-     "url": "https://www.gutenberg.org/ebooks/15847",
-     "note": "Texte complet en français, gratuit (traduction de François Guizot)"
-    },
-    {
-     "titre": "Jules César, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Jules_César_(Shakespeare)",
-     "note": "Résumé, en français"
-    },
-    {
-     "titre": "Julius Caesar, MIT",
-     "url": "http://shakespeare.mit.edu/julius_caesar/full.html",
-     "note": "Texte original en anglais"
-    }
+   "texte": "Une pièce de Shakespeare. Des sénateurs tuent Jules César de peur qu’il devienne roi. Puis Marc Antoine, son ami, parle à la foule, et tout Rome se retourne contre eux.",
+   "mini": "Une pièce de Shakespeare. Des sénateurs tuent Jules César de peur qu’il devienne roi. Puis Marc Antoine, son ami, parle à la foule, et tout Rome se retourne contre eux.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Jules_C%C3%A9sar_(Shakespeare)"
    ]
   },
   "commeilvousplaira": {
@@ -492,50 +327,11 @@ const DATA={
    "genre": "Théâtre",
    "auteur": "shakespeare",
    "info": "Pièce · vers 1599",
-   "texte": "Chassés de la cour, des exilés se réfugient en forêt, où l’on se déguise, on philosophe et on tombe amoureux.",
-   "sections": [
-    {
-     "t": "L’histoire",
-     "x": "Un duc a été chassé par son frère et vit dans la forêt d’Arden avec quelques fidèles. Sa fille Rosalinde est bannie à son tour. Elle s’enfuit déguisée en garçon avec sa cousine Célia. En forêt, elle retrouve Orlando, qui l’aime et accroche des poèmes aux arbres. Sans se dévoiler, elle lui propose de s’entraîner à lui faire la cour."
-    },
-    {
-     "t": "La tirade",
-     "x": "Jaques, un compagnon du duc, observe tout ce monde avec mélancolie. Il compare la vie à une pièce en sept actes, du nourrisson au vieillard. C’est ce passage que Rush paraphrase."
-    },
-    {
-     "t": "La fin",
-     "x": "Rosalinde révèle son identité et quatre couples se marient. Le frère usurpateur se repent et rend le duché. Jaques, lui, refuse la fête et s’en va.",
-     "fin": 1
-    }
-   ],
-   "mots": [
-    [
-     "Une pastorale",
-     "Une histoire qui se passe à la campagne, dans une nature de rêve, loin de la ville et de la cour.",
-     "https://fr.wikipedia.org/wiki/Poésie_pastorale"
-    ],
-    [
-     "Une tirade",
-     "Un long passage dit d’un trait par un seul personnage.",
-     "https://fr.wikipedia.org/wiki/Tirade"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Comme il vous plaira, Wikisource",
-     "url": "https://fr.wikisource.org/wiki/Comme_il_vous_plaira_(trad._Hugo)",
-     "note": "Texte complet en français, gratuit (traduction du 19e siècle)"
-    },
-    {
-     "titre": "Comme il vous plaira, World History Encyclopedia",
-     "url": "https://www.worldhistory.org/trans/fr/1-24451/comme-il-vous-plaira/",
-     "note": "Article clair, en français"
-    },
-    {
-     "titre": "As You Like It, MIT",
-     "url": "http://shakespeare.mit.edu/asyoulikeit/full.html",
-     "note": "Texte original en anglais"
-    }
+   "texte": "Une comédie de Shakespeare. Chassés de la cour, des exilés vivent en forêt, où l’on se déguise et où l’on tombe amoureux. L’un d’eux y compare la vie à une pièce de théâtre.",
+   "mini": "Une comédie de Shakespeare. Chassés de la cour, des exilés vivent en forêt, où l’on se déguise et où l’on tombe amoureux. L’un d’eux y compare la vie à une pièce de théâtre.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Comme_il_vous_plaira"
    ]
   },
   "romeo": {
@@ -543,40 +339,11 @@ const DATA={
    "genre": "Théâtre",
    "auteur": "shakespeare",
    "info": "Pièce · vers 1595",
-   "texte": "À Vérone, deux jeunes gens de familles ennemies s’aiment et se marient en secret.",
-   "sections": [
-    {
-     "t": "L’histoire",
-     "x": "Roméo Montaigu se glisse à un bal chez les Capulet, la famille ennemie, et tombe amoureux de Juliette. Ils se marient en secret dès le lendemain. Mais une bagarre éclate : Tybalt, cousin de Juliette, tue Mercutio, l’ami de Roméo, et Roméo tue Tybalt. Il est banni de la ville."
-    },
-    {
-     "t": "La fin",
-     "x": "Pour échapper à un mariage forcé, Juliette se fait passer pour morte. Le message qui devait prévenir Roméo n’arrive jamais. Il la croit perdue, et les deux amants meurent. Leurs familles se réconcilient, trop tard.",
-     "fin": 1
-    }
-   ],
-   "mots": [
-    [
-     "« Wherefore art thou Romeo? »",
-     "Juliette ne demande pas où est Roméo. « Wherefore » veut dire « pourquoi » : pourquoi faut-il qu’il soit un Montaigu ?"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Roméo et Juliette, Wikisource",
-     "url": "https://fr.wikisource.org/wiki/Roméo_et_Juliette_(trad._Hugo)",
-     "note": "Texte complet en français, gratuit (traduction du 19e siècle)"
-    },
-    {
-     "titre": "Roméo et Juliette, World History Encyclopedia",
-     "url": "https://www.worldhistory.org/trans/fr/1-24216/romeo-et-juliette/",
-     "note": "Article clair, en français"
-    },
-    {
-     "titre": "Romeo and Juliet, MIT",
-     "url": "http://shakespeare.mit.edu/romeo_juliet/full.html",
-     "note": "Texte original en anglais"
-    }
+   "texte": "Une pièce de Shakespeare. À Vérone, deux jeunes gens de familles ennemies s’aiment et se marient en secret. Leur histoire finit très mal.",
+   "mini": "Une pièce de Shakespeare. À Vérone, deux jeunes gens de familles ennemies s’aiment et se marient en secret. Leur histoire finit très mal.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Rom%C3%A9o_et_Juliette"
    ]
   },
   "psaume77": {
@@ -584,40 +351,11 @@ const DATA={
    "genre": "Textes sacrés",
    "auteur": "bible",
    "info": "Poème biblique",
-   "texte": "Un homme en détresse doute de Dieu, puis reprend confiance.",
-   "sections": [
-    {
-     "t": "Ce qu’il dit",
-     "x": "La nuit, un homme n’arrive ni à dormir ni à se consoler. Il se demande si Dieu l’a oublié. Puis il se rappelle les prodiges du passé, et sa plainte devient un chant d’admiration."
-    },
-    {
-     "t": "L’image des eaux",
-     "x": "À la fin, les eaux voient Dieu et se mettent à trembler, au milieu du tonnerre et des éclairs. Le texte évoque la traversée de la mer par le peuple de Moïse. Le verset sur les eaux, en latin, donne son titre à l’ouverture d’Aqua."
-    }
-   ],
-   "mots": [
-    [
-     "Un psaume",
-     "Un poème religieux, fait pour être chanté ou prié. La Bible en contient 150.",
-     "https://fr.wikipedia.org/wiki/Psaume"
-    ],
-    [
-     "La Vulgate",
-     "La Bible traduite en latin, à la fin de l’Antiquité. Ce psaume y porte le numéro 76.",
-     "https://fr.wikipedia.org/wiki/Vulgate"
-    ],
-    [
-     "Pourquoi le numéro change",
-     "Selon les Bibles, le même psaume peut avoir un numéro de plus ou de moins.",
-     "https://fr.wikipedia.org/wiki/Livre_des_Psaumes"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Psaume 77, Lueur",
-     "url": "https://lueur.org/bible/psaumes77",
-     "note": "Texte en français (traduction Segond)"
-    }
+   "texte": "Un poème de la Bible. La nuit, un homme se demande si Dieu l’a oublié. Puis il se rappelle la puissance de Dieu, celle qui fait trembler les eaux, et reprend confiance.",
+   "mini": "Un poème de la Bible. La nuit, un homme se demande si Dieu l’a oublié. Puis il se rappelle la puissance de Dieu, celle qui fait trembler les eaux, et reprend confiance.",
+   "lire": [
+    "sur Lueur",
+    "https://lueur.org/bible/psaumes77"
    ]
   },
   "psaume40": {
@@ -625,36 +363,11 @@ const DATA={
    "genre": "Textes sacrés",
    "auteur": "bible",
    "info": "Poème biblique",
-   "texte": "Quelqu’un remercie Dieu de l’avoir sorti d’un mauvais pas, puis l’appelle encore à l’aide.",
-   "sections": [
-    {
-     "t": "Ce qu’il dit",
-     "x": "Celui qui parle a attendu avec patience, et Dieu l’a tiré d’une fosse boueuse pour le poser sur un rocher. Il a maintenant un « chant nouveau » à chanter. Mais la fin est plus inquiète : ses malheurs continuent et il demande à Dieu de se hâter."
-    }
-   ],
-   "mots": [
-    [
-     "Un psaume",
-     "Un poème religieux, fait pour être chanté ou prié. La Bible en contient 150.",
-     "https://fr.wikipedia.org/wiki/Psaume"
-    ],
-    [
-     "Pourquoi le numéro change",
-     "Selon les Bibles, le même psaume peut avoir un numéro de plus ou de moins.",
-     "https://fr.wikipedia.org/wiki/Livre_des_Psaumes"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Psaume 40, Lueur",
-     "url": "https://lueur.org/bible/psaumes40",
-     "note": "Texte en français (traduction Segond)"
-    },
-    {
-     "titre": "Bono sur les psaumes, PBS",
-     "url": "https://www.pbs.org/wnet/religionandethics/2002/03/01/web-exclusive-bono/18979",
-     "note": "Extrait de son introduction, en anglais"
-    }
+   "texte": "Un poème de la Bible. Quelqu’un remercie Dieu de l’avoir tiré d’une fosse pleine de boue. Mais ses malheurs continuent, et il l’appelle encore à l’aide.",
+   "mini": "Un poème de la Bible. Quelqu’un remercie Dieu de l’avoir tiré d’une fosse pleine de boue. Mais ses malheurs continuent, et il l’appelle encore à l’aide.",
+   "lire": [
+    "sur Lueur",
+    "https://lueur.org/bible/psaumes40"
    ]
   },
   "paques": {
@@ -662,785 +375,255 @@ const DATA={
    "genre": "Textes sacrés",
    "auteur": "bible",
    "info": "Récit des Évangiles",
-   "texte": "Les chrétiens y célèbrent la résurrection de Jésus, au centre de leur foi.",
-   "sections": [
-    {
-     "t": "Le récit",
-     "x": "Selon les Évangiles, Jésus est crucifié à Jérusalem. Le troisième jour, des femmes trouvent son tombeau vide, puis il apparaît à ses proches. Pour les chrétiens, c’est la victoire de la vie sur la mort."
-    },
-    {
-     "t": "Pourquoi U2 y pense",
-     "x": "En Irlande du Nord, le conflit portait sur l’appartenance au Royaume-Uni, mais un camp était surtout protestant et l’autre surtout catholique. Or tous célèbrent Pâques. Bono voulait donc opposer un dimanche de mort à un dimanche de vie."
-    }
-   ],
-   "mots": [
-    [
-     "Les Évangiles",
-     "Les quatre livres de la Bible qui racontent la vie de Jésus.",
-     "https://fr.wikipedia.org/wiki/Évangile"
-    ],
-    [
-     "Catholiques",
-     "Les chrétiens qui reconnaissent l’autorité du pape.",
-     "https://fr.wikipedia.org/wiki/Catholicisme"
-    ],
-    [
-     "Protestants",
-     "Les chrétiens dont les Églises se sont séparées du pape au 16e siècle.",
-     "https://fr.wikipedia.org/wiki/Protestantisme"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Pâques au Canada, L’Encyclopédie canadienne",
-     "url": "https://www.thecanadianencyclopedia.ca/fr/article/paques-au-canada",
-     "note": "Sens de la fête et coutumes au Canada, en français"
-    },
-    {
-     "titre": "Pâques, World History Encyclopedia",
-     "url": "https://www.worldhistory.org/trans/fr/1-12554/paques/",
-     "note": "Plus complet, en français"
-    }
+   "texte": "La plus grande fête chrétienne. Selon la Bible, Jésus meurt sur la croix, puis son tombeau est retrouvé vide. Pour les chrétiens, c’est la victoire de la vie sur la mort.",
+   "mini": "La plus grande fête chrétienne. Selon la Bible, Jésus meurt sur la croix, puis son tombeau est retrouvé vide. Pour les chrétiens, c’est la victoire de la vie sur la mort.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/P%C3%A2ques"
    ]
   },
   "westsidestory": {
    "titre": "West Side Story",
    "genre": "Comédies musicales",
    "info": "Comédie musicale · 1957",
-   "texte": "Roméo et Juliette, transposé dans le New York des années 1950.",
-   "sections": [
-    {
-     "t": "Qui l’a créée",
-     "x": "L’idée vient du chorégraphe Jerome Robbins. Leonard Bernstein signe la musique, Stephen Sondheim les paroles et Arthur Laurents le livret."
-    },
-    {
-     "t": "L’histoire",
-     "x": "Deux bandes de jeunes se disputent un quartier : les Jets, de jeunes Blancs nés aux États-Unis, et les Sharks, venus de Porto Rico. Tony, un ancien Jet, tombe amoureux de Maria, la sœur du chef des Sharks. « Somewhere » exprime l’espoir d’un endroit où s’aimer en paix."
-    },
-    {
-     "t": "La fin",
-     "x": "Tony est tué. Contrairement à Juliette, Maria survit, et c’est elle qui met les deux bandes devant leur haine.",
-     "fin": 1
-    }
-   ],
-   "mots": [
-    [
-     "Le livret",
-     "Ici, l’histoire et les dialogues parlés. Les paroles des chansons sont écrites à part, par Stephen Sondheim.",
-     "https://fr.wikipedia.org/wiki/Livret_(musique)"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "West Side Story, Larousse",
-     "url": "https://www.larousse.fr/encyclopedie/film/West_Side_Story/10750",
-     "note": "Sur le film de 1961, en français"
-    },
-    {
-     "titre": "West Side Story, site officiel",
-     "url": "https://www.westsidestory.com/timeline",
-     "note": "Chronologie, en anglais"
-    }
+   "texte": "Une comédie musicale de 1957 : Roméo et Juliette, mais dans le New York des années 1950. Tony et Maria s’aiment, alors que leurs proches appartiennent à deux bandes ennemies.",
+   "mini": "Une comédie musicale de 1957 : Roméo et Juliette, mais dans le New York des années 1950. Tony et Maria s’aiment, alors que leurs proches appartiennent à deux bandes ennemies.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/West_Side_Story"
    ]
   },
   "solidarnosc": {
    "titre": "Solidarność et la loi martiale en Pologne",
    "genre": "Événements",
    "info": "1980-1983 · Pologne",
-   "texte": "Un syndicat ouvrier tient tête au pouvoir communiste. Le régime répond en envoyant l’armée dans les rues.",
+   "texte": "Un syndicat né en Pologne en 1980, pendant une grève d’ouvriers, face au pouvoir communiste. En décembre 1981, le régime envoie l’armée et enferme des milliers d’opposants. En 1989, Solidarność arrive au gouvernement.",
    "sources": [
     "wmlp"
    ],
-   "sections": [
-    {
-     "t": "Avant",
-     "x": "La Pologne est alors un pays communiste, sous l’influence de l’Union soviétique. Aucun syndicat indépendant du pouvoir n’y est permis. En août 1980, les ouvriers des chantiers navals de Gdańsk se mettent en grève. De cette grève naît Solidarność, « Solidarité », mené par l’électricien Lech Wałęsa. Le syndicat comptera jusqu’à dix millions de membres."
-    },
-    {
-     "t": "La loi martiale",
-     "x": "Le 13 décembre 1981, le général Jaruzelski met le pays sous le contrôle de l’armée. Couvre-feu, censure, téléphones sur écoute : des milliers d’opposants sont enfermés sans procès, dont Wałęsa. La loi martiale est levée en juillet 1983."
-    },
-    {
-     "t": "Après",
-     "x": "Wałęsa reçoit le prix Nobel de la paix en 1983. En 1989, des élections en partie libres mènent Solidarność au gouvernement. Wałęsa devient président l’année suivante."
-    }
-   ],
-   "mots": [
-    [
-     "La loi martiale",
-     "Une situation d’exception où l’armée remplace la police et où des libertés sont suspendues.",
-     "https://fr.wikipedia.org/wiki/Loi_martiale"
-    ],
-    [
-     "Un syndicat",
-     "Un groupe de travailleurs qui s’unissent pour défendre leurs droits.",
-     "https://fr.wikipedia.org/wiki/Syndicat"
-    ],
-    [
-     "Le bloc de l’Est",
-     "Les pays communistes d’Europe, liés à l’Union soviétique pendant la guerre froide.",
-     "https://fr.wikipedia.org/wiki/Guerre_froide"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Solidarność, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Solidarność",
-     "note": "En français"
-    },
-    {
-     "titre": "La loi martiale en Pologne, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/État_de_siège_en_Pologne_de_1981_à_1983",
-     "note": "En français"
-    },
-    {
-     "titre": "Lech Wałęsa, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Lech_Wałęsa",
-     "note": "En français"
-    }
+   "mini": "Un syndicat né en Pologne en 1980, pendant une grève d’ouvriers, face au pouvoir communiste. En décembre 1981, le régime envoie l’armée et enferme des milliers d’opposants. En 1989, Solidarność arrive au gouvernement.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Solidarność"
    ]
   },
   "attica": {
    "titre": "La mutinerie de la prison d’Attica",
    "genre": "Événements",
    "info": "9 au 13 septembre 1971 · État de New York",
-   "texte": "Des prisonniers se révoltent contre leurs conditions de vie. La reprise de la prison par la force fait des dizaines de morts.",
+   "texte": "En septembre 1971, des détenus d’une prison de l’État de New York se révoltent contre leurs conditions de vie et prennent des otages. Quatre jours plus tard, les autorités donnent l’assaut. En tout, 43 personnes meurent, presque toutes sous les balles des forces de l’ordre.",
    "sources": [
     "wari"
    ],
-   "sections": [
-    {
-     "t": "Avant",
-     "x": "La prison d’Attica est surpeuplée. Les détenus passent 14 à 16 heures par jour en cellule. Ils dénoncent aussi le racisme des gardiens. Plus de la moitié d’entre eux sont noirs."
-    },
-    {
-     "t": "La mutinerie",
-     "x": "Le 9 septembre 1971, plus de mille détenus prennent le contrôle de la prison et retiennent 42 employés en otage. Un gardien, William Quinn, est mortellement blessé. Pendant quatre jours, on négocie. Les autorités acceptent une bonne partie des demandes, mais refusent l’amnistie."
-    },
-    {
-     "t": "L’assaut",
-     "x": "Le 13 septembre, le gouverneur Nelson Rockefeller fait donner l’assaut. Au total, 43 personnes meurent, des détenus et des employés de la prison. Presque toutes ont été tuées par les balles des forces de l’ordre."
-    }
-   ],
-   "mots": [
-    [
-     "Une mutinerie",
-     "Une révolte collective contre l’autorité, ici celle de la prison.",
-     "https://fr.wikipedia.org/wiki/Mutinerie"
-    ],
-    [
-     "L’amnistie",
-     "La promesse de ne pas poursuivre les gens en justice pour ce qu’ils ont fait.",
-     "https://fr.wikipedia.org/wiki/Amnistie"
-    ],
-    [
-     "Nelson Rockefeller",
-     "Le gouverneur de l’État de New York, donc le responsable politique de la prison.",
-     "https://fr.wikipedia.org/wiki/Nelson_Rockefeller"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "La mutinerie d’Attica, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Mutinerie_de_la_prison_d%27Attica",
-     "note": "En français"
-    },
-    {
-     "titre": "Attica Prison riot, Wikipédia",
-     "url": "https://en.wikipedia.org/wiki/Attica_Prison_riot",
-     "note": "Plus complet, en anglais"
-    }
+   "mini": "En septembre 1971, des détenus d’une prison de l’État de New York se révoltent contre leurs conditions de vie et prennent des otages. Quatre jours plus tard, les autorités donnent l’assaut. En tout, 43 personnes meurent, presque toutes sous les balles des forces de l’ordre.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Mutinerie_de_la_prison_d%27Attica"
    ]
   },
   "soldiergirls": {
    "titre": "Soldier Girls",
    "genre": "Films",
    "info": "Documentaire · 1981 · États-Unis",
-   "texte": "Une caméra suit de jeunes recrues américaines pendant leur formation militaire.",
+   "texte": "Un documentaire de 1981. Une caméra suit de jeunes Américaines pendant leur dur entraînement à l’armée, et on en voit plusieurs s’endurcir peu à peu.",
    "sources": [
     "wsg"
    ],
-   "sections": [
-    {
-     "t": "Le film",
-     "x": "Nick Broomfield et Joan Churchill filment pendant quatorze semaines des femmes qui font leurs classes à Fort Gordon, en Géorgie. L’entraînement est dur, et l’on voit plusieurs d’entre elles s’endurcir peu à peu."
-    }
-   ],
-   "mots": [
-    [
-     "Faire ses classes",
-     "Suivre la formation de base que reçoit tout nouveau soldat."
-    ],
-    [
-     "Un documentaire",
-     "Un film qui montre des faits et des gens réels, et non une histoire inventée.",
-     "https://fr.wikipedia.org/wiki/Documentaire"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Soldier Girls, Wikipédia",
-     "url": "https://en.wikipedia.org/wiki/Soldier_Girls",
-     "note": "En anglais"
-    },
-    {
-     "titre": "Soldier Girls, Film at Lincoln Center",
-     "url": "https://www.filmlinc.org/nyff2019/films/soldier-girls/",
-     "note": "En anglais"
-    }
+   "mini": "Un documentaire de 1981. Une caméra suit de jeunes Américaines pendant leur dur entraînement à l’armée, et on en voit plusieurs s’endurcir peu à peu.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Soldier_Girls"
    ]
   },
   "isaie40": {
    "titre": "Livre d’Isaïe, chapitre 40",
    "genre": "Textes sacrés",
    "info": "Ancien Testament · Bible",
-   "texte": "Un message de réconfort : ceux qui font confiance à Dieu retrouveront des forces.",
+   "texte": "Un passage de la Bible écrit pour un peuple épuisé. Il promet à ceux qui espèrent en Dieu de nouvelles forces : ils s’envoleront comme des aigles.",
    "auteur": "bible",
-   "sections": [
-    {
-     "t": "Ce qu’il dit",
-     "x": "Le chapitre s’adresse à un peuple épuisé. Même les jeunes se fatiguent et tombent, dit le texte, mais ceux qui espèrent en Dieu s’envoleront comme des aigles et courront sans se lasser."
-    }
-   ],
-   "mots": [
-    [
-     "Isaïe",
-     "Un prophète de la Bible, c’est-à-dire quelqu’un qui parle au nom de Dieu.",
-     "https://fr.wikipedia.org/wiki/Isaïe"
-    ],
-    [
-     "L’Ancien Testament",
-     "La première partie de la Bible chrétienne, celle d’avant Jésus.",
-     "https://fr.wikipedia.org/wiki/Ancien_Testament"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Isaïe 40, Lueur",
-     "url": "https://lueur.org/bible/esaie40",
-     "note": "Texte en français (traduction Segond)"
-    },
-    {
-     "titre": "Livre d’Isaïe, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Livre_d%27Isaïe",
-     "note": "En français"
-    }
+   "mini": "Un passage de la Bible écrit pour un peuple épuisé. Il promet à ceux qui espèrent en Dieu de nouvelles forces : ils s’envoleront comme des aigles.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Livre_d%27Isaïe"
    ]
   },
   "tomsawyer": {
    "titre": "Les Aventures de Tom Sawyer",
    "genre": "Romans et nouvelles",
    "info": "Mark Twain · Roman · 1876",
-   "texte": "Un garçon malin et rebelle fait les quatre cents coups au bord du Mississippi.",
-   "sections": [
-    {
-     "t": "L’histoire",
-     "x": "Vers 1844, dans une petite ville du Missouri, l’orphelin Tom Sawyer vit chez sa tante Polly. Il sèche l’école, joue des tours et rêve d’aventure avec son ami Huckleberry Finn. Une nuit, au cimetière, les deux garçons sont témoins d’un meurtre."
-    },
-    {
-     "t": "La fin",
-     "x": "Tom finit par dire la vérité au procès et sauve un innocent. Plus tard, Huck et lui découvrent un trésor.",
-     "fin": 1
-    }
-   ],
-   "mots": [
-    [
-     "Mark Twain",
-     "Écrivain américain, de son vrai nom Samuel Clemens. Il s’est inspiré de sa propre enfance.",
-     "https://fr.wikipedia.org/wiki/Mark_Twain"
-    ],
-    [
-     "Le Mississippi",
-     "Le grand fleuve qui traverse les États-Unis du nord au sud.",
-     "https://fr.wikipedia.org/wiki/Mississippi_(fleuve)"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Les Aventures de Tom Sawyer, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Les_Aventures_de_Tom_Sawyer",
-     "note": "En français"
-    }
+   "texte": "Un roman de Mark Twain, sorti en 1876. Au bord du Mississippi, Tom, un orphelin malin et rebelle, sèche l’école et cherche l’aventure. Une nuit, il est témoin d’un meurtre.",
+   "mini": "Un roman de Mark Twain, sorti en 1876. Au bord du Mississippi, Tom, un orphelin malin et rebelle, sèche l’école et cherche l’aventure. Une nuit, il est témoin d’un meurtre.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Les_Aventures_de_Tom_Sawyer"
    ]
   },
   "nicemorning": {
    "titre": "A Nice Morning Drive",
    "genre": "Romans et nouvelles",
    "info": "Richard Foster · Nouvelle · 1973",
-   "texte": "Dans un futur obsédé par la sécurité, un homme sort sa vieille voiture de sport et se fait prendre en chasse.",
+   "texte": "Une nouvelle de Richard Foster, parue dans un magazine automobile en 1973. Dans le futur, les conducteurs d’énormes voitures très sûres s’amusent à percuter les vieux modèles. Un homme sort quand même sa petite décapotable, une MG.",
    "sources": [
     "nmd"
    ],
-   "sections": [
-    {
-     "t": "L’histoire",
-     "x": "La nouvelle paraît dans un magazine automobile américain, Road & Track. Les lois ont imposé d’énormes voitures presque indestructibles. Leurs conducteurs s’amusent à percuter les vieux modèles. Un matin, Buzz sort sa petite MG décapotable, et deux de ces mastodontes le poursuivent."
-    },
-    {
-     "t": "La fin",
-     "x": "Buzz leur échappe de justesse, et les deux grosses voitures se percutent. Il répare la sienne, mais renonce à la conduire quand une nouvelle règle encore plus stricte s’annonce.",
-     "fin": 1
-    }
-   ],
-   "mots": [
-    [
-     "Une nouvelle",
-     "Une histoire courte, bien plus brève qu’un roman.",
-     "https://fr.wikipedia.org/wiki/Nouvelle"
-    ],
-    [
-     "Une barchetta",
-     "« Petit bateau » en italien. C’est une voiture de sport à deux places, sans toit. Neil Peart pensait à la Ferrari 166 MM.",
-     "https://fr.wikipedia.org/wiki/Barchetta"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "A Nice Morning Drive",
-     "url": "https://pwrwindows.2112.net/transcripts/19731100roadandtrack.htm",
-     "note": "La nouvelle, en anglais"
-    },
-    {
-     "titre": "La rencontre de Foster et de Peart, 2007",
-     "url": "https://www.rushisaband.com/blog/2007/07/13/1121/A-Nice-Morning-Drive-author-recounts-cycle-ride-with-Neil-Peart/",
-     "note": "En anglais"
-    }
+   "mini": "Une nouvelle de Richard Foster, parue dans un magazine automobile en 1973. Dans le futur, les conducteurs d’énormes voitures très sûres s’amusent à percuter les vieux modèles. Un homme sort quand même sa petite décapotable, une MG.",
+   "lire": [
+    "en lisant la nouvelle (en anglais)",
+    "https://pwrwindows.2112.net/transcripts/19731100roadandtrack.htm"
    ]
   },
   "usa": {
    "titre": "La trilogie U.S.A.",
    "genre": "Romans et nouvelles",
    "info": "John Dos Passos · Trois romans · 1930-1936",
-   "texte": "Le portrait d’un pays entier, raconté comme un montage de cinéma.",
+   "texte": "Trois romans de John Dos Passos sur l’Amérique du début du 20e siècle. L’histoire est montée comme un film. Dans les passages appelés « The Camera Eye », l’auteur livre ses propres souvenirs.",
    "sources": [
     "wusa"
    ],
-   "sections": [
-    {
-     "t": "Le livre",
-     "x": "Trois romans suivent douze personnages dans l’Amérique du début du 20e siècle. Dos Passos coupe leurs histoires avec des titres de journaux, des paroles de chansons et de courtes biographies de gens célèbres."
-    },
-    {
-     "t": "« L’Œil de la caméra »",
-     "x": "D’autres passages s’appellent « The Camera Eye ». L’auteur y livre ses propres souvenirs et impressions, comme s’il filmait ce qui lui passe par la tête."
-    }
-   ],
-   "mots": [
-    [
-     "Une trilogie",
-     "Une œuvre en trois parties.",
-     "https://fr.wikipedia.org/wiki/Trilogie"
-    ],
-    [
-     "Le courant de conscience",
-     "Une façon d’écrire qui suit les pensées comme elles viennent, sans les ranger.",
-     "https://fr.wikipedia.org/wiki/Courant_de_conscience"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "U.S.A., Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/U.S.A._(trilogie)",
-     "note": "En français"
-    },
-    {
-     "titre": "John Dos Passos, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/John_Dos_Passos",
-     "note": "En français"
-    }
+   "mini": "Trois romans de John Dos Passos sur l’Amérique du début du 20e siècle. L’histoire est montée comme un film. Dans les passages appelés « The Camera Eye », l’auteur livre ses propres souvenirs.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/U.S.A._(trilogie)"
    ]
   },
   "septiemefils": {
    "titre": "Le Septième Fils",
    "genre": "Romans et nouvelles",
    "info": "Orson Scott Card · Roman · 1987",
-   "texte": "Un enfant naît avec de grands pouvoirs, et une force obscure veut sa mort.",
-   "sections": [
-    {
-     "t": "L’histoire",
-     "x": "Dans une Amérique imaginaire du 19e siècle, la magie existe. Alvin est le septième fils d’un homme qui était lui-même un septième fils, ce qui lui promet des pouvoirs immenses. Une force mystérieuse, le Défaiseur, tente de le tuer dès sa naissance."
-    },
-    {
-     "t": "La légende",
-     "x": "Card reprend une vieille croyance, présente dans plusieurs pays. Selon les régions, le septième fils d’un septième fils est un guérisseur, un voyant ou un enfant maudit."
-    }
-   ],
-   "mots": [
-    [
-     "Le folklore",
-     "Les légendes et les croyances qu’un peuple se transmet.",
-     "https://fr.wikipedia.org/wiki/Folklore"
-    ],
-    [
-     "La fantasy",
-     "Un genre d’histoires où la magie fait partie du monde.",
-     "https://fr.wikipedia.org/wiki/Fantasy"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Le Septième Fils, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Le_Septième_Fils",
-     "note": "En français"
-    },
-    {
-     "titre": "La légende du septième fils, Wikipédia",
-     "url": "https://en.wikipedia.org/wiki/Seventh_son_of_a_seventh_son",
-     "note": "En anglais"
-    }
+   "texte": "Un roman d’Orson Scott Card, sorti en 1987. Alvin est le septième fils d’un septième fils : une vieille croyance dit que ces enfants ont des pouvoirs. Une force mystérieuse veut sa mort.",
+   "mini": "Un roman d’Orson Scott Card, sorti en 1987. Alvin est le septième fils d’un septième fils : une vieille croyance dit que ces enfants ont des pouvoirs. Une force mystérieuse veut sa mort.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Le_Septième_Fils"
    ]
   },
   "moonchild": {
    "titre": "Moonchild",
    "genre": "Romans et nouvelles",
    "info": "Aleister Crowley · Roman · écrit en 1917, publié en 1929",
-   "texte": "Deux camps de magiciens se font la guerre pour un enfant à naître.",
+   "texte": "Un roman d’Aleister Crowley, un écrivain anglais passionné de magie. Deux camps de magiciens se font la guerre pour un enfant à naître, hors du commun.",
    "sources": [
     "wmoo"
    ],
-   "sections": [
-    {
-     "t": "L’histoire",
-     "x": "Peu avant la Première Guerre mondiale, un magicien persuade une jeune femme de porter un enfant hors du commun, habité par un être surnaturel. Pour y arriver, il multiplie les rituels. Un groupe rival, voué à la magie noire, veut l’en empêcher."
-    },
-    {
-     "t": "L’auteur",
-     "x": "L’Anglais Aleister Crowley était écrivain et occultiste. Très controversé de son vivant, il a ensuite fasciné beaucoup de musiciens."
-    }
-   ],
-   "mots": [
-    [
-     "Un occultiste",
-     "Quelqu’un qui étudie ou pratique la magie et les sciences dites cachées.",
-     "https://fr.wikipedia.org/wiki/Occultisme"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Moonchild, Wikipédia",
-     "url": "https://en.wikipedia.org/wiki/Moonchild_(novel)",
-     "note": "En anglais"
-    },
-    {
-     "titre": "Aleister Crowley, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Aleister_Crowley",
-     "note": "En français"
-    }
+   "mini": "Un roman d’Aleister Crowley, un écrivain anglais passionné de magie. Deux camps de magiciens se font la guerre pour un enfant à naître, hors du commun.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Moonchild_(novel)"
    ]
   },
   "carousel": {
    "titre": "Carousel",
    "genre": "Comédies musicales",
    "info": "Comédie musicale · 1945",
-   "texte": "Une histoire d’amour qui commence sur un manège et finit mal.",
-   "sections": [
-    {
-     "t": "Qui l’a créée",
-     "x": "Richard Rodgers signe la musique, Oscar Hammerstein II le texte et les paroles. Le spectacle s’ouvre sur une valse de manège, « The Carousel Waltz »."
-    },
-    {
-     "t": "L’histoire",
-     "x": "En 1873, sur la côte est des États-Unis, l’ouvrière Julie tombe amoureuse de Billy, qui travaille dans une fête foraine. Ils perdent tous deux leur emploi. Quand Julie attend un enfant, Billy se laisse entraîner dans un vol."
-    },
-    {
-     "t": "La fin",
-     "x": "Le vol échoue et Billy meurt. Des années plus tard, il obtient de revenir une journée sur terre pour aider sa fille.",
-     "fin": 1
-    }
-   ],
-   "mots": [
-    [
-     "Une valse",
-     "Une danse à trois temps, celle qu’on entend souvent sur les manèges.",
-     "https://fr.wikipedia.org/wiki/Valse"
-    ],
-    [
-     "Broadway",
-     "Le quartier des grands théâtres de New York.",
-     "https://fr.wikipedia.org/wiki/Broadway_(théâtres)"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Carousel, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Carousel_(comédie_musicale)",
-     "note": "En français"
-    },
-    {
-     "titre": "Carousel, Wikipédia",
-     "url": "https://en.wikipedia.org/wiki/Carousel_(musical)",
-     "note": "Plus complet, en anglais"
-    }
+   "texte": "Une comédie musicale américaine de 1945. Une ouvrière tombe amoureuse d’un homme qui travaille dans une fête foraine. Le spectacle s’ouvre sur une valse de manège.",
+   "mini": "Une comédie musicale américaine de 1945. Une ouvrière tombe amoureuse d’un homme qui travaille dans une fête foraine. Le spectacle s’ouvre sur une valse de manège.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Carousel_(comédie_musicale)"
    ]
   },
   "yyz": {
    "titre": "L’aéroport Pearson de Toronto",
    "genre": "Lieux",
    "info": "Toronto · Canada",
-   "texte": "L’aéroport de la ville de Rush. Son code, sur les étiquettes de bagages, est YYZ.",
-   "sections": [
-    {
-     "t": "Le code",
-     "x": "Chaque aéroport a un code de trois lettres. Celui de Toronto est YYZ. Une balise le diffuse en morse pour guider les avions : Y se dit « trait, point, trait, trait », et Z « trait, trait, point, point ». C’est ce rythme que Rush a mis en musique."
-    }
-   ],
-   "mots": [
-    [
-     "Le morse",
-     "Un code qui remplace les lettres par des sons courts et des sons longs.",
-     "https://fr.wikipedia.org/wiki/Code_Morse_international"
-    ],
-    [
-     "Le code IATA",
-     "Le code de trois lettres qui désigne un aéroport.",
-     "https://fr.wikipedia.org/wiki/Code_IATA_des_aéroports"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Aéroport Pearson, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Aéroport_international_Pearson_de_Toronto",
-     "note": "En français"
-    }
+   "texte": "Chaque aéroport a un code de trois lettres. Celui de Toronto, la ville de Rush, est YYZ. Une balise le répète en morse, un code fait de sons courts et longs, pour guider les avions.",
+   "mini": "Chaque aéroport a un code de trois lettres. Celui de Toronto, la ville de Rush, est YYZ. Une balise le répète en morse, un code fait de sons courts et longs, pour guider les avions.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Aéroport_international_Pearson_de_Toronto"
    ]
   },
   "spanishcity": {
    "titre": "Spanish City",
    "genre": "Lieux",
    "info": "Whitley Bay · Angleterre",
-   "texte": "Une ancienne fête foraine au bord de la mer, dans le nord-est de l’Angleterre. Mark Knopfler a grandi tout près.",
+   "texte": "Une ancienne fête foraine au bord de la mer, dans le nord-est de l’Angleterre. Mark Knopfler a grandi tout près et y a entendu pour la première fois du rock joué très fort.",
    "sources": [
     "wspc",
     "sftol"
    ],
-   "sections": [
-    {
-     "t": "Le lieu",
-     "x": "Le bâtiment, reconnaissable à son grand dôme, ouvre en 1910 près de Newcastle. On y trouve une salle de concert, puis une salle de bal et une fête foraine."
-    },
-    {
-     "t": "Knopfler et la fête",
-     "x": "Knopfler a raconté que c’est là qu’il a entendu pour la première fois du rock joué très fort. Après la sortie de la chanson, on la passait chaque matin à l’ouverture."
-    },
-    {
-     "t": "Aujourd’hui",
-     "x": "La fête foraine a fermé à la fin des années 1990, puis le bâtiment au début des années 2000. Restauré, il a rouvert en 2018, avec des restaurants."
-    }
-   ],
-   "mots": [
-    [
-     "Une fête foraine",
-     "Un ensemble de manèges, de jeux et de stands.",
-     "https://fr.wikipedia.org/wiki/Fête_foraine"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Spanish City, Wikipédia",
-     "url": "https://en.wikipedia.org/wiki/Spanish_City",
-     "note": "En anglais"
-    }
+   "mini": "Une ancienne fête foraine au bord de la mer, dans le nord-est de l’Angleterre. Mark Knopfler a grandi tout près et y a entendu pour la première fois du rock joué très fort.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Spanish_City"
    ]
   },
   "connolly": {
    "titre": "James Connolly",
    "genre": "Personnes",
    "info": "1868-1916 · Irlande",
-   "texte": "Un syndicaliste et révolutionnaire irlandais qui défendait à la fois les ouvriers, l’indépendance et les femmes.",
-   "sections": [
-    {
-     "t": "Sa vie",
-     "x": "Né à Édimbourg, en Écosse, il défend les ouvriers en Écosse, en Irlande et aux États-Unis. En 1916, il est l’un des chefs de l’insurrection de Pâques, à Dublin, contre le pouvoir britannique. Il est fusillé la même année."
-    },
-    {
-     "t": "L’idée reprise",
-     "x": "En 1915, il écrit que l’ouvrier est l’esclave de la société capitaliste, et l’ouvrière l’esclave de cet esclave."
-    }
-   ],
-   "mots": [
-    [
-     "L’insurrection de Pâques",
-     "Un soulèvement armé à Dublin, en 1916, pour l’indépendance de l’Irlande. Il a échoué.",
-     "https://fr.wikipedia.org/wiki/Insurrection_de_P%C3%A2ques_1916"
-    ],
-    [
-     "Le capitalisme",
-     "Un système où les entreprises appartiennent à des particuliers et cherchent le profit.",
-     "https://fr.wikipedia.org/wiki/Capitalisme"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "James Connolly, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/James_Connolly_(Irlande)",
-     "note": "En français"
-    }
-   ],
+   "texte": "Un révolutionnaire irlandais (1868-1916) qui défendait les ouvriers, l’indépendance de l’Irlande et les femmes. Il a été fusillé après avoir aidé à mener l’insurrection de Pâques contre les Britanniques.",
    "sources": [
     "wwom"
+   ],
+   "mini": "Un révolutionnaire irlandais (1868-1916) qui défendait les ouvriers, l’indépendance de l’Irlande et les femmes. Il a été fusillé après avoir aidé à mener l’insurrection de Pâques contre les Britanniques.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/James_Connolly_(Irlande)"
    ]
   },
   "sinclair": {
    "titre": "John Sinclair",
    "genre": "Personnes",
    "info": "1941-2024 · États-Unis",
-   "texte": "Un poète militant condamné à dix ans de prison pour deux joints.",
+   "texte": "Un poète et militant américain. En 1969, il est condamné à dix ans de prison pour avoir donné deux joints à une policière infiltrée. Il sort trois jours après un grand concert où Lennon a chanté pour lui.",
    "sources": [
     "wjsp",
     "wsin"
    ],
-   "sections": [
-    {
-     "t": "Qui est-ce ?",
-     "x": "Poète du Michigan, il a été le gérant du groupe de rock MC5. En 1968, il participe à la fondation du White Panther Party, un groupe antiraciste de militants blancs qui soutient les Black Panthers."
-    },
-    {
-     "t": "L’affaire",
-     "x": "En 1969, il est condamné à dix ans de prison pour avoir donné deux joints à une policière infiltrée. Beaucoup y voient une façon de faire taire un opposant."
-    },
-    {
-     "t": "Le concert",
-     "x": "Le 10 décembre 1971, environ 15 000 personnes se réunissent à Ann Arbor pour réclamer sa libération. Lennon et Ono y chantent, avec Stevie Wonder et d’autres. Sinclair sort de prison trois jours plus tard."
-    }
-   ],
-   "mots": [
-    [
-     "Les Black Panthers",
-     "Un mouvement révolutionnaire noir américain, fondé en 1966.",
-     "https://fr.wikipedia.org/wiki/Black_Panther_Party"
-    ],
-    [
-     "La contre-culture",
-     "Dans les années 1960, un mouvement de jeunes qui rejetaient les règles de la société.",
-     "https://fr.wikipedia.org/wiki/Contre-culture"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "John Sinclair, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/John_Sinclair_(poète)",
-     "note": "En français"
-    },
-    {
-     "titre": "John Sinclair, Wikipédia",
-     "url": "https://en.wikipedia.org/wiki/John_Sinclair_(poet)",
-     "note": "Plus complet, en anglais"
-    }
+   "mini": "Un poète et militant américain. En 1969, il est condamné à dix ans de prison pour avoir donné deux joints à une policière infiltrée. Il sort trois jours après un grand concert où Lennon a chanté pour lui.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/John_Sinclair_(poète)"
    ]
   },
   "davis": {
    "titre": "Angela Davis",
    "genre": "Personnes",
    "info": "Née en 1944 · États-Unis",
-   "texte": "Une philosophe et militante noire américaine, emprisonnée puis acquittée.",
+   "texte": "Une philosophe et militante noire américaine, née en 1944. Accusée de meurtre, d’enlèvement et de complot après une prise d’otages mortelle en 1970, elle passe environ seize mois en prison. En 1972, un jury l’acquitte de toutes les accusations.",
    "sources": [
     "wdav"
    ],
-   "sections": [
-    {
-     "t": "Qui est-ce ?",
-     "x": "Professeure de philosophie, elle milite contre le racisme et au Parti communiste américain."
-    },
-    {
-     "t": "L’affaire",
-     "x": "En août 1970, un jeune homme armé prend des otages dans un tribunal de Californie. Quatre personnes meurent, dont le juge. Certaines des armes appartenaient à Angela Davis. Accusée d’enlèvement, de meurtre et de complot, elle devient l’une des personnes les plus recherchées par le FBI."
-    },
-    {
-     "t": "Le procès",
-     "x": "Elle passe environ seize mois en prison. Partout dans le monde, des comités réclament sa libération. En 1972, un jury l’acquitte de toutes les accusations. Elle a ensuite enseigné à l’université."
-    }
-   ],
-   "mots": [
-    [
-     "Être acquitté",
-     "Être déclaré non coupable par un tribunal."
-    ],
-    [
-     "Le FBI",
-     "La police fédérale des États-Unis.",
-     "https://fr.wikipedia.org/wiki/Federal_Bureau_of_Investigation"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Angela Davis, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Angela_Davis",
-     "note": "En français"
-    }
+   "mini": "Une philosophe et militante noire américaine, née en 1944. Accusée de meurtre, d’enlèvement et de complot après une prise d’otages mortelle en 1970, elle passe environ seize mois en prison. En 1972, un jury l’acquitte de toutes les accusations.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Angela_Davis"
    ]
   },
   "watertalk": {
    "titre": "Water Talk",
    "genre": "Poèmes",
    "info": "Yoko Ono · Poème · 1967",
-   "texte": "Un court poème de Yoko Ono : les gens sont tous de l’eau, dans des récipients différents.",
+   "texte": "Un court poème de Yoko Ono, paru en 1967. Il dit que nous sommes tous de l’eau, dans des récipients différents.",
    "sources": [
     "wwat"
    ],
-   "sections": [
-    {
-     "t": "L’idée",
-     "x": "Yoko Ono était déjà une artiste reconnue avant de rencontrer Lennon. L’eau revient souvent dans son œuvre. Ici, elle s’en sert pour dire que nos différences ne tiennent qu’à l’enveloppe."
-    }
-   ],
-   "mots": [
-    [
-     "L’art conceptuel",
-     "Un art où l’idée compte plus que l’objet.",
-     "https://fr.wikipedia.org/wiki/Art_conceptuel"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Yoko Ono, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Yoko_Ono",
-     "note": "En français"
-    }
+   "mini": "Un court poème de Yoko Ono, paru en 1967. Il dit que nous sommes tous de l’eau, dans des récipients différents.",
+   "lire": [
+    "sur Yoko Ono (Wikipédia)",
+    "https://fr.wikipedia.org/wiki/Yoko_Ono"
    ]
   },
   "stokes": {
    "titre": "Doris Stokes",
    "genre": "Personnes",
    "info": "1920-1987 · Angleterre",
-   "texte": "Une médium très célèbre au Royaume-Uni dans les années 1980.",
+   "texte": "Une médium anglaise très célèbre dans les années 1980. Elle disait entendre les morts et remplissait de grandes salles. Des policiers ont démenti l’aide qu’elle disait leur avoir apportée, et un auteur l’a accusée de tricher.",
    "sources": [
     "wsto"
    ],
-   "sections": [
-    {
-     "t": "Sa carrière",
-     "x": "Elle affirmait entendre les morts. Ses spectacles remplissaient de grandes salles, comme le Palladium de Londres, et ses livres se sont vendus à plus de deux millions d’exemplaires."
-    },
-    {
-     "t": "Les doutes",
-     "x": "De son vivant déjà, des policiers ont démenti l’aide qu’elle disait leur avoir apportée. En 1987, l’auteur Ian Wilson l’a accusée de tricher : selon lui, elle invitait elle-même certains spectateurs et se renseignait sur eux à l’avance."
-    }
-   ],
-   "mots": [
-    [
-     "Une médium",
-     "Une personne qui dit pouvoir communiquer avec les morts. Rien ne prouve que ce soit possible.",
-     "https://fr.wikipedia.org/wiki/M%C3%A9dium_(spiritisme)"
-    ],
-    [
-     "La voyance",
-     "Le fait de prétendre voir l’avenir ou des choses cachées.",
-     "https://fr.wikipedia.org/wiki/Voyance"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Doris Stokes, Wikipédia",
-     "url": "https://en.wikipedia.org/wiki/Doris_Stokes",
-     "note": "En anglais"
-    }
+   "mini": "Une médium anglaise très célèbre dans les années 1980. Elle disait entendre les morts et remplissait de grandes salles. Des policiers ont démenti l’aide qu’elle disait leur avoir apportée, et un auteur l’a accusée de tricher.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Doris_Stokes"
    ]
   },
   "bresil1500": {
    "titre": "L’arrivée des Portugais au Brésil",
    "genre": "Événements",
    "info": "Avril 1500 · Brésil",
-   "texte": "Une flotte portugaise en route vers l’Inde touche la côte du Brésil. Des peuples y vivent depuis des milliers d’années.",
+   "texte": "En avril 1500, la flotte portugaise de Pedro Álvares Cabral touche la côte du Brésil. Des peuples y vivent depuis des milliers d’années. Les maladies, les guerres et l’esclavage en tueront une très grande partie.",
    "sources": [
     "cab1",
     "cab2",
@@ -1450,2378 +633,938 @@ const DATA={
     "cab5",
     "cab7"
    ],
-   "sections": [
-    {
-     "t": "Avant",
-     "x": "L’Espagne et le Portugal cherchent des routes par la mer. En 1494, par le traité de Tordesillas, ils se partagent les terres déjà trouvées et celles à trouver, sans consulter leurs habitants. L’est du Brésil tombe du côté portugais."
-    },
-    {
-     "t": "Avril 1500",
-     "x": "La flotte de Pedro Álvares Cabral quitte Lisbonne en mars. Le 22 avril, elle aperçoit la côte, au sud de l’actuel État de Bahia. Sur place vivent les Tupiniquim, un peuple tupi. Les Portugais restent une dizaine de jours, font dire deux messes et plantent une grande croix. Pero Vaz de Caminha raconte tout dans une lettre au roi."
-    },
-    {
-     "t": "Après",
-     "x": "Les maladies, les guerres et l’esclavage tuent une très grande partie des peuples autochtones. Puis les colons font venir de force des Africains : environ 4,8 millions arrivent vivants au Brésil. L’esclavage n’y est aboli qu’en 1888, plus tard que partout ailleurs en Amérique."
-    },
-    {
-     "t": "Le nom du pays",
-     "x": "Les Portugais l’appellent d’abord « île de la Vraie Croix », puis « Terre de la Sainte Croix ». « Brésil » vient sans doute d’un arbre au bois rouge comme la braise, le bois-brésil, dont on tirait une teinture."
-    }
-   ],
-   "mots": [
-    [
-     "« Découverte »",
-     "C’est le mot des Européens. Les peuples qui vivaient déjà là ont vu arriver des inconnus, puis des envahisseurs.",
-     "https://fr.wikipedia.org/wiki/Grandes_découvertes"
-    ],
-    [
-     "Tupiniquim",
-     "Le peuple que Cabral rencontre. Il existe toujours aujourd’hui.",
-     "https://fr.wikipedia.org/wiki/Tupiniquim"
-    ],
-    [
-     "Le traité de Tordesillas",
-     "L’accord de 1494 qui partage les nouvelles terres entre l’Espagne et le Portugal.",
-     "https://fr.wikipedia.org/wiki/Traité_de_Tordesillas"
-    ],
-    [
-     "Le bois-brésil",
-     "L’arbre à teinture rouge qui a donné son nom au pays.",
-     "https://fr.wikipedia.org/wiki/Paubrasilia_echinata"
-    ],
-    [
-     "L’esclavage au Brésil",
-     "Il a d’abord touché les autochtones, puis surtout les Africains et leurs descendants. Il n’est aboli qu’en 1888.",
-     "https://fr.wikipedia.org/wiki/Esclavage_au_Brésil"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Pedro Álvares Cabral, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Pedro_Álvares_Cabral",
-     "note": "En français"
-    },
-    {
-     "titre": "Pero Vaz de Caminha, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Pero_Vaz_de_Caminha",
-     "note": "L’auteur de la lettre au roi ; en français"
-    },
-    {
-     "titre": "La lettre de Caminha",
-     "url": "https://eada.lib.umd.edu/text-entries/pero-vaz-de-caminhas-letter-to-king-dom-manuel",
-     "note": "Extraits, en anglais"
-    }
+   "mini": "En avril 1500, la flotte portugaise de Pedro Álvares Cabral touche la côte du Brésil. Des peuples y vivent depuis des milliers d’années. Les maladies, les guerres et l’esclavage en tueront une très grande partie.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Pedro_Álvares_Cabral"
    ]
   },
   "navigations": {
    "titre": "Les grandes navigations",
    "genre": "Événements",
    "info": "15e et 16e siècles · Atlantique",
-   "texte": "Des équipages partent vers des mers mal connues. Beaucoup ne reviennent pas.",
+   "texte": "Aux 15e et 16e siècles, des navires européens partent vers des mers mal connues. Tempêtes, naufrages, maladies : beaucoup de marins ne reviennent pas.",
    "sources": [
     "nav1",
     "nav2",
     "nav3",
     "cab1"
    ],
-   "sections": [
-    {
-     "t": "Les bateaux",
-     "x": "Les Portugais explorent les côtes avec la caravelle, petite et maniable, qui sait remonter le vent. Pour les longs voyages, ils utilisent plutôt la nef, plus grosse, qui porte plus d’hommes et de marchandises."
-    },
-    {
-     "t": "Les dangers",
-     "x": "Tempêtes, naufrages, maladies. La flotte de Cabral compte treize navires au départ. L’un disparaît dès le début du voyage et quatre coulent dans une tempête de l’Atlantique Sud, après l’escale au Brésil. Le scorbut, causé par le manque de vitamine C, aurait tué à lui seul environ deux millions de marins entre l’époque de Colomb et le milieu du 19e siècle."
-    }
-   ],
-   "mots": [
-    [
-     "Une caravelle",
-     "Un voilier portugais du 15e siècle, léger et fait pour explorer.",
-     "https://fr.wikipedia.org/wiki/Caravelle_(navire)"
-    ],
-    [
-     "Une nef, ou caraque",
-     "Un gros navire rond à haute coque, pour les longs voyages.",
-     "https://fr.wikipedia.org/wiki/Caraque"
-    ],
-    [
-     "Le scorbut",
-     "Une maladie due au manque de vitamine C. Les gencives saignent, les dents tombent, et on en meurt sans traitement.",
-     "https://fr.wikipedia.org/wiki/Scorbut"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Grandes découvertes, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Grandes_découvertes",
-     "note": "En français"
-    }
+   "mini": "Aux 15e et 16e siècles, des navires européens partent vers des mers mal connues. Tempêtes, naufrages, maladies : beaucoup de marins ne reviennent pas.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Grandes_découvertes"
    ]
   },
   "cruxave": {
    "titre": "Vexilla Regis",
    "genre": "Musique",
    "info": "Chant latin · 6e siècle",
-   "texte": "Un très vieux chant d’église sur la croix de Jésus. Angra s’en est servi dans deux albums.",
+   "texte": "Un très vieux chant d’église en latin sur la croix de Jésus. Il date du 6e siècle, et des couplets ont été ajoutés ensuite.",
    "sources": [
     "cru1",
     "cru2",
     "vex1"
    ],
-   "sections": [
-    {
-     "t": "Le chant",
-     "x": "« Vexilla Regis » veut dire « Les étendards du Roi ». Il est attribué à Venance Fortunat, un poète du 6e siècle. Des couplets ont été retirés et d’autres ajoutés au fil des siècles."
-    },
-    {
-     "t": "« Salve ara »",
-     "x": "« Salut, autel ». Ce couplet fait partie du chant d’origine, mais il a longtemps été remplacé par d’autres. Angra le chante en latin dans Spread Your Fire."
-    },
-    {
-     "t": "« O Crux ave »",
-     "x": "« Salut, ô Croix ». Ce couplet a été ajouté plus tard, au Moyen Âge. Au 16e siècle, le compositeur italien Palestrina lui a donné une nouvelle musique pour chœur. C’est elle qu’on entend au début de Holy Land."
-    }
-   ],
-   "mots": [
-    [
-     "La polyphonie",
-     "Plusieurs mélodies chantées ou jouées en même temps.",
-     "https://fr.wikipedia.org/wiki/Polyphonie"
-    ],
-    [
-     "Venance Fortunat",
-     "Un poète du 6e siècle, devenu évêque de Poitiers.",
-     "https://fr.wikipedia.org/wiki/Venance_Fortunat"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Vexilla Regis, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Vexilla_Regis",
-     "note": "En français"
-    },
-    {
-     "titre": "Palestrina, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Giovanni_Pierluigi_da_Palestrina",
-     "note": "En français"
-    },
-    {
-     "titre": "La partition, CPDL",
-     "url": "https://cpdl.org/wiki/index.php/Vexilla_Regis_I_(Giovanni_Pierluigi_da_Palestrina)",
-     "note": "Partition gratuite, page en anglais"
-    }
+   "mini": "Un très vieux chant d’église en latin sur la croix de Jésus. Il date du 6e siècle, et des couplets ont été ajoutés ensuite.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Vexilla_Regis"
    ]
   },
   "renaissance": {
    "titre": "La Renaissance",
    "genre": "Événements",
    "info": "14e au 16e siècle · Italie, puis Europe",
-   "texte": "Une époque où l’Europe se passionne à nouveau pour l’Antiquité et où les arts changent complètement.",
+   "texte": "Une époque où les arts changent complètement en Europe, du 14e au 16e siècle. C’est le temps de Léonard de Vinci et de Michel-Ange, et aussi celui des grands voyages sur l’océan.",
    "sources": [
     "ren1"
    ],
-   "sections": [
-    {
-     "t": "Ce qui se passe",
-     "x": "Tout commence en Italie, au 14e siècle, avec des écrivains et des artistes qui prennent pour modèles les Grecs et les Romains de l’Antiquité. Le mouvement gagne ensuite presque toute l’Europe au 16e siècle. C’est l’époque de Léonard de Vinci, de Michel-Ange et de Raphaël."
-    },
-    {
-     "t": "Le lien avec les grands voyages",
-     "x": "C’est au même moment que les Portugais et les Espagnols partent sur les océans. Colomb traverse l’Atlantique en 1492 et Cabral arrive au Brésil en 1500."
-    },
-    {
-     "t": "Le mot",
-     "x": "Au 16e siècle, l’Italien Giorgio Vasari parle déjà de « renaissance » des arts. Le mot ne désigne toute une époque que depuis le 19e siècle."
-    }
-   ],
-   "mots": [
-    [
-     "L’Antiquité",
-     "L’époque des Grecs et des Romains, avant le Moyen Âge.",
-     "https://fr.wikipedia.org/wiki/Antiquité"
-    ],
-    [
-     "L’humanisme",
-     "Le mouvement de pensée de la Renaissance, qui place l’être humain et l’étude des textes anciens au centre.",
-     "https://fr.wikipedia.org/wiki/Humanisme"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Renaissance, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Renaissance",
-     "note": "En français"
-    }
+   "mini": "Une époque où les arts changent complètement en Europe, du 14e au 16e siècle. C’est le temps de Léonard de Vinci et de Michel-Ange, et aussi celui des grands voyages sur l’océan.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Renaissance"
    ]
   },
   "omni": {
    "titre": "ØMNI",
    "genre": "Musique",
    "info": "Angra · 2018",
-   "texte": "Un album-concept d’Angra, lié à Z.I.T.O. par un drôle de rêve.",
+   "texte": "Un album d’Angra sorti en 2018. Son idée vient en partie d’un vieux rêve du guitariste Rafael Bittencourt, où un extraterrestre emmenait le groupe en balade.",
    "sources": [
     "hlrv",
     "hlom",
     "hlow"
    ],
-   "sections": [
-    {
-     "t": "Le rêve",
-     "x": "Pendant la préparation de Holy Land, le guitariste Rafael Bittencourt rêve qu’un extraterrestre emmène tout le groupe en balade et lui parle de l’esprit humain. Il dit que ce rêve a nourri Z.I.T.O., puis, plus de vingt ans après, l’idée d’ØMNI."
-    },
-    {
-     "t": "L’album",
-     "x": "ØMNI sort en février 2018. Au chant, on entend l’Italien Fabio Lione, qui a rejoint Angra après le départ d’Edu Falaschi. Une nouvelle version de Z.I.T.O. est ajoutée en bonus sur certaines éditions, dont la japonaise."
-    }
-   ],
-   "liens": [
-    {
-     "titre": "ØMNI, Wikipédia",
-     "url": "https://en.wikipedia.org/wiki/Omni_(Angra_album)",
-     "note": "En anglais"
-    }
+   "mini": "Un album d’Angra sorti en 2018. Son idée vient en partie d’un vieux rêve du guitariste Rafael Bittencourt, où un extraterrestre emmenait le groupe en balade.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Omni_(Angra_album)"
    ]
   },
   "iemanja": {
    "titre": "Iemanjá",
    "genre": "Croyances",
    "info": "Divinité de la mer · Brésil",
-   "texte": "La reine de la mer dans les religions afro-brésiliennes.",
+   "texte": "La reine de la mer dans les religions afro-brésiliennes. Son culte a été apporté au Brésil par des Africains réduits en esclavage. Chaque 2 février, à Salvador, la foule lui offre des fleurs.",
    "sources": [
     "iem1",
     "iem2",
     "iem3",
     "iem4"
    ],
-   "sections": [
-    {
-     "t": "D’où elle vient",
-     "x": "Iemanjá est une divinité des Yorubas, un peuple d’Afrique de l’Ouest. Là-bas, elle est surtout liée à un fleuve. Des Africains réduits en esclavage ont apporté son culte au Brésil, où elle est devenue la reine de la mer."
-    },
-    {
-     "t": "La fête",
-     "x": "Chaque 2 février, à Salvador, la foule lui offre des fleurs et des cadeaux, que des pêcheurs emportent au large. Leur offrande remonte aux années 1920, et la date s’est fixée plus tard."
-    },
-    {
-     "t": "Un culte longtemps réprimé",
-     "x": "Pendant des décennies, la police a fait des descentes dans les lieux de culte afro-brésiliens et saisi des objets sacrés. Dans l’État de Bahia, ces lieux ont dû s’enregistrer auprès de la police jusqu’en 1976."
-    }
-   ],
-   "mots": [
-    [
-     "Un orixá",
-     "Une divinité venue des Yorubas, liée à une force de la nature.",
-     "https://fr.wikipedia.org/wiki/Orisha"
-    ],
-    [
-     "Le candomblé",
-     "Une religion afro-brésilienne, centrée sur des divinités venues d’Afrique.",
-     "https://fr.wikipedia.org/wiki/Candomblé"
-    ],
-    [
-     "L’umbanda",
-     "Une autre religion brésilienne, qui mêle héritages africains, catholicisme et spiritisme.",
-     "https://fr.wikipedia.org/wiki/Umbanda"
-    ],
-    [
-     "Le syncrétisme",
-     "Le mélange de plusieurs croyances. Iemanjá est ainsi souvent rapprochée de la Vierge Marie.",
-     "https://fr.wikipedia.org/wiki/Syncrétisme"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Iemanja, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Iemanja",
-     "note": "En français"
-    },
-    {
-     "titre": "Candomblé et umbanda, Université Duke",
-     "url": "https://sacredart.caaar.duke.edu/religions/brazilian-candomble-and-umbanda/",
-     "note": "En anglais"
-    }
+   "mini": "La reine de la mer dans les religions afro-brésiliennes. Son culte a été apporté au Brésil par des Africains réduits en esclavage. Chaque 2 février, à Salvador, la foule lui offre des fleurs.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Iemanja"
    ]
   },
   "bebe": {
    "titre": "« Bebê »",
    "genre": "Musique",
    "info": "Hermeto Pascoal · 1973",
-   "texte": "Un morceau instrumental d’un des musiciens les plus inventifs du Brésil.",
+   "texte": "Un morceau sans paroles de Hermeto Pascoal, sorti en 1973. Ce Brésilien très inventif jouait de presque tout, même avec des objets du quotidien.",
    "sources": [
     "hlhp",
     "hlhm"
    ],
-   "sections": [
-    {
-     "t": "Le musicien",
-     "x": "Hermeto Pascoal (1936-2025) jouait de presque tout, du piano à la flûte, et mêlait jazz, musiques du Nordeste et objets du quotidien. « Bebê » ouvre son album A Música Livre de Hermeto Pascoal."
-    }
-   ],
-   "mots": [
-    [
-     "Le Nordeste",
-     "La région nord-est du Brésil, très riche en musiques populaires.",
-     "https://fr.wikipedia.org/wiki/Région_Nord-Est_(Brésil)"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Hermeto Pascoal, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Hermeto_Pascoal",
-     "note": "En français"
-    }
+   "mini": "Un morceau sans paroles de Hermeto Pascoal, sorti en 1973. Ce Brésilien très inventif jouait de presque tout, même avec des objets du quotidien.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Hermeto_Pascoal"
    ]
   },
   "ondekoza": {
    "titre": "Les tambours d’Ondekoza",
    "genre": "Musique",
    "info": "Tambours taiko · Japon",
-   "texte": "Un groupe japonais connu pour ses grands tambours traditionnels, les taiko.",
+   "texte": "Un groupe japonais né autour de 1970, connu pour ses grands tambours traditionnels, les taiko.",
    "sources": [
     "ond1"
    ],
-   "sections": [
-    {
-     "t": "Le groupe",
-     "x": "Ondekoza est né sur l’île de Sado, au Japon, autour de 1970. Il a beaucoup contribué à faire connaître à l’étranger le jeu de tambours en groupe."
-    }
-   ],
-   "mots": [
-    [
-     "Un taiko",
-     "Un tambour japonais, parfois énorme, frappé avec des baguettes de bois.",
-     "https://fr.wikipedia.org/wiki/Taiko"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Ondekoza, Wikipédia",
-     "url": "https://en.wikipedia.org/wiki/Ondekoza",
-     "note": "En anglais"
-    }
+   "mini": "Un groupe japonais né autour de 1970, connu pour ses grands tambours traditionnels, les taiko.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Ondekoza"
    ]
   },
   "paje": {
    "titre": "Le chaman, ou pajé",
    "genre": "Croyances",
    "info": "Peuples autochtones du Brésil",
-   "texte": "Celui qui soigne et qui parle avec les esprits, dans de nombreux peuples autochtones du Brésil.",
+   "texte": "Chez de nombreux peuples autochtones du Brésil, le pajé est la personne qui soigne et qui parle avec les esprits. On dit aussi « chaman », un mot venu de Sibérie.",
    "sources": [
     "paj1",
     "paj2"
    ],
-   "sections": [
-    {
-     "t": "Son rôle",
-     "x": "Le pajé fait le lien entre les vivants, les morts et les esprits, un peu comme un traducteur. Il peut soigner, ou rapporter des chants. Son rôle change d’un peuple à l’autre. Chez certains, personne n’a ce rôle en particulier."
-    },
-    {
-     "t": "Deux mots",
-     "x": "« Pajé » vient des langues tupi-guarani. « Chaman » vient de Sibérie et s’est répandu ensuite. Des chercheurs jugent ce mot trop général."
-    },
-    {
-     "t": "Aujourd’hui",
-     "x": "Des missionnaires ont cherché à faire disparaître ces pratiques, mais elles sont toujours vivantes. Au recensement brésilien de 2022, les autochtones ont déclaré 391 peuples et 295 langues."
-    }
-   ],
-   "mots": [
-    [
-     "Le chamanisme",
-     "Un mot général pour des pratiques où une personne communique avec les esprits.",
-     "https://fr.wikipedia.org/wiki/Chamanisme"
-    ],
-    [
-     "Les Tupi",
-     "Des peuples aux langues parentes, dont ceux de la côte à l’arrivée des Portugais.",
-     "https://fr.wikipedia.org/wiki/Tupi_(peuple)"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Le chamanisme, Instituto Socioambiental",
-     "url": "https://pib.socioambiental.org/en/Shamanism",
-     "note": "La référence sur les peuples autochtones du Brésil ; en anglais"
-    },
-    {
-     "titre": "Peuples indigènes du Brésil, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Peuples_indigènes_du_Brésil",
-     "note": "En français"
-    }
+   "mini": "Chez de nombreux peuples autochtones du Brésil, le pajé est la personne qui soigne et qui parle avec les esprits. On dit aussi « chaman », un mot venu de Sibérie.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Peuples_indigènes_du_Brésil"
    ]
   },
   "musiquenorte": {
    "titre": "Música Popular do Norte n° 4",
    "genre": "Musique",
    "info": "Disque · Brésil, 1976",
-   "texte": "Un disque de musiques traditionnelles, surtout du nord du Brésil.",
+   "texte": "Un disque brésilien de 1976 qui rassemble des musiques traditionnelles, surtout du nord du pays. On y entend notamment le chant d’un pajé, un guérisseur autochtone.",
    "sources": [
     "hlno",
     "mpn1"
    ],
-   "sections": [
-    {
-     "t": "Le disque",
-     "x": "Dans les années 1970, le label Discos Marcus Pereira publie des séries de disques sur les musiques populaires, région par région. Celui-ci contient notamment un chant de pajé du peuple Kamayurá et une « séance de guérison » du Pará."
-    }
-   ],
-   "liens": [
-    {
-     "titre": "La liste des morceaux, Discogs",
-     "url": "https://www.discogs.com/release/3297181-Various-M%C3%BAsica-Popular-Do-Norte-4",
-     "note": "En anglais et en portugais"
-    }
+   "mini": "Un disque brésilien de 1976 qui rassemble des musiques traditionnelles, surtout du nord du pays. On y entend notamment le chant d’un pajé, un guérisseur autochtone.",
+   "lire": [
+    "sur Discogs (en anglais)",
+    "https://www.discogs.com/release/3297181-Various-M%C3%BAsica-Popular-Do-Norte-4"
    ]
   },
   "lucifer": {
    "titre": "Lucifer",
    "genre": "Croyances",
    "info": "Du latin, « porteur de lumière »",
-   "texte": "Le nom de l’étoile du matin, devenu peu à peu celui du diable.",
+   "texte": "En latin, ce nom veut dire « porteur de lumière ». C’était d’abord celui de l’étoile du matin, la planète Vénus. Il est devenu peu à peu un nom du diable.",
    "sources": [
     "luc1",
     "luc2"
    ],
-   "sections": [
-    {
-     "t": "Le sens d’origine",
-     "x": "En latin, « lucifer » veut dire « porteur de lumière ». C’est d’abord le nom de l’étoile du matin, la planète Vénus."
-    },
-    {
-     "t": "Comment il devient le diable",
-     "x": "Dans la Bible, le livre d’Isaïe se moque d’un roi de Babylone, comparé à un astre tombé du ciel. La traduction latine emploie le mot « lucifer ». Des auteurs chrétiens y ont lu ensuite la chute d’un ange révolté, et le mot est devenu peu à peu un nom du diable."
-    }
-   ],
-   "mots": [
-    [
-     "La Vulgate",
-     "La Bible traduite en latin, à la fin de l’Antiquité.",
-     "https://fr.wikipedia.org/wiki/Vulgate"
-    ],
-    [
-     "Un ange déchu",
-     "Un ange chassé du ciel pour s’être révolté contre Dieu.",
-     "https://fr.wikipedia.org/wiki/Ange_déchu"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Lucifer, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Lucifer",
-     "note": "En français"
-    }
+   "mini": "En latin, ce nom veut dire « porteur de lumière ». C’était d’abord celui de l’étoile du matin, la planète Vénus. Il est devenu peu à peu un nom du diable.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Lucifer"
    ]
   },
   "dieuleveut": {
    "titre": "« Dieu le veut »",
    "genre": "Événements",
    "info": "Clermont · 1095",
-   "texte": "Le cri des croisés, lancé, dit-on, quand le pape a appelé à la première croisade.",
+   "texte": "Le cri des croisés, des chrétiens partis prendre Jérusalem. On raconte que la foule l’a lancé en 1095, quand le pape a appelé à la première croisade.",
    "sources": [
     "dlv1",
     "dlv2",
     "dlv3"
    ],
-   "sections": [
-    {
-     "t": "L’appel du pape",
-     "x": "En novembre 1095, à Clermont, le pape Urbain II appelle les chevaliers à partir vers Jérusalem, pour aider les chrétiens d’Orient et prendre la ville. On ne connaît pas ses mots exacts : les récits ont été écrits plus tard."
-    },
-    {
-     "t": "Le cri",
-     "x": "Selon un moine qui écrit des années plus tard, la foule aurait répondu « Dieu le veut ! ». On trouve plusieurs formes, comme « Deus vult » en latin ou « Deus lo volt ». Les croisés en font leur cri de ralliement."
-    }
-   ],
-   "mots": [
-    [
-     "Une croisade",
-     "Au Moyen Âge, une expédition militaire soutenue par le pape. Les premières visaient Jérusalem.",
-     "https://fr.wikipedia.org/wiki/Croisades"
-    ],
-    [
-     "Urbain II",
-     "Le pape qui a lancé la première croisade.",
-     "https://fr.wikipedia.org/wiki/Urbain_II"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Dieu le veut, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Dieu_le_veut",
-     "note": "En français"
-    }
+   "mini": "Le cri des croisés, des chrétiens partis prendre Jérusalem. On raconte que la foule l’a lancé en 1095, quand le pape a appelé à la première croisade.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Dieu_le_veut"
    ]
   },
   "jerusalem1099": {
    "titre": "La prise de Jérusalem",
    "genre": "Événements",
    "info": "Juillet 1099",
-   "texte": "Les croisés prennent la ville et massacrent une grande partie de ses habitants.",
+   "texte": "En juillet 1099, les croisés prennent Jérusalem et massacrent une grande partie des musulmans et des juifs de la ville. On ne connaît pas le nombre exact de morts.",
    "sources": [
     "jer1",
     "jer2",
     "jer3"
    ],
-   "sections": [
-    {
-     "t": "Le siège",
-     "x": "Les croisés arrivent devant Jérusalem en juin 1099. La ville est tenue par les Fatimides, qui règnent en Égypte. Elle tombe le 15 juillet."
-    },
-    {
-     "t": "Le massacre",
-     "x": "Des musulmans et des juifs sont tués en masse. Selon un chroniqueur musulman, des juifs sont brûlés dans leur synagogue. Il y a des survivants : certains peuvent partir, d’autres sont libérés contre une rançon. Le livret d’Angra parle de 70 000 morts, mais ce chiffre est jugé très exagéré : la ville comptait sans doute environ 30 000 habitants. Des historiens parlent plutôt de 3 000 à 10 000 morts, sans certitude."
-    },
-    {
-     "t": "Après",
-     "x": "Les croisés fondent le royaume de Jérusalem. Saladin reprend la ville en 1187."
-    }
-   ],
-   "mots": [
-    [
-     "Les Fatimides",
-     "Une dynastie musulmane chiite qui régnait en Égypte.",
-     "https://fr.wikipedia.org/wiki/Fatimides"
-    ],
-    [
-     "Saladin",
-     "Le souverain musulman d’Égypte et de Syrie qui a repris Jérusalem.",
-     "https://fr.wikipedia.org/wiki/Saladin"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Siège de Jérusalem (1099), Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Siège_de_Jérusalem_(1099)",
-     "note": "En français"
-    }
+   "mini": "En juillet 1099, les croisés prennent Jérusalem et massacrent une grande partie des musulmans et des juifs de la ville. On ne connaît pas le nombre exact de morts.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Siège_de_Jérusalem_(1099)"
    ]
   },
   "templiers": {
    "titre": "Les Templiers",
    "genre": "Événements",
    "info": "D’environ 1119 à 1312",
-   "texte": "Des moines qui étaient aussi des soldats, installés à Jérusalem après la première croisade.",
+   "texte": "Des moines qui étaient aussi des soldats. À partir d’environ 1119, ils protègent les pèlerins sur les routes de Jérusalem. Leur ordre devient très riche, puis le pape le supprime en 1312.",
    "sources": [
     "tem1",
     "tem2"
    ],
-   "sections": [
-    {
-     "t": "Qui étaient-ils ?",
-     "x": "Vers 1119, quelques chevaliers promettent de protéger les pèlerins sur les routes de Jérusalem. Le roi les loge là où l’on situait l’ancien Temple de Salomon : c’est de là que vient leur nom."
-    },
-    {
-     "t": "La fin",
-     "x": "L’ordre devient riche et puissant. En 1307, le roi de France Philippe le Bel fait arrêter ses membres. Le pape supprime l’ordre en 1312, et son dernier chef, Jacques de Molay, est brûlé en 1314."
-    },
-    {
-     "t": "Et dans l’album ?",
-     "x": "Le livret imagine neuf chevaliers qui trouvent, en 1123, des manuscrits secrets sous les ruines du Temple. Les récits anciens parlent bien d’environ neuf fondateurs, mais rien ne prouve que des manuscrits secrets aient existé."
-    }
-   ],
-   "mots": [
-    [
-     "Un pèlerin",
-     "Une personne qui voyage vers un lieu saint.",
-     "https://fr.wikipedia.org/wiki/Pèlerinage"
-    ],
-    [
-     "Jacques de Molay",
-     "Le dernier chef des Templiers.",
-     "https://fr.wikipedia.org/wiki/Jacques_de_Molay"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Ordre du Temple, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Ordre_du_Temple",
-     "note": "En français"
-    }
+   "mini": "Des moines qui étaient aussi des soldats. À partir d’environ 1119, ils protègent les pèlerins sur les routes de Jérusalem. Leur ordre devient très riche, puis le pape le supprime en 1312.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Ordre_du_Temple"
    ]
   },
   "salomon": {
    "titre": "Le Temple de Salomon",
    "genre": "Lieux",
    "info": "Jérusalem",
-   "texte": "Selon la Bible, le premier grand temple des Hébreux.",
+   "texte": "Selon la Bible, le premier grand temple des Hébreux, à Jérusalem. Il abritait le coffre des Dix Commandements. On n’en a retrouvé aucun vestige certain.",
    "sources": [
     "sal1"
    ],
-   "sections": [
-    {
-     "t": "Dans la Bible",
-     "x": "Le roi Salomon fait bâtir ce temple pour y garder l’Arche d’alliance, le coffre des Dix Commandements. Le roi de Babylone, Nabuchodonosor II, le détruit au 6e siècle avant notre ère."
-    },
-    {
-     "t": "Ce qu’on en sait",
-     "x": "On n’en a retrouvé aucun vestige certain. Le lieu où on le situe est sacré pour les juifs et pour les musulmans, et les archéologues ne peuvent pas y fouiller librement."
-    }
-   ],
-   "mots": [
-    [
-     "Salomon",
-     "Un roi d’Israël célèbre pour sa sagesse, selon la Bible.",
-     "https://fr.wikipedia.org/wiki/Salomon_(roi_d%27Isra%C3%ABl)"
-    ],
-    [
-     "L’Arche d’alliance",
-     "Le coffre où étaient rangées les Tables de la Loi, selon la Bible.",
-     "https://fr.wikipedia.org/wiki/Arche_d%27alliance"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Temple de Salomon, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Temple_de_Salomon",
-     "note": "En français"
-    }
+   "mini": "Selon la Bible, le premier grand temple des Hébreux, à Jérusalem. Il abritait le coffre des Dix Commandements. On n’en a retrouvé aucun vestige certain.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Temple_de_Salomon"
    ]
   },
   "xerigordon": {
    "titre": "La défaite de Xérigordon",
    "genre": "Événements",
    "info": "1096 · Turquie actuelle",
-   "texte": "Une forteresse prise par des croisés, puis reprise par les Turcs.",
+   "texte": "En 1096, des croisés mal préparés prennent cette forteresse, dans l’actuelle Turquie. Les Turcs les encerclent et leur coupent l’eau. Ils se rendent après huit jours de soif.",
    "sources": [
     "xer1",
     "xer3",
     "xer2"
    ],
-   "sections": [
-    {
-     "t": "La croisade populaire",
-     "x": "Avant l’armée des chevaliers, une foule mal préparée part vers Jérusalem. Au printemps 1096, dans la vallée du Rhin, certains groupes massacrent des juifs, par exemple à Worms et à Mayence."
-    },
-    {
-     "t": "Le piège",
-     "x": "En septembre 1096, environ 6 000 croisés prennent la forteresse de Xérigordon, dans l’actuelle Turquie. L’armée du sultan Kilij Arslan les encercle et leur coupe l’eau. Après huit jours de soif, leur chef se rend. Beaucoup sont tués ou réduits en esclavage."
-    }
-   ],
-   "mots": [
-    [
-     "Kilij Arslan",
-     "Le jeune sultan turc qui régnait sur une partie de l’actuelle Turquie.",
-     "https://fr.wikipedia.org/wiki/K%C4%B1l%C4%B1%C3%A7_Arslan_Ier"
-    ],
-    [
-     "Les Seldjoukides",
-     "Une dynastie turque musulmane, puissante au 11e siècle.",
-     "https://fr.wikipedia.org/wiki/Seldjoukides"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Croisade populaire, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Croisade_populaire",
-     "note": "En français"
-    }
+   "mini": "En 1096, des croisés mal préparés prennent cette forteresse, dans l’actuelle Turquie. Les Turcs les encerclent et leur coupent l’eau. Ils se rendent après huit jours de soif.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Croisade_populaire"
    ]
   },
   "mermorte": {
    "titre": "Les manuscrits de la mer Morte",
    "genre": "Textes sacrés",
    "info": "Découverts à partir de 1947",
-   "texte": "De très vieux textes juifs, restés cachés dans des grottes pendant près de deux mille ans.",
+   "texte": "De très vieux textes juifs, cachés dans des grottes pendant près de deux mille ans et retrouvés à partir de 1947. On y trouve de très anciennes copies de livres de la Bible.",
    "sources": [
     "mer1"
    ],
-   "sections": [
-    {
-     "t": "La découverte",
-     "x": "À partir de 1947, on trouve dans des grottes, près de Qumrân, des centaines de manuscrits. Les plus anciens ont été copiés vers le 3e siècle avant notre ère. Parmi eux, il y a de très vieilles copies de livres de la Bible."
-    },
-    {
-     "t": "Et dans l’album ?",
-     "x": "Au temps des croisades, ces manuscrits dormaient encore dans leurs grottes. Le héros les voit en rêve, bien avant leur découverte."
-    }
-   ],
-   "mots": [
-    [
-     "Qumrân",
-     "Le site près de la mer Morte où se trouvent les grottes.",
-     "https://fr.wikipedia.org/wiki/Qumrân"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Manuscrits de la mer Morte, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Manuscrits_de_la_mer_Morte",
-     "note": "En français"
-    }
+   "mini": "De très vieux textes juifs, cachés dans des grottes pendant près de deux mille ans et retrouvés à partir de 1947. On y trouve de très anciennes copies de livres de la Bible.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Manuscrits_de_la_mer_Morte"
    ]
   },
   "ecclesiaste": {
    "titre": "L’Ecclésiaste",
    "genre": "Textes sacrés",
    "info": "Bible",
-   "texte": "Un livre de la Bible qui se demande à quoi servent tous nos efforts.",
+   "texte": "Un livre de la Bible. Un sage regarde le travail, la richesse et le plaisir, et conclut que tout passe. On lui doit la phrase « vanité des vanités, tout est vanité ».",
    "sources": [
     "ecc1",
     "ecc2"
    ],
-   "sections": [
-    {
-     "t": "De quoi ça parle ?",
-     "x": "Un sage regarde le travail, la richesse, le plaisir et même la sagesse, et conclut que tout passe. Sa phrase la plus connue est « vanité des vanités, tout est vanité »."
-    },
-    {
-     "t": "Qui l’a écrit ?",
-     "x": "La tradition dit que c’est le roi Salomon. La plupart des spécialistes pensent que le livre a été écrit plusieurs siècles après lui."
-    }
-   ],
-   "mots": [
-    [
-     "La vanité",
-     "Ici, ce qui est vide et ne dure pas, comme un souffle.",
-     "https://fr.wikipedia.org/wiki/Vanitas_vanitatum_et_omnia_vanitas"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "L’Ecclésiaste, texte complet",
-     "url": "https://fr.wikisource.org/wiki/Bible_Segond_1910/Eccl%C3%A9siaste",
-     "note": "Traduction de 1910"
-    }
+   "mini": "Un livre de la Bible. Un sage regarde le travail, la richesse et le plaisir, et conclut que tout passe. On lui doit la phrase « vanité des vanités, tout est vanité ».",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Eccl%C3%A9siaste"
    ]
   },
   "graal": {
    "titre": "Le Graal",
    "genre": "Romans et nouvelles",
    "info": "À partir du 12e siècle",
-   "texte": "L’objet mystérieux que cherchent les chevaliers du roi Arthur.",
+   "texte": "L’objet mystérieux que cherchent les chevaliers du roi Arthur. Dans beaucoup de récits, c’est la coupe du dernier repas de Jésus. « Chercher le Graal » veut dire poursuivre un but presque impossible.",
    "sources": [
     "gra1",
     "gra2"
    ],
-   "sections": [
-    {
-     "t": "D’où vient-il ?",
-     "x": "Il apparaît à la fin du 12e siècle dans Perceval, un roman de Chrétien de Troyes resté inachevé. C’est alors un plat précieux et mystérieux, qui sert à nourrir un vieux roi. Un peu plus tard, Robert de Boron en fait la coupe utilisée par Jésus lors de son dernier repas."
-    },
-    {
-     "t": "Aujourd’hui",
-     "x": "« Chercher le Graal » veut dire poursuivre un but presque impossible à atteindre."
-    }
-   ],
-   "mots": [
-    [
-     "Chrétien de Troyes",
-     "Un écrivain français du 12e siècle, auteur de romans sur les chevaliers.",
-     "https://fr.wikipedia.org/wiki/Chrétien_de_Troyes"
-    ],
-    [
-     "Le roi Arthur",
-     "Un roi de légende entouré des chevaliers de la Table ronde.",
-     "https://fr.wikipedia.org/wiki/Roi_Arthur"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Graal, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Graal",
-     "note": "En français"
-    }
+   "mini": "L’objet mystérieux que cherchent les chevaliers du roi Arthur. Dans beaucoup de récits, c’est la coupe du dernier repas de Jésus. « Chercher le Graal » veut dire poursuivre un but presque impossible.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Graal"
    ]
   },
   "apocalypse": {
    "titre": "L’Apocalypse",
    "genre": "Textes sacrés",
    "info": "Bible · 1er siècle",
-   "texte": "Le dernier livre de la Bible chrétienne.",
+   "texte": "Le dernier livre de la Bible chrétienne. Un homme appelé Jean y raconte ses visions : des catastrophes, des monstres, puis la victoire de Dieu. Le mot veut dire « révélation » en grec.",
    "sources": [
     "apo1",
     "apo2",
     "arm1"
    ],
-   "sections": [
-    {
-     "t": "De quoi ça parle ?",
-     "x": "Un homme appelé Jean raconte ses visions : des catastrophes, des monstres, puis la victoire de Dieu sur le mal. Le mot « apocalypse » vient du grec et veut dire « révélation ». C’est pour ça que le livre s’appelle « Revelation » en anglais."
-    },
-    {
-     "t": "Le chapitre 11",
-     "x": "On y mesure le Temple de Dieu, et la ville sainte est piétinée par des étrangers pendant 42 mois."
-    },
-    {
-     "t": "Le chapitre 16",
-     "x": "Les rois de la terre se rassemblent pour la dernière bataille, dans un lieu appelé Armageddon. Le nom vient sans doute de Megiddo, une ville antique qui a connu de grandes batailles, dans l’Israël d’aujourd’hui."
-    }
-   ],
-   "liens": [
-    {
-     "titre": "Apocalypse, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Apocalypse",
-     "note": "En français"
-    }
+   "mini": "Le dernier livre de la Bible chrétienne. Un homme appelé Jean y raconte ses visions : des catastrophes, des monstres, puis la victoire de Dieu. Le mot veut dire « révélation » en grec.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Apocalypse"
    ]
   },
   "angedelamort": {
    "titre": "L’Ange de la mort",
    "genre": "Croyances",
    "info": "Judaïsme, islam",
-   "texte": "L’ange qui vient chercher les mourants.",
+   "texte": "Dans les traditions juives et musulmanes, l’ange qui vient chercher les mourants. Des traditions musulmanes l’appellent Azraël.",
    "sources": [
     "azr1",
     "azr2"
    ],
-   "sections": [
-    {
-     "t": "Qui est-ce ?",
-     "x": "On le trouve dans les traditions juives et musulmanes. Le Coran parle d’un « ange de la mort » sans lui donner de nom. Des traditions musulmanes plus tardives l’appellent Azraël, ou Izraïl."
-    },
-    {
-     "t": "Est-il méchant ?",
-     "x": "Cela dépend des traditions. En islam, il obéit à Dieu et sépare l’âme du corps. Dans la Bible, c’est un messager de Dieu. Plus tard, des textes juifs comme le Talmud en font une figure inquiétante, parfois confondue avec Satan."
-    }
-   ],
-   "liens": [
-    {
-     "titre": "Azraël, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Azra%C3%ABl",
-     "note": "En français"
-    }
+   "mini": "Dans les traditions juives et musulmanes, l’ange qui vient chercher les mourants. Des traditions musulmanes l’appellent Azraël.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Azra%C3%ABl"
    ]
   },
   "ouroboros": {
    "titre": "L’ouroboros",
    "genre": "Croyances",
    "info": "Depuis l’Égypte ancienne",
-   "texte": "Un serpent qui se mord la queue.",
+   "texte": "Un serpent qui se mord la queue, dessiné depuis l’Égypte ancienne. Il forme un cercle sans fin : il représente ce qui recommence toujours, comme la vie, la mort et le temps.",
    "sources": [
     "our1"
    ],
-   "sections": [
-    {
-     "t": "Ce qu’il veut dire",
-     "x": "Ce dessin forme un cercle sans début ni fin. Il représente ce qui recommence sans cesse : la vie, la mort, le temps."
-    },
-    {
-     "t": "D’où vient-il ?",
-     "x": "On le voit déjà dans l’Égypte ancienne. Son nom vient du grec et veut dire « qui dévore sa queue ». Dès l’Antiquité, puis au Moyen Âge, on le retrouve dans des textes d’alchimie."
-    }
-   ],
-   "mots": [
-    [
-     "L’alchimie",
-     "L’ancêtre de la chimie, qui cherchait notamment à changer les métaux en or.",
-     "https://fr.wikipedia.org/wiki/Alchimie"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Ouroboros, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Ouroboros",
-     "note": "En français"
-    }
+   "mini": "Un serpent qui se mord la queue, dessiné depuis l’Égypte ancienne. Il forme un cercle sans fin : il représente ce qui recommence toujours, comme la vie, la mort et le temps.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Ouroboros"
    ]
   },
   "hurlevent": {
    "titre": "Les Hauts de Hurlevent",
    "genre": "Romans et nouvelles",
    "info": "Emily Brontë · 1847",
-   "texte": "Une histoire d’amour et de vengeance, dans une lande battue par le vent.",
+   "texte": "Le seul roman d’Emily Brontë, sorti en 1847. Heathcliff, un enfant recueilli, et Catherine sont inséparables, mais elle en épouse un autre. Il se venge, même après la mort de Catherine. Une nuit, un visiteur rêve que son fantôme gratte à la fenêtre.",
    "sources": [
     "hur1",
     "hur2",
     "hur3"
    ],
-   "sections": [
-    {
-     "t": "L’histoire",
-     "x": "M. Earnshaw recueille un enfant abandonné, Heathcliff. Le garçon et Catherine, la fille de la maison, deviennent inséparables. Mais elle épouse un voisin plus riche. Heathcliff s’en va, revient avec de l’argent et se venge des deux familles, même après la mort de Catherine."
-    },
-    {
-     "t": "Le fantôme à la fenêtre",
-     "x": "Au début du livre, un visiteur dort dans l’ancienne chambre de Catherine. Il fait un cauchemar : le fantôme de la jeune femme gratte à la fenêtre et supplie qu’on le laisse entrer."
-    },
-    {
-     "t": "L’autrice",
-     "x": "Emily Brontë publie le livre en 1847 sous un faux nom, Ellis Bell, qui ne dit pas si l’auteur est un homme ou une femme. C’est son seul roman. Elle meurt un an plus tard, à 30 ans. À l’époque, les critiques sentent la force du livre, mais beaucoup sont choqués par sa violence."
-    }
-   ],
-   "mots": [
-    [
-     "Une lande",
-     "Un grand terrain sauvage couvert de bruyère et de petits arbustes.",
-     "https://fr.wikipedia.org/wiki/Lande"
-    ],
-    [
-     "Les sœurs Brontë",
-     "Charlotte, Emily et Anne, trois sœurs anglaises devenues écrivaines.",
-     "https://fr.wikipedia.org/wiki/Famille_Bront%C3%AB"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Les Hauts de Hurlevent, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Les_Hauts_de_Hurlevent",
-     "note": "En français"
-    }
+   "mini": "Le seul roman d’Emily Brontë, sorti en 1847. Heathcliff, un enfant recueilli, et Catherine sont inséparables, mais elle en épouse un autre. Il se venge, même après la mort de Catherine. Une nuit, un visiteur rêve que son fantôme gratte à la fenêtre.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Les_Hauts_de_Hurlevent"
    ]
   },
   "katebush": {
    "titre": "« Wuthering Heights » de Kate Bush",
    "genre": "Musique",
    "info": "1978",
-   "texte": "La chanson qui a rendu Kate Bush célèbre à 19 ans.",
+   "texte": "La chanson qui a rendu Kate Bush célèbre à 19 ans, en 1978. Elle y joue Catherine, le fantôme du roman Les Hauts de Hurlevent, qui demande qu’on lui ouvre la fenêtre.",
    "sources": [
     "ackb",
     "wut1"
    ],
-   "sections": [
-    {
-     "t": "D’où vient-elle ?",
-     "x": "Kate Bush voit à la télévision la fin d’une série de la BBC tirée des Hauts de Hurlevent. Elle écrit la chanson en une nuit, au piano, à 18 ans."
-    },
-    {
-     "t": "Qui parle ?",
-     "x": "C’est Catherine, le fantôme du roman. Elle a froid et demande à Heathcliff de lui ouvrir la fenêtre."
-    },
-    {
-     "t": "Le succès",
-     "x": "La chanson est numéro un au Royaume-Uni en 1978. C’est la première fois qu’une femme y arrive avec une chanson qu’elle a écrite et chantée elle-même."
-    }
-   ],
-   "mots": [
-    [
-     "Kate Bush",
-     "Une chanteuse et compositrice anglaise, née en 1958.",
-     "https://fr.wikipedia.org/wiki/Kate_Bush"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Wuthering Heights, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Wuthering_Heights_(chanson)",
-     "note": "En français"
-    }
+   "mini": "La chanson qui a rendu Kate Bush célèbre à 19 ans, en 1978. Elle y joue Catherine, le fantôme du roman Les Hauts de Hurlevent, qui demande qu’on lui ouvre la fenêtre.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Wuthering_Heights_(chanson)"
    ]
   },
   "inachevee": {
    "titre": "La Symphonie inachevée",
    "genre": "Musique",
    "info": "Franz Schubert · 1822",
-   "texte": "Une symphonie célèbre à qui il manque la fin.",
+   "texte": "Une symphonie de Franz Schubert à qui il manque la fin. En 1822, il en termine deux parties, commence la troisième, puis s’arrête. Personne ne sait vraiment pourquoi.",
    "sources": [
     "sch1",
     "sch2"
    ],
-   "sections": [
-    {
-     "t": "Pourquoi inachevée ?",
-     "x": "Une symphonie avait d’habitude quatre parties. En 1822, l’Autrichien Franz Schubert en termine deux et commence la troisième, puis s’arrête. Personne ne sait vraiment pourquoi."
-    },
-    {
-     "t": "Une longue attente",
-     "x": "Schubert meurt en 1828, à 31 ans. La symphonie n’est jouée pour la première fois qu’en 1865, à Vienne."
-    }
-   ],
-   "mots": [
-    [
-     "Une symphonie",
-     "Une longue pièce pour orchestre, en plusieurs parties.",
-     "https://fr.wikipedia.org/wiki/Symphonie"
-    ],
-    [
-     "Un allegro",
-     "Un morceau joué assez vite. Le mot vient de l’italien et veut dire « gai ».",
-     "https://fr.wikipedia.org/wiki/Tempo"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Symphonie nº 8 de Schubert, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Symphonie_n%C2%BA_8_de_Schubert",
-     "note": "En français"
-    }
+   "mini": "Une symphonie de Franz Schubert à qui il manque la fin. En 1822, il en termine deux parties, commence la troisième, puis s’arrête. Personne ne sait vraiment pourquoi.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Symphonie_n%C2%BA_8_de_Schubert"
    ]
   },
   "caprice24": {
    "titre": "Le Caprice nº 24",
    "genre": "Musique",
    "info": "Niccolò Paganini · début du 19e siècle",
-   "texte": "Souvent citée parmi les pièces les plus difficiles écrites pour le violon.",
+   "texte": "Un morceau pour violon seul de Niccolò Paganini, souvent cité parmi les plus difficiles. Un petit air simple y est transformé onze fois. Des guitaristes de métal l’ont repris.",
    "sources": [
     "pag1"
    ],
-   "sections": [
-    {
-     "t": "Un défi",
-     "x": "L’Italien Niccolò Paganini a écrit 24 caprices pour violon seul. Le dernier part d’un petit air simple, puis le transforme onze fois, avec une difficulté différente à chaque fois."
-    },
-    {
-     "t": "Un air partout",
-     "x": "Liszt, Brahms et Rachmaninov ont repris cet air dans leurs propres œuvres. Des guitaristes de métal, comme Yngwie Malmsteen, l’ont aussi repris."
-    }
-   ],
-   "mots": [
-    [
-     "Paganini",
-     "Un violoniste italien si doué qu’une légende le disait aidé par le diable.",
-     "https://fr.wikipedia.org/wiki/Niccol%C3%B2_Paganini"
-    ],
-    [
-     "Un caprice",
-     "Une pièce de musique libre et souvent brillante.",
-     "https://fr.wikipedia.org/wiki/Caprice_(musique)"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Caprice nº 24, Wikipédia",
-     "url": "https://en.wikipedia.org/wiki/Caprice_No._24_(Paganini)",
-     "note": "En anglais"
-    }
+   "mini": "Un morceau pour violon seul de Niccolò Paganini, souvent cité parmi les plus difficiles. Un petit air simple y est transformé onze fois. Des guitaristes de métal l’ont repris.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Caprice_No._24_(Paganini)"
    ]
   },
   "hiver": {
    "titre": "L’Hiver",
    "genre": "Musique",
    "info": "Antonio Vivaldi · 1725",
-   "texte": "Un des quatre concertos des Quatre Saisons.",
+   "texte": "Un des quatre concertos des Quatre Saisons d’Antonio Vivaldi, sortis en 1725. La musique imite les dents qui claquent, le vent glacé et les pas prudents sur la glace.",
    "sources": [
     "viv1",
     "viv2"
    ],
-   "sections": [
-    {
-     "t": "La musique du froid",
-     "x": "Chaque concerto raconte une saison. Dans L’Hiver, la musique imite les dents qui claquent, le vent glacé et les pas prudents sur la glace. Des petits poèmes accompagnent la musique et disent ce qu’on entend."
-    },
-    {
-     "t": "Le compositeur",
-     "x": "Antonio Vivaldi était un prêtre et violoniste de Venise. Oubliées pendant longtemps, Les Quatre Saisons sont aujourd’hui une des œuvres classiques les plus connues."
-    }
-   ],
-   "mots": [
-    [
-     "Un concerto",
-     "Une pièce où un ou plusieurs instruments dialoguent avec l’orchestre.",
-     "https://fr.wikipedia.org/wiki/Concerto"
-    ],
-    [
-     "Vivaldi",
-     "Un compositeur italien, né en 1678 et mort en 1741.",
-     "https://fr.wikipedia.org/wiki/Antonio_Vivaldi"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Les Quatre Saisons, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Les_Quatre_Saisons",
-     "note": "En français"
-    }
+   "mini": "Un des quatre concertos des Quatre Saisons d’Antonio Vivaldi, sortis en 1725. La musique imite les dents qui claquent, le vent glacé et les pas prudents sur la glace.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Les_Quatre_Saisons"
    ]
   },
   "asabranca": {
    "titre": "« Asa Branca »",
    "genre": "Musique",
    "info": "Luiz Gonzaga et Humberto Teixeira · 1947",
-   "texte": "Une des chansons les plus connues du Brésil.",
+   "texte": "Une des chansons les plus connues du Brésil, sortie en 1947. Dans une région très sèche, il ne pleut plus. Même l’asa branca, un pigeon sauvage, est parti. Un homme s’en va à son tour et promet à celle qu’il aime de revenir.",
    "sources": [
     "asa1",
     "asa2"
    ],
-   "sections": [
-    {
-     "t": "De quoi parle-t-elle ?",
-     "x": "Dans le sertão, l’intérieur très sec du Nordeste du Brésil, il ne pleut plus. Même l’asa branca, un pigeon sauvage, s’est envolé. Un homme doit partir à son tour et promet à celle qu’il aime de revenir quand la terre reverdira."
-    },
-    {
-     "t": "Le baião",
-     "x": "Luiz Gonzaga jouait de l’accordéon et a fait connaître à tout le pays le baião, le rythme de sa région."
-    }
-   ],
-   "mots": [
-    [
-     "Luiz Gonzaga",
-     "Un chanteur et accordéoniste brésilien, surnommé « le roi du baião ».",
-     "https://fr.wikipedia.org/wiki/Luiz_Gonzaga"
-    ],
-    [
-     "Le baião",
-     "Une musique et une danse du Nordeste du Brésil.",
-     "https://fr.wikipedia.org/wiki/Bai%C3%A3o_(musique)"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Asa Branca, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Asa_Branca",
-     "note": "En français"
-    }
+   "mini": "Une des chansons les plus connues du Brésil, sortie en 1947. Dans une région très sèche, il ne pleut plus. Même l’asa branca, un pigeon sauvage, est parti. Un homme s’en va à son tour et promet à celle qu’il aime de revenir.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Asa_Branca"
    ]
   },
   "variationsserieuses": {
    "titre": "Les Variations sérieuses",
    "genre": "Musique",
    "info": "Felix Mendelssohn · 1841",
-   "texte": "Une pièce pour piano, sombre et très difficile.",
+   "texte": "Une pièce pour piano de Felix Mendelssohn, écrite en 1841, sombre et très difficile. Il y transforme dix-sept fois le même petit air.",
    "sources": [
     "men1"
    ],
-   "sections": [
-    {
-     "t": "Des variations ?",
-     "x": "Le compositeur présente d’abord un air court, puis le transforme encore et encore. Ici, l’Allemand Felix Mendelssohn le fait dix-sept fois."
-    },
-    {
-     "t": "Pour Beethoven",
-     "x": "Il l’a écrite pour un recueil vendu afin de payer une statue de Beethoven à Bonn, sa ville natale. Liszt et Chopin y ont aussi participé."
-    }
-   ],
-   "mots": [
-    [
-     "Mendelssohn",
-     "Un compositeur allemand, né en 1809 et mort en 1847.",
-     "https://fr.wikipedia.org/wiki/Felix_Mendelssohn"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Variations sérieuses, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Variations_s%C3%A9rieuses",
-     "note": "En français"
-    }
+   "mini": "Une pièce pour piano de Felix Mendelssohn, écrite en 1841, sombre et très difficile. Il y transforme dix-sept fois le même petit air.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Variations_s%C3%A9rieuses"
    ]
   },
   "jugementdernier": {
    "titre": "Le Jugement dernier",
    "genre": "Croyances",
    "info": "Christianisme, islam, judaïsme",
-   "texte": "Dans plusieurs religions, le jour où Dieu jugera les actes de tous les humains.",
+   "texte": "Dans plusieurs religions, le jour où Dieu jugera les actes de tous les humains, à la fin des temps.",
    "sources": [
     "jug1"
    ],
-   "sections": [
-    {
-     "t": "L’idée",
-     "x": "À la fin des temps, les morts reviennent à la vie et chacun est jugé sur ce qu’il a fait. On trouve cette idée dans le christianisme et l’islam, et sous des formes plus variées dans le judaïsme."
-    },
-    {
-     "t": "Dans l’art",
-     "x": "Beaucoup d’églises en montrent une image. L’une des plus célèbres est la fresque de Michel-Ange dans la chapelle Sixtine, au Vatican."
-    }
-   ],
-   "liens": [
-    {
-     "titre": "Jugement dernier, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Jugement_dernier",
-     "note": "En français"
-    }
+   "mini": "Dans plusieurs religions, le jour où Dieu jugera les actes de tous les humains, à la fin des temps.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Jugement_dernier"
    ]
   },
   "faimbresil": {
    "titre": "La faim au Brésil",
    "genre": "Événements",
    "info": "Début des années 1990",
-   "texte": "Quand Angra enregistre son premier album, des millions de Brésiliens ne mangent pas à leur faim.",
+   "texte": "En 1993, une étude estime que 32 millions de Brésiliens sont trop pauvres pour se nourrir correctement. La même année, une grande campagne contre la faim commence dans tout le pays.",
    "sources": [
     "fai1",
     "fai2",
     "fai3"
    ],
-   "sections": [
-    {
-     "t": "Ce qui se passe",
-     "x": "En 1993, une étude d’un institut public, l’Ipea, estime que 32 millions de Brésiliens sont trop pauvres pour se nourrir correctement. Pourtant, le pays a assez de nourriture pour tous."
-    },
-    {
-     "t": "La réponse",
-     "x": "La même année, le sociologue Herbert de Souza, surnommé Betinho, lance une grande campagne contre la faim. Partout dans le pays, des bénévoles récoltent de la nourriture."
-    }
-   ],
-   "mots": [
-    [
-     "Betinho",
-     "Herbert de Souza, un sociologue brésilien engagé contre la faim.",
-     "https://fr.wikipedia.org/wiki/Herbert_de_Souza"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "L’histoire de l’Ação da Cidadania",
-     "url": "https://www.acaodacidadania.org.br/nossa-historia",
-     "note": "En portugais"
-    }
+   "mini": "En 1993, une étude estime que 32 millions de Brésiliens sont trop pauvres pour se nourrir correctement. La même année, une grande campagne contre la faim commence dans tout le pays.",
+   "lire": [
+    "sur le site de la campagne (en portugais)",
+    "https://www.acaodacidadania.org.br/nossa-historia"
    ]
   },
   "esclavagebresil": {
    "titre": "L’esclavage au Brésil",
    "genre": "Événements",
    "info": "16e au 19e siècle",
-   "texte": "Pendant plus de trois siècles, des millions d’Africains ont été emmenés de force au Brésil.",
+   "texte": "Pendant plus de trois siècles, environ cinq millions d’Africains ont été emmenés de force au Brésil et réduits en esclavage. C’est le dernier pays des Amériques à avoir aboli l’esclavage, en 1888.",
    "sources": [
     "esc1",
     "esc2",
     "esc3"
    ],
-   "sections": [
-    {
-     "t": "Ce qui s’est passé",
-     "x": "Environ cinq millions de personnes ont été arrachées à l’Afrique et vendues au Brésil. Aucun autre pays des Amériques n’en a reçu autant. Elles étaient forcées de travailler dans les champs de canne à sucre, les mines d’or et les plantations de café."
-    },
-    {
-     "t": "Ceux qui ont résisté",
-     "x": "Des personnes en fuite ont fondé des villages libres, les quilombos. Le plus célèbre, Palmares, a tenu presque tout le 17e siècle. Son dernier chef s’appelait Zumbi."
-    },
-    {
-     "t": "La fin",
-     "x": "La loi d’or abolit l’esclavage le 13 mai 1888. Le Brésil est le dernier pays des Amériques à le faire. Les anciens esclaves sont libres, mais ne reçoivent presque aucune aide."
-    }
-   ],
-   "mots": [
-    [
-     "Un quilombo",
-     "Un village fondé par des personnes qui avaient fui l’esclavage.",
-     "https://fr.wikipedia.org/wiki/Quilombo"
-    ],
-    [
-     "Zumbi",
-     "Le dernier chef de Palmares, aujourd’hui un héros au Brésil.",
-     "https://fr.wikipedia.org/wiki/Zumbi_dos_Palmares"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Esclavage au Brésil, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Esclavage_au_Br%C3%A9sil",
-     "note": "En français"
-    }
+   "mini": "Pendant plus de trois siècles, environ cinq millions d’Africains ont été emmenés de force au Brésil et réduits en esclavage. C’est le dernier pays des Amériques à avoir aboli l’esclavage, en 1888.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Esclavage_au_Br%C3%A9sil"
    ]
   },
   "painkiller": {
    "titre": "« Painkiller » de Judas Priest",
    "genre": "Musique",
    "info": "1990",
-   "texte": "Un des morceaux les plus célèbres du heavy metal.",
+   "texte": "Un des morceaux les plus célèbres du heavy metal, sorti en 1990 par les Anglais de Judas Priest. Un héros mi-homme, mi-machine descend du ciel et sauve l’humanité.",
    "sources": [
     "pkl1",
     "pkl2"
    ],
-   "sections": [
-    {
-     "t": "L’histoire",
-     "x": "Le monde est détruit et les humains supplient qu’on les aide. Le Painkiller descend du ciel. Mi-homme, mi-machine, il chevauche un monstre de métal et sauve l’humanité."
-    },
-    {
-     "t": "Le nom du groupe",
-     "x": "Judas Priest est un groupe anglais fondé en 1969. Son nom vient d’une chanson de Bob Dylan, « The Ballad of Frankie Lee and Judas Priest »."
-    }
-   ],
-   "mots": [
-    [
-     "Judas Priest",
-     "Un groupe anglais, un des grands noms du heavy metal.",
-     "https://fr.wikipedia.org/wiki/Judas_Priest"
-    ],
-    [
-     "Bob Dylan",
-     "Un chanteur américain, prix Nobel de littérature en 2016.",
-     "https://fr.wikipedia.org/wiki/Bob_Dylan"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Painkiller, Wikipédia",
-     "url": "https://en.wikipedia.org/wiki/Painkiller_(Judas_Priest_song)",
-     "note": "En anglais"
-    }
+   "mini": "Un des morceaux les plus célèbres du heavy metal, sorti en 1990 par les Anglais de Judas Priest. Un héros mi-homme, mi-machine descend du ciel et sauve l’humanité.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Painkiller_(Judas_Priest_song)"
    ]
   },
   "chainoffools": {
    "titre": "« Chain of Fools »",
    "genre": "Musique",
    "info": "Aretha Franklin · 1967",
-   "texte": "Un grand succès d’Aretha Franklin, la reine de la soul.",
+   "texte": "Un grand succès d’Aretha Franklin, sorti en 1967. Une femme découvre que l’homme qu’elle aime en a beaucoup d’autres : elle n’est qu’un maillon de la chaîne.",
    "sources": [
     "cof1",
     "cof2"
    ],
-   "sections": [
-    {
-     "t": "De quoi parle-t-elle ?",
-     "x": "Une femme découvre que l’homme qu’elle aime en a beaucoup d’autres. Elle n’est qu’un maillon dans une « chaîne d’idiotes », mais elle l’aime encore."
-    },
-    {
-     "t": "Écrite pour un autre",
-     "x": "Don Covay avait écrit la chanson quand il était jeune. Un producteur lui demande des chansons pour Otis Redding. Mais en entendant celle-ci, il la donne à Aretha Franklin."
-    }
-   ],
-   "mots": [
-    [
-     "Aretha Franklin",
-     "Une chanteuse américaine, née en 1942 et morte en 2018.",
-     "https://fr.wikipedia.org/wiki/Aretha_Franklin"
-    ],
-    [
-     "La soul",
-     "Une musique née aux États-Unis, entre le gospel et le rhythm and blues.",
-     "https://fr.wikipedia.org/wiki/Musique_soul"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Chain of Fools, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Chain_of_Fools",
-     "note": "En français"
-    }
+   "mini": "Un grand succès d’Aretha Franklin, sorti en 1967. Une femme découvre que l’homme qu’elle aime en a beaucoup d’autres : elle n’est qu’un maillon de la chaîne.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Chain_of_Fools"
    ]
   },
   "hymnebresil": {
    "titre": "L’hymne national du Brésil",
    "genre": "Musique",
    "info": "Francisco Manuel da Silva · vers 1831",
-   "texte": "Une musique jouée longtemps avant d’avoir ses paroles d’aujourd’hui.",
+   "texte": "Sa musique date sans doute de 1831, mais ses paroles d’aujourd’hui ont été écrites en 1909. Elles racontent comment le Brésil est devenu indépendant.",
    "sources": [
     "hym1"
    ],
-   "sections": [
-    {
-     "t": "D’abord la musique",
-     "x": "Francisco Manuel da Silva la compose sans doute vers 1831, quelques années après l’indépendance du Brésil. Certains historiens pensent qu’elle est plus ancienne."
-    },
-    {
-     "t": "Puis les paroles",
-     "x": "Le poète Joaquim Osório Duque-Estrada écrit le texte actuel en 1909. Il devient officiel en 1922, pour les cent ans de l’indépendance. Les paroles racontent comment l’indépendance a été proclamée au bord d’une rivière de São Paulo, l’Ipiranga."
-    }
-   ],
-   "liens": [
-    {
-     "titre": "Hymne national du Brésil, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Hino_Nacional_Brasileiro",
-     "note": "En français"
-    }
+   "mini": "Sa musique date sans doute de 1831, mais ses paroles d’aujourd’hui ont été écrites en 1909. Elles racontent comment le Brésil est devenu indépendant.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Hino_Nacional_Brasileiro"
    ]
   },
   "boncombat": {
    "titre": "Le « bon combat »",
    "genre": "Textes sacrés",
    "info": "Lettres à Timothée, dans la Bible",
-   "texte": "Une expression venue de la Bible, devenue courante en anglais.",
+   "texte": "Une expression venue de la Bible : « combattre le bon combat ». Dans une lettre qui porte le nom de l’apôtre Paul, elle invite son compagnon Timothée à tenir bon dans sa foi. En anglais, elle se dit de toute personne qui défend une cause juste.",
    "sources": [
     "bon3",
     "bon1",
     "bon2"
    ],
-   "sections": [
-    {
-     "t": "D’où vient-elle ?",
-     "x": "Dans deux lettres du Nouveau Testament, Timothée, un compagnon de Paul, reçoit des conseils de l’apôtre. L’un d’eux est de « combattre le bon combat », c’est-à-dire de tenir bon dans sa foi."
-    },
-    {
-     "t": "Qui a écrit ces lettres ?",
-     "x": "Elles portent le nom de Paul. Mais beaucoup de spécialistes pensent qu’un de ses disciples les a écrites plus tard."
-    },
-    {
-     "t": "Aujourd’hui",
-     "x": "En anglais, « fight the good fight » se dit de quelqu’un qui se bat pour une cause juste, même sans parler de religion."
-    }
-   ],
-   "mots": [
-    [
-     "Une épître",
-     "Une lettre. Le mot désigne surtout celles de la Bible.",
-     "https://fr.wikipedia.org/wiki/%C3%89p%C3%AEtre"
-    ],
-    [
-     "Paul",
-     "Un apôtre qui a répandu le christianisme au 1er siècle.",
-     "https://fr.wikipedia.org/wiki/Paul_de_Tarse"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Première épître à Timothée, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Premi%C3%A8re_%C3%A9p%C3%AEtre_%C3%A0_Timoth%C3%A9e",
-     "note": "En français"
-    }
+   "mini": "Une expression venue de la Bible : « combattre le bon combat ». Dans une lettre qui porte le nom de l’apôtre Paul, elle invite son compagnon Timothée à tenir bon dans sa foi. En anglais, elle se dit de toute personne qui défend une cause juste.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Premi%C3%A8re_%C3%A9p%C3%AEtre_%C3%A0_Timoth%C3%A9e"
    ]
   },
   "selisbonne": {
    "titre": "La cathédrale de Lisbonne",
    "genre": "Lieux",
    "info": "Portugal · 12e siècle",
-   "texte": "La plus vieille église de Lisbonne, qu’on appelle là-bas la Sé.",
+   "texte": "La plus vieille église de Lisbonne, commencée en 1147. Les Portugais l’appellent la Sé. Le grand tremblement de terre de 1755 l’a en partie détruite.",
    "sources": [
     "lis1",
     "lis2"
    ],
-   "sections": [
-    {
-     "t": "Son histoire",
-     "x": "Sa construction commence en 1147, quand le premier roi du Portugal prend la ville aux Maures. Elle s’élève à la place d’une mosquée."
-    },
-    {
-     "t": "Le grand séisme",
-     "x": "En 1755, un terrible tremblement de terre ravage Lisbonne. Il détruit la grande chapelle de la cathédrale et abîme son cloître. Elle est ensuite en partie reconstruite."
-    }
-   ],
-   "mots": [
-    [
-     "Les Maures",
-     "Le nom donné autrefois aux musulmans d’Espagne, du Portugal et d’Afrique du Nord.",
-     "https://fr.wikipedia.org/wiki/Maures"
-    ],
-    [
-     "Le séisme de 1755",
-     "Un tremblement de terre qui a tué des dizaines de milliers de personnes.",
-     "https://fr.wikipedia.org/wiki/Tremblement_de_terre_de_Lisbonne_de_1755"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "La cathédrale sur Visit Portugal",
-     "url": "https://www.visitportugal.com/fr/node/137259",
-     "note": "En français"
-    }
+   "mini": "La plus vieille église de Lisbonne, commencée en 1147. Les Portugais l’appellent la Sé. Le grand tremblement de terre de 1755 l’a en partie détruite.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Sainte-Marie-Majeure_de_Lisbonne"
    ]
   },
   "fado": {
    "titre": "Le fado",
    "genre": "Musique",
    "info": "Portugal · depuis le 19e siècle",
-   "texte": "Un chant né à Lisbonne, souvent triste.",
+   "texte": "Un chant né dans les quartiers populaires de Lisbonne, souvent triste. Il parle d’exil, d’amours perdues et de « saudade », le manque de ce qu’on a aimé.",
    "sources": [
     "fad1",
     "fad2"
    ],
-   "sections": [
-    {
-     "t": "De quoi ça parle ?",
-     "x": "D’amours perdues, d’exil, de pauvreté et surtout de saudade, un mot portugais pour dire le manque de ce qu’on a aimé."
-    },
-    {
-     "t": "Comment ça sonne ?",
-     "x": "Une voix, une guitare portugaise à douze cordes au son clair, et une guitare classique. Il est né dans les quartiers populaires de Lisbonne."
-    }
-   ],
-   "mots": [
-    [
-     "La saudade",
-     "Une nostalgie douce et triste à la fois.",
-     "https://fr.wikipedia.org/wiki/Saudade"
-    ],
-    [
-     "Amália Rodrigues",
-     "La plus célèbre chanteuse de fado.",
-     "https://fr.wikipedia.org/wiki/Am%C3%A1lia_Rodrigues"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Fado, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Fado",
-     "note": "En français"
-    }
+   "mini": "Un chant né dans les quartiers populaires de Lisbonne, souvent triste. Il parle d’exil, d’amours perdues et de « saudade », le manque de ce qu’on a aimé.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Fado"
    ]
   },
   "icare": {
    "titre": "Icare",
    "genre": "Croyances",
    "info": "Mythologie grecque",
-   "texte": "Le garçon qui a volé trop près du soleil.",
+   "texte": "Dans la mythologie grecque, un garçon qui s’envole avec des ailes de plumes et de cire. Il s’approche trop du soleil, la cire fond et il tombe dans la mer.",
    "sources": [
     "ica1"
    ],
-   "sections": [
-    {
-     "t": "L’histoire",
-     "x": "Dédale et son fils Icare sont prisonniers dans le labyrinthe, en Crète. Le père fabrique des ailes avec des plumes et de la cire, et prévient son fils : ne monte pas trop haut. Grisé par le vol, Icare s’approche du soleil. La cire fond et il tombe dans la mer."
-    },
-    {
-     "t": "Ce qu’on en retient",
-     "x": "Icare est devenu l’image de celui qui veut trop, trop vite, et qui se brûle les ailes."
-    }
-   ],
-   "mots": [
-    [
-     "Dédale",
-     "Un inventeur de génie. C’est lui qui avait construit le labyrinthe.",
-     "https://fr.wikipedia.org/wiki/D%C3%A9dale"
-    ],
-    [
-     "Ovide",
-     "Un poète romain qui a raconté l’histoire d’Icare.",
-     "https://fr.wikipedia.org/wiki/Ovide"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Icare, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Icare",
-     "note": "En français"
-    }
+   "mini": "Dans la mythologie grecque, un garçon qui s’envole avec des ailes de plumes et de cire. Il s’approche trop du soleil, la cire fond et il tombe dans la mer.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Icare"
    ]
   },
   "flightoficarus": {
    "titre": "« Flight of Icarus » d’Iron Maiden",
    "genre": "Musique",
    "info": "1983",
-   "texte": "Un classique d’Iron Maiden, tiré du même mythe.",
+   "texte": "Une chanson d’Iron Maiden de 1983, tirée du mythe d’Icare. En janvier 1999, à Paris, le chanteur Bruce Dickinson est monté sur scène avec Angra pour la chanter.",
    "sources": [
     "foi1",
     "fwim"
    ],
-   "sections": [
-    {
-     "t": "La chanson",
-     "x": "Elle change un peu l’histoire d’Icare : le jeune homme s’envole vers le soleil, ses ailes brûlent, et il comprend qu’il y a eu une trahison."
-    },
-    {
-     "t": "Le jour où Angra l’a jouée",
-     "x": "Le 16 janvier 1999, à Paris, Bruce Dickinson monte sur scène avec Angra pour la chanter. Il avait quitté Iron Maiden en 1993, et son retour est annoncé peu après ce concert."
-    }
-   ],
-   "mots": [
-    [
-     "Iron Maiden",
-     "Un groupe anglais, un des plus grands du heavy metal.",
-     "https://fr.wikipedia.org/wiki/Iron_Maiden"
-    ],
-    [
-     "Bruce Dickinson",
-     "Le chanteur d’Iron Maiden. Il est aussi pilote d’avion.",
-     "https://fr.wikipedia.org/wiki/Bruce_Dickinson"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Flight of Icarus, Wikipédia",
-     "url": "https://en.wikipedia.org/wiki/Flight_of_Icarus",
-     "note": "En anglais"
-    }
+   "mini": "Une chanson d’Iron Maiden de 1983, tirée du mythe d’Icare. En janvier 1999, à Paris, le chanteur Bruce Dickinson est monté sur scène avec Angra pour la chanter.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Flight_of_Icarus"
    ]
   },
   "gladiateurs": {
    "titre": "Les gladiateurs",
    "genre": "Événements",
    "info": "Rome antique",
-   "texte": "Des combattants qui risquaient leur vie devant un public.",
+   "texte": "Dans la Rome antique, des combattants qui risquaient leur vie devant un public. Beaucoup étaient des esclaves ou des prisonniers. Le vaincu n’était pas toujours tué : il pouvait demander grâce.",
    "sources": [
     "gla1"
    ],
-   "sections": [
-    {
-     "t": "Qui étaient-ils ?",
-     "x": "Au début, surtout des esclaves et des prisonniers de guerre. Plus tard, des hommes libres mais pauvres s’engageaient aussi, pour l’argent. Ils s’entraînaient dans des écoles."
-    },
-    {
-     "t": "Mouraient-ils toujours ?",
-     "x": "Non. Un gladiateur vaincu pouvait demander grâce, la foule donnait son avis et l’organisateur décidait. Au début de l’Empire romain, on estime le risque de mourir à environ un sur dix par combat."
-    },
-    {
-     "t": "La fin",
-     "x": "Les combats disparaissent à Rome au 5e siècle."
-    }
-   ],
-   "mots": [
-    [
-     "Le Colisée",
-     "La plus grande arène de Rome.",
-     "https://fr.wikipedia.org/wiki/Colis%C3%A9e"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Gladiateur, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Gladiateur",
-     "note": "En français"
-    }
+   "mini": "Dans la Rome antique, des combattants qui risquaient leur vie devant un public. Beaucoup étaient des esclaves ou des prisonniers. Le vaincu n’était pas toujours tué : il pouvait demander grâce.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Gladiateur"
    ]
   },
   "feuartifice": {
    "titre": "Les feux d’artifice",
    "genre": "Sciences",
    "info": "Chine, il y a environ mille ans",
-   "texte": "Une invention chinoise qui fête aujourd’hui la nouvelle année dans beaucoup de pays.",
+   "texte": "Une invention chinoise vieille d’environ mille ans, faite avec de la poudre noire. Aujourd’hui, on en tire pour la nouvelle année dans beaucoup de pays.",
    "sources": [
     "feu1",
     "feu2"
    ],
-   "sections": [
-    {
-     "t": "L’invention",
-     "x": "Les Chinois découvrent la poudre noire, qui explose quand on l’allume. Ils en font des pétards, puis des fusées. L’Europe les connaît quelques siècles plus tard."
-    },
-    {
-     "t": "D’où viennent les couleurs ?",
-     "x": "De produits chimiques qui contiennent des métaux. Ceux au strontium donnent du rouge, ceux au baryum du vert. Avant le 19e siècle, les feux étaient surtout jaunes ou blancs."
-    }
-   ],
-   "mots": [
-    [
-     "La poudre noire",
-     "Un mélange de soufre, de charbon et de salpêtre.",
-     "https://fr.wikipedia.org/wiki/Poudre_noire"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Feu d’artifice, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Feu_d%27artifice",
-     "note": "En français"
-    }
+   "mini": "Une invention chinoise vieille d’environ mille ans, faite avec de la poudre noire. Aujourd’hui, on en tire pour la nouvelle année dans beaucoup de pays.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Feu_d%27artifice"
    ]
   },
   "vitesselumiere": {
    "titre": "La vitesse de la lumière",
    "genre": "Sciences",
    "info": "Environ 300 000 km par seconde",
-   "texte": "Rien ne peut voyager plus vite dans l’espace.",
+   "texte": "Environ 300 000 km par seconde : plus de sept fois le tour de la Terre en une seconde. Depuis Einstein, on pense que rien ne peut aller plus vite dans l’espace.",
    "sources": [
     "lum1"
    ],
-   "sections": [
-    {
-     "t": "C’est rapide comment ?",
-     "x": "En une seconde, la lumière ferait plus de sept fois le tour de la Terre. Celle du Soleil met environ huit minutes à nous arriver."
-    },
-    {
-     "t": "Une limite",
-     "x": "Depuis Albert Einstein, en 1905, on pense qu’aucun objet ne peut aller plus vite."
-    }
-   ],
-   "mots": [
-    [
-     "Albert Einstein",
-     "Un physicien né en Allemagne, un des plus célèbres de l’histoire.",
-     "https://fr.wikipedia.org/wiki/Albert_Einstein"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Vitesse de la lumière, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Vitesse_de_la_lumi%C3%A8re",
-     "note": "En français"
-    }
+   "mini": "Environ 300 000 km par seconde : plus de sept fois le tour de la Terre en une seconde. Depuis Einstein, on pense que rien ne peut aller plus vite dans l’espace.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Vitesse_de_la_lumi%C3%A8re"
    ]
   },
   "alchimie": {
    "titre": "L’alchimie",
    "genre": "Croyances",
    "info": "De l’Antiquité au 18e siècle",
-   "texte": "L’ancêtre de la chimie, mélangée de magie et de croyances.",
+   "texte": "L’ancêtre de la chimie, mélangée de magie et de croyances. Les alchimistes cherchaient la pierre philosophale, qui devait changer un métal ordinaire en or et allonger la vie.",
    "sources": [
     "alc1",
     "phi1"
    ],
-   "sections": [
-    {
-     "t": "Le rêve des alchimistes",
-     "x": "Ils cherchent la pierre philosophale, une matière capable de changer un métal ordinaire en or. Elle devait aussi guérir les maladies et allonger la vie."
-    },
-    {
-     "t": "L’ont-ils trouvée ?",
-     "x": "Non. Mais en faisant des mélanges et des expériences, les alchimistes ont aidé la chimie à naître."
-    },
-    {
-     "t": "Dans les histoires",
-     "x": "En anglais, le premier Harry Potter s’appelle « Harry Potter et la pierre philosophale ». En français, c’est « Harry Potter à l’école des sorciers »."
-    }
-   ],
-   "mots": [
-    [
-     "La pierre philosophale",
-     "La pierre magique qui devait changer les métaux en or.",
-     "https://fr.wikipedia.org/wiki/Pierre_philosophale"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Alchimie, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Alchimie",
-     "note": "En français"
-    }
+   "mini": "L’ancêtre de la chimie, mélangée de magie et de croyances. Les alchimistes cherchaient la pierre philosophale, qui devait changer un métal ordinaire en or et allonger la vie.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Alchimie"
    ]
   },
   "gloria": {
    "titre": "Gloria in excelsis Deo",
    "genre": "Textes sacrés",
    "info": "Prière chrétienne en latin",
-   "texte": "« Gloire à Dieu au plus haut des cieux » : le chant des anges à Noël.",
+   "texte": "Une vieille prière chrétienne en latin. Elle commence par « Gloire à Dieu au plus haut des cieux », les mots des anges la nuit où Jésus naît. On entend aussi ces mots latins dans le refrain des « Anges dans nos campagnes ».",
    "sources": [
     "glo1"
    ],
-   "sections": [
-    {
-     "t": "D’où vient-il ?",
-     "x": "Dans la Bible, l’évangile de Luc raconte que des anges apparaissent à des bergers la nuit où Jésus naît. Ils chantent la gloire de Dieu. Ces mots ouvrent une très vieille prière, chantée à la messe."
-    },
-    {
-     "t": "« In excelsis »",
-     "x": "En latin, ces deux mots veulent dire « au plus haut des cieux ». On les connaît aussi par le refrain du chant de Noël « Les anges dans nos campagnes »."
-    }
-   ],
-   "mots": [
-    [
-     "Un évangile",
-     "Un des quatre livres de la Bible qui racontent la vie de Jésus.",
-     "https://fr.wikipedia.org/wiki/%C3%89vangile"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Gloria in excelsis Deo, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Gloria_in_excelsis_Deo",
-     "note": "En français"
-    }
+   "mini": "Une vieille prière chrétienne en latin. Elle commence par « Gloire à Dieu au plus haut des cieux », les mots des anges la nuit où Jésus naît. On entend aussi ces mots latins dans le refrain des « Anges dans nos campagnes ».",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Gloria_in_excelsis_Deo"
    ]
   },
   "phenix": {
    "titre": "Le phénix",
    "genre": "Croyances",
    "info": "Mythologie grecque",
-   "texte": "L’oiseau qui renaît de ses cendres.",
+   "texte": "Un oiseau de la mythologie grecque. Il vit plusieurs siècles, brûle dans son nid, puis un jeune phénix sort de ses cendres. C’est un symbole de ceux qui repartent après un échec.",
    "sources": [
     "phe1"
    ],
-   "sections": [
-    {
-     "t": "La légende",
-     "x": "Il n’existe qu’un seul phénix à la fois. Il vit plusieurs siècles. Dans la version la plus connue, il brûle ensuite dans un nid de bois parfumés. Un jeune phénix sort alors de ses cendres."
-    },
-    {
-     "t": "Aujourd’hui",
-     "x": "On dit de quelqu’un qu’il « renaît de ses cendres » quand il repart après un échec. L’oiseau de Dumbledore, dans Harry Potter, est un phénix."
-    }
-   ],
-   "mots": [
-    [
-     "Hérodote",
-     "Un historien grec qui parlait déjà du phénix il y a environ 2 500 ans.",
-     "https://fr.wikipedia.org/wiki/H%C3%A9rodote"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Phénix, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Ph%C3%A9nix",
-     "note": "En français"
-    }
+   "mini": "Un oiseau de la mythologie grecque. Il vit plusieurs siècles, brûle dans son nid, puis un jeune phénix sort de ses cendres. C’est un symbole de ceux qui repartent après un échec.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Ph%C3%A9nix"
    ]
   },
   "an2000": {
    "titre": "Le passage à l’an 2000",
    "genre": "Événements",
    "info": "1999-2001",
-   "texte": "Un nouveau millénaire, avec ses fêtes et ses peurs.",
+   "texte": "Un nouveau millénaire, avec ses fêtes et ses peurs. On craignait que les ordinateurs se croient en 1900 et tombent en panne. Il n’y a pas eu de gros incident.",
    "sources": [
     "bug1"
    ],
-   "sections": [
-    {
-     "t": "Le bug de l’an 2000",
-     "x": "Beaucoup d’ordinateurs notaient l’année avec deux chiffres : 99 pour 1999. À minuit, ils risquaient de lire 00 et de se croire en 1900. On craignait des pannes d’électricité ou de transports. Après d’énormes corrections, il n’y a pas eu de gros incident."
-    },
-    {
-     "t": "2000 ou 2001 ?",
-     "x": "Notre calendrier n’a pas d’année zéro. Le troisième millénaire a donc commencé le 1er janvier 2001, l’année de l’album."
-    }
-   ],
-   "mots": [
-    [
-     "Un millénaire",
-     "Une période de mille ans.",
-     "https://fr.wikipedia.org/wiki/Mill%C3%A9naire"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Passage informatique à l’an 2000, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Passage_informatique_%C3%A0_l%27an_2000",
-     "note": "En français"
-    }
+   "mini": "Un nouveau millénaire, avec ses fêtes et ses peurs. On craignait que les ordinateurs se croient en 1900 et tombent en panne. Il n’y a pas eu de gros incident.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Passage_informatique_%C3%A0_l%27an_2000"
    ]
   },
   "pluieacide": {
    "titre": "Les pluies acides",
    "genre": "Sciences",
    "info": "Pollution de l’air",
-   "texte": "Une pluie polluée qui abîme les forêts, les lacs et les monuments.",
+   "texte": "Une pluie polluée par les gaz des usines, des centrales à charbon et des voitures. Elle abîme les forêts, les lacs et les monuments.",
    "sources": [
     "plu1"
    ],
-   "sections": [
-    {
-     "t": "Comment ça arrive ?",
-     "x": "Les usines, les centrales à charbon et les voitures rejettent des gaz. Dans l’air, ces gaz se changent en acides, qui retombent avec la pluie."
-    },
-    {
-     "t": "Les dégâts",
-     "x": "Des forêts dépérissent, des poissons ne se reproduisent plus, la pierre des monuments s’use."
-    },
-    {
-     "t": "Et maintenant ?",
-     "x": "Des filtres sur les usines et des règles sur les carburants l’ont beaucoup réduite en Europe depuis les années 1980."
-    }
-   ],
-   "mots": [
-    [
-     "Un acide",
-     "Un produit qui peut ronger la pierre ou le métal. Le jus de citron en contient un, très doux.",
-     "https://fr.wikipedia.org/wiki/Acide"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Pluie acide, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Pluie_acide",
-     "note": "En français"
-    }
+   "mini": "Une pluie polluée par les gaz des usines, des centrales à charbon et des voitures. Elle abîme les forêts, les lacs et les monuments.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Pluie_acide"
    ]
   },
   "sanctus": {
    "titre": "Le Sanctus",
    "genre": "Textes sacrés",
    "info": "Prière de la messe en latin",
-   "texte": "Une prière qui dit trois fois que Dieu est saint.",
+   "texte": "Une prière de la messe en latin, qui dit trois fois que Dieu est saint. Son début vient de la Bible : ce sont les mots que des anges chantent autour de Dieu.",
    "sources": [
     "san1"
    ],
-   "sections": [
-    {
-     "t": "Ce qu’elle dit",
-     "x": "Elle commence par « Sanctus, Sanctus, Sanctus Dominus Deus Sabaoth » : « Saint, saint, saint, le Seigneur, Dieu de l’univers ». « Sabaoth » vient de l’hébreu et veut dire « des armées », surtout celles du ciel."
-    },
-    {
-     "t": "D’où vient-elle ?",
-     "x": "Son début vient du livre d’Isaïe, dans la Bible. Le prophète voit des anges à six ailes, les séraphins, qui chantent autour de Dieu."
-    }
-   ],
-   "mots": [
-    [
-     "Isaïe",
-     "Un prophète de la Bible.",
-     "https://fr.wikipedia.org/wiki/Isa%C3%AFe"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Sanctus, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Sanctus",
-     "note": "En français"
-    }
+   "mini": "Une prière de la messe en latin, qui dit trois fois que Dieu est saint. Son début vient de la Bible : ce sont les mots que des anges chantent autour de Dieu.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Sanctus"
    ]
   },
   "maracatu": {
    "titre": "Le maracatu",
    "genre": "Musique",
    "info": "Pernambouc, Brésil",
-   "texte": "Un défilé royal au son de gros tambours.",
+   "texte": "Un défilé royal au son de gros tambours, né à Recife, au Brésil. Il vient des cérémonies où des Africains et leurs descendants couronnaient leurs propres rois, au temps de l’esclavage.",
    "sources": [
     "mar1"
    ],
-   "sections": [
-    {
-     "t": "D’où vient-il ?",
-     "x": "Au temps de l’esclavage, des Africains et leurs descendants couronnaient au Brésil leurs propres « rois du Congo ». Le maracatu vient de ces cérémonies. Il est né à Recife, dans l’État du Pernambouc."
-    },
-    {
-     "t": "À quoi ça ressemble ?",
-     "x": "Un roi et une reine défilent sous un grand parasol, avec leur cour. Derrière, un orchestre fait seulement de percussions. On le voit surtout au carnaval."
-    }
-   ],
-   "mots": [
-    [
-     "Le Pernambouc",
-     "Un État du nord-est du Brésil.",
-     "https://fr.wikipedia.org/wiki/Pernambouc_(%C3%89tat)"
-    ],
-    [
-     "Recife",
-     "La capitale du Pernambouc, au bord de la mer.",
-     "https://fr.wikipedia.org/wiki/Recife"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Maracatu, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Maracatu",
-     "note": "En français"
-    }
+   "mini": "Un défilé royal au son de gros tambours, né à Recife, au Brésil. Il vient des cérémonies où des Africains et leurs descendants couronnaient leurs propres rois, au temps de l’esclavage.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Maracatu"
    ]
   },
   "notrepere": {
    "titre": "Le Notre Père",
    "genre": "Textes sacrés",
    "info": "Prière chrétienne · Bible",
-   "texte": "La prière la plus connue des chrétiens.",
+   "texte": "La prière la plus connue des chrétiens. Dans la Bible, c’est Jésus qui l’apprend à ses disciples. Elle demande le pain de chaque jour et le pardon des fautes.",
    "sources": [
     "pat1"
    ],
-   "sections": [
-    {
-     "t": "D’où vient-elle ?",
-     "x": "Dans la Bible, Jésus l’apprend à ses disciples. On la trouve dans les évangiles de Matthieu et de Luc."
-    },
-    {
-     "t": "Ce qu’elle demande",
-     "x": "Que le règne de Dieu vienne, que sa volonté soit faite, du pain pour chaque jour et le pardon des fautes, « comme nous pardonnons aussi » aux autres."
-    }
-   ],
-   "mots": [
-    [
-     "Un disciple",
-     "Quelqu’un qui suit l’enseignement d’un maître.",
-     "https://fr.wikipedia.org/wiki/Disciple"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Notre Père, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Notre_P%C3%A8re",
-     "note": "En français"
-    }
+   "mini": "La prière la plus connue des chrétiens. Dans la Bible, c’est Jésus qui l’apprend à ses disciples. Elle demande le pain de chaque jour et le pardon des fautes.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Notre_P%C3%A8re"
    ]
   },
   "pardonneleur": {
    "titre": "« Pardonne-leur, car ils ne savent pas ce qu’ils font »",
    "genre": "Textes sacrés",
    "info": "Évangile de Luc, dans la Bible",
-   "texte": "Une phrase de Jésus sur la croix.",
+   "texte": "Une phrase de Jésus dans la Bible. Cloué à la croix, il demande à Dieu de pardonner à ses bourreaux. On la cite quand des gens font du mal sans s’en rendre compte.",
    "sources": [
     "luc3"
    ],
-   "sections": [
-    {
-     "t": "Le moment",
-     "x": "Selon l’évangile de Luc, Jésus vient d’être cloué à la croix. Au lieu de maudire ses bourreaux, il demande à Dieu de leur pardonner."
-    },
-    {
-     "t": "Aujourd’hui",
-     "x": "On la cite quand des gens font du mal sans s’en rendre compte."
-    }
-   ],
-   "mots": [
-    [
-     "La crucifixion",
-     "Une mise à mort pratiquée entre autres par les Romains : le condamné était attaché ou cloué à une croix.",
-     "https://fr.wikipedia.org/wiki/Crucifiement"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Le passage sur TopBible",
-     "url": "https://topbible.topchretien.com/luc.23.34/S21/",
-     "note": "En français"
-    }
+   "mini": "Une phrase de Jésus dans la Bible. Cloué à la croix, il demande à Dieu de pardonner à ses bourreaux. On la cite quand des gens font du mal sans s’en rendre compte.",
+   "lire": [
+    "sur TopBible",
+    "https://topbible.topchretien.com/luc.23.34/S21/"
    ]
   },
   "tupa": {
    "titre": "Tupã",
    "genre": "Croyances",
    "info": "Peuples tupi et guarani, Amérique du Sud",
-   "texte": "Une force divine liée au tonnerre, aussi appelée Tupana.",
+   "texte": "Pour les peuples tupi et guarani d’Amérique du Sud, une force divine liée au tonnerre et aux éclairs. Dans un mythe guarani, il crée le monde et les premiers humains.",
    "sources": [
     "tup1",
     "tup2"
    ],
-   "sections": [
-    {
-     "t": "Qui est-ce ?",
-     "x": "Pour les peuples tupi et guarani, Tupã se manifeste dans le tonnerre et les éclairs. Dans un mythe guarani, il crée le monde et les premiers humains."
-    },
-    {
-     "t": "Un nom repris par les prêtres",
-     "x": "Quand les missionnaires européens arrivent au Brésil, ils emploient ce nom pour parler du Dieu chrétien."
-    }
-   ],
-   "mots": [
-    [
-     "Les Tupis",
-     "Des peuples autochtones du Brésil.",
-     "https://fr.wikipedia.org/wiki/Tupis"
-    ],
-    [
-     "Les Guaranis",
-     "Des peuples autochtones d’Amérique du Sud, surtout du Paraguay et du Brésil.",
-     "https://fr.wikipedia.org/wiki/Guaranis"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Tupã, Wikipédia",
-     "url": "https://en.wikipedia.org/wiki/Tup%C3%A3_(mythology)",
-     "note": "En anglais"
-    }
+   "mini": "Pour les peuples tupi et guarani d’Amérique du Sud, une force divine liée au tonnerre et aux éclairs. Dans un mythe guarani, il crée le monde et les premiers humains.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Tup%C3%A3_(mythology)"
    ]
   },
   "peinedemort": {
    "titre": "La peine de mort",
    "genre": "Événements",
    "info": "Encore appliquée dans certains pays",
-   "texte": "Une condamnation où l’État tue le condamné.",
+   "texte": "Une condamnation où l’État tue le condamné. En 2025, 113 pays l’avaient abolie pour tous les crimes. Le Brésil ne la garde que pour des crimes commis en temps de guerre.",
    "sources": [
     "pdm1",
     "pdm2",
     "pdm3"
    ],
-   "sections": [
-    {
-     "t": "Dans le monde",
-     "x": "En 2025, 113 pays l’avaient abolie pour tous les crimes. Amnesty International a compté des exécutions dans 17 pays cette année-là."
-    },
-    {
-     "t": "Et au Brésil ?",
-     "x": "Le pays d’Angra l’a abolie, sauf pour des crimes commis en temps de guerre."
-    },
-    {
-     "t": "Le débat",
-     "x": "Ceux qui la défendent parlent de justice pour les victimes et d’exemple. Ceux qui s’y opposent rappellent le droit à la vie et le risque de tuer un innocent."
-    }
-   ],
-   "mots": [
-    [
-     "Abolir",
-     "Supprimer une loi ou une pratique.",
-     "https://fr.wikipedia.org/wiki/Abolition"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "La peine de mort dans le monde",
-     "url": "https://www.vie-publique.fr/eclairage/19492-la-peine-de-mort-dans-le-monde",
-     "note": "Vie publique, en français"
-    }
+   "mini": "Une condamnation où l’État tue le condamné. En 2025, 113 pays l’avaient abolie pour tous les crimes. Le Brésil ne la garde que pour des crimes commis en temps de guerre.",
+   "lire": [
+    "sur Vie publique",
+    "https://www.vie-publique.fr/eclairage/19492-la-peine-de-mort-dans-le-monde"
    ]
   },
   "departmatos": {
    "titre": "Le départ d’Andre Matos",
    "genre": "Événements",
    "info": "Août 2000",
-   "texte": "Le moment où Angra a perdu trois de ses cinq musiciens.",
+   "texte": "En août 2000, le chanteur Andre Matos quitte Angra avec le bassiste et le batteur. Les deux guitaristes recrutent trois nouveaux musiciens, dont le chanteur Edu Falaschi, et sortent Rebirth, « renaissance » en anglais.",
    "sources": [
     "mat1",
     "sha1",
     "rera",
     "rers"
    ],
-   "sections": [
-    {
-     "t": "Ce qui s’est passé",
-     "x": "En août 2000, le chanteur Andre Matos, le bassiste Luis Mariutti et le batteur Ricardo Confessori quittent Angra. Ils ne s’entendent plus avec les deux guitaristes sur la gestion du groupe. Ils fondent ensuite Shaman, avec le guitariste Hugo Mariutti."
-    },
-    {
-     "t": "La suite",
-     "x": "Rafael Bittencourt et Kiko Loureiro recrutent en 2001 le chanteur Edu Falaschi, le bassiste Felipe Andreoli et le batteur Aquiles Priester. Rebirth, « renaissance » en anglais, est leur premier album ensemble."
-    },
-    {
-     "t": "Andre Matos",
-     "x": "Il est mort en juin 2019, à 47 ans."
-    }
-   ],
-   "mots": [
-    [
-     "Andre Matos",
-     "Le premier chanteur d’Angra, aussi pianiste et compositeur.",
-     "https://fr.wikipedia.org/wiki/Andre_Matos"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Andre Matos, Wikipédia",
-     "url": "https://en.wikipedia.org/wiki/Andre_Matos",
-     "note": "En anglais"
-    }
+   "mini": "En août 2000, le chanteur Andre Matos quitte Angra avec le bassiste et le batteur. Les deux guitaristes recrutent trois nouveaux musiciens, dont le chanteur Edu Falaschi, et sortent Rebirth, « renaissance » en anglais.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Andre_Matos"
    ]
   },
   "chopin20": {
    "titre": "Le Prélude nº 20 de Chopin",
    "genre": "Musique",
    "info": "Frédéric Chopin · publié en 1839",
-   "texte": "Une page de piano très courte, lente et triste.",
+   "texte": "Un morceau de piano très court, lent et triste, publié en 1839. De gros accords y avancent comme un cortège. Un chef d’orchestre l’a surnommé « Marche funèbre ».",
    "sources": [
     "cho1",
     "cho2",
     "cho3"
    ],
-   "sections": [
-    {
-     "t": "Le morceau",
-     "x": "Il ne compte que treize mesures. La mesure est la petite unité qui découpe la musique. De gros accords avancent lentement, comme un cortège. Le chef d’orchestre Hans von Bülow l’a surnommé « Marche funèbre »."
-    },
-    {
-     "t": "Une mélodie souvent reprise",
-     "x": "Le pianiste russe Rachmaninov en a tiré une série de variations. Barry Manilow en a fait une chanson à succès, « Could It Be Magic »."
-    }
-   ],
-   "mots": [
-    [
-     "Frédéric Chopin",
-     "Un pianiste et compositeur polonais du 19e siècle, qui a vécu à Paris.",
-     "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Chopin"
-    ],
-    [
-     "Un prélude",
-     "Une courte pièce de musique.",
-     "https://fr.wikipedia.org/wiki/Pr%C3%A9lude"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Le Prélude nº 20, Wikipédia",
-     "url": "https://en.wikipedia.org/wiki/Prelude,_Op._28,_No._20_(Chopin)",
-     "note": "En anglais"
-    }
+   "mini": "Un morceau de piano très court, lent et triste, publié en 1839. De gros accords y avancent comme un cortège. Un chef d’orchestre l’a surnommé « Marche funèbre ».",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Prelude,_Op._28,_No._20_(Chopin)"
    ]
   },
   "baiao": {
    "titre": "Le baião",
    "genre": "Musique",
    "info": "Nordeste du Brésil",
-   "texte": "Une musique et une danse de la campagne, souvent jouées à l’accordéon.",
+   "texte": "Une musique et une danse du Nordeste, une région du Brésil. On y entend un accordéon, un triangle et un gros tambour. Luiz Gonzaga l’a rendue célèbre à la radio dans les années 1940.",
    "sources": [
     "bai1"
    ],
-   "sections": [
-    {
-     "t": "Avec quoi ça se joue ?",
-     "x": "Un accordéon, un triangle et un gros tambour à deux peaux, la zabumba. C’est elle qui donne le rythme."
-    },
-    {
-     "t": "Comment tout le Brésil l’a connu",
-     "x": "On le dansait déjà dans le Nordeste au 19e siècle. Dans les années 1940, le chanteur Luiz Gonzaga en fait un succès à la radio."
-    }
-   ],
-   "mots": [
-    [
-     "Luiz Gonzaga",
-     "Un chanteur et accordéoniste brésilien, surnommé « le roi du baião ».",
-     "https://fr.wikipedia.org/wiki/Luiz_Gonzaga"
-    ],
-    [
-     "Le Nordeste",
-     "La région du nord-est du Brésil. L’intérieur des terres y est très sec.",
-     "https://fr.wikipedia.org/wiki/R%C3%A9gion_Nord-Est_(Br%C3%A9sil)"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Baião, Wikipédia",
-     "url": "https://en.wikipedia.org/wiki/Bai%C3%A3o_(music)",
-     "note": "En anglais"
-    }
+   "mini": "Une musique et une danse du Nordeste, une région du Brésil. On y entend un accordéon, un triangle et un gros tambour. Luiz Gonzaga l’a rendue célèbre à la radio dans les années 1940.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Bai%C3%A3o_(musique)"
    ]
   },
   "carcara": {
    "titre": "Le carcará",
    "genre": "Croyances",
    "info": "Oiseau d’Amérique du Sud",
-   "texte": "Un oiseau de proie, cousin des faucons, devenu un symbole au Brésil.",
+   "texte": "Un oiseau de proie d’Amérique du Sud, cousin des faucons. Il mange presque de tout, même des animaux morts. Au Brésil, une chanson célèbre en a fait un symbole de la lutte pour survivre.",
    "sources": [
     "car1",
     "car2",
     "car3"
    ],
-   "sections": [
-    {
-     "t": "L’oiseau",
-     "x": "Il mesure 50 à 60 cm et mange presque de tout : serpents, grenouilles, vers, animaux morts. Son nom vient de la langue tupi et imite son cri."
-    },
-    {
-     "t": "La chanson de João do Vale",
-     "x": "Au Brésil, « Carcará » est aussi une chanson célèbre de João do Vale et José Cândido. L’oiseau y représente la lutte pour survivre dans le Nordeste. En 1965, la jeune Maria Bethânia la chante à Rio dans un spectacle qui critique la dictature militaire, et devient connue. On ne sait pas si Angra pensait à cette chanson."
-    }
-   ],
-   "mots": [
-    [
-     "Maria Bethânia",
-     "Une des grandes chanteuses du Brésil.",
-     "https://fr.wikipedia.org/wiki/Maria_Beth%C3%A2nia"
-    ],
-    [
-     "La dictature militaire",
-     "De 1964 à 1985, l’armée a dirigé le Brésil.",
-     "https://fr.wikipedia.org/wiki/Dictature_militaire_au_Br%C3%A9sil_(1964-1985)"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Carcará, Wikipédia",
-     "url": "https://pt.wikipedia.org/wiki/Carcar%C3%A1",
-     "note": "En portugais"
-    }
+   "mini": "Un oiseau de proie d’Amérique du Sud, cousin des faucons. Il mange presque de tout, même des animaux morts. Au Brésil, une chanson célèbre en a fait un symbole de la lutte pour survivre.",
+   "lire": [
+    "sur Wikipédia (en portugais)",
+    "https://pt.wikipedia.org/wiki/Carcar%C3%A1"
    ]
   },
   "provchasse": {
    "titre": "« Un jour pour la proie, un jour pour le chasseur »",
    "genre": "Croyances",
    "info": "Proverbe en portugais",
-   "texte": "Un dicton courant au Brésil et au Portugal : la chance tourne.",
+   "texte": "Un dicton courant au Brésil et au Portugal. Il veut dire que la chance tourne : un jour on gagne, un jour on perd.",
    "sources": [
     "pro1",
     "pro2"
    ],
-   "sections": [
-    {
-     "t": "Ce que ça veut dire",
-     "x": "En portugais : « Um dia é da caça, outro do caçador ». Parfois on gagne, parfois on perd. Si aujourd’hui s’est mal passé, demain peut être meilleur."
-    },
-    {
-     "t": "Et en français ?",
-     "x": "On dit plutôt « un jour tu gagnes, un jour tu perds » ou « la roue tourne »."
-    }
-   ],
-   "mots": [
-    [
-     "Un proverbe",
-     "Une phrase courte et connue de tous, qui donne un conseil.",
-     "https://fr.wikipedia.org/wiki/Proverbe"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Dictons brésiliens expliqués",
-     "url": "https://www.maioresemelhores.com/ditados-populares-mais-utilizados-no-brasil/",
-     "note": "En portugais"
-    }
+   "mini": "Un dicton courant au Brésil et au Portugal. Il veut dire que la chance tourne : un jour on gagne, un jour on perd.",
+   "lire": [
+    "sur Maiores e Melhores (en portugais)",
+    "https://www.maioresemelhores.com/ditados-populares-mais-utilizados-no-brasil/"
    ]
   },
   "christ": {
    "titre": "Jésus-Christ",
    "genre": "Croyances",
    "info": "Christianisme · 1er siècle",
-   "texte": "Pour les chrétiens, le fils de Dieu, venu sauver les humains.",
+   "texte": "Pour les chrétiens, le fils de Dieu, venu sauver les humains. La Bible raconte sa vie : il soigne des malades, défend les pauvres, meurt sur la croix, puis ressuscite.",
    "sources": [
     "chr1"
    ],
-   "sections": [
-    {
-     "t": "Qui est-ce ?",
-     "x": "Un homme juif du 1er siècle, qui parlait de Dieu aux foules. La Bible raconte sa vie dans les quatre évangiles : il soigne des malades, défend les pauvres, est mis en croix, puis ressuscite."
-    },
-    {
-     "t": "Que veut dire « Christ » ?",
-     "x": "Ce n’est pas un nom de famille. Le mot vient du grec et traduit « messie », celui que Dieu a choisi. Pour les musulmans, Jésus est un prophète important."
-    }
-   ],
-   "mots": [
-    [
-     "Le messie",
-     "Dans la Bible, le sauveur envoyé par Dieu.",
-     "https://fr.wikipedia.org/wiki/Messie"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Jésus-Christ, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/J%C3%A9sus-Christ",
-     "note": "En français"
-    }
+   "mini": "Pour les chrétiens, le fils de Dieu, venu sauver les humains. La Bible raconte sa vie : il soigne des malades, défend les pauvres, meurt sur la croix, puis ressuscite.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/J%C3%A9sus-Christ"
    ]
   },
   "mamagenesis": {
    "titre": "« Mama » de Genesis",
    "genre": "Musique",
    "info": "1983",
-   "texte": "Une chanson inquiétante, un des plus grands succès de Genesis en Angleterre.",
+   "texte": "Une chanson inquiétante de Genesis, sortie en 1983. Un très jeune homme est obsédé par une prostituée plus âgée, qu’il appelle « Mama ».",
    "sources": [
     "mam1",
     "mam2",
     "mam3"
    ],
-   "sections": [
-    {
-     "t": "De quoi parle-t-elle ?",
-     "x": "Un très jeune homme est obsédé par une prostituée plus âgée, qu’il a croisée par hasard. Il l’appelle « Mama ». Elle ne partage pas ses sentiments."
-    },
-    {
-     "t": "Le rire",
-     "x": "Dans le refrain, Phil Collins lâche un ricanement qui fait froid dans le dos. L’idée lui vient d’un disque de rap, « The Message »."
-    }
-   ],
-   "mots": [
-    [
-     "Genesis",
-     "Un groupe de rock anglais formé dans les années 1960.",
-     "https://fr.wikipedia.org/wiki/Genesis_(groupe)"
-    ],
-    [
-     "Phil Collins",
-     "Le batteur de Genesis, devenu aussi son chanteur.",
-     "https://fr.wikipedia.org/wiki/Phil_Collins"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Mama, Wikipédia",
-     "url": "https://en.wikipedia.org/wiki/Mama_(Genesis_song)",
-     "note": "En anglais"
-    }
+   "mini": "Une chanson inquiétante de Genesis, sortie en 1983. Un très jeune homme est obsédé par une prostituée plus âgée, qu’il appelle « Mama ».",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Mama_(Genesis_song)"
    ]
   },
   "niven": {
    "titre": "The Moon’s a Balloon",
    "genre": "Romans et nouvelles",
    "info": "David Niven · 1971",
-   "texte": "Les souvenirs drôles et tristes d’un acteur anglais.",
+   "texte": "Les souvenirs de l’acteur anglais David Niven, sortis en 1971. Il y raconte entre autres son histoire, très jeune, avec une prostituée plus âgée que lui.",
    "sources": [
     "niv1",
     "niv2",
     "mam2"
    ],
-   "sections": [
-    {
-     "t": "Le livre",
-     "x": "Ce n’est pas un roman : David Niven raconte ses souvenirs, parfois arrangés pour faire rire. Le livre a été un gros succès."
-    },
-    {
-     "t": "Le lien avec « Mama »",
-     "x": "Niven y parle de son histoire, très jeune, avec une prostituée plus âgée que lui. Phil Collins y a comparé la situation de la chanson."
-    }
-   ],
-   "mots": [
-    [
-     "David Niven",
-     "Un acteur anglais. Il joue Phileas Fogg dans Le Tour du monde en quatre-vingts jours (1956).",
-     "https://fr.wikipedia.org/wiki/David_Niven"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "The Moon’s a Balloon, Wikipédia",
-     "url": "https://en.wikipedia.org/wiki/The_Moon%27s_a_Balloon",
-     "note": "En anglais"
-    }
+   "mini": "Les souvenirs de l’acteur anglais David Niven, sortis en 1971. Il y raconte entre autres son histoire, très jeune, avec une prostituée plus âgée que lui.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/The_Moon%27s_a_Balloon"
    ]
   },
   "themessage": {
    "titre": "« The Message »",
    "genre": "Musique",
    "info": "Grandmaster Flash and the Furious Five · 1982",
-   "texte": "Un des premiers grands raps à parler de la misère dans les villes.",
+   "texte": "Un des premiers grands raps à parler de la misère dans les villes, sorti en 1982. Il décrit la vie dure dans un quartier pauvre de New York.",
    "sources": [
     "msg1"
    ],
-   "sections": [
-    {
-     "t": "De quoi parle-t-il ?",
-     "x": "De la vie dure dans un quartier pauvre de New York : la saleté, le bruit, la peur, et les jeunes qui finissent en prison."
-    },
-    {
-     "t": "Son importance",
-     "x": "Jusque-là, le groupe rappait surtout pour faire la fête et se vanter. En 2002, c’est le premier rap choisi par la Bibliothèque du Congrès, aux États-Unis, parmi les enregistrements à conserver."
-    }
-   ],
-   "mots": [
-    [
-     "Le rap",
-     "Une façon de dire des paroles en rythme, née à New York dans les années 1970.",
-     "https://fr.wikipedia.org/wiki/Rap"
-    ],
-    [
-     "Grandmaster Flash",
-     "Un DJ de New York, un des premiers du hip-hop.",
-     "https://fr.wikipedia.org/wiki/Grandmaster_Flash"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "The Message, Wikipédia",
-     "url": "https://en.wikipedia.org/wiki/The_Message_(Grandmaster_Flash_and_the_Furious_Five_song)",
-     "note": "En anglais"
-    }
+   "mini": "Un des premiers grands raps à parler de la misère dans les villes, sorti en 1982. Il décrit la vie dure dans un quartier pauvre de New York.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/The_Message_(Grandmaster_Flash_and_the_Furious_Five_song)"
    ]
   },
   "auroralivre": {
@@ -3933,111 +1676,110 @@ const DATA={
    "type": "personnage",
    "groupe": "Personnages",
    "role": "Duc déchu et magicien",
-   "texte": "Le personnage principal. Il était duc de Milan, mais il préférait ses livres au pouvoir, et son frère Antonio en a profité pour lui voler sa place. Il vit en exil sur l’île depuis douze ans avec sa fille Miranda. Grâce aux livres qu’il étudiait déjà à Milan, il y est devenu un puissant magicien. Quand ses ennemis passent au large, il tient sa vengeance. Il finira pourtant par leur pardonner, renoncer à la magie et rentrer chez lui.",
-   "reference": "tempete"
+   "reference": "tempete",
+   "mini": "Le personnage principal. Duc de Milan, il préférait ses livres au pouvoir, et son frère lui a volé sa place. Exilé sur une île avec sa fille, il y est devenu un puissant magicien."
   },
   "mir": {
    "nom": "Miranda",
    "type": "personnage",
    "groupe": "Personnages",
    "role": "Fille de Prospero",
-   "texte": "Arrivée sur l’île avant ses trois ans, elle en a environ quinze et n’a presque aucun souvenir d’ailleurs. Hormis son père et Caliban, elle n’a jamais vu d’homme avant Ferdinand, dont elle tombe aussitôt amoureuse.",
-   "reference": "tempete"
+   "reference": "tempete",
+   "mini": "La fille de Prospero. Arrivée sur l’île toute petite, elle n’a presque aucun souvenir de sa vie d’avant. Elle tombe amoureuse de Ferdinand, le fils du roi de Naples, dès qu’elle le voit."
   },
   "fer": {
    "nom": "Ferdinand",
    "type": "personnage",
    "groupe": "Personnages",
    "role": "Prince naufragé",
-   "texte": "Le fils du roi de Naples. Séparé des autres par le naufrage, il croit son père noyé. La musique d’Ariel le guide jusqu’à Miranda : c’est le coup de foudre. Prospero le met à l’épreuve avant d’accepter leur mariage.",
-   "reference": "tempete"
+   "reference": "tempete",
+   "mini": "Le fils du roi de Naples. Séparé des autres par le naufrage, il croit son père noyé. Une musique magique le guide jusqu’à Miranda, et c’est le coup de foudre."
   },
   "ari": {
    "nom": "Ariel",
    "type": "personnage",
    "groupe": "Personnages",
    "role": "Esprit de l’air",
-   "texte": "Un esprit que la sorcière Sycorax avait enfermé dans un pin. Prospero l’a délivré, mais l’a pris à son service. C’est Ariel qui exécute ses tours : la tempête, les chants, les illusions. Il réclame la liberté promise et finit par l’obtenir.",
-   "reference": "tempete"
+   "reference": "tempete",
+   "mini": "Un esprit que Prospero a délivré d’un arbre, mais qu’il garde à son service. C’est lui qui déclenche la tempête et crée les illusions. Il réclame sa liberté."
   },
   "cal": {
    "nom": "Caliban",
    "type": "personnage",
    "groupe": "Personnages",
    "role": "Habitant de l’île, asservi",
-   "texte": "Le fils de la sorcière Sycorax. Il vivait sur l’île avant Prospero, qui l’a d’abord bien traité, puis en a fait son esclave après qu’il a tenté de violer Miranda. Caliban ne le nie pas, mais il soutient que l’île est à lui et complote pour la reprendre. Les autres l’appellent « monstre ».",
-   "reference": "tempete"
+   "reference": "tempete",
+   "mini": "Il vivait sur l’île avant Prospero, qui en a fait son esclave après qu’il a tenté de violer sa fille Miranda. Il soutient que l’île est à lui et complote pour la reprendre."
   },
   "ant": {
    "nom": "Antonio",
    "type": "personnage",
    "groupe": "Personnages",
    "role": "Frère de Prospero, le traître",
-   "texte": "Il a volé le duché de Milan avec l’aide d’Alonso, le roi de Naples, puis a fait abandonner son frère et sa nièce en mer. Il est à bord du navire pris dans la tempête.",
-   "reference": "tempete"
+   "reference": "tempete",
+   "mini": "Le traître. Il a volé le duché de Milan à son frère Prospero, puis l’a fait abandonner en mer avec la petite Miranda, sa propre nièce. Il est à bord du navire pris dans la tempête."
   },
   "gon": {
    "nom": "Gonzalo",
    "type": "personnage",
    "groupe": "Personnages",
    "role": "Vieux conseiller loyal",
-   "texte": "Conseiller du roi de Naples. Chargé d’exécuter l’exil de Prospero, il lui a donné par bonté de l’eau, des vivres, des vêtements et ses précieux livres. Prospero lui doit la vie.",
-   "reference": "tempete"
+   "reference": "tempete",
+   "mini": "Le vieux conseiller du roi de Naples. Chargé d’exiler Prospero, il lui a donné en cachette de l’eau, des vivres et ses précieux livres. Il lui a sauvé la vie."
   },
   "tri": {
    "nom": "Trinculo et Stephano",
    "type": "personnages",
    "groupe": "Personnages",
    "role": "Bouffon et sommelier",
-   "texte": "Deux domestiques du roi de Naples, rescapés du naufrage et vite ivres. Caliban prend Stephano pour un dieu à cause de son vin et lui propose de tuer Prospero. Trinculo suit. C’est le duo comique de la pièce, et leur complot échoue.",
-   "reference": "tempete"
+   "reference": "tempete",
+   "mini": "Deux domestiques rescapés du naufrage et vite ivres. Caliban prend Stephano pour un dieu à cause de son vin et lui propose de tuer Prospero. C’est le duo comique de la pièce."
   },
   "ile": {
    "nom": "L’île enchantée",
    "type": "lieu",
    "groupe": "Lieu",
    "role": "Où se passe presque toute la pièce",
-   "texte": "Une île sans nom, quelque part en Méditerranée. Prospero y règne, Caliban la réclame et des esprits l’habitent. Elle est pleine de musiques et de voix dont on ne voit pas la source.",
-   "reference": "tempete"
+   "reference": "tempete",
+   "mini": "Une île sans nom, quelque part en Méditerranée. Prospero y règne, Caliban la réclame et des esprits l’habitent. On y entend des musiques dont on ne voit pas la source."
   },
   "tem": {
    "nom": "La tempête",
    "type": "événement",
    "groupe": "Événement",
    "role": "Le naufrage du début",
-   "texte": "La première scène. Prospero, aidé d’Ariel, soulève un orage magique contre le navire de ses ennemis. Tout le monde croit mourir, mais personne n’est blessé : il voulait seulement les amener sur l’île.",
-   "reference": "tempete"
+   "reference": "tempete",
+   "mini": "La première scène de la pièce. Prospero soulève un orage magique contre le navire de ses ennemis. Tout le monde croit mourir, mais personne n’est blessé."
   },
   "par": {
    "nom": "Vengeance et pardon",
    "type": "thème",
    "groupe": "Thèmes",
    "role": "Le choix de Prospero",
-   "texte": "La grande question de la pièce : que faire quand on tient enfin ceux qui nous ont trahis ? Prospero prépare sa revanche, puis choisit le pardon.",
-   "reference": "tempete"
+   "reference": "tempete",
+   "mini": "La grande question de la pièce : que faire quand on tient enfin ceux qui nous ont trahis ? Prospero prépare sa revanche, puis choisit le pardon."
   },
   "liv": {
    "nom": "Livres et magie",
    "type": "thème",
    "groupe": "Thèmes",
    "role": "Le pouvoir de Prospero",
-   "texte": "Prospero tire sa magie de ses livres. Ils lui ont coûté son duché, puis donné le pouvoir sur l’île. À la fin, il promet de briser son bâton et de noyer son livre.",
-   "reference": "tempete"
+   "reference": "tempete",
+   "mini": "Prospero tire sa magie de ses livres. Ils lui ont coûté son duché, puis lui ont donné le pouvoir sur l’île."
   },
   "mer": {
    "nom": "La mer",
    "type": "thème",
    "groupe": "Thèmes",
    "role": "De la colère au calme",
-   "texte": "Elle emporte Prospero en exil, fait échouer ses ennemis, puis s’apaise pour le retour. Angra en a fait le centre de l’album : « aqua » veut dire « eau » en latin.",
-   "reference": "tempete"
+   "reference": "tempete",
+   "mini": "Dans la pièce, elle emporte Prospero en exil, fait échouer ses ennemis, puis se calme. Angra en a fait le centre de l’album : « aqua » veut dire « eau » en latin."
   },
   "psa": {
    "nom": "Le psaume 77",
    "type": "texte biblique",
    "groupe": "Texte biblique",
    "role": "Le texte biblique de l’ouverture",
-   "texte": "Un poème de la Bible. Un homme en détresse doute de Dieu, puis reprend confiance en se rappelant sa puissance sur les eaux.",
    "reference": "psaume77"
   },
   "fusillade": {
@@ -4045,7 +1787,6 @@ const DATA={
    "type": "événement",
    "groupe": "Événement",
    "role": "30 janvier 1972",
-   "texte": "",
    "reference": "bloodysunday"
   },
   "marcantoine": {
@@ -4053,23 +1794,22 @@ const DATA={
    "type": "personnage",
    "groupe": "Personnages",
    "role": "L’ami fidèle de César",
-   "texte": "Il promet de ne pas accuser les assassins, puis son discours, tout en ironie, soulève Rome contre eux.",
-   "reference": "cesar"
+   "reference": "cesar",
+   "mini": "L’ami fidèle de Jules César, dans la pièce de Shakespeare. Il promet de ne pas accuser les assassins, puis son discours plein d’ironie soulève Rome contre eux."
   },
   "jaques": {
    "nom": "Jaques",
    "type": "personnage",
    "groupe": "Personnages",
    "role": "Un seigneur mélancolique",
-   "texte": "Il observe les autres sans jamais vraiment se mêler à eux. Sa grande tirade compare la vie à une pièce de théâtre en sept âges.",
-   "reference": "commeilvousplaira"
+   "reference": "commeilvousplaira",
+   "mini": "Un personnage mélancolique de Shakespeare, qui observe les autres sans se mêler à eux. Dans une tirade célèbre, il compare la vie à une pièce de théâtre en sept âges."
   },
   "amants": {
    "nom": "Roméo et Juliette",
    "type": "personnages",
    "groupe": "Personnages",
    "role": "Les amants maudits",
-   "texte": "",
    "reference": "romeo"
   },
   "psaume40": {
@@ -4077,7 +1817,6 @@ const DATA={
    "type": "texte biblique",
    "groupe": "Texte biblique",
    "role": "Un chant de délivrance",
-   "texte": "",
    "reference": "psaume40"
   },
   "paques": {
@@ -4085,7 +1824,6 @@ const DATA={
    "type": "récit biblique",
    "groupe": "Texte biblique",
    "role": "La résurrection de Jésus",
-   "texte": "",
    "reference": "paques"
   },
   "wss": {
@@ -4093,7 +1831,6 @@ const DATA={
    "type": "comédie musicale",
    "groupe": "Comédie musicale",
    "role": "Roméo et Juliette à New York",
-   "texte": "",
    "reference": "westsidestory"
   },
   "solidarnosc": {
@@ -4220,7 +1957,6 @@ const DATA={
    "type": "événement",
    "groupe": "Événement",
    "role": "Avril 1500",
-   "texte": "",
    "reference": "bresil1500"
   },
   "hlmarins": {
@@ -4228,7 +1964,8 @@ const DATA={
    "type": "thème historique",
    "groupe": "Thème",
    "role": "Ceux qui ne sont pas revenus",
-   "reference": "navigations"
+   "reference": "navigations",
+   "mini": "Aux 15e et 16e siècles, beaucoup de marins ne revenaient pas. En 1500, le Portugais Cabral part pour l’Inde avec treize navires. Un disparaît dès le début, et quatre coulent dans une tempête après l’escale au Brésil."
   },
   "hlnavig": {
    "nom": "Les grandes navigations",
@@ -4249,21 +1986,24 @@ const DATA={
    "type": "rêve du parolier",
    "groupe": "Musique",
    "role": "À l’origine de Z.I.T.O. et d’ØMNI",
-   "reference": "omni"
+   "reference": "omni",
+   "mini": "Pendant la préparation de Holy Land, le guitariste Rafael Bittencourt rêve qu’un extraterrestre emmène le groupe en balade et lui parle de l’esprit humain. Plus de vingt ans après, ce rêve inspire aussi l’album ØMNI."
   },
   "hlzito18": {
    "nom": "La version de 2018",
    "type": "nouvel enregistrement",
    "groupe": "Musique",
    "role": "Avec Fabio Lione au chant",
-   "reference": "omni"
+   "reference": "omni",
+   "mini": "Angra a réenregistré Z.I.T.O. pour son album ØMNI, sorti en 2018. On l’entend en bonus sur certaines éditions, avec l’Italien Fabio Lione au chant."
   },
   "hlcrux": {
    "nom": "« O Crux ave » de Palestrina",
    "type": "chant sacré",
    "groupe": "Musique",
    "role": "Une prière ancienne, mise en musique au 16e siècle",
-   "reference": "cruxave"
+   "reference": "cruxave",
+   "mini": "« Salut, ô Croix » : un couplet en latin ajouté au Moyen Âge à un très vieux chant d’église. Au 16e siècle, l’Italien Palestrina lui a donné une nouvelle musique pour chœur."
   },
   "hliemanja": {
    "nom": "Iemanjá",
@@ -4319,7 +2059,8 @@ const DATA={
    "type": "chant sacré",
    "groupe": "Musique",
    "role": "Un couplet en latin du 6e siècle",
-   "reference": "cruxave"
+   "reference": "cruxave",
+   "mini": "« Salut, autel » : un couplet en latin d’un chant d’église du 6e siècle sur la croix de Jésus. Il a longtemps été remplacé par d’autres."
   },
   "tsordre": {
    "nom": "L’ordre du Temple",
@@ -4382,7 +2123,8 @@ const DATA={
    "type": "ordre de chevaliers",
    "groupe": "Événement",
    "role": "Ils gardent les ruines du Temple",
-   "reference": "templiers"
+   "reference": "templiers",
+   "mini": "Selon les récits anciens, l’ordre des Templiers aurait commencé vers 1119 avec environ neuf chevaliers. Ils promettaient de protéger les pèlerins sur les routes de Jérusalem."
   },
   "tsange": {
    "nom": "L’Ange de la mort",
@@ -4396,7 +2138,8 @@ const DATA={
    "type": "étoile",
    "groupe": "Croyance",
    "role": "Le signe annoncé au héros",
-   "reference": "lucifer"
+   "reference": "lucifer",
+   "mini": "Le nom donné à la planète Vénus quand elle brille avant le lever du soleil. En latin, on l’appelait « lucifer », « porteur de lumière », bien avant que ce soit un nom du diable."
   },
   "tsserpent": {
    "nom": "Le serpent qui se mord la queue",
@@ -4487,7 +2230,8 @@ const DATA={
    "type": "lieu de la Bible",
    "groupe": "Lieu",
    "role": "La dernière bataille",
-   "reference": "apocalypse"
+   "reference": "apocalypse",
+   "mini": "Dans l’Apocalypse, le dernier livre de la Bible, c’est le lieu où les rois de la terre se rassemblent pour la dernière bataille."
   },
   "fcchain": {
    "nom": "« Chain of Fools »",
@@ -5168,7 +2912,7 @@ const DATA={
      "element": "hpmam",
      "statut": "k",
      "ok": "Crédité sur le disque",
-     "note": "Angra reprend cette chanson sortie en 1983.",
+     "note": "C’est une reprise : Angra joue ici la chanson de Genesis.",
      "sources": [
       "hpdc",
       "mam1"
@@ -5178,7 +2922,7 @@ const DATA={
      "element": "hpniv",
      "statut": "s",
      "ok": "Raconté par Phil Collins",
-     "note": "Phil Collins a rapproché l’histoire de la chanson d’un passage de ce livre.",
+     "note": "Phil Collins, le chanteur de Genesis, a rapproché l’histoire de la chanson d’un passage de ce livre.",
      "sources": [
       "mam2",
       "mam1"
@@ -5188,7 +2932,7 @@ const DATA={
      "element": "hpmsg",
      "statut": "s",
      "ok": "Raconté par Genesis",
-     "note": "Le rire inquiétant de Phil Collins dans l’original vient de ce rap.",
+     "note": "Dans la version de Genesis, le chanteur Phil Collins lâche un rire inquiétant. L’idée lui vient de ce rap.",
      "sources": [
       "mam1",
       "msg1"
@@ -5216,7 +2960,7 @@ const DATA={
     {
      "element": "hpcar",
      "statut": "n",
-     "note": "Son nom revient plusieurs fois entre les vers.",
+     "note": "Son nom revient plusieurs fois entre les vers. On ne sait pas si Angra pensait aussi à la chanson célèbre sur cet oiseau.",
      "sources": [
       "hp8",
       "car1"
@@ -5226,7 +2970,7 @@ const DATA={
      "element": "hpbai",
      "statut": "m",
      "ok": "Relevé par un chercheur",
-     "note": "D’après Nilton Silva Jardim Junior, le tambourin lance un rythme de baião, puis tout le groupe le suit.",
+     "note": "D’après le chercheur Nilton Silva Jardim Junior, le tambourin lance un rythme de baião, puis tout le groupe le suit.",
      "sources": [
       "hpjj"
      ]
@@ -5265,7 +3009,7 @@ const DATA={
      "ref": "Gloria in excelsis Deo, prière de la messe en latin",
      "trad": "au plus haut des cieux",
      "exact": 1,
-     "note": "Le titre reprend deux mots de cette prière.",
+     "note": "Le titre reprend deux mots de cette prière. Ils veulent dire « au plus haut des cieux ».",
      "sources": [
       "rewh",
       "glo1"
@@ -5346,7 +3090,7 @@ const DATA={
     {
      "element": "replu",
      "statut": "n",
-     "note": "C’est le titre de la chanson. Elle fait partie des catastrophes qui ont détruit le monde dans l’histoire.",
+     "note": "Le titre veut dire « pluie acide » en anglais. Dans l’histoire de l’album, ces pluies font partie des catastrophes qui ont détruit le monde.",
      "sources": [
       "re4",
       "rewh"
@@ -5359,7 +3103,7 @@ const DATA={
      "ref": "Sanctus, prière de la messe en latin",
      "trad": "(Dieu) des armées",
      "exact": 1,
-     "note": "Le chœur du début chante dans un latin déformé. On y entend « sanctus » (saint) et « Deo Sabaoth », des mots de cette prière.",
+     "note": "Le chœur du début chante dans un latin déformé. On y entend « sanctus » (saint) et « Deo Sabaoth », proche du « Deus Sabaoth » de la prière : « Dieu de l’univers ».",
      "sources": [
       "re4",
       "san1"
@@ -5520,7 +3264,7 @@ const DATA={
     {
      "element": "remat",
      "statut": "g",
-     "note": "Bittencourt relie un passage de la chanson au départ du chanteur. Il se dit ému aujourd’hui en pensant qu’Andre est « parti » avant que les choses ne s’arrangent entre eux.",
+     "note": "Bittencourt relie un passage de la chanson au départ du chanteur. Andre Matos est mort en 2019, et Bittencourt se dit ému en pensant que les choses ne se sont pas arrangées entre eux avant.",
      "sources": [
       "rera"
      ]
@@ -5548,7 +3292,7 @@ const DATA={
      "element": "recho",
      "statut": "k",
      "ok": "Crédité sur le disque",
-     "note": "Kiko Loureiro en a adapté la musique, et Bittencourt y a mis des paroles. Le disque indique « Opus 24 », mais c’est une erreur : il s’agit de l’opus 28.",
+     "note": "Kiko Loureiro en a adapté la musique, et Bittencourt y a mis des paroles. Le disque indique « Opus 24 », mais c’est une erreur : ce prélude porte le numéro d’œuvre (opus) 28.",
      "sources": [
       "redc",
       "cho1"
@@ -5678,7 +3422,7 @@ const DATA={
     {
      "element": "fwica",
      "statut": "n",
-     "note": "La personne perdue est appelée « Icare de métal ».",
+     "note": "La personne admirée, qui s’est brûlé les ailes, est appelée « Icare de métal ».",
      "sources": [
       "fw4"
      ]
@@ -5950,7 +3694,7 @@ const DATA={
     {
      "element": "fcpain",
      "statut": "k",
-     "note": "C’est une reprise de la chanson de Judas Priest, sortie en 1990.",
+     "note": "C’est une reprise : Angra joue ici la chanson de Judas Priest.",
      "sources": [
       "fcdf",
       "pkl1"
@@ -5959,7 +3703,7 @@ const DATA={
     {
      "element": "fcarma",
      "statut": "n",
-     "note": "Vers la fin de la chanson, le héros revient d’Armageddon. Dans la Bible, c’est le lieu où les armées se rassemblent pour la grande bataille de la fin des temps.",
+     "note": "Vers la fin de la chanson, le héros revient d’Armageddon.",
      "sources": [
       "fcpk",
       "arm1"
@@ -5987,7 +3731,7 @@ const DATA={
     {
      "element": "hlrenais",
      "statut": "n",
-     "note": "Le refrain dit que la Renaissance est finie. C’est l’époque des grands voyages racontés par Holy Land.",
+     "note": "Le refrain dit que la Renaissance est finie. L’album Holy Land raconte justement ces grands voyages.",
      "sources": [
       "hldb"
      ]
@@ -6041,7 +3785,7 @@ const DATA={
      "element": "fchymne",
      "statut": "m",
      "ok": "Relevé par un chercheur",
-     "note": "Le chercheur y reconnaît les accords qui terminent l’hymne national du Brésil.",
+     "note": "Le chercheur Jorge Anselmo Sobrinho y reconnaît les accords qui terminent l’hymne national du Brésil.",
      "sources": [
       "fcub"
      ]
@@ -6258,7 +4002,7 @@ const DATA={
     {
      "element": "achur",
      "statut": "n",
-     "note": "Le titre est celui du roman en anglais. Cathy et Heathcliff en sont les deux héros.",
+     "note": "Le titre est celui du roman en anglais. Dans la chanson, Catherine, dite Cathy, demande à Heathcliff de lui ouvrir la fenêtre.",
      "sources": [
       "ackb",
       "hur1"
@@ -6302,7 +4046,7 @@ const DATA={
      "element": "achiv",
      "statut": "m",
      "ok": "Mélodie reprise, selon la critique",
-     "note": "On y entend un court passage de L’Hiver, un des concertos des Quatre Saisons de Vivaldi.",
+     "note": "On en entend un court passage dans la chanson.",
      "sources": [
       "acro",
       "acwp",
@@ -6359,7 +4103,7 @@ const DATA={
      "element": "tscri",
      "statut": "k",
      "ok": "Nommé dans le livret",
-     "note": "Le titre est une des formes de ce cri. On l’associe à l’appel du pape Urbain II, qui a lancé la première croisade en 1095.",
+     "note": "Le titre est une des formes de ce cri. On trouve aussi « Deus vult » et « Deus lo volt ».",
      "sources": [
       "tsli",
       "dlv1"
@@ -6386,7 +4130,7 @@ const DATA={
      "vers": "Salve ara, salve victima",
      "ref": "Vexilla Regis, dernier couplet du texte d’origine",
      "trad": "Salut, autel ! Salut, victime !",
-     "note": "Les phrases en latin du refrain sont un couplet du Vexilla Regis, un chant d’église du 6e siècle. L’autel, c’est la croix ; la victime, c’est Jésus. Un autre couplet du même chant ouvre l’album Holy Land.",
+     "note": "Les phrases en latin du refrain sont ce couplet, tiré du Vexilla Regis. L’autel, c’est la croix ; la « victime », c’est Jésus. Un autre couplet du même chant ouvre l’album Holy Land.",
      "sources": [
       "tssf",
       "vex1"
@@ -6595,7 +4339,7 @@ const DATA={
      "element": "tstempliers",
      "statut": "k",
      "ok": "Nommé dans le livret",
-     "note": "Le livret parle de deux nobles et de sept chevaliers, soit neuf hommes, et les appelle les Templiers.",
+     "note": "Le livret parle de deux nobles et de sept chevaliers, soit neuf hommes, et les appelle les Templiers. Ils y trouvent des manuscrits secrets, mais rien ne prouve que de tels manuscrits aient existé.",
      "sources": [
       "tsli"
      ]
@@ -6642,7 +4386,7 @@ const DATA={
      "element": "tsetoile",
      "statut": "n",
      "ok": "Nommée dans la chanson",
-     "note": "La voyante lui avait dit qu’il ne comprendrait les mots du vieux rabbin qu’après avoir trouvé cette étoile. Dans le ciel, ce nom désigne la planète Vénus. En latin, elle s’appelait « lucifer ».",
+     "note": "La voyante lui avait dit qu’il ne comprendrait les mots du vieux rabbin qu’après avoir trouvé cette étoile.",
      "sources": [
       "tsli",
       "luc1"
@@ -6723,7 +4467,7 @@ const DATA={
      "vers": "O crux ave, spes unica",
      "ref": "Le début de la prière, en latin",
      "trad": "Salut, ô Croix, unique espérance",
-     "note": "Les paroles sont une prière latine du Moyen Âge. Plusieurs siècles plus tard, le compositeur italien Palestrina les a mises en musique pour chœur. C’est sa musique qu’on entend ici, chantée par un vrai chœur que dirige Naomi Munakata.",
+     "note": "C’est cette musique de Palestrina qu’on entend ici, chantée par un vrai chœur que dirige Naomi Munakata.",
      "sources": [
       "hldc",
       "hlwp",
@@ -6806,7 +4550,7 @@ const DATA={
     {
      "element": "hliemanja",
      "statut": "n",
-     "note": "L’introduction, en portugais, salue cette divinité, à qui on lance des fleurs. Mariutti raconte que l’idée vient de Bittencourt, et que lui a composé la mélodie.",
+     "note": "L’introduction, en portugais, salue cette divinité, à qui on lance des fleurs. Le bassiste Luis Mariutti raconte que l’idée vient de Bittencourt, et que lui a composé la mélodie.",
      "sources": [
       "hlvg",
       "hlmi"
@@ -6868,7 +4612,7 @@ const DATA={
     {
      "element": "hlpaje",
      "statut": "n",
-     "note": "Le mot est dans le titre. Les paroles ne disent pas de quel peuple il s’agit. Au Brésil, on parle souvent de pajé.",
+     "note": "« Shaman », dans le titre, veut dire « chaman » en anglais. Les paroles ne disent pas de quel peuple il s’agit.",
      "ok": "Nommé dans le titre",
      "sources": [
       "hlsh",
@@ -6919,7 +4663,7 @@ const DATA={
     {
      "element": "hlreve",
      "statut": "g",
-     "note": "Dans la ferme où le groupe préparait l’album, Bittencourt rêve qu’un extraterrestre emmène tout le monde en balade. Au réveil, il est le seul à s’en souvenir. Il dit que ce rêve l’a inspiré, et que « Z.I.T.O. » lui revenait sans cesse en tête.",
+     "note": "Bittencourt a fait ce rêve dans la ferme où le groupe préparait l’album. Il dit qu’il l’a inspiré, et que « Z.I.T.O. » lui revenait sans cesse en tête.",
      "ok": "Raconté par le parolier",
      "sources": [
       "hlrv"
@@ -6928,7 +4672,7 @@ const DATA={
     {
      "element": "hlzito18",
      "statut": "k",
-     "note": "Angra a réenregistré la chanson avec Fabio Lione, son chanteur de l’époque. Cette version est un bonus de l’album ØMNI.",
+     "note": "C’est la même chanson, rejouée plus de vingt ans après. Fabio Lione était alors le chanteur d’Angra.",
      "ok": "Crédité sur l’album ØMNI",
      "sources": [
       "hlom"
@@ -6955,7 +4699,7 @@ const DATA={
     {
      "element": "hlrenais",
      "statut": "n",
-     "note": "Le refrain dit que la Renaissance est finie. C’est l’époque des grands voyages racontés par l’album.",
+     "note": "Le refrain dit que la Renaissance est finie. L’album Holy Land raconte justement ces grands voyages.",
      "sources": [
       "hldb"
      ]
@@ -7004,7 +4748,7 @@ const DATA={
      "vers": "Viderunt te aquæ, Deus",
      "ref": "Psaume 77, verset 17 (76 dans la Vulgate)",
      "trad": "Les eaux t’ont vu, ô Dieu",
-     "note": "Bittencourt dit que les paroles viennent de ce psaume, où un homme perd puis retrouve la foi. L’eau y reflète ses changements d’humeur, qu’il compare à ceux de Prospero.",
+     "note": "Bittencourt dit que les paroles viennent de ce psaume. Le titre en latin aussi : « Les eaux t’ont vu ». L’eau y reflète les changements d’humeur de cet homme, qu’il compare à ceux de Prospero, le magicien de La Tempête.",
      "sources": [
       "bl"
      ],
@@ -7082,7 +4826,7 @@ const DATA={
      "vers": "there they hoist us,\nTo cry to the sea that roar'd to us",
      "ref": "Prospero, acte 1, scène 2, v. 172-173",
      "trad": "Ils nous y hissèrent, à crier vers la mer qui nous rugissait en réponse.",
-     "note": "Andreoli décrit cette dérive dans le noir, puis l’espoir qui renaît grâce aux provisions et aux livres, et l’arrivée sur l’île.",
+     "note": "Andreoli décrit le père et la fille à la dérive dans le noir, puis l’espoir qui renaît grâce aux provisions et aux livres, et l’arrivée sur l’île.",
      "sources": [
       "bl",
       "fa",
@@ -7146,7 +4890,7 @@ const DATA={
      "vers": "This music crept by me upon the waters,\nAllaying both their fury and my passion",
      "ref": "Ferdinand, acte 1, scène 2, v. 456-457",
      "trad": "Cette musique s’est glissée vers moi sur les eaux, apaisant leur fureur et ma peine.",
-     "note": "Falaschi confirme l’histoire d’amour. Comme dans la chanson, le naufragé entend un chant mystérieux après l’orage. Dans la pièce, c’est Ariel, invisible, qui chante.",
+     "note": "Falaschi confirme l’histoire d’amour. Comme dans la chanson, le naufragé entend un chant mystérieux après l’orage. Dans la pièce, c’est l’esprit Ariel, invisible, qui chante.",
      "sources": [
       "bl",
       "fa",
@@ -7186,7 +4930,7 @@ const DATA={
     {
      "element": "mer",
      "statut": "a",
-     "note": "Bittencourt, qui signe ces paroles, dit que l’eau est l’élément central de l’album : déchaînée, elle porte la colère ; calme, le pardon. La chanson oppose elle aussi la tourmente et le calme.",
+     "note": "Bittencourt, qui signe ces paroles, dit que l’eau déchaînée porte la colère, et l’eau calme, le pardon. La chanson oppose elle aussi la tourmente et le calme.",
      "sources": [
       "bm",
       "mk"
@@ -7316,7 +5060,7 @@ const DATA={
      "vers": "This island's mine, by Sycorax my mother,\nWhich thou takest from me.",
      "ref": "Caliban, acte 1, scène 2, v. 390-391",
      "trad": "Cette île est à moi, par Sycorax ma mère, et tu me la prends.",
-     "note": "Bittencourt veut l’humaniser : il était là avant Prospero et pense pouvoir être le roi de l’île.",
+     "note": "Bittencourt veut l’humaniser : pour lui, Caliban pense pouvoir être le roi de l’île.",
      "sources": [
       "bl",
       "fa",
@@ -7503,7 +5247,7 @@ const DATA={
     {
      "element": "paques",
      "statut": "g",
-     "note": "Bono voulait opposer ce dimanche sanglant à celui de Pâques, que catholiques et protestants célèbrent tous. Il doutait d’y être arrivé avec les paroles, mais pensait que la musique, elle, y parvenait.",
+     "note": "En Irlande du Nord, un camp était surtout catholique et l’autre surtout protestant, mais tous fêtent Pâques. Bono voulait donc opposer ce dimanche sanglant à un dimanche de vie. Il doutait d’y être arrivé avec les paroles, mais pensait que la musique, elle, y parvenait.",
      "sources": [
       "u2i"
      ]
@@ -7839,7 +5583,7 @@ const DATA={
     {
      "element": "sinclair",
      "statut": "n",
-     "note": "Lennon raconte l’affaire et réclame sa libération. Il l’a chantée au grand concert de soutien de décembre 1971.",
+     "note": "Lennon raconte l’affaire et réclame sa libération. Il l’a chantée à ce concert, le 10 décembre 1971, à Ann Arbor, dans le Michigan.",
      "sources": [
       "wsin",
       "jl"
@@ -7930,7 +5674,7 @@ const DATA={
     {
      "element": "moonchild",
      "statut": "t",
-     "note": "Le titre est celui du roman de Crowley, où des magiciens se disputent un enfant à naître. Selon le magazine Metal Hammer, la chanson s’en inspire librement.",
+     "note": "La chanson porte le même titre que le roman. Selon le magazine Metal Hammer, elle s’en inspire librement.",
      "sources": [
       "wss7",
       "wmoo"
@@ -8110,7 +5854,7 @@ const DATA={
     {
      "element": "nicemorning",
      "statut": "s",
-     "note": "Le livret de l’album dit que la chanson s’inspire de cette nouvelle. Peart a remplacé la MG par une Ferrari. Peart a cherché l’auteur en vain ; les deux hommes ne se sont rencontrés qu’en 2007.",
+     "note": "Le livret de l’album dit que la chanson s’inspire de cette nouvelle. Neil Peart, qui signe les paroles, a remplacé la petite MG par une Ferrari. Il a cherché l’auteur en vain ; les deux hommes ne se sont rencontrés qu’en 2007.",
      "sources": [
       "wrb",
       "nmd",
@@ -8241,7 +5985,7 @@ const DATA={
     {
      "element": "carousel",
      "statut": "s",
-     "note": "Le morceau s’ouvre sur un extrait de « The Carousel Waltz », la valse de cette comédie musicale. Rodgers et Hammerstein sont crédités.",
+     "note": "Le morceau s’ouvre sur un extrait de cette valse, « The Carousel Waltz ». Les auteurs du spectacle, Rodgers et Hammerstein, sont crédités.",
      "sources": [
       "wtol",
       "sftol"
@@ -8283,7 +6027,7 @@ const DATA={
     {
      "element": "wss",
      "statut": "t",
-     "note": "La chanson reprend aussi des mots de « Somewhere », la chanson d’amour de West Side Story, elle-même tirée de Roméo et Juliette.",
+     "note": "La chanson reprend aussi des mots de « Somewhere », une chanson du spectacle qui rêve d’un endroit où s’aimer en paix.",
      "sources": [
       "wrj"
      ]
@@ -10359,17 +8103,9 @@ const DATA={
    "nom": "William Shakespeare",
    "info": "Dramaturge anglais · 1564-1616",
    "texte": "Ses pièces reviennent sans cesse dans la musique, parfois pour un album entier, parfois pour une seule phrase.",
-   "liens": [
-    {
-     "titre": "William Shakespeare, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/William_Shakespeare",
-     "note": "En français"
-    },
-    {
-     "titre": "Œuvres complètes, Wikisource",
-     "url": "https://fr.wikisource.org/wiki/%C5%92uvres_compl%C3%A8tes_de_Shakespeare/Hugo,_1865-1872",
-     "note": "Texte complet en français, gratuit (traduction du 19e siècle)"
-    }
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/William_Shakespeare"
    ]
   },
   "bible": {
