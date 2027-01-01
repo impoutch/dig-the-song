@@ -149,6 +149,20 @@ const DATA={
   }
  },
  "albums": {
+  "angelofbabylon": {
+   "titre": "Angel of Babylon",
+   "artiste": "avantasia",
+   "annee": 2010,
+   "info": "Cinquième album studio",
+   "couleur": "#c98a4b",
+   "texte": "La fin de l’histoire commencée sur The Scarecrow et poursuivie sur The Wicked Symphony. L’Épouvantail, un musicien mal aimé, a tout sacrifié pour la gloire. Il passe de l’ivresse du pouvoir aux regrets, et il se demande si cela en valait la peine. Tobias Sammet chante l’Épouvantail et Jørn Lande, Méphistophélès, le démon qui le tente. À la fin, il part chercher un endroit où être enfin en paix : l’Arcadie.",
+   "sources": [
+    "bumi",
+    "bugr",
+    "bupe",
+    "buwp"
+   ]
+  },
   "wickedsymphony": {
    "titre": "The Wicked Symphony",
    "artiste": "avantasia",
@@ -2853,6 +2867,94 @@ const DATA={
     "https://fr.wikipedia.org/wiki/Kybalion"
    ],
    "texte": "Un livre mystérieux, signé par des inconnus. Il dit que l’univers entier est un seul esprit, « le Tout », et que tout vibre. Les contraires, comme l’amour et la haine, seraient la même chose à des degrés différents."
+  },
+  "venus": {
+   "titre": "Vénus",
+   "genre": "Croyances",
+   "info": "Mythologie romaine",
+   "mini": "La déesse romaine de l’amour et de la beauté. Chez les Grecs, elle s’appelle Aphrodite.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/V%C3%A9nus_(mythologie)"
+   ],
+   "texte": "La déesse romaine de l’amour et de la beauté. Chez les Grecs, elle s’appelle Aphrodite."
+  },
+  "acheron": {
+   "titre": "L’Achéron",
+   "genre": "Croyances",
+   "info": "Mythologie grecque",
+   "mini": "Un fleuve du monde des morts, dans les légendes grecques. Un vieux passeur, Charon, fait traverser les âmes sur sa barque.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Ach%C3%A9ron"
+   ],
+   "texte": "Un fleuve du monde des morts, dans les légendes grecques. Un vieux passeur, Charon, fait traverser les âmes sur sa barque."
+  },
+  "timburton": {
+   "titre": "Tim Burton",
+   "genre": "Films",
+   "info": "Cinéaste américain · né en 1958",
+   "mini": "Le réalisateur de Beetlejuice et d’Edward aux mains d’argent. Ses films mélangent le macabre et le drôle : des maisons tordues, des fantômes attachants et des héros que personne ne comprend.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Tim_Burton"
+   ],
+   "texte": "Le réalisateur de Beetlejuice et d’Edward aux mains d’argent. Ses films mélangent le macabre et le drôle : des maisons tordues, des fantômes attachants et des héros que personne ne comprend."
+  },
+  "voldemort": {
+   "titre": "Voldemort, dans Harry Potter",
+   "genre": "Romans et nouvelles",
+   "info": "J. K. Rowling · 1997 à 2007",
+   "mini": "Le grand ennemi de Harry Potter. Les sorciers ont si peur de lui qu’ils n’osent pas dire son nom. Ils l’appellent « Celui-dont-on-ne-doit-pas-prononcer-le-nom ».",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Voldemort"
+   ],
+   "texte": "Le grand ennemi de Harry Potter. Les sorciers ont si peur de lui qu’ils n’osent pas dire son nom. Ils l’appellent « Celui-dont-on-ne-doit-pas-prononcer-le-nom »."
+  },
+  "kublakhan": {
+   "titre": "« Kubla Khan »",
+   "genre": "Poèmes",
+   "info": "Samuel Taylor Coleridge · 1816",
+   "mini": "Un poème sur un empereur qui fait bâtir un palais des plaisirs à Xanadu. Coleridge racontait qu’il l’avait composé en rêvant, après avoir pris de l’opium, et qu’un visiteur l’avait interrompu.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Kubla_Khan"
+   ],
+   "texte": "Un poème sur un empereur qui fait bâtir un palais des plaisirs à Xanadu. Coleridge racontait qu’il l’avait composé en rêvant, après avoir pris de l’opium, et qu’un visiteur l’avait interrompu."
+  },
+  "jerusalem": {
+   "titre": "Jérusalem",
+   "genre": "Lieux",
+   "info": "Ville sainte",
+   "mini": "Une ville sacrée pour les juifs, les chrétiens et les musulmans. Depuis des siècles, des croyants font un long voyage pour y prier.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/J%C3%A9rusalem"
+   ],
+   "texte": "Une ville sacrée pour les juifs, les chrétiens et les musulmans. Depuis des siècles, des croyants font un long voyage pour y prier."
+  },
+  "arcadie": {
+   "titre": "L’Arcadie",
+   "genre": "Lieux",
+   "info": "Grèce · pays idéal des poètes",
+   "mini": "Une région de montagnes en Grèce. Le poète romain Virgile en a fait un pays rêvé, où des bergers vivent heureux au milieu de la nature. Depuis, son nom évoque un pays où l’on vit simplement et heureux.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Arcadie"
+   ],
+   "texte": "Une région de montagnes en Grèce. Le poète romain Virgile en a fait un pays rêvé, où des bergers vivent heureux au milieu de la nature. Depuis, son nom évoque un pays où l’on vit simplement et heureux."
+  },
+  "ecailles": {
+   "titre": "Les écailles tombées des yeux",
+   "genre": "Textes sacrés",
+   "info": "Bible · Actes des Apôtres, chapitre 9",
+   "mini": "Saul pourchasse les chrétiens quand une lumière le rend aveugle. Trois jours plus tard, quelque chose comme des écailles tombe de ses yeux, et il voit à nouveau. Il deviendra saint Paul.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Conversion_of_Paul_the_Apostle"
+   ],
+   "texte": "Saul pourchasse les chrétiens quand une lumière le rend aveugle. Trois jours plus tard, quelque chose comme des écailles tombe de ses yeux, et il voit à nouveau. Il deviendra saint Paul."
   }
  },
  "elements": {
@@ -4517,9 +4619,446 @@ const DATA={
    "groupe": "Livre",
    "role": "Tout vibre, les contraires se rejoignent",
    "reference": "kybalion"
+  },
+  "bugoet": {
+   "nom": "La réplique de Méphistophélès",
+   "type": "passage de théâtre",
+   "groupe": "Livre",
+   "role": "L’esprit qui dit toujours non",
+   "reference": "faust",
+   "mini": "Dans la pièce Faust, de Goethe, le savant demande à Méphistophélès qui il est. Le démon se présente comme l’esprit qui toujours nie."
+  },
+  "bubaby": {
+   "nom": "Babylone",
+   "type": "ville de l’Antiquité",
+   "groupe": "Lieu",
+   "role": "La ville qu’on veut quitter",
+   "reference": "babylone"
+  },
+  "buvenu": {
+   "nom": "Vénus",
+   "type": "déesse romaine",
+   "groupe": "Divinité",
+   "role": "Le guide vers l’amour",
+   "reference": "venus"
+  },
+  "buache": {
+   "nom": "L’Achéron",
+   "type": "fleuve de la mythologie",
+   "groupe": "Lieu",
+   "role": "La traversée vers les morts",
+   "reference": "acheron"
+  },
+  "buserp": {
+   "nom": "Le serpent du paradis",
+   "type": "personnage de la Bible",
+   "groupe": "Personnage",
+   "role": "La tentation",
+   "reference": "arbreconnaissance",
+   "mini": "Dans la Bible, l’animal rusé du jardin d’Éden. Il convainc Ève de manger le fruit que Dieu avait interdit."
+  },
+  "butimb": {
+   "nom": "Les films de Tim Burton",
+   "type": "films",
+   "groupe": "Film",
+   "role": "L’image que Sammet avait en tête",
+   "reference": "timburton"
+  },
+  "buvold": {
+   "nom": "Voldemort",
+   "type": "personnage de Harry Potter",
+   "groupe": "Personnage",
+   "role": "Celui qu’on n’ose pas nommer",
+   "reference": "voldemort"
+  },
+  "bufaus": {
+   "nom": "Faust et Méphistophélès",
+   "type": "pièce de théâtre",
+   "groupe": "Livre",
+   "role": "Une âme donnée en échange",
+   "reference": "faust"
+  },
+  "bukubl": {
+   "nom": "« Kubla Khan »",
+   "type": "poème",
+   "groupe": "Livre",
+   "role": "Le palais des plaisirs",
+   "reference": "kublakhan"
+  },
+  "buterr": {
+   "nom": "La Terre promise",
+   "type": "lieu de la Bible",
+   "groupe": "Lieu",
+   "role": "La promesse non tenue",
+   "reference": "terrepromise"
+  },
+  "bujeru": {
+   "nom": "Jérusalem",
+   "type": "ville sainte",
+   "groupe": "Lieu",
+   "role": "La ville où d’autres se pressent",
+   "reference": "jerusalem"
+  },
+  "buarca": {
+   "nom": "L’Arcadie",
+   "type": "pays idéal",
+   "groupe": "Lieu",
+   "role": "L’endroit où être en paix",
+   "reference": "arcadie"
+  },
+  "buecai": {
+   "nom": "Les écailles tombées des yeux",
+   "type": "passage de la Bible",
+   "groupe": "Texte",
+   "role": "Voir enfin la vérité",
+   "reference": "ecailles"
   }
  },
  "chansons": [
+  {
+   "id": "stargazers",
+   "titre": "Stargazers",
+   "album": "angelofbabylon",
+   "no": 1,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "9:31",
+   "bref": "La tête dans les étoiles",
+   "texte": "Une foule venue de partout lit le ciel et rêve de partir vers l’infini. L’Épouvantail se laisse emporter avec elle, et sa raison s’en va. Une voix craintive lui dit de ne pas regarder le ciel. Au lever du soleil, tout le monde a disparu et Babylone brûle. Jørn Lande, Russell Allen, Michael Kiske et Oliver Hartmann chantent avec Tobias Sammet.",
+   "video": "r82Hlu4PbSY",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "bugoet",
+     "statut": "t",
+     "note": "La chanson parle d’un esprit qui nie toujours, presque avec les mots de Goethe. Méphistophélès est aussi un personnage de l’album.",
+     "sources": [
+      "bu1",
+      "bugoe",
+      "bupe",
+      "bufau"
+     ]
+    },
+    {
+     "element": "bubaby",
+     "statut": "n",
+     "note": "À la fin de la chanson, elle est en flammes.",
+     "sources": [
+      "bu1",
+      "bubab"
+     ]
+    }
+   ],
+   "sources": [
+    "bu1",
+    "bupe",
+    "buwp"
+   ]
+  },
+  {
+   "id": "angel-of-babylon",
+   "titre": "Angel of Babylon",
+   "album": "angelofbabylon",
+   "no": 2,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "5:28",
+   "bref": "Fuir vers le paradis",
+   "texte": "L’Épouvantail veut quitter Babylone, la ville du vice, pour le paradis. Il a vu beaucoup de mal en chemin. Un ange emporte ce qui reste de lui, mais vers le côté sombre du paradis. Il sent qu’il perd son innocence, puis la raison. Jørn Lande, la voix de Méphistophélès, chante avec lui.",
+   "video": "VjWBBvzfSVs",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "bubaby",
+     "statut": "n",
+     "note": "L’Épouvantail en part en rampant pour atteindre le paradis.",
+     "sources": [
+      "bu2",
+      "bubab"
+     ]
+    },
+    {
+     "element": "buvenu",
+     "statut": "n",
+     "note": "Elle le guide vers la porte de l’amour, mais c’est celle de derrière.",
+     "sources": [
+      "bu2",
+      "buven"
+     ]
+    },
+    {
+     "element": "buache",
+     "statut": "n",
+     "note": "L’Épouvantail se sent mal pendant qu’il le traverse.",
+     "sources": [
+      "bu2",
+      "buach"
+     ]
+    },
+    {
+     "element": "buserp",
+     "statut": "m",
+     "note": "Un serpent se cache derrière le ciel.",
+     "sources": [
+      "bu2",
+      "buser"
+     ]
+    }
+   ],
+   "sources": [
+    "bu2",
+    "bupe",
+    "buwp"
+   ]
+  },
+  {
+   "id": "your-love-is-evil",
+   "titre": "Your Love Is Evil",
+   "album": "angelofbabylon",
+   "no": 3,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "3:55",
+   "bref": "Ensorcelé",
+   "texte": "L’Épouvantail regarde chaque jour la femme qu’il aime, et elle fait semblant de ne pas l’entendre. Il est sûr que personne ne serait aussi proche d’elle que lui. Il sait que cet amour lui fait du mal, mais il reste sous son charme. Tobias Sammet chante seul.",
+   "video": "CARFLlkJFLs",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "bu3",
+    "bupe",
+    "buwp"
+   ]
+  },
+  {
+   "id": "death-is-just-a-feeling",
+   "titre": "Death Is Just a Feeling",
+   "album": "angelofbabylon",
+   "no": 4,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "5:24",
+   "bref": "Le fantôme du grenier",
+   "texte": "Un fantôme habite seul un grenier, et il est ravi d’avoir de la visite. Il a vendu son âme pour être riche pour toujours. Il invite son visiteur à le rejoindre : pour lui, la mort n’est qu’une impression. Jon Oliva, du groupe Savatage, le chante. C’est le Maître des jouets de l’album The Scarecrow, revenu sous une autre forme. L’Épouvantail semble suivre le même chemin.",
+   "video": "EZCrr51EmOY",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "butimb",
+     "statut": "g",
+     "ok": "Comparaison faite par le parolier",
+     "note": "En écrivant la chanson, Tobias Sammet avait en tête une image à la Tim Burton.",
+     "sources": [
+      "bumi",
+      "bugr",
+      "butim"
+     ]
+    }
+   ],
+   "sources": [
+    "bu4",
+    "bumi",
+    "bucr",
+    "bupe",
+    "buwp"
+   ]
+  },
+  {
+   "id": "rat-race",
+   "titre": "Rat Race",
+   "album": "angelofbabylon",
+   "no": 5,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "4:07",
+   "bref": "La foule à genoux",
+   "texte": "La foule est à genoux devant un meneur, et elle croit tous ses mensonges. Les gens avancent comme des jouets mécaniques, dans une course sans issue. Le meneur se vante d’avoir le diable dans les yeux, et son miroir lui sourit. L’Épouvantail et Jørn Lande, la voix de Méphistophélès, chantent ensemble.",
+   "video": "vUqca9SNAMk",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "bu5",
+    "bupe",
+    "buwp"
+   ]
+  },
+  {
+   "id": "down-in-the-dark",
+   "titre": "Down in the Dark",
+   "album": "angelofbabylon",
+   "no": 6,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "4:25",
+   "bref": "Sans retour",
+   "texte": "L’Épouvantail a été blessé par les attaques et les moqueries. Il s’enfonce dans le noir, là où personne n’est jamais allé, pour résoudre une énigme. Cette fois, il ne reviendra pas. Jørn Lande, la voix de Méphistophélès, chante avec lui.",
+   "video": "nbVdFV9Yk5I",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "buvold",
+     "statut": "t",
+     "note": "L’Épouvantail a peur, lui aussi, de quelqu’un dont il ne faut pas dire le nom. Ce surnom est célèbre grâce à Harry Potter, mais la chanson ne dit pas de qui il s’agit.",
+     "sources": [
+      "bu6",
+      "buvol"
+     ]
+    }
+   ],
+   "sources": [
+    "bu6",
+    "bupe",
+    "buwp"
+   ]
+  },
+  {
+   "id": "blowing-out-the-flame",
+   "titre": "Blowing Out the Flame",
+   "album": "angelofbabylon",
+   "no": 7,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "4:50",
+   "bref": "Cela en valait-il la peine ?",
+   "texte": "L’Épouvantail a donné son âme contre des diamants et la gloire. Maintenant, il passe la nuit éveillé et il demande à Dieu de l’aider à oublier la femme qu’il aime. Ses ambitions lui ont fait perdre ce qui était vrai. Il souffle lui-même la flamme qu’il avait en lui. Tobias Sammet chante cette ballade, accompagné d’un piano.",
+   "video": "knTEhWjZ7Vc",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "bufaus",
+     "statut": "a",
+     "note": "Comme Faust, il a donné son âme. Tobias Sammet compare lui-même l’histoire à Faust.",
+     "sources": [
+      "bu7",
+      "bugr",
+      "bufau"
+     ]
+    }
+   ],
+   "sources": [
+    "bu7",
+    "bumi",
+    "bupe",
+    "buwp"
+   ]
+  },
+  {
+   "id": "symphony-of-life",
+   "titre": "Symphony of Life",
+   "album": "angelofbabylon",
+   "no": 8,
+   "paroles": "Paroles : Sascha Paeth",
+   "duree": "4:31",
+   "bref": "Son point de vue à elle",
+   "texte": "Pour une fois, ce n’est pas l’Épouvantail qui parle, mais la femme qu’il aime. Elle est chantée par Cloudy Yang. Elle aussi attend quelqu’un depuis trop longtemps, et cela la rend presque folle. Elle est prête à tout donner pour qu’il s’approche. Au départ, la chanson n’avait pas été écrite pour Avantasia.",
+   "video": "cYOyZfAXO_4",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "bu8",
+    "bucr",
+    "bumi",
+    "bupe",
+    "buwp"
+   ]
+  },
+  {
+   "id": "alone-i-remember",
+   "titre": "Alone I Remember",
+   "album": "angelofbabylon",
+   "no": 9,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "4:46",
+   "bref": "Ne pas se retourner",
+   "texte": "L’Épouvantail a parcouru une longue route, la tête pleine de rêves. Il se souvient d’un moment de triomphe, mais regarder en arrière fait trop mal. Alors il avance, même au bord du gouffre. Jørn Lande, la voix de Méphistophélès, chante avec lui.",
+   "video": "R1E1q3FY9KI",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "bukubl",
+     "statut": "t",
+     "note": "La chanson parle d’un palais des plaisirs avec les mots du poème.",
+     "sources": [
+      "bu9",
+      "bukue",
+      "bukub"
+     ]
+    }
+   ],
+   "sources": [
+    "bu9",
+    "bupe",
+    "buwp"
+   ]
+  },
+  {
+   "id": "promised-land",
+   "titre": "Promised Land",
+   "album": "angelofbabylon",
+   "no": 10,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "4:50",
+   "bref": "Le faux paradis",
+   "texte": "L’Épouvantail a cru à une promesse, et il se sent trahi. Celui qui devait le sauver l’a pris par la main pour l’emmener vers un paradis qui n’en était pas un. Autour de lui, une armée d’épouvantails vides baisse la tête. Jørn Lande, la voix de Méphistophélès, chante avec lui.",
+   "video": "Qt3Xir_cLu8",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "buterr",
+     "statut": "n",
+     "note": "Ici, c’est un piège : on y est accueilli, puis manipulé.",
+     "sources": [
+      "bu10",
+      "buter"
+     ]
+    },
+    {
+     "element": "bujeru",
+     "statut": "n",
+     "note": "Des gens se mettent en route vers elle pour suivre un rêve, poussés par la vanité.",
+     "sources": [
+      "bu10",
+      "bujer"
+     ]
+    }
+   ],
+   "sources": [
+    "bu10",
+    "bupe",
+    "buwp"
+   ]
+  },
+  {
+   "id": "journey-to-arcadia",
+   "titre": "Journey to Arcadia",
+   "album": "angelofbabylon",
+   "no": 11,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "7:12",
+   "bref": "Le dernier voyage",
+   "texte": "L’Épouvantail redevient le garçon solitaire du début, avec une poignée de rêves. Plus il en voit, plus il comprend qu’il ne sait rien. Il repart vers un pays idéal, et il accepte de tomber en chemin. Russell Allen et Bob Catley chantent avec lui. À la fin, le rideau tombe et l’on se réveille sur un sol rembourré. Était-ce un rêve, un spectacle, un hôpital psychiatrique comme dans Twisted Mind ? La chanson ne le dit pas.",
+   "video": "-3eqKVUrh88",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "buarca",
+     "statut": "n",
+     "note": "C’est le but du voyage de l’Épouvantail.",
+     "sources": [
+      "bu11",
+      "buarc"
+     ]
+    },
+    {
+     "element": "buecai",
+     "statut": "t",
+     "note": "Chaque soir, il prie pour qu’elles tombent des yeux de la femme qu’il aime, pour qu’elle voie enfin la vérité.",
+     "sources": [
+      "bu11",
+      "bupau"
+     ]
+    }
+   ],
+   "sources": [
+    "bu11",
+    "bs1",
+    "bupe",
+    "buwp"
+   ]
+  },
   {
    "id": "the-wicked-symphony",
    "titre": "The Wicked Symphony",
@@ -16018,6 +16557,186 @@ const DATA={
    "court": "TopBible",
    "titre": "Évangile de Luc, chapitre 23, verset 34 (TopBible)",
    "url": "https://topbible.topchretien.com/luc.23.34/S21/",
+   "album": ""
+  },
+  "buwp": {
+   "court": "Wikipédia (en)",
+   "titre": "Angel of Babylon : chanteurs et durées, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Angel_of_Babylon",
+   "album": "angelofbabylon"
+  },
+  "bumi": {
+   "court": "Metalitalia (2010)",
+   "titre": "Les deux albums titre par titre et entretien avec Tobias Sammet (Metalitalia, 2010, en italien)",
+   "url": "https://metalitalia.com/articolo/avantasia-the-wicked-symphony-e-angel-of-babylon-traccia-per-traccia-e-intervista-con-tobias-sammet/",
+   "album": "angelofbabylon"
+  },
+  "bugr": {
+   "court": "La Grosse Radio",
+   "titre": "Entretien avec Tobias Sammet (La Grosse Radio)",
+   "url": "https://www.lagrosseradio.com/webzine-metal/p2668-tobias-sammet-leader-du-projet-avantasia/",
+   "album": "angelofbabylon"
+  },
+  "bucr": {
+   "court": "La Grosse Radio (critique)",
+   "titre": "Critique de l’album (La Grosse Radio)",
+   "url": "https://www.lagrosseradio.com/webzine-metal/p2772-avantasia-angel-of-babylon/",
+   "album": "angelofbabylon"
+  },
+  "bupe": {
+   "court": "site de fans",
+   "titre": "Les personnages et leurs chanteurs (site de fans, en anglais)",
+   "url": "https://tobiassammet-edguyavantasia.tumblr.com/TheWickedSymphony&AngelOfBabylon-DeluxeEdition",
+   "album": "angelofbabylon"
+  },
+  "bu1": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Stargazers (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-stargazers-2297",
+   "album": "angelofbabylon"
+  },
+  "bu2": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Angel of Babylon (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-angel-of-babylon-2298",
+   "album": "angelofbabylon"
+  },
+  "bu3": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Your Love Is Evil (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-your-love-is-evil-2299",
+   "album": "angelofbabylon"
+  },
+  "bu4": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Death Is Just a Feeling (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-death-is-just-a-feeling-2300",
+   "album": "angelofbabylon"
+  },
+  "bu5": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Rat Race (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-rat-race-2301",
+   "album": "angelofbabylon"
+  },
+  "bu6": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Down in the Dark (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-down-in-the-dark-2302",
+   "album": "angelofbabylon"
+  },
+  "bu7": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Blowing Out the Flame (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-blowing-out-the-flame-2303",
+   "album": "angelofbabylon"
+  },
+  "bu8": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Symphony of Life (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-symphony-of-life-2304",
+   "album": "angelofbabylon"
+  },
+  "bu9": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Alone I Remember (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-alone-i-remember-2305",
+   "album": "angelofbabylon"
+  },
+  "bu10": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Promised Land (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-promised-land-ii-2306",
+   "album": "angelofbabylon"
+  },
+  "bu11": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Journey to Arcadia (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-journey-to-arcadia-2307",
+   "album": "angelofbabylon"
+  },
+  "bugoe": {
+   "court": "WIST",
+   "titre": "La réplique de Méphistophélès dans Faust, en allemand et en anglais (WIST)",
+   "url": "https://wist.info/goethe-johann/56040/",
+   "album": ""
+  },
+  "bufau": {
+   "court": "Wikipédia",
+   "titre": "Faust (Goethe), Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Faust_(Goethe)",
+   "album": ""
+  },
+  "bubab": {
+   "court": "Wikipédia",
+   "titre": "Babylone, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Babylone",
+   "album": ""
+  },
+  "buven": {
+   "court": "Wikipédia",
+   "titre": "Vénus (mythologie), Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/V%C3%A9nus_(mythologie)",
+   "album": ""
+  },
+  "buach": {
+   "court": "Wikipédia",
+   "titre": "Achéron, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Ach%C3%A9ron",
+   "album": ""
+  },
+  "buser": {
+   "court": "Wikipédia",
+   "titre": "Arbre de la connaissance du bien et du mal, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Arbre_de_la_connaissance_du_bien_et_du_mal",
+   "album": ""
+  },
+  "buvol": {
+   "court": "Wikipédia",
+   "titre": "Voldemort, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Voldemort",
+   "album": ""
+  },
+  "bukub": {
+   "court": "Wikipédia",
+   "titre": "Kubla Khan, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Kubla_Khan",
+   "album": ""
+  },
+  "bukue": {
+   "court": "Wikipédia (en)",
+   "titre": "Kubla Khan, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Kubla_Khan",
+   "album": ""
+  },
+  "buter": {
+   "court": "Wikipédia",
+   "titre": "Terre promise, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Terre_promise",
+   "album": ""
+  },
+  "bujer": {
+   "court": "Wikipédia",
+   "titre": "Jérusalem, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/J%C3%A9rusalem",
+   "album": ""
+  },
+  "buarc": {
+   "court": "Wikipédia",
+   "titre": "Arcadie, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Arcadie",
+   "album": ""
+  },
+  "bupau": {
+   "court": "Wikipédia (en)",
+   "titre": "Conversion of Paul the Apostle, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Conversion_of_Paul_the_Apostle",
+   "album": ""
+  },
+  "butim": {
+   "court": "Wikipédia",
+   "titre": "Tim Burton, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Tim_Burton",
    "album": ""
   }
  },

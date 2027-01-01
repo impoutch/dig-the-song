@@ -128,6 +128,54 @@ const IMAGES={
   "lic": "domaine public",
   "licurl": ""
  },
+ "arcadie": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Nicolas_Poussin_-_Et_in_Arcadia_ego_(deuxi%C3%A8me_version).jpg/960px-Nicolas_Poussin_-_Et_in_Arcadia_ego_(deuxi%C3%A8me_version).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nicolas_Poussin_-_Et_in_Arcadia_ego_(deuxième_version).jpg",
+  "leg": "Les Bergers d’Arcadie, tableau du 17e siècle",
+  "par": "Nicolas Poussin",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "acheron": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Crossing_the_River_Styx.jpg/960px-Crossing_the_River_Styx.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Crossing_the_River_Styx.jpg",
+  "leg": "Charon et sa barque sur le fleuve des morts, tableau du 16e siècle",
+  "par": "Joachim Patinir",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "ecailles": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Saint_Paul_Ananias_Sight_Restored.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Saint_Paul_Ananias_Sight_Restored.jpg",
+  "leg": "Ananie rend la vue à Saul, tableau du 17e siècle",
+  "par": "Pierre de Cortone",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "kublakhan": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/YuanEmperorAlbumKhubilaiPortrait.jpg/960px-YuanEmperorAlbumKhubilaiPortrait.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:YuanEmperorAlbumKhubilaiPortrait.jpg",
+  "leg": "Kubilaï Khan, l’empereur qui a inspiré le poème, portrait du 13e siècle",
+  "par": "Araniko",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "venus": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Sandro_Botticelli_046.jpg/960px-Sandro_Botticelli_046.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_046.jpg",
+  "leg": "La Naissance de Vénus, tableau du 15e siècle",
+  "par": "Sandro Botticelli",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "jerusalem": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/David_Roberts_-_Jerusalem_from_the_Mount_of_Olives_-_1927.124_-_Cleveland_Museum_of_Art.jpg/960px-David_Roberts_-_Jerusalem_from_the_Mount_of_Olives_-_1927.124_-_Cleveland_Museum_of_Art.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:David_Roberts_-_Jerusalem_from_the_Mount_of_Olives_-_1927.124_-_Cleveland_Museum_of_Art.jpg",
+  "leg": "Jérusalem vue du mont des Oliviers, au 19e siècle",
+  "par": "David Roberts",
+  "lic": "CC0",
+  "licurl": "https://creativecommons.org/publicdomain/zero/1.0/"
+ },
  "malleus": {
   "src": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Malleus_maleficarum,_K%C3%B6ln_1520,_Titelseite.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Malleus_maleficarum,_Köln_1520,_Titelseite.jpg",
@@ -1243,6 +1291,11 @@ const IMAGES={
 };
 // Vidéo officielle de l’album et image de la référence principale
 const YT={
+ "angelofbabylon": [
+  "VjWBBvzfSVs",
+  "arcadie",
+  "La piste officielle d’Angel of Babylon. YouTube la bloque dans certains pays."
+ ],
  "wickedsymphony": [
   "quH_vUCdy2o",
   "souffledivin",
