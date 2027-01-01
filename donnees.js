@@ -149,6 +149,21 @@ const DATA={
   }
  },
  "albums": {
+  "mysteryoftime": {
+   "titre": "The Mystery of Time",
+   "artiste": "avantasia",
+   "annee": 2013,
+   "info": "Sixième album studio",
+   "couleur": "#7f9a6b",
+   "texte": "Une petite ville d’Angleterre, au 19e siècle. Aaron Blackwell, un jeune scientifique, remarque que le temps passe de plus en plus vite et que les gens ne pensent plus à l’essentiel. Quelqu’un semble leur voler du temps. Il cherche à comprendre le lien entre le temps, la science et Dieu. Un vieil antiquaire le met sur une piste, mais des hommes puissants veulent l’attirer dans leur projet. Tobias Sammet chante Aaron. Les invités jouent les autres personnages, et certains sont des voix dans sa tête. La fin de l’histoire se trouve sur l’album suivant, Ghostlights.",
+   "sources": [
+    "bvhi",
+    "bvmg",
+    "bvtm",
+    "bvgh",
+    "bvwp"
+   ]
+  },
   "angelofbabylon": {
    "titre": "Angel of Babylon",
    "artiste": "avantasia",
@@ -2955,6 +2970,127 @@ const DATA={
     "https://en.wikipedia.org/wiki/Conversion_of_Paul_the_Apostle"
    ],
    "texte": "Saul pourchasse les chrétiens quand une lumière le rend aveugle. Trois jours plus tard, quelque chose comme des écailles tombe de ses yeux, et il voit à nouveau. Il deviendra saint Paul."
+  },
+  "julesverne": {
+   "titre": "Jules Verne",
+   "genre": "Romans et nouvelles",
+   "info": "Écrivain français · 1828 à 1905",
+   "mini": "L’auteur de Vingt mille lieues sous les mers et du Tour du monde en quatre-vingts jours. Ses héros sont souvent des savants ou des explorateurs, lancés dans des voyages extraordinaires avec des machines étonnantes.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Jules_Verne"
+   ],
+   "texte": "L’auteur de Vingt mille lieues sous les mers et du Tour du monde en quatre-vingts jours. Ses héros sont souvent des savants ou des explorateurs, lancés dans des voyages extraordinaires avec des machines étonnantes."
+  },
+  "fantasmagorie": {
+   "titre": "La fantasmagorie",
+   "genre": "Théâtre",
+   "info": "Spectacle d’épouvante · fin du 18e et 19e siècle",
+   "mini": "Un spectacle qui faisait apparaître des fantômes, des squelettes et des démons devant le public. Les images étaient projetées dans le noir par une lanterne magique, l’ancêtre du projecteur.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Phantasmagoria"
+   ],
+   "texte": "Un spectacle qui faisait apparaître des fantômes, des squelettes et des démons devant le public. Les images étaient projetées dans le noir par une lanterne magique, l’ancêtre du projecteur."
+  },
+  "workhouse": {
+   "titre": "Les maisons de pauvres",
+   "genre": "Lieux",
+   "info": "Angleterre · 19e siècle",
+   "mini": "En Angleterre, les pauvres étaient logés et nourris dans des « workhouses ». En échange, ils devaient travailler dur. Les familles y étaient séparées, et la vie y était pénible exprès, pour décourager les gens d’y entrer.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Workhouse"
+   ],
+   "texte": "En Angleterre, les pauvres étaient logés et nourris dans des « workhouses ». En échange, ils devaient travailler dur. Les familles y étaient séparées, et la vie y était pénible exprès, pour décourager les gens d’y entrer."
+  },
+  "tourbabel": {
+   "titre": "La tour de Babel",
+   "genre": "Textes sacrés",
+   "info": "Bible · Genèse, chapitre 11",
+   "mini": "Les humains parlent tous la même langue et bâtissent une tour qui doit toucher le ciel. Dieu mélange alors leurs langues. Ils ne se comprennent plus, se dispersent, et le chantier s’arrête.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Tour_de_Babel"
+   ],
+   "texte": "Les humains parlent tous la même langue et bâtissent une tour qui doit toucher le ciel. Dieu mélange alors leurs langues. Ils ne se comprennent plus, se dispersent, et le chantier s’arrête."
+  },
+  "tableemeraude": {
+   "titre": "La Table d’émeraude",
+   "genre": "Croyances",
+   "info": "Texte d’alchimie · 9e siècle au plus tard",
+   "mini": "Un texte très court et mystérieux, adoré des alchimistes. La légende dit qu’il était gravé sur une émeraude, dans le tombeau du sage Hermès Trismégiste. Sa phrase la plus connue dit que ce qui est en bas est comme ce qui est en haut.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Table_d%27%C3%A9meraude"
+   ],
+   "texte": "Un texte très court et mystérieux, adoré des alchimistes. La légende dit qu’il était gravé sur une émeraude, dans le tombeau du sage Hermès Trismégiste. Sa phrase la plus connue dit que ce qui est en bas est comme ce qui est en haut."
+  },
+  "sleepyhollow": {
+   "titre": "« La Légende de Sleepy Hollow »",
+   "genre": "Romans et nouvelles",
+   "info": "Washington Irving · 1820",
+   "mini": "Un maître d’école rentre seul, la nuit, dans une vallée qu’on dit hantée. Un cavalier sans tête se met à le poursuivre. Tim Burton en a tiré un film en 1999.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/La_L%C3%A9gende_de_Sleepy_Hollow"
+   ],
+   "texte": "Un maître d’école rentre seul, la nuit, dans une vallée qu’on dit hantée. Un cavalier sans tête se met à le poursuivre. Tim Burton en a tiré un film en 1999."
+  },
+  "grimm": {
+   "titre": "Les frères Grimm",
+   "genre": "Romans et nouvelles",
+   "info": "Jacob et Wilhelm Grimm · contes publiés dès 1812",
+   "mini": "Deux frères allemands qui ont réuni des contes populaires dans un livre célèbre. On y trouve Blanche-Neige, Hansel et Gretel et Cendrillon.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Fr%C3%A8res_Grimm"
+   ],
+   "texte": "Deux frères allemands qui ont réuni des contes populaires dans un livre célèbre. On y trouve Blanche-Neige, Hansel et Gretel et Cendrillon."
+  },
+  "oiseaux": {
+   "titre": "Les Oiseaux, d’Aristophane",
+   "genre": "Théâtre",
+   "info": "Comédie grecque · 414 avant J.-C.",
+   "mini": "Deux Athéniens convainquent les oiseaux de bâtir une ville dans le ciel : Coucouville-les-Nuées. En anglais, « cloud-cuckoo-land » désigne aujourd’hui le monde imaginaire de quelqu’un qui n’a pas les pieds sur terre.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Cloud_cuckoo_land"
+   ],
+   "texte": "Deux Athéniens convainquent les oiseaux de bâtir une ville dans le ciel : Coucouville-les-Nuées. En anglais, « cloud-cuckoo-land » désigne aujourd’hui le monde imaginaire de quelqu’un qui n’a pas les pieds sur terre."
+  },
+  "zeitgeist": {
+   "titre": "L’esprit du temps (Zeitgeist)",
+   "genre": "Philosophie",
+   "info": "Idée née en Allemagne · 18e siècle",
+   "mini": "Une façon de penser partagée par toute une époque. Les gens la suivent souvent sans s’en rendre compte. Des philosophes allemands, comme Herder et Hegel, ont écrit sur cette idée, et le mot allemand est resté.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Zeitgeist"
+   ],
+   "texte": "Une façon de penser partagée par toute une époque. Les gens la suivent souvent sans s’en rendre compte. Des philosophes allemands, comme Herder et Hegel, ont écrit sur cette idée, et le mot allemand est resté."
+  },
+  "hawking": {
+   "titre": "Une brève histoire du temps",
+   "genre": "Sciences",
+   "info": "Stephen Hawking · 1988",
+   "mini": "Un livre qui explique l’univers à tout le monde : le Big Bang, les trous noirs, la nature du temps. Son auteur est un grand physicien britannique.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Une_br%C3%A8ve_histoire_du_temps"
+   ],
+   "texte": "Un livre qui explique l’univers à tout le monde : le Big Bang, les trous noirs, la nature du temps. Son auteur est un grand physicien britannique."
+  },
+  "bouledecristal": {
+   "titre": "La boule de cristal",
+   "genre": "Croyances",
+   "info": "Objet de voyance",
+   "mini": "Une boule de verre ou de cristal. Les voyants la fixent pour y voir l’avenir ou des choses cachées.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Boule_de_cristal"
+   ],
+   "texte": "Une boule de verre ou de cristal. Les voyants la fixent pour y voir l’avenir ou des choses cachées."
   }
  },
  "elements": {
@@ -4712,9 +4848,379 @@ const DATA={
    "groupe": "Texte",
    "role": "Voir enfin la vérité",
    "reference": "ecailles"
+  },
+  "bvvern": {
+   "nom": "Les romans de Jules Verne",
+   "type": "romans",
+   "groupe": "Livre",
+   "role": "Le modèle de l’histoire",
+   "reference": "julesverne"
+  },
+  "bvfant": {
+   "nom": "La fantasmagorie",
+   "type": "spectacle",
+   "groupe": "Culture",
+   "role": "Des fantômes en spectacle",
+   "reference": "fantasmagorie"
+  },
+  "bvwork": {
+   "nom": "La maison de pauvres",
+   "type": "institution",
+   "groupe": "Lieu",
+   "role": "Là où l’on raconte des histoires",
+   "reference": "workhouse"
+  },
+  "bvtour": {
+   "nom": "La tour de Babel",
+   "type": "récit de la Bible",
+   "groupe": "Texte",
+   "role": "La tour qui monte vers le ciel",
+   "reference": "tourbabel"
+  },
+  "bvemer": {
+   "nom": "La Table d’émeraude",
+   "type": "texte d’alchimie",
+   "groupe": "Texte",
+   "role": "Ce qui est en haut et ce qui est en bas",
+   "reference": "tableemeraude"
+  },
+  "bvslee": {
+   "nom": "Sleepy Hollow",
+   "type": "nouvelle et film",
+   "groupe": "Livre",
+   "role": "L’ambiance du clip",
+   "reference": "sleepyhollow"
+  },
+  "bvgrim": {
+   "nom": "Les frères Grimm",
+   "type": "auteurs de contes",
+   "groupe": "Livre",
+   "role": "La forêt des contes",
+   "reference": "grimm"
+  },
+  "bvcouc": {
+   "nom": "Coucouville-les-Nuées",
+   "type": "ville imaginaire",
+   "groupe": "Lieu",
+   "role": "Le rêve dont Aaron doit sortir",
+   "reference": "oiseaux"
+  },
+  "bvzeit": {
+   "nom": "L’esprit du temps",
+   "type": "idée philosophique",
+   "groupe": "Idée",
+   "role": "Ce que pense toute une époque",
+   "reference": "zeitgeist"
+  },
+  "bvhawk": {
+   "nom": "Une brève histoire du temps",
+   "type": "livre de science",
+   "groupe": "Livre",
+   "role": "Le titre d’album auquel Sammet avait pensé",
+   "reference": "hawking"
+  },
+  "bvboul": {
+   "nom": "La boule de cristal",
+   "type": "objet de voyance",
+   "groupe": "Objet",
+   "role": "Regarder l’avenir",
+   "reference": "bouledecristal"
   }
  },
  "chansons": [
+  {
+   "id": "spectres",
+   "titre": "Spectres",
+   "album": "mysteryoftime",
+   "no": 1,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "6:09",
+   "bref": "Des ombres dans la ville",
+   "texte": "Une nuit d’hiver, Aaron voit des ombres surgir dans sa ville. Un vieil homme s’en mêle, et les ombres perdent leur proie. Il disparaît à son tour, mais il laisse un papier avec un nom de rue. Les spectres, eux, se présentent comme une machine à faire rêver. Pour Tobias Sammet, cette machine fait peur : elle représente le temps qui s’accélère et les gens qui deviennent moins humains. Joe Lynn Turner, la voix de la Science, chante avec lui.",
+   "video": "XkJkhOmtea0",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "bvfant",
+     "statut": "n",
+     "note": "C’est le mot qui termine le refrain.",
+     "sources": [
+      "bv1",
+      "bvfan"
+     ]
+    },
+    {
+     "element": "bvwork",
+     "statut": "n",
+     "note": "La chanson dit « poorhouse », un autre nom de ces maisons. On s’y raconte des histoires.",
+     "sources": [
+      "bv1",
+      "bvwor"
+     ]
+    },
+    {
+     "element": "bvvern",
+     "statut": "a",
+     "note": "Tobias Sammet décrit toute l’histoire de l’album comme une aventure à la Jules Verne. Elle commence ici.",
+     "sources": [
+      "bvtm",
+      "bvver"
+     ]
+    }
+   ],
+   "sources": [
+    "bv1",
+    "bvgr",
+    "bvhi",
+    "bvwp"
+   ]
+  },
+  {
+   "id": "the-watchmakers-dream",
+   "titre": "The Watchmakers’ Dream",
+   "album": "mysteryoftime",
+   "no": 2,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "4:14",
+   "bref": "Mettre tout le monde à l’heure",
+   "texte": "Chaque personne vit à son propre rythme. Aaron imagine quelqu’un qui pourrait régler toutes les vies à la même heure, comme des horloges. Dans la chanson, des horlogers construisent une machine géante pour cela. Les gens n’auraient plus de volonté à eux. Les horlogers, eux, promettent de leur donner ce dont ils ont besoin. Joe Lynn Turner, la voix de la Science, chante avec Tobias Sammet. Arjen Lucassen joue le solo de guitare.",
+   "video": "bVya7dLgG3I",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "bvtour",
+     "statut": "m",
+     "note": "La chanson parle d’une tour tombée, d’une langue des nations et d’un rêve qui monte vers le ciel. Elle ne dit pas le nom de Babel.",
+     "sources": [
+      "bv2",
+      "bvbab"
+     ]
+    }
+   ],
+   "sources": [
+    "bv2",
+    "bvhi",
+    "bvwp"
+   ]
+  },
+  {
+   "id": "black-orchid",
+   "titre": "Black Orchid",
+   "album": "mysteryoftime",
+   "no": 3,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "6:52",
+   "bref": "Une nuit sans sommeil",
+   "texte": "Aaron ne dort pas. Il se demande d’où vient le monde et ce qu’il y a après la mort. Il a toujours refusé les histoires de paradis, mais le doute s’installe. Il part chercher une orchidée noire, belle et étrange. Il parle à sa propre raison, chantée par Biff Byford, du groupe Saxon.",
+   "video": "xEiQ5jBrSxY",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "bvemer",
+     "statut": "t",
+     "note": "La chanson cite l’idée la plus connue de ce texte : ce qui est en haut est comme ce qui est en bas.",
+     "sources": [
+      "bv3",
+      "bveme"
+     ]
+    }
+   ],
+   "sources": [
+    "bv3",
+    "bvhi",
+    "bvwp"
+   ]
+  },
+  {
+   "id": "where-clock-hands-freeze",
+   "titre": "Where Clock Hands Freeze",
+   "album": "mysteryoftime",
+   "no": 4,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "4:35",
+   "bref": "La boutique aux horloges",
+   "texte": "Aaron répond à une invitation discrète et arrive dans une boutique pleine de vieilles horloges. L’antiquaire lui confie une pendule cassée, dont les aiguilles ne bougent plus. Aaron se fie à la logique, mais il ne comprend pas ce qu’il voit. Michael Kiske, la voix de l’antiquaire, chante avec Tobias Sammet.",
+   "video": "anY43bAyEM4",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "bv4",
+    "bvhi",
+    "bvwp"
+   ]
+  },
+  {
+   "id": "sleepwalking",
+   "titre": "Sleepwalking",
+   "album": "mysteryoftime",
+   "no": 5,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "3:52",
+   "bref": "La femme du rêve",
+   "texte": "Aaron fait un rêve qui le trouble. Une femme mystérieuse lui apparaît, peut-être un ange. Il a l’impression de marcher en dormant, sans rien peser, pendant qu’elle s’éloigne. Il espère qu’elle reviendra. Cloudy Yang chante l’apparition.",
+   "video": "5oeuqm5j2aA",
+   "video_type": "clip",
+   "liens": [
+    {
+     "element": "bvslee",
+     "statut": "g",
+     "ok": "Comparaison faite par le parolier pour le clip",
+     "note": "Le clip a été tourné dans une forêt enneigée. Tobias Sammet trouvait que cela ressemblait à un mélange de Sleepy Hollow et des frères Grimm.",
+     "sources": [
+      "bvnb",
+      "bvsle"
+     ]
+    },
+    {
+     "element": "bvgrim",
+     "statut": "g",
+     "ok": "Comparaison faite par le parolier pour le clip",
+     "note": "L’autre moitié de la comparaison de Tobias Sammet.",
+     "sources": [
+      "bvnb",
+      "bvgri"
+     ]
+    }
+   ],
+   "sources": [
+    "bv5",
+    "bvnb",
+    "bvhi",
+    "bvwp"
+   ]
+  },
+  {
+   "id": "savior-in-the-clockwork",
+   "titre": "Savior in the Clockwork",
+   "album": "mysteryoftime",
+   "no": 6,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "10:40",
+   "bref": "Prisonnier de la pendule",
+   "texte": "Jour et nuit, Aaron essaie de réparer la pendule. Il finit par s’évanouir et il rêve. Il voit une tour géante sous un ciel noir, puis il remonte jusqu’à la naissance du premier soleil. À son réveil, il trouve des notes écrites de sa main, et il ne les comprend pas. Dans la chanson, des voix promettent à tout le monde de penser pareil et de ne plus perdre une minute. Joe Lynn Turner chante la Science, Biff Byford la Raison et Michael Kiske l’antiquaire.",
+   "video": "5ChS4XctfRk",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "bv6",
+    "bvhi",
+    "bvwp"
+   ]
+  },
+  {
+   "id": "invoke-the-machine",
+   "titre": "Invoke the Machine",
+   "album": "mysteryoftime",
+   "no": 7,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "5:30",
+   "bref": "Le projet secret",
+   "texte": "Un inconnu bien habillé vient chercher Aaron et l’emmène dans un manoir, loin de la ville. Derrière une lourde porte, des gens puissants ont un grand projet, et Aaron doit en devenir un rouage. On le presse : le temps n’attend pas ceux qui hésitent. Il est tenté, car il pourrait entrer dans l’histoire. Ronnie Atkins, du groupe Pretty Maids, chante le noble.",
+   "video": "kMcNMhrk7pg",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "bvcouc",
+     "statut": "n",
+     "note": "Une voix dit de quitter ce pays imaginaire et d’agir.",
+     "sources": [
+      "bv7",
+      "bvcou",
+      "bvois"
+     ]
+    }
+   ],
+   "sources": [
+    "bv7",
+    "bvhi",
+    "bvwp"
+   ]
+  },
+  {
+   "id": "whats-left-of-me",
+   "titre": "What’s Left of Me",
+   "album": "mysteryoftime",
+   "no": 8,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "5:07",
+   "bref": "Le mendiant du pont",
+   "texte": "Aaron rentre à pied, partagé entre la science et sa conscience. Près d’un pont, il croise un mendiant. Cette fois, il ne peut pas passer sans le regarder. Dans la chanson, un homme usé raconte sa longue route. Chaque fois qu’il arrivait quelque part, il n’y trouvait que du vide. Aaron se demande s’il finira comme lui. Eric Martin, du groupe Mr. Big, chante le mendiant.",
+   "video": "nh1Oxy9uTuM",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "bvzeit",
+     "statut": "t",
+     "note": "Dieu et la gloire sont brisés. Ce serait seulement l’esprit du temps, dit la chanson.",
+     "sources": [
+      "bv8",
+      "bvzei"
+     ]
+    }
+   ],
+   "sources": [
+    "bv8",
+    "bvhi",
+    "bvwp"
+   ]
+  },
+  {
+   "id": "dweller-in-a-dream",
+   "titre": "Dweller in a Dream",
+   "album": "mysteryoftime",
+   "no": 9,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "4:45",
+   "bref": "Écouter le silence",
+   "texte": "Aaron doute du progrès. À l’usine, certains deviennent fous pendant que d’autres s’habituent. Il demande à Dieu pourquoi il doit toujours faire tourner la même roue. Il repense à l’antiquaire, qui lui conseillait d’écouter le silence. Mais la boutique du vieil homme a brûlé, et ses réponses avec elle. Michael Kiske, la voix de l’antiquaire, chante avec Tobias Sammet.",
+   "video": "fyUmDgFWuLg",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "bv9",
+    "bvhi",
+    "bvwp"
+   ]
+  },
+  {
+   "id": "the-great-mystery",
+   "titre": "The Great Mystery",
+   "album": "mysteryoftime",
+   "no": 10,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "10:03",
+   "bref": "Un signe, enfin",
+   "texte": "Le cœur d’Aaron ne suit plus ses idées de scientifique. Il se sent coupé en deux, et il demande un signe. Il ne sait plus si ce qu’il vit est réel ou si c’est un rêve. Le premier chapitre se termine là, sans réponse. Bob Catley chante Epiphany, la révélation soudaine. Joe Lynn Turner, la voix de la Science, et Biff Byford, celle de la Raison, chantent aussi.",
+   "video": "Ow8vN-wQNpk",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "bvhawk",
+     "statut": "g",
+     "ok": "Clin d’œil confirmé par le parolier, pour le titre de l’album",
+     "note": "Au départ, Tobias Sammet voulait appeler l’album A Brief Mystery of Time, un clin d’œil au titre anglais de ce livre.",
+     "sources": [
+      "bvgr",
+      "bvhaw"
+     ]
+    },
+    {
+     "element": "bvboul",
+     "statut": "n",
+     "note": "Une voix conseille de regarder dedans.",
+     "sources": [
+      "bv10",
+      "bvbou"
+     ]
+    }
+   ],
+   "sources": [
+    "bv10",
+    "bvgr",
+    "bvhi",
+    "bvwp"
+   ]
+  },
   {
    "id": "stargazers",
    "titre": "Stargazers",
@@ -16737,6 +17243,180 @@ const DATA={
    "court": "Wikipédia",
    "titre": "Tim Burton, Wikipédia",
    "url": "https://fr.wikipedia.org/wiki/Tim_Burton",
+   "album": ""
+  },
+  "bvwp": {
+   "court": "Wikipédia (en)",
+   "titre": "The Mystery of Time : chanteurs, personnages et durées, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/The_Mystery_of_Time",
+   "album": "mysteryoftime"
+  },
+  "bvhi": {
+   "court": "site de fans",
+   "titre": "L’histoire de l’album, chanson par chanson (site de fans, en anglais)",
+   "url": "https://tobiassammet-edguyavantasia.tumblr.com/TheMysteryOfTime",
+   "album": "mysteryoftime"
+  },
+  "bvgr": {
+   "court": "La Grosse Radio (2013)",
+   "titre": "Entretien avec Tobias Sammet (La Grosse Radio, 2013)",
+   "url": "https://lagrosseradio.com/metal/webzine-metal/interview-metal/p6233-tobias-sammet-leader-d-avantasia.html",
+   "album": "mysteryoftime"
+  },
+  "bvtm": {
+   "court": "TrueMetal (2013)",
+   "titre": "Entretien avec Tobias Sammet (TrueMetal, 2013, en italien)",
+   "url": "https://www.truemetal.it/heavy-metal-news/avantasia-tobias-sammet-2-366508",
+   "album": "mysteryoftime"
+  },
+  "bvmg": {
+   "court": "Myglobalmind (2013)",
+   "titre": "Entretien avec Tobias Sammet (Myglobalmind, 2013, en anglais)",
+   "url": "https://myglobalmind.com/2013/03/23/exclusive-interview-with-tobias-sammet-vocals-avantasia-edguy/",
+   "album": "mysteryoftime"
+  },
+  "bvgh": {
+   "court": "Wikipédia (en)",
+   "titre": "Ghostlights, la suite de l’histoire, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Ghostlights",
+   "album": "mysteryoftime"
+  },
+  "bvnb": {
+   "court": "Nuclear Blast (2013)",
+   "titre": "Tobias Sammet raconte le tournage du clip (Nuclear Blast, 2013, en anglais)",
+   "url": "https://www.nuclearblast.com/blogs/news/avantasia-sleepwalking-video-now-available-2955019",
+   "album": "mysteryoftime"
+  },
+  "bv1": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Spectres (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-spectres-84944",
+   "album": "mysteryoftime"
+  },
+  "bv2": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de The Watchmakers’ Dream (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/Avantasia-The-Watchmaker's-Dream-84945",
+   "album": "mysteryoftime"
+  },
+  "bv3": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Black Orchid (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-black-orchid-84946",
+   "album": "mysteryoftime"
+  },
+  "bv4": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Where Clock Hands Freeze (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-where-clock-hands-freeze-84947",
+   "album": "mysteryoftime"
+  },
+  "bv5": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Sleepwalking (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-sleepwalking-84948",
+   "album": "mysteryoftime"
+  },
+  "bv6": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Savior in the Clockwork (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-savior-in-the-clockwork-84949",
+   "album": "mysteryoftime"
+  },
+  "bv7": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Invoke the Machine (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-invoke-the-machine-84950",
+   "album": "mysteryoftime"
+  },
+  "bv8": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de What’s Left of Me (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/Avantasia-What's-Left-of-Me-84951",
+   "album": "mysteryoftime"
+  },
+  "bv9": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Dweller in a Dream (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-dweller-in-a-dream-84952",
+   "album": "mysteryoftime"
+  },
+  "bv10": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de The Great Mystery (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-the-great-mystery-84953",
+   "album": "mysteryoftime"
+  },
+  "bvver": {
+   "court": "Wikipédia",
+   "titre": "Jules Verne, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Jules_Verne",
+   "album": ""
+  },
+  "bvfan": {
+   "court": "Wikipédia (en)",
+   "titre": "Phantasmagoria, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Phantasmagoria",
+   "album": ""
+  },
+  "bvwor": {
+   "court": "Wikipédia",
+   "titre": "Workhouse, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Workhouse",
+   "album": ""
+  },
+  "bvbab": {
+   "court": "Wikipédia",
+   "titre": "Tour de Babel, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Tour_de_Babel",
+   "album": ""
+  },
+  "bveme": {
+   "court": "Wikipédia",
+   "titre": "Table d’émeraude, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Table_d%27%C3%A9meraude",
+   "album": ""
+  },
+  "bvsle": {
+   "court": "Wikipédia",
+   "titre": "La Légende de Sleepy Hollow, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/La_L%C3%A9gende_de_Sleepy_Hollow",
+   "album": ""
+  },
+  "bvgri": {
+   "court": "Wikipédia",
+   "titre": "Frères Grimm, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Fr%C3%A8res_Grimm",
+   "album": ""
+  },
+  "bvcou": {
+   "court": "Wikipédia (en)",
+   "titre": "Cloud cuckoo land, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Cloud_cuckoo_land",
+   "album": ""
+  },
+  "bvois": {
+   "court": "Wikipédia",
+   "titre": "Les Oiseaux (Aristophane), Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Les_Oiseaux_(Aristophane)",
+   "album": ""
+  },
+  "bvzei": {
+   "court": "Wikipédia",
+   "titre": "Zeitgeist, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Zeitgeist",
+   "album": ""
+  },
+  "bvhaw": {
+   "court": "Wikipédia",
+   "titre": "Une brève histoire du temps, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Une_br%C3%A8ve_histoire_du_temps",
+   "album": ""
+  },
+  "bvbou": {
+   "court": "Wikipédia",
+   "titre": "Boule de cristal, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Boule_de_cristal",
    "album": ""
   }
  },

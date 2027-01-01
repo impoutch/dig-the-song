@@ -176,6 +176,94 @@ const IMAGES={
   "lic": "CC0",
   "licurl": "https://creativecommons.org/publicdomain/zero/1.0/"
  },
+ "tourbabel": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_(Vienna)_-_Google_Art_Project_-_edited.jpg/960px-Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_(Vienna)_-_Google_Art_Project_-_edited.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_(Vienna)_-_Google_Art_Project_-_edited.jpg",
+  "leg": "La tour de Babel, tableau de 1563",
+  "par": "Pieter Bruegel l’Ancien",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "fantasmagorie": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/M%C3%A9moires_r%C3%A9cr%C3%A9atifs%2C_scientifiques_et_anecdotiques_du_physicien-a%C3%A9ronaute_E.G._Robertson_%28vol._1_frontispiece%29.jpg/960px-M%C3%A9moires_r%C3%A9cr%C3%A9atifs%2C_scientifiques_et_anecdotiques_du_physicien-a%C3%A9ronaute_E.G._Robertson_%28vol._1_frontispiece%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mémoires_récréatifs,_scientifiques_et_anecdotiques_du_physicien-aéronaute_E.G._Robertson_(vol._1_frontispiece).jpg",
+  "leg": "Des spectateurs effrayés par des apparitions, gravure du 19e siècle",
+  "par": "Lejeune, d’après Robertson",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "workhouse": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Sir_Hubert_von_Herkomer_-_Eventide-_A_Scene_at_the_Westminster_Union_-_Google_Art_Project.jpg/960px-Sir_Hubert_von_Herkomer_-_Eventide-_A_Scene_at_the_Westminster_Union_-_Google_Art_Project.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sir_Hubert_von_Herkomer_-_Eventide-_A_Scene_at_the_Westminster_Union_-_Google_Art_Project.jpg",
+  "leg": "Des femmes âgées dans une maison de pauvres de Londres, tableau de 1878",
+  "par": "Hubert von Herkomer",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "julesverne": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Vingtmillelieue00vern_orig_0107_1.jpg/960px-Vingtmillelieue00vern_orig_0107_1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vingtmillelieue00vern_orig_0107_1.jpg",
+  "leg": "Sur le pont du Nautilus, gravure pour Vingt mille lieues sous les mers",
+  "par": "Alphonse de Neuville et Henri Hildibrand",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "tableemeraude": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Emerald_tablet.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Emerald_tablet.jpg",
+  "leg": "Le texte imaginé sur un immense rocher, gravure du 17e siècle",
+  "par": "Livre de Heinrich Khunrath, graveur inconnu",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "oiseaux": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Terracotta_amphoriskos_(flask)_in_the_form_of_a_bird-man_MET_DT4377.jpg/960px-Terracotta_amphoriskos_(flask)_in_the_form_of_a_bird-man_MET_DT4377.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Terracotta_amphoriskos_(flask)_in_the_form_of_a_bird-man_MET_DT4377.jpg",
+  "leg": "Un flacon grec en forme d’homme-oiseau, fin du 5e siècle avant J.-C.",
+  "par": "Metropolitan Museum of Art",
+  "lic": "CC0",
+  "licurl": "https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "sleepyhollow": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/John_Quidor_-_The_Headless_Horseman_Pursuing_Ichabod_Crane_-_Google_Art_Project.jpg/960px-John_Quidor_-_The_Headless_Horseman_Pursuing_Ichabod_Crane_-_Google_Art_Project.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:John_Quidor_-_The_Headless_Horseman_Pursuing_Ichabod_Crane_-_Google_Art_Project.jpg",
+  "leg": "Le cavalier sans tête poursuit le maître d’école, tableau de 1858",
+  "par": "John Quidor",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "grimm": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Alte_Nationalgalerie-Jerichau-Baumann-Gebr%C3%BCder_Grimm_DSC8174.jpg/960px-Alte_Nationalgalerie-Jerichau-Baumann-Gebr%C3%BCder_Grimm_DSC8174.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Alte_Nationalgalerie-Jerichau-Baumann-Gebrüder_Grimm_DSC8174.jpg",
+  "leg": "Wilhelm et Jacob Grimm, tableau de 1855",
+  "par": "Elisabeth Jerichau-Baumann",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "zeitgeist": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/1831_Schlesinger_Philosoph_Georg_Friedrich_Wilhelm_Hegel_anagoria.JPG/960px-1831_Schlesinger_Philosoph_Georg_Friedrich_Wilhelm_Hegel_anagoria.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:1831_Schlesinger_Philosoph_Georg_Friedrich_Wilhelm_Hegel_anagoria.JPG",
+  "leg": "Le philosophe Hegel, tableau de 1831",
+  "par": "Jakob Schlesinger",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "hawking": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Hubble_ultra_deep_field.jpg/960px-Hubble_ultra_deep_field.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hubble_ultra_deep_field.jpg",
+  "leg": "Des milliers de galaxies, photographiées par le télescope Hubble",
+  "par": "NASA et ESA",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "bouledecristal": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/9/99/John_William_Waterhouse_-_The_Crystal_Ball.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:John_William_Waterhouse_-_The_Crystal_Ball.JPG",
+  "leg": "La Boule de cristal, tableau de 1902",
+  "par": "John William Waterhouse",
+  "lic": "domaine public",
+  "licurl": ""
+ },
  "malleus": {
   "src": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Malleus_maleficarum,_K%C3%B6ln_1520,_Titelseite.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Malleus_maleficarum,_Köln_1520,_Titelseite.jpg",
@@ -1291,6 +1379,11 @@ const IMAGES={
 };
 // Vidéo officielle de l’album et image de la référence principale
 const YT={
+ "mysteryoftime": [
+  "5oeuqm5j2aA",
+  "tourbabel",
+  "Le clip officiel de Sleepwalking."
+ ],
  "angelofbabylon": [
   "VjWBBvzfSVs",
   "arcadie",
