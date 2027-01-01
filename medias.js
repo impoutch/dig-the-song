@@ -1,5 +1,29 @@
 // Images libres (Wikimedia Commons)
 const IMAGES={
+ "vidassecas": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Auge_da_Seca_III.JPG/960px-Auge_da_Seca_III.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Auge_da_Seca_III.JPG",
+  "leg": "La végétation pendant la sécheresse, dans le nord-est du Brésil",
+  "par": "Diego Rego Monteiro",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "covidbresil": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Hospital_de_campanha_da_Arena_Man%C3%A9_Garrincha_tem_173_leitos_%2849884216053%29.jpg/960px-Hospital_de_campanha_da_Arena_Man%C3%A9_Garrincha_tem_173_leitos_%2849884216053%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hospital_de_campanha_da_Arena_Man%C3%A9_Garrincha_tem_173_leitos_(49884216053).jpg",
+  "leg": "Un hôpital installé dans un stade à Brasília, en mai 2020",
+  "par": "Agência Brasília",
+  "lic": "CC BY 2.0",
+  "licurl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "soislechangement": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Sabarmati_Ashram_-_Ahmedabad_-_Gujarat_-_DSC001.jpg/960px-Sabarmati_Ashram_-_Ahmedabad_-_Gujarat_-_DSC001.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sabarmati_Ashram_-_Ahmedabad_-_Gujarat_-_DSC001.jpg",
+  "leg": "L’ashram de Sabarmati, en Inde, où Gandhi a vécu",
+  "par": "Snehrashmi",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
  "caverne": {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Platon_Cave_Sanraedam_1604.jpg/960px-Platon_Cave_Sanraedam_1604.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Platon_Cave_Sanraedam_1604.jpg",
@@ -715,6 +739,11 @@ const IMAGES={
 };
 // Vidéo officielle de l’album et image de la référence principale
 const YT={
+ "cyclesofpain": [
+  "64YSuGo_QKQ?playlist=wtkTM9vjbHM,x_kH0Php1sA,sqDmeRZpjAI,H-aXHlhi6Tc,r40WbjOQUes,gJZeWEJXuS0,D4ZIjQsOUZ8,V-v1ffchHrI,eaJ68a_Bdd4",
+  "vidassecas",
+  "Des chansons de l’album, en version officielle."
+ ],
  "omni2018": [
   "B-FfcCUBdTc?playlist=TBV56Ky_LKo,4AFW_hcveQ4,z9AhILzH0oY,Dgor7ZuG9nU,0RvRRZeMNWc",
   "etoilesneutrons",

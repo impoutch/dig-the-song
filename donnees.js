@@ -117,6 +117,18 @@ const DATA={
   }
  },
  "albums": {
+  "cyclesofpain": {
+   "titre": "Cycles of Pain",
+   "artiste": "angra",
+   "annee": 2023,
+   "info": "Dixième album studio",
+   "couleur": "#d9694f",
+   "texte": "« Les cycles de la douleur ». En 2019, le guitariste Rafael Bittencourt perd son père, puis Andre Matos, le premier chanteur d’Angra. La pandémie arrive ensuite. L’album regarde la douleur sous plusieurs angles : ce qui blesse, ce qui reste et ce qui guérit.",
+   "sources": [
+    "cphf",
+    "cprm"
+   ]
+  },
   "omni2018": {
    "titre": "ØMNI",
    "artiste": "angra",
@@ -748,12 +760,12 @@ const DATA={
    "titre": "« Bebê »",
    "genre": "Musique",
    "info": "Hermeto Pascoal · 1973",
-   "texte": "Un morceau sans paroles de Hermeto Pascoal, sorti en 1973. Ce Brésilien très inventif jouait de presque tout, même avec des objets du quotidien.",
+   "texte": "Un morceau instrumental de Hermeto Pascoal, sorti en 1973. Ce Brésilien très inventif jouait de presque tout, même avec des objets du quotidien.",
    "sources": [
     "hlhp",
     "hlhm"
    ],
-   "mini": "Un morceau sans paroles de Hermeto Pascoal, sorti en 1973. Ce Brésilien très inventif jouait de presque tout, même avec des objets du quotidien.",
+   "mini": "Un morceau instrumental de Hermeto Pascoal, sorti en 1973. Ce Brésilien très inventif jouait de presque tout, même avec des objets du quotidien.",
    "lire": [
     "sur Wikipédia",
     "https://fr.wikipedia.org/wiki/Hermeto_Pascoal"
@@ -1808,12 +1820,12 @@ const DATA={
    "titre": "Rush",
    "genre": "Musique",
    "info": "Groupe de rock canadien",
-   "mini": "Un trio de Toronto, connu pour ses musiciens très forts et ses morceaux compliqués. Geddy Lee est à la basse et au chant, Alex Lifeson à la guitare. Leur batteur célèbre, Neil Peart, est mort en 2020.",
+   "mini": "Un trio de Toronto, connu pour sa virtuosité et ses morceaux complexes. Geddy Lee est à la basse et au chant, Alex Lifeson à la guitare. Leur batteur célèbre, Neil Peart, est mort en 2020.",
    "lire": [
     "sur Wikipédia",
     "https://fr.wikipedia.org/wiki/Rush_(groupe)"
    ],
-   "texte": "Un trio de Toronto, connu pour ses musiciens très forts et ses morceaux compliqués. Geddy Lee est à la basse et au chant, Alex Lifeson à la guitare. Leur batteur célèbre, Neil Peart, est mort en 2020."
+   "texte": "Un trio de Toronto, connu pour sa virtuosité et ses morceaux complexes. Geddy Lee est à la basse et au chant, Alex Lifeson à la guitare. Leur batteur célèbre, Neil Peart, est mort en 2020."
   },
   "matthieu24": {
    "titre": "La fin du monde selon Matthieu",
@@ -1880,6 +1892,50 @@ const DATA={
     "https://fr.wikipedia.org/wiki/Bataille_de_J%C3%A9richo"
    ],
    "texte": "Pendant sept jours, le peuple de Josué fait le tour de la ville de Jéricho. Le dernier jour, ils en font sept fois le tour, les prêtres sonnent de la trompette, tout le monde crie, et les murs s’écroulent. Pour beaucoup d’historiens, c’est une légende."
+  },
+  "vidassecas": {
+   "titre": "Vidas secas",
+   "genre": "Romans et nouvelles",
+   "info": "Graciliano Ramos · 1938",
+   "mini": "Un grand roman brésilien, traduit en français sous le titre Vies arides. Une famille pauvre et sa chienne marchent dans une région du Brésil ravagée par la sécheresse. La fin peut se lire comme un retour au début, comme si la misère ne s’arrêtait jamais.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Vies_arides"
+   ],
+   "texte": "Un grand roman brésilien, traduit en français sous le titre Vies arides. Une famille pauvre et sa chienne marchent dans une région du Brésil ravagée par la sécheresse. La fin peut se lire comme un retour au début, comme si la misère ne s’arrêtait jamais."
+  },
+  "mortmatos": {
+   "titre": "La mort d’Andre Matos",
+   "genre": "Événements",
+   "info": "8 juin 2019",
+   "mini": "Andre Matos était le premier chanteur d’Angra, de 1991 à 2000. Il est mort d’une crise cardiaque à São Paulo, à 47 ans.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Andre_Matos"
+   ],
+   "texte": "Andre Matos était le premier chanteur d’Angra, de 1991 à 2000. Il est mort d’une crise cardiaque à São Paulo, à 47 ans."
+  },
+  "covidbresil": {
+   "titre": "La pandémie de Covid-19 au Brésil",
+   "genre": "Événements",
+   "info": "À partir de 2020",
+   "mini": "Le virus arrive au Brésil au début de 2020. Le pays devient l’un des plus touchés du monde, avec plus de 700 000 morts.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Pand%C3%A9mie_de_Covid-19_au_Br%C3%A9sil"
+   ],
+   "texte": "Le virus arrive au Brésil au début de 2020. Le pays devient l’un des plus touchés du monde, avec plus de 700 000 morts."
+  },
+  "soislechangement": {
+   "titre": "« Sois le changement que tu veux voir dans le monde »",
+   "genre": "Personnes",
+   "info": "Phrase attribuée à Gandhi",
+   "mini": "On la prête souvent à Gandhi, qui a mené l’Inde à l’indépendance par la non-violence. On n’en a trouvé aucune trace dans ses écrits, même si sa famille affirme qu’il le disait. Une enseignante américaine, Arleen Lorrance, a publié une phrase très proche en 1974.",
+   "lire": [
+    "sur Quote Investigator (en anglais)",
+    "https://quoteinvestigator.com/2017/10/23/be-change/"
+   ],
+   "texte": "On la prête souvent à Gandhi, qui a mené l’Inde à l’indépendance par la non-violence. On n’en a trouvé aucune trace dans ses écrits, même si sa famille affirme qu’il le disait. Une enseignante américaine, Arleen Lorrance, a publié une phrase très proche en 1974."
   }
  },
  "elements": {
@@ -2829,9 +2885,310 @@ const DATA={
    "groupe": "Texte",
    "role": "Les trompettes et les murs",
    "reference": "jericho"
+  },
+  "cpvid": {
+   "nom": "Vidas secas",
+   "type": "roman brésilien",
+   "groupe": "Livre",
+   "role": "Presque le même titre",
+   "reference": "vidassecas"
+  },
+  "cpmat": {
+   "nom": "La mort d’Andre Matos",
+   "type": "événement",
+   "groupe": "Événement",
+   "role": "Un des deuils derrière l’album",
+   "reference": "mortmatos"
+  },
+  "cpcov": {
+   "nom": "La pandémie de Covid-19 au Brésil",
+   "type": "événement",
+   "groupe": "Événement",
+   "role": "Une douleur partagée",
+   "reference": "covidbresil"
+  },
+  "cpgan": {
+   "nom": "« Sois le changement que tu veux voir dans le monde »",
+   "type": "phrase célèbre",
+   "groupe": "Texte",
+   "role": "L’idée du refrain",
+   "reference": "soislechangement"
   }
  },
  "chansons": [
+  {
+   "id": "cyclus-doloris",
+   "titre": "Cyclus Doloris",
+   "album": "cyclesofpain",
+   "no": 1,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "0:47",
+   "bref": "L’ouverture en latin",
+   "texte": "Une courte ouverture chantée en latin. La douleur arrive et finit par passer, mais elle ne quitte jamais tout à fait le cœur. Des anges appellent vers la vie éternelle.",
+   "video": "41Saj7eXJ5g",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "tsange",
+     "statut": "a",
+     "ok": "Sur la pochette",
+     "note": "Le bassiste Felipe Andreoli explique que la pochette de l’album montre un ange de la mort, dans une forêt sombre, sous le feu et la pluie.",
+     "sources": [
+      "cprm"
+     ]
+    }
+   ],
+   "sources": [
+    "cp1",
+    "cpdc"
+   ]
+  },
+  {
+   "id": "ride-into-the-storm",
+   "titre": "Ride into the Storm",
+   "album": "cyclesofpain",
+   "no": 2,
+   "paroles": "Paroles : Dennis Ward",
+   "duree": "6:12",
+   "bref": "Foncer dans la tempête",
+   "texte": "Une tempête arrive et il faut s’y préparer. On fonce dedans, tous ensemble, pour se transformer et retrouver la lumière. Quelques mots en latin annoncent le jugement de Dieu.",
+   "video": "64YSuGo_QKQ",
+   "video_type": "clip",
+   "liens": [],
+   "sources": [
+    "cp2",
+    "cpdc"
+   ]
+  },
+  {
+   "id": "dead-man-on-display",
+   "titre": "Dead Man on Display",
+   "album": "cyclesofpain",
+   "no": 3,
+   "paroles": "Paroles : Dennis Ward, Fabio Lione et Rafael Bittencourt",
+   "duree": "6:06",
+   "bref": "Un mort exposé",
+   "texte": "Un homme vivait sans limites, comme s’il était immortel. Maintenant, il regarde sa vie comme des tableaux dans une galerie. Il ne reste de lui qu’un portrait accroché au mur.",
+   "video": "wtkTM9vjbHM",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "cp3",
+    "cpdc"
+   ]
+  },
+  {
+   "id": "tide-of-changes-part-i",
+   "titre": "Tide of Changes – Part I",
+   "album": "cyclesofpain",
+   "no": 4,
+   "paroles": "Paroles : Fabio Lione et Rafael Bittencourt",
+   "duree": "1:15",
+   "bref": "Et si on changeait un détail ?",
+   "texte": "Si on revenait un seul jour en arrière pour changer un détail, on ne serait plus la même personne. La vie est une marée de changements.",
+   "video": "EfrDjwSqWOk",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "cp4",
+    "cpdc"
+   ]
+  },
+  {
+   "id": "tide-of-changes-part-ii",
+   "titre": "Tide of Changes – Part II",
+   "album": "cyclesofpain",
+   "no": 5,
+   "paroles": "Paroles : Fabio Lione et Rafael Bittencourt",
+   "duree": "5:37",
+   "bref": "Apprendre à surfer",
+   "texte": "Quelqu’un a touché le fond, et c’est ce qui l’a rendu plus fort. Pour le guitariste Rafael Bittencourt, rien ne dure, alors il vaut mieux surfer sur les vagues que vouloir tout contrôler. La Brésilienne Vanessa Moreno est invitée au chant.",
+   "video": "x_kH0Php1sA",
+   "video_type": "clip",
+   "liens": [],
+   "sources": [
+    "cptc",
+    "cp5",
+    "cpdc"
+   ]
+  },
+  {
+   "id": "vida-seca",
+   "titre": "Vida Seca",
+   "album": "cyclesofpain",
+   "no": 6,
+   "paroles": "Paroles : Felipe Andreoli et Rafael Bittencourt",
+   "duree": "5:11",
+   "bref": "Naître pauvre",
+   "texte": "« Vie sèche » en portugais. Quelqu’un se sent perdu et n’a jamais trouvé sa place. Le bassiste Felipe Andreoli raconte que c’est un enfant né pauvre, à qui la vie offre ensuite de meilleures chances. Pour lui, il est injuste d’attendre la même réussite de gens qui ne partent pas du même endroit. Lenine, un grand chanteur brésilien, chante le début en portugais.",
+   "video": "sqDmeRZpjAI",
+   "video_type": "clip",
+   "liens": [
+    {
+     "element": "cpvid",
+     "statut": "m",
+     "ok": "Confirmé par le réalisateur du clip",
+     "note": "Leo Liberti, qui a tourné le clip, rapproche le roman de l’album : les personnages sont pris dans un cycle, et il faut le briser.",
+     "sources": [
+      "cpll",
+      "cpvs",
+      "vid1"
+     ]
+    }
+   ],
+   "sources": [
+    "cpvs",
+    "cp6",
+    "cpdc"
+   ]
+  },
+  {
+   "id": "gods-of-the-world",
+   "titre": "Gods of the World",
+   "album": "cyclesofpain",
+   "no": 7,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "4:43",
+   "bref": "Les nouveaux dieux",
+   "texte": "Des puissants mentent, divisent les gens et les font bouger comme des marionnettes. Bittencourt demande aussi ce qu’on vénère sans le savoir : le travail, le statut, les réseaux sociaux, le plaisir.",
+   "video": "H-aXHlhi6Tc",
+   "video_type": "clip",
+   "liens": [],
+   "sources": [
+    "cpgo",
+    "cp7",
+    "cpdc"
+   ]
+  },
+  {
+   "id": "cycles-of-pain",
+   "titre": "Cycles of Pain",
+   "album": "cyclesofpain",
+   "no": 8,
+   "paroles": "Paroles : Fabio Lione et Rafael Bittencourt",
+   "duree": "5:13",
+   "bref": "La douleur qui revient",
+   "texte": "Quelqu’un se réveille seul et n’arrive plus à sortir du lit. La douleur revient sans cesse et il se sent perdu. Une voix lui dit de se relever et d’être fort.",
+   "video": "r40WbjOQUes",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "cpmat",
+     "statut": "a",
+     "note": "En 2019, Bittencourt perd son père, puis Andre Matos quelques mois plus tard, ce qui l’a beaucoup marqué. L’album s’inspire de ces douleurs.",
+     "sources": [
+      "cphf",
+      "cprm",
+      "mto1"
+     ]
+    },
+    {
+     "element": "cpcov",
+     "statut": "a",
+     "note": "Bittencourt raconte aussi que la pandémie a laissé des marques en chacun de nous, avec la maladie et la mort présentes chaque jour.",
+     "sources": [
+      "cprm",
+      "cov1",
+      "cov2"
+     ]
+    }
+   ],
+   "sources": [
+    "cp8",
+    "cpdc"
+   ]
+  },
+  {
+   "id": "faithless-sanctuary",
+   "titre": "Faithless Sanctuary",
+   "album": "cyclesofpain",
+   "no": 9,
+   "paroles": "Paroles : Dennis Ward et Rafael Bittencourt",
+   "duree": "6:39",
+   "bref": "Écouter sa propre voix",
+   "texte": "Quelqu’un regrette une époque plus simple. Des fantômes du passé le suivent encore. Il brise ses chaînes, cesse de regarder en arrière et invite à écouter sa propre voix.",
+   "video": "gJZeWEJXuS0",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "hpbai",
+     "statut": "m",
+     "ok": "Relevé par un critique",
+     "note": "Un critique de Gibizilla y entend un rythme de baião, cette musique populaire du Nordeste, mené par la basse et la batterie. Bittencourt parle d’un mélange de musique brésilienne et de thrash metal, un metal rapide et agressif.",
+     "sources": [
+      "cpgi",
+      "cpgw"
+     ]
+    }
+   ],
+   "sources": [
+    "cp9",
+    "cpdc"
+   ]
+  },
+  {
+   "id": "here-in-the-now",
+   "titre": "Here in the Now",
+   "album": "cyclesofpain",
+   "no": 10,
+   "paroles": "Paroles : Dennis Ward, Fabio Lione et Rafael Bittencourt",
+   "duree": "5:54",
+   "bref": "Ici et maintenant",
+   "texte": "La chanson parle à quelqu’un de jeune et d’inquiet : ce qu’on fait dit qui on est. Il faut enlever son masque et semer aujourd’hui ce qu’on veut voir pousser demain. Vanessa Moreno y est invitée, et elle en est la voix principale dans une version bonus.",
+   "video": "D4ZIjQsOUZ8",
+   "video_type": "clip",
+   "liens": [
+    {
+     "element": "cpgan",
+     "statut": "t",
+     "note": "Le refrain reprend cette phrase presque mot pour mot.",
+     "sources": [
+      "cp10",
+      "gan1"
+     ]
+    }
+   ],
+   "sources": [
+    "cpgi",
+    "cp10",
+    "cpdc"
+   ]
+  },
+  {
+   "id": "generation-warriors",
+   "titre": "Generation Warriors",
+   "album": "cyclesofpain",
+   "no": 11,
+   "paroles": "Paroles : Dennis Ward et Rafael Bittencourt",
+   "duree": "5:08",
+   "bref": "Esclaves des machines",
+   "texte": "Dans un monde en ruine, des guerriers se soulèvent contre ceux qui les écrasent. Les humains étaient devenus esclaves de leur propre technologie, et l’humanité recule au lieu d’avancer.",
+   "video": "V-v1ffchHrI",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "cp11",
+    "cpdc"
+   ]
+  },
+  {
+   "id": "tears-of-blood",
+   "titre": "Tears of Blood",
+   "album": "cyclesofpain",
+   "no": 12,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "5:35",
+   "bref": "Le meurtrier et le fantôme",
+   "texte": "Un duo très théâtral. Bittencourt explique l’histoire : un homme a tué celle qu’il aimait, et son fantôme revient le hanter. Ce fantôme représente sa culpabilité. Fabio Lione, le chanteur d’Angra, joue le meurtrier, et l’Américaine Amanda Somerville joue le fantôme.",
+   "video": "eaJ68a_Bdd4",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "cpgw",
+    "cp12",
+    "cpdc"
+   ]
+  },
   {
    "id": "light-of-transcendence",
    "titre": "Light of Transcendence",
@@ -2886,7 +3243,7 @@ const DATA={
    "paroles": "Paroles : Rafael Bittencourt",
    "duree": "5:49",
    "bref": "Le piège des réseaux sociaux",
-   "texte": "Une araignée tisse sa toile et attend. Pour Bittencourt, c’est une image des réseaux sociaux. La Brésilienne Sandy fait la voix douce, la Canadienne Alissa White-Gluz la voix féroce.",
+   "texte": "Une araignée tisse sa toile et attend. Pour Bittencourt, c’est une image des réseaux sociaux. La Brésilienne Sandy est au chant clair, la Canadienne Alissa White-Gluz au chant guttural (le growl).",
    "video": "4AFW_hcveQ4",
    "video_type": "clip",
    "liens": [
@@ -3150,7 +3507,7 @@ const DATA={
    "paroles": "Instrumental",
    "duree": "5:14",
    "bref": "L’adieu",
-   "texte": "Un morceau sans paroles, joué comme une musique de film. Il reprend des mélodies de l’album, dont celle de Black Widow’s Web, et ferme l’album comme un au revoir.",
+   "texte": "Un morceau instrumental aux airs de musique de film. Il reprend des mélodies de l’album, dont celle de Black Widow’s Web, et ferme l’album comme un au revoir.",
    "video": null,
    "video_type": "piste",
    "liens": [
@@ -3952,7 +4309,7 @@ const DATA={
    "paroles": "Musique : Kiko Loureiro",
    "duree": "1:03",
    "bref": "L’ouverture",
-   "texte": "Une courte introduction sans paroles, qui s’enchaîne avec « Nova Era ». Dans l’histoire de l’album, une force venue du ciel aide les survivants à reconstruire le monde.",
+   "texte": "Une courte introduction instrumentale, qui s’enchaîne avec « Nova Era ». Dans l’histoire de l’album, une force venue du ciel aide les survivants à reconstruire le monde.",
    "video": "RLPNmD88f3E",
    "video_type": "piste",
    "liens": [
@@ -4786,7 +5143,7 @@ const DATA={
    "paroles": "Musique : Franz Schubert et Andre Matos",
    "duree": "1:14",
    "bref": "L’ouverture",
-   "texte": "Une courte ouverture pour orchestre, sans paroles, qui mène tout droit à « Carry On ».",
+   "texte": "Une courte ouverture instrumentale pour orchestre, qui mène tout droit à « Carry On ».",
    "video": "TBegfRKsgtA",
    "video_type": "piste",
    "liens": [
@@ -5021,7 +5378,7 @@ const DATA={
    "paroles": "Paroles : Andre Matos",
    "duree": "7:37",
    "bref": "L’enfant qu’on reste",
-   "texte": "Quelqu’un regarde les années passées et sent que l’enfant qu’il était vit encore en lui. La chanson a deux parties : « The Parting Words », chantée, puis « Renaissance », sans paroles.",
+   "texte": "Quelqu’un regarde les années passées et sent que l’enfant qu’il était vit encore en lui. La chanson a deux parties : « The Parting Words », chantée, puis « Renaissance », instrumentale.",
    "video": "px8Ca6bYKh4",
    "video_type": "piste",
    "liens": [
@@ -5049,7 +5406,7 @@ const DATA={
    "paroles": "Musique : Kiko Loureiro",
    "duree": "0:52",
    "bref": "Le cri des croisés",
-   "texte": "Une courte ouverture sans paroles. Dans le livret, le pape lève une armée pour prendre Jérusalem et la foule pousse un cri.",
+   "texte": "Une courte ouverture instrumentale. Dans le livret, le pape lève une armée pour prendre Jérusalem et la foule pousse un cri.",
    "video": "eQJv9xW9Bf8",
    "video_type": "piste",
    "liens": [
@@ -5384,7 +5741,7 @@ const DATA={
    "paroles": "Musique : Edu Falaschi, Kiko Loureiro et Rafael Bittencourt",
    "duree": "5:04",
    "bref": "Tout recommence",
-   "texte": "Une pièce pour orchestre, sans paroles, qui reprend des mélodies des autres chansons.",
+   "texte": "Une pièce instrumentale pour orchestre, qui reprend des mélodies des autres chansons.",
    "video": "o_XVycODotg",
    "video_type": "piste",
    "liens": [
@@ -6825,7 +7182,7 @@ const DATA={
    "paroles": "Instrumental",
    "duree": "4:55",
    "bref": "Trois lettres en morse",
-   "texte": "Un morceau sans paroles, composé par Geddy Lee et Neil Peart. Le groupe l’a pensé autour de l’aéroport, un lieu de départs, de retours et de retrouvailles.",
+   "texte": "Un morceau instrumental composé par Geddy Lee et Neil Peart. Le groupe l’a pensé autour de l’aéroport, un lieu de départs, de retours et de retrouvailles.",
    "video": "ftVTWDrtrlc",
    "video_type": "video",
    "liens": [
@@ -9415,6 +9772,162 @@ const DATA={
    "court": "Wikipédia",
    "titre": "Bataille de Jéricho, Wikipédia",
    "url": "https://fr.wikipedia.org/wiki/Bataille_de_J%C3%A9richo",
+   "album": ""
+  },
+  "cpdc": {
+   "court": "crédits du disque",
+   "titre": "Crédits du disque (Discogs, en anglais)",
+   "url": "https://www.discogs.com/release/30265055-Angra-Cycles-Of-Pain",
+   "album": "cyclesofpain"
+  },
+  "cprm": {
+   "court": "annonce (2023)",
+   "titre": "Le groupe présente l’album et sa pochette (Roadie Metal, 2023, en portugais)",
+   "url": "https://roadie-metal.com/angra-revela-tracklist-do-album-cycles-of-pain-e-confirma-lancamento-do-single-ride-into-the-storm/",
+   "album": "cyclesofpain"
+  },
+  "cphf": {
+   "court": "Bittencourt (2023)",
+   "titre": "Rafael Bittencourt sur l’album (Hard Force, 2023)",
+   "url": "https://hardforce.com/actu/42116/angra-nouvel-album-cycles-of-pain-novembre",
+   "album": "cyclesofpain"
+  },
+  "cpgw": {
+   "court": "Guitar World (2023)",
+   "titre": "Rafael Bittencourt sur les chansons (Guitar World, 2023, en anglais)",
+   "url": "https://www.guitarworld.com/features/rafael-bittencourt-angra-cycles-of-pain",
+   "album": "cyclesofpain"
+  },
+  "cptc": {
+   "court": "Bittencourt (2023)",
+   "titre": "Rafael Bittencourt sur Tide of Changes (Rock Metal Mag, 2023)",
+   "url": "https://rockmetalmag.fr/angra-tide-of-changes-part-ii/",
+   "album": "cyclesofpain"
+  },
+  "cpvs": {
+   "court": "Andreoli (2023)",
+   "titre": "Felipe Andreoli et Rafael Bittencourt sur Vida Seca (Confere Rock, 2023, en portugais)",
+   "url": "https://confererock.com.br/angra-bota-o-dedo-na-ferida-com-videoclipe-de-vida-seca-gravada-em-parceria-com-a-lenda-da-mpb-lenine/",
+   "album": "cyclesofpain"
+  },
+  "cpll": {
+   "court": "Liberti (2023)",
+   "titre": "Leo Liberti sur Vida Seca et le roman (Whiplash, 2023, en portugais)",
+   "url": "https://whiplash.net/materias/news_701/356505-angra.html",
+   "album": "cyclesofpain"
+  },
+  "cpgo": {
+   "court": "Bittencourt (2023)",
+   "titre": "Rafael Bittencourt sur Gods of the World (Prog Rock Journal, 2023, en anglais)",
+   "url": "https://progrockjournal.com/news-brazilian-progressive-power-metal-act-angra-unveils-video-for-gods-of-the-world-from-new-album/",
+   "album": "cyclesofpain"
+  },
+  "cpgi": {
+   "court": "Gibizilla (2023)",
+   "titre": "Critique de l’album (Gibizilla, 2023, en portugais)",
+   "url": "https://www.gibizilla.com.br/2023/11/angra-cycles-of-pain-resenha/",
+   "album": "cyclesofpain"
+  },
+  "cp1": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Cyclus Doloris (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/angra-cyclus-doloris-277143",
+   "album": "cyclesofpain"
+  },
+  "cp2": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Ride into the Storm (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/angra-ride-into-the-storm-274561",
+   "album": "cyclesofpain"
+  },
+  "cp3": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Dead Man on Display (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/angra-dead-man-on-display-277144",
+   "album": "cyclesofpain"
+  },
+  "cp4": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Tide of Changes – Part I (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/angra-tide-of-changes-part-i-276209",
+   "album": "cyclesofpain"
+  },
+  "cp5": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Tide of Changes – Part II (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/angra-tide-of-changes-part-ii-276210",
+   "album": "cyclesofpain"
+  },
+  "cp6": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Vida Seca (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/angra-vida-seca-277145",
+   "album": "cyclesofpain"
+  },
+  "cp7": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Gods of the World (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/angra-gods-of-the-world-277146",
+   "album": "cyclesofpain"
+  },
+  "cp8": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Cycles of Pain (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/angra-cycles-of-pain-277147",
+   "album": "cyclesofpain"
+  },
+  "cp9": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Faithless Sanctuary (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/angra-faithless-sanctuary-277148",
+   "album": "cyclesofpain"
+  },
+  "cp10": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Here in the Now (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/angra-here-in-the-now-277149",
+   "album": "cyclesofpain"
+  },
+  "cp11": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Generation Warriors (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/angra-generation-warriors-277150",
+   "album": "cyclesofpain"
+  },
+  "cp12": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Tears of Blood (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/angra-tears-of-blood-277151",
+   "album": "cyclesofpain"
+  },
+  "vid1": {
+   "court": "Wikipédia",
+   "titre": "Vies arides, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Vies_arides",
+   "album": ""
+  },
+  "mto1": {
+   "court": "Wikipédia (en)",
+   "titre": "Andre Matos, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Andre_Matos",
+   "album": ""
+  },
+  "cov1": {
+   "court": "Wikipédia",
+   "titre": "Pandémie de Covid-19 au Brésil, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Pand%C3%A9mie_de_Covid-19_au_Br%C3%A9sil",
+   "album": ""
+  },
+  "cov2": {
+   "court": "Correio Braziliense (2023)",
+   "titre": "Le Brésil atteint 700 000 morts du Covid (Correio Braziliense, 2023, en portugais)",
+   "url": "https://www.correiobraziliense.com.br/brasil/2023/03/5083558-brasil-chega-a-700-mil-mortes-por-covid-e-ministerio-reforca-vacinacao.html",
+   "album": ""
+  },
+  "gan1": {
+   "court": "Quote Investigator",
+   "titre": "D’où vient la phrase « Sois le changement » (Quote Investigator, en anglais)",
+   "url": "https://quoteinvestigator.com/2017/10/23/be-change/",
    "album": ""
   }
  },
