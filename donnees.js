@@ -149,6 +149,20 @@ const DATA={
   }
  },
  "albums": {
+  "moonglow": {
+   "titre": "Moonglow",
+   "artiste": "avantasia",
+   "annee": 2019,
+   "info": "Huitième album studio",
+   "couleur": "#4f8f8a",
+   "texte": "Une créature est jetée dans un monde brillant où elle ne trouve pas sa place. Elle se cache dans la nuit, à la lumière de la lune, et y découvre un autre monde. Ce n’est pas une histoire racontée étape par étape : chaque chanson est une image de ce que la créature a dans la tête. Tobias Sammet y a aussi mis ses propres sentiments. Il s’est inspiré de vieux romans d’horreur, surtout ceux de l’Angleterre de la fin du 19e siècle.",
+   "sources": [
+    "mgwp",
+    "mgmr",
+    "mgtu",
+    "mgmn"
+   ]
+  },
   "ghostlights": {
    "titre": "Ghostlights",
    "artiste": "avantasia",
@@ -3259,6 +3273,127 @@ const DATA={
     "https://fr.wikipedia.org/wiki/Sacr%C3%A9-C%C5%93ur"
    ],
    "texte": "Le cœur de Jésus, que des catholiques prient comme le symbole de son amour pour les humains. On le dessine souvent entouré d’épines, avec des flammes."
+  },
+  "rubicon": {
+   "titre": "Le Rubicon",
+   "genre": "Événements",
+   "info": "Italie · 49 avant J.-C.",
+   "mini": "Une petite rivière qu’aucun général romain n’avait le droit de passer avec son armée. Jules César l’a fait quand même, et une guerre a commencé. Depuis, « franchir le Rubicon » veut dire faire un choix sans retour possible.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Rubicon"
+   ],
+   "texte": "Une petite rivière qu’aucun général romain n’avait le droit de passer avec son armée. Jules César l’a fait quand même, et une guerre a commencé. Depuis, « franchir le Rubicon » veut dire faire un choix sans retour possible."
+  },
+  "chevaltroie": {
+   "titre": "Le cheval de Troie",
+   "genre": "Croyances",
+   "info": "Mythologie grecque",
+   "mini": "Après dix ans de guerre, les Grecs offrent un immense cheval de bois à la ville de Troie. Des soldats sont cachés dedans. La nuit, ils sortent et ouvrent les portes à leur armée.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Cheval_de_Troie"
+   ],
+   "texte": "Après dix ans de guerre, les Grecs offrent un immense cheval de bois à la ville de Troie. Des soldats sont cachés dedans. La nuit, ils sortent et ouvrent les portes à leur armée."
+  },
+  "morphee": {
+   "titre": "Morphée",
+   "genre": "Croyances",
+   "info": "Mythologie grecque et romaine",
+   "mini": "Un dieu des rêves, fils du Sommeil. Il prend l’apparence d’un humain pour visiter les gens endormis. On dit encore « être dans les bras de Morphée » pour dire que l’on dort.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Morph%C3%A9e"
+   ],
+   "texte": "Un dieu des rêves, fils du Sommeil. Il prend l’apparence d’un humain pour visiter les gens endormis. On dit encore « être dans les bras de Morphée » pour dire que l’on dort."
+  },
+  "grimshaw": {
+   "titre": "John Atkinson Grimshaw",
+   "genre": "Personnes",
+   "info": "Peintre anglais · 1836 à 1893",
+   "mini": "Un peintre connu pour ses scènes de nuit. Il montre des rues mouillées, des arbres sans feuilles et des ports, éclairés par la lune et les réverbères.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/John_Atkinson_Grimshaw"
+   ],
+   "texte": "Un peintre connu pour ses scènes de nuit. Il montre des rues mouillées, des arbres sans feuilles et des ports, éclairés par la lune et les réverbères."
+  },
+  "oldfield": {
+   "titre": "Mike Oldfield",
+   "genre": "Musique",
+   "info": "Musicien anglais · né en 1953",
+   "mini": "Il joue lui-même d’un grand nombre d’instruments. On le connaît pour Tubular Bells, en 1973, et pour le tube « Moonlight Shadow », chanté par Maggie Reilly en 1983.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Mike_Oldfield"
+   ],
+   "texte": "Il joue lui-même d’un grand nombre d’instruments. On le connaît pour Tubular Bells, en 1973, et pour le tube « Moonlight Shadow », chanté par Maggie Reilly en 1983."
+  },
+  "montsegur": {
+   "titre": "La chute de Montségur",
+   "genre": "Événements",
+   "info": "Sud de la France · 1244",
+   "mini": "Les cathares étaient des chrétiens que l’Église jugeait hérétiques. Des centaines de personnes se sont réfugiées dans le château de Montségur, en haut d’une montagne. Après dix mois de siège, environ 220 cathares qui refusaient de changer de religion ont été brûlés.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Monts%C3%A9gur"
+   ],
+   "texte": "Les cathares étaient des chrétiens que l’Église jugeait hérétiques. Des centaines de personnes se sont réfugiées dans le château de Montségur, en haut d’une montagne. Après dix mois de siège, environ 220 cathares qui refusaient de changer de religion ont été brûlés."
+  },
+  "ecrituremur": {
+   "titre": "L’écriture sur le mur",
+   "genre": "Textes sacrés",
+   "info": "Bible · livre de Daniel, chapitre 5",
+   "mini": "Pendant une fête, une main sans corps écrit des mots étranges sur le mur du roi de Babylone. Le prophète Daniel les traduit : son règne est fini. En anglais, « the writing is on the wall » veut dire qu’un malheur est annoncé.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Belshazzar%27s_feast"
+   ],
+   "texte": "Pendant une fête, une main sans corps écrit des mots étranges sur le mur du roi de Babylone. Le prophète Daniel les traduit : son règne est fini. En anglais, « the writing is on the wall » veut dire qu’un malheur est annoncé."
+  },
+  "granddieupan": {
+   "titre": "Le Grand Dieu Pan",
+   "genre": "Romans et nouvelles",
+   "info": "Arthur Machen · 1894",
+   "mini": "Un médecin opère une jeune femme pour qu’elle puisse voir le dieu Pan, caché derrière notre monde. Elle en perd la raison. Des années plus tard, une femme mystérieuse sème la mort et la folie à Londres.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/The_Great_God_Pan"
+   ],
+   "texte": "Un médecin opère une jeune femme pour qu’elle puisse voir le dieu Pan, caché derrière notre monde. Elle en perd la raison. Des années plus tard, une femme mystérieuse sème la mort et la folie à Londres."
+  },
+  "ventsaules": {
+   "titre": "Le Vent dans les saules",
+   "genre": "Romans et nouvelles",
+   "info": "Kenneth Grahame · 1908",
+   "mini": "Un roman pour enfants avec une taupe, un rat, un crapaud et un blaireau. Dans le chapitre 7, « The Piper at the Gates of Dawn », la taupe et le rat cherchent un bébé loutre perdu. Ils le retrouvent auprès du dieu Pan, qui joue de la flûte à l’aube.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/The_Wind_in_the_Willows"
+   ],
+   "texte": "Un roman pour enfants avec une taupe, un rat, un crapaud et un blaireau. Dans le chapitre 7, « The Piper at the Gates of Dawn », la taupe et le rat cherchent un bébé loutre perdu. Ils le retrouvent auprès du dieu Pan, qui joue de la flûte à l’aube."
+  },
+  "requiemfilm": {
+   "titre": "Requiem for a Dream",
+   "genre": "Films",
+   "info": "Roman de Hubert Selby Jr. · 1978 ; film de Darren Aronofsky · 2000",
+   "mini": "Quatre personnes rêvent d’une vie meilleure, mais la drogue et les médicaments détruisent peu à peu leurs espoirs. Un requiem est une messe pour les morts : ici, c’est un rêve qui meurt.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Requiem_for_a_Dream"
+   ],
+   "texte": "Quatre personnes rêvent d’une vie meilleure, mais la drogue et les médicaments détruisent peu à peu leurs espoirs. Un requiem est une messe pour les morts : ici, c’est un rêve qui meurt."
+  },
+  "flashdance": {
+   "titre": "Flashdance",
+   "genre": "Films",
+   "info": "Film d’Adrian Lyne · 1983",
+   "mini": "Alex est soudeuse dans une usine le jour et danseuse dans un cabaret le soir. Elle rêve d’entrer dans une grande école de danse. La chanson « Maniac » accompagne une scène où elle s’entraîne.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Flashdance"
+   ],
+   "texte": "Alex est soudeuse dans une usine le jour et danseuse dans un cabaret le soir. Elle rêve d’entrer dans une grande école de danse. La chanson « Maniac » accompagne une scène où elle s’entraîne."
   }
  },
  "elements": {
@@ -5219,9 +5354,483 @@ const DATA={
    "groupe": "Personnage",
    "role": "Des voix qui appellent dans la nuit",
    "reference": "angesdechus"
+  },
+  "mgrubi": {
+   "nom": "Le Rubicon",
+   "type": "rivière d’Italie",
+   "groupe": "Lieu",
+   "role": "La limite à repasser",
+   "reference": "rubicon"
+  },
+  "mgtroi": {
+   "nom": "Le cheval de Troie",
+   "type": "ruse de la mythologie",
+   "groupe": "Mythe",
+   "role": "Un piège pour entrer dans les rêves",
+   "reference": "chevaltroie"
+  },
+  "mgburt": {
+   "nom": "Les films de Tim Burton",
+   "type": "films",
+   "groupe": "Film",
+   "role": "L’ambiance de l’album",
+   "reference": "timburton"
+  },
+  "mgmorp": {
+   "nom": "Morphée",
+   "type": "dieu des rêves",
+   "groupe": "Divinité",
+   "role": "Celui qui allume le rêve",
+   "reference": "morphee"
+  },
+  "mggrim": {
+   "nom": "John Atkinson Grimshaw",
+   "type": "peintre",
+   "groupe": "Personnage",
+   "role": "Ses nuits au clair de lune",
+   "reference": "grimshaw"
+  },
+  "mgoldf": {
+   "nom": "Mike Oldfield",
+   "type": "musicien",
+   "groupe": "Musique",
+   "role": "Une influence reconnue",
+   "reference": "oldfield"
+  },
+  "mgmont": {
+   "nom": "La chute de Montségur",
+   "type": "siège du Moyen Âge",
+   "groupe": "Événement",
+   "role": "Le dernier refuge",
+   "reference": "montsegur"
+  },
+  "mgalch": {
+   "nom": "L’alchimie",
+   "type": "science ancienne",
+   "groupe": "Science",
+   "role": "Changer les déchets en diamants",
+   "reference": "alchimie"
+  },
+  "mgecri": {
+   "nom": "L’écriture sur le mur",
+   "type": "passage de la Bible",
+   "groupe": "Texte",
+   "role": "Un malheur annoncé",
+   "reference": "ecrituremur"
+  },
+  "mgdieu": {
+   "nom": "Le Grand Dieu Pan",
+   "type": "roman court",
+   "groupe": "Livre",
+   "role": "L’histoire derrière le titre",
+   "reference": "granddieupan"
+  },
+  "mgvent": {
+   "nom": "Le Vent dans les saules",
+   "type": "roman pour enfants",
+   "groupe": "Livre",
+   "role": "Le chapitre du même nom",
+   "reference": "ventsaules"
+  },
+  "mgfoll": {
+   "nom": "Les feux follets",
+   "type": "légende",
+   "groupe": "Croyance",
+   "role": "Une lumière qui peut égarer",
+   "reference": "feuxfollets"
+  },
+  "mgfran": {
+   "nom": "Frankenstein",
+   "type": "roman",
+   "groupe": "Livre",
+   "role": "Une créature rejetée",
+   "reference": "frankenstein"
+  },
+  "mgrequ": {
+   "nom": "Requiem for a Dream",
+   "type": "roman et film",
+   "groupe": "Film",
+   "role": "Le même titre",
+   "reference": "requiemfilm"
+  },
+  "mgflas": {
+   "nom": "Flashdance",
+   "type": "film",
+   "groupe": "Film",
+   "role": "D’où vient la chanson",
+   "reference": "flashdance"
+  },
+  "bvneff": {
+   "nom": "La nef des fous",
+   "type": "image littéraire",
+   "groupe": "Culture",
+   "role": "Le bateau sans pilote",
+   "reference": "nefdesfous"
   }
  },
  "chansons": [
+  {
+   "id": "ghost-in-the-moon",
+   "titre": "Ghost in the Moon",
+   "album": "moonglow",
+   "no": 1,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "9:51",
+   "bref": "Laisse-moi entrer dans la nuit",
+   "texte": "Le jour, la créature se sent irréelle et se demande qui elle doit être. Elle se voit comme une rumeur, à moitié humaine, et l’autre moitié lui fait peur. Alors elle prie un fantôme dans la lune de la laisser entrer dans son monde. Des ennemis la poursuivent, et elle court se mettre à l’abri dans le noir. On y entend aussi le titre Mystery of a Blood Red Rose, de l’album précédent. Tobias Sammet chante seul.",
+   "video": "tYvZOe6cmeM",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "mgrubi",
+     "statut": "n",
+     "note": "On crie à la créature de le repasser dans l’autre sens, vers l’ombre.",
+     "sources": [
+      "mg1",
+      "mgrub"
+     ]
+    },
+    {
+     "element": "mgtroi",
+     "statut": "n",
+     "note": "Ses ennemis se glissent dans ses rêves comme avec un cheval de Troie.",
+     "sources": [
+      "mg1",
+      "mgtro"
+     ]
+    },
+    {
+     "element": "mgburt",
+     "statut": "a",
+     "note": "Tobias Sammet voulait un monde sombre et étrange, à la Tim Burton. L’image de la pochette vient des paroles de cette chanson.",
+     "sources": [
+      "mgtu",
+      "mgmr",
+      "mgbur"
+     ]
+    }
+   ],
+   "sources": [
+    "mg1",
+    "mgtu",
+    "mgwp"
+   ]
+  },
+  {
+   "id": "book-of-shallows",
+   "titre": "Book of Shallows",
+   "album": "moonglow",
+   "no": 2,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "5:00",
+   "bref": "Des rêves tout faits",
+   "texte": "La créature est perdue dans le noir, et on lui propose un rêve tout fait. C’est un piège : des gens fabriquent des rêves faciles, les mêmes pour tout le monde, et transforment la vie en cirque. Quand tout s’écroule, pour eux, tout se passe comme prévu. Hansi Kürsch, Ronnie Atkins, Jørn Lande et Mille Petrozza chantent avec Tobias Sammet.",
+   "video": "JUhnoSKrPLM",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "mgmorp",
+     "statut": "n",
+     "note": "On lui demande de donner son étincelle à une âme perdue.",
+     "sources": [
+      "mg2",
+      "mgmor"
+     ]
+    }
+   ],
+   "sources": [
+    "mg2",
+    "mgwp"
+   ]
+  },
+  {
+   "id": "moonglow",
+   "titre": "Moonglow",
+   "album": "moonglow",
+   "no": 3,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "3:56",
+   "bref": "Une déclaration d’amour à la lune",
+   "texte": "La lumière de la lune attire la créature vers un autre monde. Là-bas, tout ce qu’elle croyait savoir disparaît, et ses rêves deviennent vrais. Pour Tobias Sammet, c’est une lettre d’amour à la lune et à la nuit. Candice Night, du groupe Blackmore’s Night, chante avec lui.",
+   "video": "Mk0FTHqmO9o",
+   "video_type": "clip",
+   "liens": [
+    {
+     "element": "mggrim",
+     "statut": "g",
+     "note": "Ses tableaux ont inspiré l’album, surtout les paroles. Tobias Sammet en a des copies chez lui, et il les regardait en écrivant.",
+     "sources": [
+      "mghw",
+      "mgtu",
+      "mggri"
+     ]
+    },
+    {
+     "element": "mgoldf",
+     "statut": "g",
+     "note": "Tobias Sammet admire Mike Oldfield et trouve que cela s’entend ici, même si ce n’était pas voulu. Il cherchait une voix comme celle de Maggie Reilly, la chanteuse de « Moonlight Shadow ».",
+     "sources": [
+      "mgrm",
+      "mgms",
+      "mgold"
+     ]
+    }
+   ],
+   "sources": [
+    "mg3",
+    "mgms",
+    "mgwp"
+   ]
+  },
+  {
+   "id": "the-raven-child",
+   "titre": "The Raven Child",
+   "album": "moonglow",
+   "no": 4,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "11:16",
+   "bref": "Le dernier refuge",
+   "texte": "La créature est ici un enfant corbeau que personne n’accepte. Il est seul derrière les murs d’un château, et il demande au noir de l’accueillir et de le cacher. Un maître sévère lui refuse sa place dans le monde. À la fin, il ouvre ses ailes et s’envole vers la nuit. Hansi Kürsch et Jørn Lande chantent avec Tobias Sammet.",
+   "video": "CTN2ZzpQRh4",
+   "video_type": "video",
+   "liens": [
+    {
+     "element": "mgmont",
+     "statut": "g",
+     "note": "Tobias Sammet a pensé à la dernière nuit des cathares dans ce château. Pour lui, c’est l’image de quelqu’un qui va jusqu’au bout de ses idées.",
+     "sources": [
+      "mgal",
+      "mgmon"
+     ]
+    }
+   ],
+   "sources": [
+    "mg4",
+    "mgal",
+    "mgwp"
+   ]
+  },
+  {
+   "id": "starlight",
+   "titre": "Starlight",
+   "album": "moonglow",
+   "no": 5,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "3:38",
+   "bref": "Un signe, s’il te plaît",
+   "texte": "La créature marche seule dans une ville fantôme. Elle se demande s’il existe un endroit où l’on enterre les rêves qui ne sont jamais nés. Elle demande à une étoile de la guider, mais personne ne répond. Elle décide d’attendre quand même. Ronnie Atkins chante avec Tobias Sammet.",
+   "video": "woEF06SOc_A",
+   "video_type": "video",
+   "liens": [],
+   "sources": [
+    "mg5",
+    "mgwp"
+   ]
+  },
+  {
+   "id": "invincible",
+   "titre": "Invincible",
+   "album": "moonglow",
+   "no": 6,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "3:07",
+   "bref": "Ne plus rien sentir",
+   "texte": "La créature est usée, et ses souvenirs s’effacent. Elle voudrait se jeter dans les vagues pour que la mer emporte sa fragilité. Elle serait alors invisible et invincible, mais elle ne sentirait plus rien. Geoff Tate chante avec Tobias Sammet.",
+   "video": "mrWYzt-mTug",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "mg6",
+    "mgwp"
+   ]
+  },
+  {
+   "id": "alchemy",
+   "titre": "Alchemy",
+   "album": "moonglow",
+   "no": 7,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "7:28",
+   "bref": "Changer les déchets en diamants",
+   "texte": "Des voix s’adressent à quelqu’un qui refuse de suivre tout le monde, comme la créature. Elles promettent de changer les déchets en diamants et de réparer ceux qui ont perdu. Mais elles cachent une partie de la vérité, et elles font le spectacle pour que le public ne voie rien. Geoff Tate chante avec Tobias Sammet.",
+   "video": "loKZyb0xOz0",
+   "video_type": "video",
+   "liens": [
+    {
+     "element": "mgalch",
+     "statut": "n",
+     "note": "Les voix disent qu’elles sont l’alchimie : elles changent les déchets en diamants.",
+     "sources": [
+      "mg7",
+      "mgalc"
+     ]
+    },
+    {
+     "element": "mgecri",
+     "statut": "t",
+     "note": "La chanson commence avec cette expression.",
+     "sources": [
+      "mg7",
+      "mgbel"
+     ]
+    }
+   ],
+   "sources": [
+    "mg7",
+    "mgwp"
+   ]
+  },
+  {
+   "id": "the-piper-at-the-gates-of-dawn",
+   "titre": "The Piper at the Gates of Dawn",
+   "album": "moonglow",
+   "no": 8,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "7:20",
+   "bref": "Le joueur de flûte",
+   "texte": "La créature s’est habituée à vivre derrière un masque, et elle a peur de se réveiller. Elle avance comme sur un fil, au-dessus du vide. Des esprits l’appellent vers une porte. Le joueur de flûte est tout près, à l’aube. Ronnie Atkins, Jørn Lande, Eric Martin, Bob Catley et Geoff Tate chantent avec Tobias Sammet.",
+   "video": "iCzd4uCrURo",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "mgdieu",
+     "statut": "g",
+     "note": "Tobias Sammet le dit : le titre parle de ce livre, pas de l’album de Pink Floyd qui porte le même nom. Pan est aussi nommé dans la chanson.",
+     "sources": [
+      "mgmh",
+      "mg8",
+      "mgpan"
+     ]
+    },
+    {
+     "element": "mgvent",
+     "statut": "g",
+     "note": "La phrase du titre est celle d’un chapitre de ce roman. Tobias Sammet suppose que son auteur a été influencé par Le Grand Dieu Pan.",
+     "sources": [
+      "mgmh",
+      "mgwin"
+     ]
+    },
+    {
+     "element": "mgfoll",
+     "statut": "n",
+     "note": "Les esprits qui appellent la créature se comparent à un feu follet.",
+     "sources": [
+      "mg8",
+      "mgfeu"
+     ]
+    }
+   ],
+   "sources": [
+    "mg8",
+    "mgmh",
+    "mgwp"
+   ]
+  },
+  {
+   "id": "lavender",
+   "titre": "Lavender",
+   "album": "moonglow",
+   "no": 9,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "4:30",
+   "bref": "L’odeur des souvenirs",
+   "texte": "Une odeur de lavande réveille des souvenirs. La créature est ici un enfant à part. Ses proches évitaient de lui dire qu’il était différent, puis il est parti dans le monde sans être prêt. À la fin, celui qui raconte regrette de ne pas avoir parlé avant que l’autre s’en aille. Bob Catley chante avec Tobias Sammet.",
+   "video": "NY0iwcXhC8k",
+   "video_type": "fan",
+   "liens": [
+    {
+     "element": "mgfran",
+     "statut": "a",
+     "note": "Tobias Sammet cite Mary Shelley, l’autrice de Frankenstein, parmi les écrivains qui ont inspiré l’album. Il n’a pas relié ce roman à cette chanson précise, mais on y retrouve un être à part, comparé à un monstre.",
+     "sources": [
+      "mgmn",
+      "mg9",
+      "mgfra"
+     ]
+    }
+   ],
+   "sources": [
+    "mg9",
+    "mgwp"
+   ]
+  },
+  {
+   "id": "requiem-for-a-dream",
+   "titre": "Requiem for a Dream",
+   "album": "moonglow",
+   "no": 10,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "6:08",
+   "bref": "Dire adieu à un rêve",
+   "texte": "La créature regarde un reflet et ne sait plus si c’est elle ou le monde qui a changé. Ses grands espoirs ont pâli, et l’avenir n’est plus ce qu’il était. Il lui reste à accepter d’être seule et à faire le deuil de son rêve. Michael Kiske chante avec Tobias Sammet.",
+   "video": "2_pxW4kucBc",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "mgrequ",
+     "statut": "t",
+     "ok": "Même titre",
+     "note": "La chanson a le même titre et parle aussi d’un rêve perdu. Tobias Sammet n’a pas dit s’il pensait au roman ou au film.",
+     "sources": [
+      "mg10",
+      "mgreq"
+     ]
+    }
+   ],
+   "sources": [
+    "mg10",
+    "mgwp"
+   ]
+  },
+  {
+   "id": "maniac",
+   "titre": "Maniac",
+   "album": "moonglow",
+   "no": 11,
+   "paroles": "Paroles : Dennis Matkosky et Michael Sembello",
+   "duree": "4:31",
+   "bref": "Danser pour être en paix",
+   "texte": "Une reprise d’un tube de 1983. Une fille d’une ville d’usines danse jusqu’à l’épuisement, comme une folle. Tobias Sammet y a vu un lien avec son histoire : comme la créature, elle est à part, et elle n’est en paix que lorsqu’elle danse. Eric Martin chante avec lui.",
+   "video": "rxCtD4Dc-yY",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "mgflas",
+     "statut": "n",
+     "ok": "Reprise d’une chanson du film",
+     "note": "La version d’origine, chantée par Michael Sembello, fait partie de la musique de ce film.",
+     "sources": [
+      "mgman",
+      "mgfla"
+     ]
+    }
+   ],
+   "sources": [
+    "mg11",
+    "mgmr",
+    "mgmh",
+    "mgwp"
+   ]
+  },
+  {
+   "id": "heart",
+   "titre": "Heart",
+   "album": "moonglow",
+   "no": 12,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "3:45",
+   "bref": "Sous la pression",
+   "texte": "Une chanson en plus, sur l’édition limitée. Comme la créature, quelqu’un vit dans un rôle choisi par les autres. Il court après la gloire et il a peur d’écouter son cœur. La mélodie est joyeuse, mais Tobias Sammet dit que les paroles parlent de la pression et de ce que les gens attendent de nous. Il chante seul.",
+   "video": "4zV6mKEEj9U",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "mg12",
+    "mgrm",
+    "mgwp"
+   ]
+  },
   {
    "id": "mystery-of-a-blood-red-rose",
    "titre": "Mystery of a Blood Red Rose",
@@ -5950,6 +6559,34 @@ const DATA={
     "bv10",
     "bvgr",
     "bvhi",
+    "bvwp"
+   ]
+  },
+  {
+   "id": "the-cross-and-you",
+   "titre": "The Cross and You",
+   "album": "mysteryoftime",
+   "no": 11,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "4:14",
+   "bref": "Seul avec sa croix",
+   "texte": "Une chanson en plus, écrite exprès pour l’édition limitée. Quelqu’un avance trop vite sur une route sombre, et il fait taire la voix qui le prévient. Il doit traverser l’enfer, jusqu’à se retrouver seul avec sa croix. Tobias Sammet chante seul.",
+   "video": "wYnhkPIGBGM",
+   "video_type": "fan",
+   "liens": [
+    {
+     "element": "bvneff",
+     "statut": "n",
+     "note": "Il dit qu’il paie ses dettes à bord de ce bateau.",
+     "sources": [
+      "bvcro",
+      "bvnef"
+     ]
+    }
+   ],
+   "sources": [
+    "bvcro",
+    "bvrm",
     "bvwp"
    ]
   },
@@ -18377,6 +19014,246 @@ const DATA={
    "court": "Wikipédia",
    "titre": "Ange déchu, Wikipédia",
    "url": "https://fr.wikipedia.org/wiki/Ange_d%C3%A9chu",
+   "album": ""
+  },
+  "mgwp": {
+   "court": "Wikipédia (en)",
+   "titre": "Moonglow : chanteurs, histoire et durées, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Moonglow_(Avantasia_album)",
+   "album": "moonglow"
+  },
+  "mgtu": {
+   "court": "Tuonela Magazine (2019)",
+   "titre": "Entretien avec Tobias Sammet (Tuonela Magazine, 2019, en anglais)",
+   "url": "https://tuonelamagazine.com/interview-with-avantasia-im-blessed-to-work-with-the-best/",
+   "album": "moonglow"
+  },
+  "mgmh": {
+   "court": "Metal Hammer (2019)",
+   "titre": "Entretien avec Tobias Sammet (Metal Hammer, 2019, en allemand)",
+   "url": "https://www.metal-hammer.de/avantasia-kuenstler-zeigt-seele-1158381/",
+   "album": "moonglow"
+  },
+  "mgmr": {
+   "court": "Metal-Rules (2018)",
+   "titre": "Entretien avec Tobias Sammet (Metal-Rules, 2018, en anglais)",
+   "url": "https://www.metal-rules.com/2018/12/11/avantasia-tobias-sammet-discusses-new-album-moonglow/",
+   "album": "moonglow"
+  },
+  "mgmn": {
+   "court": "Metal Nation (2019)",
+   "titre": "Entretien avec Tobias Sammet (Metal Nation, 2019, en anglais)",
+   "url": "https://metalnation.com/amp/avantasia-interview-celebrating-the-abnormal-with-tobias-sammet/",
+   "album": "moonglow"
+  },
+  "mgal": {
+   "court": "Lords of Metal (2019)",
+   "titre": "Entretien avec Tobias Sammet (Lords of Metal, 2019, en anglais)",
+   "url": "https://arrowlordsofmetal.nl/interview-avantasia/",
+   "album": "moonglow"
+  },
+  "mghw": {
+   "court": "Hardwired (2019)",
+   "titre": "Entretien avec Tobias Sammet (Hardwired Magazine, 2019, en anglais)",
+   "url": "https://www.hardwiredmagazine.com/tobias-sammet-avantasia-interview-2019/?lang=en",
+   "album": "moonglow"
+  },
+  "mgrm": {
+   "court": "Radio Metal (2019)",
+   "titre": "Entretien avec Tobias Sammet (Radio Metal, 2019)",
+   "url": "https://www.radiometal.com/article/avantasia-tobias-sammet-reprend-controle,322165",
+   "album": "moonglow"
+  },
+  "mgms": {
+   "court": "Metal Shock Finland (2019)",
+   "titre": "Tobias Sammet parle de la chanson Moonglow (Metal Shock Finland, 2019, en anglais)",
+   "url": "https://metalshockfinland.com/2019/02/12/avantasia-reveal-third-interview-trailer-about-moonglow/",
+   "album": "moonglow"
+  },
+  "mg1": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Ghost in the Moon (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-ghost-in-the-moon-196358",
+   "album": "moonglow"
+  },
+  "mg2": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Book of Shallows (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-book-of-shallows-196359",
+   "album": "moonglow"
+  },
+  "mg3": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Moonglow (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-moonglow-192711",
+   "album": "moonglow"
+  },
+  "mg4": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de The Raven Child (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-the-raven-child-194590",
+   "album": "moonglow"
+  },
+  "mg5": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Starlight (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-starlight-196360",
+   "album": "moonglow"
+  },
+  "mg6": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Invincible (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-invincible-196361",
+   "album": "moonglow"
+  },
+  "mg7": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Alchemy (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-alchemy-196362",
+   "album": "moonglow"
+  },
+  "mg8": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de The Piper at the Gates of Dawn (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-the-piper-at-the-gates-of-dawn-196363",
+   "album": "moonglow"
+  },
+  "mg9": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Lavender (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-lavender-196364",
+   "album": "moonglow"
+  },
+  "mg10": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Requiem for a Dream (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-requiem-for-a-dream-196365",
+   "album": "moonglow"
+  },
+  "mg11": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Maniac (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-maniac-%28michael-sembello-cover%29-194755",
+   "album": "moonglow"
+  },
+  "mg12": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Heart (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-heart-%28bonus-track%29-192712",
+   "album": "moonglow"
+  },
+  "bvcro": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de The Cross and You (Paroles.cc)",
+   "url": "https://www.paroles.cc/chanson,the-cross-and-you,253359",
+   "album": "mysteryoftime"
+  },
+  "bvrm": {
+   "court": "Radio Metal (2013)",
+   "titre": "Entretien avec Tobias Sammet (Radio Metal, 2013, en anglais)",
+   "url": "https://www.radiometal.com/article/tobias-sammet-explains-the-avantasia-mystery,98549",
+   "album": "mysteryoftime"
+  },
+  "bvnef": {
+   "court": "Wikipédia (en)",
+   "titre": "Ship of fools, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Ship_of_fools",
+   "album": ""
+  },
+  "mgrub": {
+   "court": "Wikipédia",
+   "titre": "Rubicon, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Rubicon",
+   "album": ""
+  },
+  "mgtro": {
+   "court": "Wikipédia",
+   "titre": "Cheval de Troie, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Cheval_de_Troie",
+   "album": ""
+  },
+  "mgbur": {
+   "court": "Wikipédia",
+   "titre": "Tim Burton, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Tim_Burton",
+   "album": ""
+  },
+  "mgmor": {
+   "court": "Wikipédia",
+   "titre": "Morphée, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Morph%C3%A9e",
+   "album": ""
+  },
+  "mggri": {
+   "court": "Wikipédia",
+   "titre": "John Atkinson Grimshaw, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/John_Atkinson_Grimshaw",
+   "album": ""
+  },
+  "mgold": {
+   "court": "Wikipédia",
+   "titre": "Mike Oldfield, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Mike_Oldfield",
+   "album": ""
+  },
+  "mgmon": {
+   "court": "Wikipédia",
+   "titre": "Château de Montségur, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Monts%C3%A9gur",
+   "album": ""
+  },
+  "mgalc": {
+   "court": "Wikipédia",
+   "titre": "Alchimie, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Alchimie",
+   "album": ""
+  },
+  "mgbel": {
+   "court": "Wikipédia (en)",
+   "titre": "Belshazzar’s feast, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Belshazzar%27s_feast",
+   "album": ""
+  },
+  "mgpan": {
+   "court": "Wikipédia (en)",
+   "titre": "The Great God Pan, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/The_Great_God_Pan",
+   "album": ""
+  },
+  "mgwin": {
+   "court": "Wikipédia (en)",
+   "titre": "The Wind in the Willows, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/The_Wind_in_the_Willows",
+   "album": ""
+  },
+  "mgfeu": {
+   "court": "Wikipédia",
+   "titre": "Feu follet, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Feu_follet",
+   "album": ""
+  },
+  "mgfra": {
+   "court": "Wikipédia",
+   "titre": "Frankenstein, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Frankenstein_ou_le_Prom%C3%A9th%C3%A9e_moderne",
+   "album": ""
+  },
+  "mgreq": {
+   "court": "Wikipédia",
+   "titre": "Requiem for a Dream, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Requiem_for_a_Dream",
+   "album": ""
+  },
+  "mgfla": {
+   "court": "Wikipédia",
+   "titre": "Flashdance, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Flashdance",
+   "album": ""
+  },
+  "mgman": {
+   "court": "Wikipédia (en)",
+   "titre": "Maniac (Michael Sembello song), Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Maniac_(Michael_Sembello_song)",
    "album": ""
   }
  },

@@ -344,6 +344,70 @@ const IMAGES={
   "lic": "domaine public",
   "licurl": ""
  },
+ "rubicon": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Gustave_Boulanger%2C_Jules-C%C3%A9sar_arriv%C3%A9_au_Rubicon%2C_1854%2C_Mus%C3%A9e_Picardie.jpg/960px-Gustave_Boulanger%2C_Jules-C%C3%A9sar_arriv%C3%A9_au_Rubicon%2C_1854%2C_Mus%C3%A9e_Picardie.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gustave_Boulanger,_Jules-César_arrivé_au_Rubicon,_1854,_Musée_Picardie.jpg",
+  "leg": "Jules César arrive au Rubicon, tableau de 1854",
+  "par": "Gustave Boulanger",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "chevaltroie": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/The_Procession_of_the_Trojan_Horse_in_Troy_by_Giovanni_Domenico_Tiepolo_(cropped).jpg/960px-The_Procession_of_the_Trojan_Horse_in_Troy_by_Giovanni_Domenico_Tiepolo_(cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Procession_of_the_Trojan_Horse_in_Troy_by_Giovanni_Domenico_Tiepolo_(cropped).jpg",
+  "leg": "Les Troyens tirent le cheval dans leur ville, tableau du 18e siècle",
+  "par": "Giovanni Domenico Tiepolo",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "morphee": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Waterhouse-sleep_and_his_half-brother_death-1874.jpg/960px-Waterhouse-sleep_and_his_half-brother_death-1874.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Waterhouse-sleep_and_his_half-brother_death-1874.jpg",
+  "leg": "Le Sommeil, père de Morphée, à côté de la Mort, tableau de 1874",
+  "par": "John William Waterhouse",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "grimshaw": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/John_Atkinson_Grimshaw_-_A_Wet_Moon%2C_Putney_Road_(1886).jpg/960px-John_Atkinson_Grimshaw_-_A_Wet_Moon%2C_Putney_Road_(1886).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_-_A_Wet_Moon,_Putney_Road_(1886).jpg",
+  "leg": "Une rue de Londres au clair de lune, tableau de 1886",
+  "par": "John Atkinson Grimshaw",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "montsegur": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Ch%C3%A2teau_de_Monts%C3%A9gur_depuis_le_Taulat.jpg/960px-Ch%C3%A2teau_de_Monts%C3%A9gur_depuis_le_Taulat.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Château_de_Montségur_depuis_le_Taulat.jpg",
+  "leg": "Les ruines du château, en haut de leur montagne",
+  "par": "Lucas Destrem",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "ecrituremur": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Rembrandt-Belsazar.jpg/960px-Rembrandt-Belsazar.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rembrandt-Belsazar.jpg",
+  "leg": "Le roi découvre les mots sur le mur, tableau du 17e siècle",
+  "par": "Rembrandt",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "granddieupan": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/The_Great_God_Pan_Title_Page.jpg/960px-The_Great_God_Pan_Title_Page.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Great_God_Pan_Title_Page.jpg",
+  "leg": "La page de titre du livre, 1894",
+  "par": "Aubrey Beardsley",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "ventsaules": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Wind_in_the_Willows_-_Front_cover.jpg/960px-Wind_in_the_Willows_-_Front_cover.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wind_in_the_Willows_-_Front_cover.jpg",
+  "leg": "La couverture d’une ancienne édition du roman",
+  "par": "Paul Bransom",
+  "lic": "domaine public",
+  "licurl": ""
+ },
  "malleus": {
   "src": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Malleus_maleficarum,_K%C3%B6ln_1520,_Titelseite.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Malleus_maleficarum,_Köln_1520,_Titelseite.jpg",
@@ -1459,6 +1523,11 @@ const IMAGES={
 };
 // Vidéo officielle de l’album et image de la référence principale
 const YT={
+ "moonglow": [
+  "Mk0FTHqmO9o",
+  "grimshaw",
+  "Le clip officiel de Moonglow."
+ ],
  "ghostlights": [
   "4w_58CQWHFQ",
   "feuxfollets",
