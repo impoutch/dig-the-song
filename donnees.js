@@ -3828,253 +3828,102 @@ const DATA={
    "titre": "Aurora consurgens",
    "genre": "Textes sacrés",
    "info": "Traité d’alchimie · 15e siècle",
-   "texte": "Un livre en latin, plein d’images étranges. Son titre veut dire « l’aube qui se lève ».",
+   "texte": "Un livre d’alchimie en latin, du 15e siècle. L’alchimie est l’ancêtre de la chimie, et elle rêvait de fabriquer de l’or. Dans ses peintures étranges, l’or est un soleil et l’argent une lune.",
    "sources": [
     "aur1",
     "aur2"
    ],
-   "sections": [
-    {
-     "t": "De quoi parle-t-il ?",
-     "x": "D’alchimie, l’ancêtre de la chimie, qui rêvait de fabriquer de l’or. Dans ses peintures (environ 37), les produits sont des personnages et des animaux : l’or est un soleil, l’argent une lune, le mercure un serpent."
-    },
-    {
-     "t": "Qui l’a écrit ?",
-     "x": "On ne sait pas. On l’a longtemps attribué à Thomas d’Aquin, un grand penseur de l’Église, mais beaucoup de spécialistes en doutent."
-    },
-    {
-     "t": "Comment on l’a retrouvé",
-     "x": "Au 20e siècle, le psychiatre Carl Jung en redécouvre un manuscrit et le fait connaître. Sa collaboratrice Marie-Louise von Franz le traduit et l’explique."
-    }
-   ],
-   "mots": [
-    [
-     "L’alchimie",
-     "L’ancêtre de la chimie, mélangée de magie et de croyances.",
-     "https://fr.wikipedia.org/wiki/Alchimie"
-    ],
-    [
-     "Thomas d’Aquin",
-     "Un religieux et philosophe du 13e siècle.",
-     "https://fr.wikipedia.org/wiki/Thomas_d%27Aquin"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Aurora consurgens, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Aurora_consurgens",
-     "note": "En français"
-    }
+   "mini": "Un livre d’alchimie en latin, du 15e siècle. L’alchimie est l’ancêtre de la chimie, et elle rêvait de fabriquer de l’or. Dans ses peintures étranges, l’or est un soleil et l’argent une lune.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Aurora_consurgens"
    ]
   },
   "jung": {
    "titre": "Carl Jung",
    "genre": "Personnes",
    "info": "Psychiatre suisse · 1875-1961",
-   "texte": "Un médecin qui cherchait dans les rêves ce que l’esprit nous cache.",
+   "texte": "Un psychiatre suisse (1875-1961) qui cherchait dans les rêves ce que l’esprit nous cache. C’est lui qui a fait redécouvrir le livre Aurora consurgens.",
    "sources": [
     "jun1",
     "aur1"
    ],
-   "sections": [
-    {
-     "t": "Ses idées",
-     "x": "Il a d’abord travaillé avec Sigmund Freud, puis ils se sont fâchés. Pour Jung, nous avons tous au fond de nous les mêmes grandes images, comme le héros ou la mère. On les retrouve dans les rêves, les mythes et les religions."
-    },
-    {
-     "t": "Et l’alchimie ?",
-     "x": "Il pensait que les dessins des alchimistes racontaient, sans le savoir, ce qui se passe dans l’esprit humain. C’est pour ça que le livre Aurora consurgens l’intéressait."
-    }
-   ],
-   "mots": [
-    [
-     "L’inconscient",
-     "La partie de notre esprit dont on ne se rend pas compte.",
-     "https://fr.wikipedia.org/wiki/Inconscient"
-    ],
-    [
-     "Sigmund Freud",
-     "Le médecin autrichien qui a inventé la psychanalyse.",
-     "https://fr.wikipedia.org/wiki/Sigmund_Freud"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Carl Gustav Jung, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Carl_Gustav_Jung",
-     "note": "En français"
-    }
+   "mini": "Un psychiatre suisse (1875-1961) qui cherchait dans les rêves ce que l’esprit nous cache. C’est lui qui a fait redécouvrir le livre Aurora consurgens.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Carl_Gustav_Jung"
    ]
   },
   "troublesmentaux": {
    "titre": "Les troubles psychiques",
    "genre": "Sciences",
    "info": "Près d’une personne sur sept dans le monde",
-   "texte": "Des maladies qui touchent les pensées, les émotions ou le comportement. Elles se soignent.",
+   "texte": "Des maladies qui touchent les pensées, les émotions ou le comportement. Près d’une personne sur sept dans le monde en a une, et elles se soignent.",
    "sources": [
     "oms1"
    ],
-   "sections": [
-    {
-     "t": "Quelques exemples",
-     "x": "La dépression : une tristesse ou un vide qui dure et empêche de vivre. Le trouble bipolaire : l’humeur monte très haut, puis descend très bas. La schizophrénie : on peut entendre des voix ou croire des choses qui n’existent pas."
-    },
-    {
-     "t": "Ça se soigne ?",
-     "x": "Oui. Des thérapies, des médicaments et l’aide des proches améliorent la vie des malades. Mais beaucoup de gens n’ont pas accès à ces soins, ou n’osent pas en parler."
-    },
-    {
-     "t": "Si ça te parle",
-     "x": "Si tu vas mal ou si tu as des idées noires, parles-en à quelqu’un de confiance ou à un médecin. Tu peux aussi appeler le 3114 en France ou le 9-8-8 au Canada, jour et nuit."
-    }
-   ],
-   "mots": [
-    [
-     "Un psychiatre",
-     "Un médecin qui soigne les maladies de l’esprit.",
-     "https://fr.wikipedia.org/wiki/Psychiatre"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Les troubles mentaux (OMS)",
-     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/mental-disorders",
-     "note": "En français"
-    }
+   "mini": "Des maladies qui touchent les pensées, les émotions ou le comportement. Près d’une personne sur sept dans le monde en a une, et elles se soignent.",
+   "lire": [
+    "sur le site de l’OMS",
+    "https://www.who.int/fr/news-room/fact-sheets/detail/mental-disorders"
    ]
   },
   "berimbau": {
    "titre": "Le berimbau",
    "genre": "Musique",
    "info": "Instrument du Brésil, venu d’Afrique",
-   "texte": "Un arc avec une seule corde, qui mène la danse de la capoeira.",
+   "texte": "Un arc avec une seule corde, qu’on frappe avec une baguette. Il donne le rythme de la capoeira, un art martial brésilien qui ressemble à une danse.",
    "sources": [
     "ber1"
    ],
-   "sections": [
-    {
-     "t": "Comment ça marche ?",
-     "x": "On frappe la corde en métal avec une baguette. Une calebasse, un gros fruit vidé et séché, fait résonner le son contre le ventre. En appuyant une pièce sur la corde, on change la note."
-    },
-    {
-     "t": "La capoeira",
-     "x": "C’est un art martial brésilien qui ressemble à une danse, né chez les Africains réduits en esclavage au Brésil et leurs descendants. Le berimbau donne le rythme aux combattants."
-    }
-   ],
-   "mots": [
-    [
-     "La capoeira",
-     "Un art martial brésilien, mélange de combat, de danse et d’acrobaties.",
-     "https://fr.wikipedia.org/wiki/Capoeira"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Berimbau, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Berimbau",
-     "note": "En français"
-    }
+   "mini": "Un arc avec une seule corde, qu’on frappe avec une baguette. Il donne le rythme de la capoeira, un art martial brésilien qui ressemble à une danse.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Berimbau"
    ]
   },
   "marchandsable": {
    "titre": "Le marchand de sable",
    "genre": "Croyances",
    "info": "Folklore du nord de l’Europe",
-   "texte": "Le personnage qui endort les enfants en leur jetant du sable dans les yeux.",
+   "texte": "Dans les légendes du nord de l’Europe, il endort les enfants en leur jetant du sable dans les yeux.",
    "sources": [
     "mds1",
     "mds2"
    ],
-   "sections": [
-    {
-     "t": "La légende",
-     "x": "Il vient le soir. Son sable ferme les yeux des enfants et leur apporte des rêves. Le matin, on dit que les petites saletés au coin des yeux viennent de lui."
-    },
-    {
-     "t": "Gentil ou effrayant ?",
-     "x": "Dans un conte d’Andersen, un personnage qui lui ressemble raconte de belles histoires. Dans une nouvelle d’Hoffmann, L’Homme au sable, il est terrifiant."
-    }
-   ],
-   "mots": [
-    [
-     "Le folklore",
-     "Les histoires et les traditions que les gens se transmettent.",
-     "https://fr.wikipedia.org/wiki/Folklore"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Marchand de sable, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Marchand_de_sable",
-     "note": "En français"
-    }
+   "mini": "Dans les légendes du nord de l’Europe, il endort les enfants en leur jetant du sable dans les yeux.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Marchand_de_sable"
    ]
   },
   "marcospontes": {
    "titre": "Marcos Pontes",
    "genre": "Personnes",
    "info": "Astronaute brésilien · né en 1963",
-   "texte": "Le premier Brésilien à aller dans l’espace.",
+   "texte": "Le premier Brésilien à aller dans l’espace. Son voyage vers la Station spatiale internationale, en 2006, a duré environ dix jours.",
    "sources": [
     "pon1",
     "acmp"
    ],
-   "sections": [
-    {
-     "t": "Son voyage",
-     "x": "En mars 2006, une fusée russe l’emmène vers la Station spatiale internationale. Il y fait des expériences scientifiques et revient sur Terre après environ dix jours."
-    },
-    {
-     "t": "Ensuite",
-     "x": "Il est entré en politique. Il a été ministre des Sciences du Brésil de 2019 à 2022, puis a été élu sénateur."
-    }
-   ],
-   "mots": [
-    [
-     "La Station spatiale internationale",
-     "Un laboratoire qui tourne autour de la Terre, où vivent des astronautes.",
-     "https://fr.wikipedia.org/wiki/Station_spatiale_internationale"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "Marcos Pontes, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/Marcos_Pontes",
-     "note": "En français"
-    }
+   "mini": "Le premier Brésilien à aller dans l’espace. Son voyage vers la Station spatiale internationale, en 2006, a duré environ dix jours.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Marcos_Pontes"
    ]
   },
   "billebleue": {
    "titre": "La Bille bleue",
    "genre": "Sciences",
    "info": "Photo de la mission Apollo 17 · 1972",
-   "texte": "Une des photos les plus célèbres de la Terre vue de l’espace.",
+   "texte": "Une photo très célèbre de la Terre entière, prise en 1972 par les astronautes d’Apollo 17 en route vers la Lune. Vue de là, elle ressemble à une bille de verre.",
    "sources": [
     "bil1"
    ],
-   "sections": [
-    {
-     "t": "La photo",
-     "x": "En route vers la Lune, les astronautes d’Apollo 17 photographient la Terre en entier, éclairée par le Soleil. De là-haut, elle ressemble à une bille de verre. En anglais, on l’appelle « The Blue Marble »."
-    },
-    {
-     "t": "Ce qu’elle a changé",
-     "x": "Elle montre une planète seule dans le noir, et fragile. Elle est devenue un symbole pour ceux qui défendent l’environnement."
-    }
-   ],
-   "mots": [
-    [
-     "Apollo 17",
-     "La dernière mission à avoir posé des hommes sur la Lune, en 1972.",
-     "https://fr.wikipedia.org/wiki/Apollo_17"
-    ]
-   ],
-   "liens": [
-    {
-     "titre": "La Bille bleue, Wikipédia",
-     "url": "https://fr.wikipedia.org/wiki/La_Bille_bleue",
-     "note": "En français"
-    }
+   "mini": "Une photo très célèbre de la Terre entière, prise en 1972 par les astronautes d’Apollo 17 en route vers la Lune. Vue de là, elle ressemble à une bille de verre.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/La_Bille_bleue"
    ]
   }
  },
