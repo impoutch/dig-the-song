@@ -391,7 +391,7 @@ const DATA={
    "annee": 2001,
    "info": "Premier album studio",
    "couleur": "#b5872c",
-   "texte": "Mayence, en Allemagne, en 1602. Gabriel Laymann, un jeune religieux débutant, participe à la chasse aux sorcières. Puis il découvre qu’Anna, sa sœur par alliance, est accusée elle aussi. Il lit un livre interdit et finit en prison, où un druide, Lugaid, lui parle d’un autre monde : Avantasia. Chaque personnage a son chanteur : Tobias Sammet est Gabriel, Michael Kiske, ancien chanteur de Helloween, est Lugaid et Andre Matos est l’elfe Elderane. Sammet dit s’être servi de cette époque pour parler de la nôtre. L’histoire continue sur un deuxième album.",
+   "texte": "Mayence, en Allemagne, en 1602. Gabriel Laymann, un jeune religieux débutant, participe à la chasse aux sorcières. Puis il découvre qu’Anna, sa sœur par alliance, est accusée elle aussi. Il lit un livre interdit et finit en prison, où un druide, Lugaid, lui parle d’un autre monde : Avantasia. Chaque personnage a son chanteur : Tobias Sammet est Gabriel, Michael Kiske, la voix de Helloween à la fin des années 1980, est Lugaid et Andre Matos est l’elfe Elderane. Sammet dit s’être servi de cette époque pour parler de la nôtre. L’histoire continue sur un deuxième album.",
    "sources": [
     "avde",
     "avwp",
@@ -425,7 +425,7 @@ const DATA={
    "annee": 2010,
    "info": "Quatrième album studio",
    "couleur": "#3aa7b8",
-   "texte": "L’histoire d’Amagat, le vieux chaman qu’on voit sur les pochettes précédentes du groupe. Il est ici un jeune garçon de Sibérie. Arrivé à l’âge de devenir guerrier, il croit qu’il n’a pas sa place dans sa tribu et il s’enfuit. Il passe par dix étapes, une par chanson, jusqu’à l’illumination. Il revient alors chez lui comme guide spirituel. C’est la vision du groupe, pas un vieux récit de Sibérie.",
+   "texte": "L’histoire d’Amagat, le vieux chaman qu’on voit sur les pochettes précédentes du groupe. Il est ici un jeune garçon de Sibérie. Arrivé à l’âge de devenir guerrier, il croit qu’il n’a pas sa place dans sa tribu et il s’enfuit. Il passe par dix étapes, une par titre, jusqu’à l’illumination. Il revient alors chez lui comme guide spirituel. C’est la vision du groupe, pas un vieux récit de Sibérie.",
    "sources": [
     "orit",
     "orbl",
@@ -438,7 +438,7 @@ const DATA={
    "annee": 2007,
    "info": "Troisième album studio",
    "couleur": "#d9652b",
-   "texte": "Plusieurs chansons parlent du chamanisme. Le batteur, Ricardo Confessori, y tient : c’est pour ça qu’il a voulu garder le nom Shaman. La chanson Immortal, dit-il, affirme que notre volonté est immortelle : quand on met toute son énergie dans une pensée, elle résonne pour toujours dans l’univers.",
+   "texte": "Le premier album sans Andre Matos. Le nouveau chanteur s’appelle Thiago Bianchi. Plusieurs chansons parlent du chamanisme. Le batteur, Ricardo Confessori, y tient : c’est pour ça qu’il a voulu garder le nom Shaman. La chanson Immortal, dit-il, affirme que notre volonté est immortelle : quand on met toute son énergie dans une pensée, elle résonne pour toujours dans l’univers.",
    "sources": [
     "imit",
     "imdc"
@@ -1113,12 +1113,12 @@ const DATA={
    "titre": "« Bebê »",
    "genre": "Musique",
    "info": "Hermeto Pascoal · 1973",
-   "texte": "Un morceau instrumental de Hermeto Pascoal, sorti en 1973. Ce Brésilien très inventif jouait de presque tout, même avec des objets du quotidien.",
+   "texte": "Un instrumental de Hermeto Pascoal, sorti en 1973. Ce Brésilien très inventif jouait de presque tout, même avec des objets du quotidien.",
    "sources": [
     "hlhp",
     "hlhm"
    ],
-   "mini": "Un morceau instrumental de Hermeto Pascoal, sorti en 1973. Ce Brésilien très inventif jouait de presque tout, même avec des objets du quotidien.",
+   "mini": "Un instrumental de Hermeto Pascoal, sorti en 1973. Ce Brésilien très inventif jouait de presque tout, même avec des objets du quotidien.",
    "lire": [
     "sur Wikipédia",
     "https://fr.wikipedia.org/wiki/Hermeto_Pascoal"
@@ -1399,11 +1399,11 @@ const DATA={
    "titre": "Le Caprice nº 24",
    "genre": "Musique",
    "info": "Niccolò Paganini · début du 19e siècle",
-   "texte": "Un morceau pour violon seul de Niccolò Paganini, souvent cité parmi les plus difficiles. Un petit air simple y est transformé onze fois. Des guitaristes de métal l’ont repris.",
+   "texte": "Un morceau pour violon seul de Niccolò Paganini, souvent cité parmi les plus difficiles. Un petit air simple y est transformé onze fois. Des guitaristes de metal l’ont repris.",
    "sources": [
     "pag1"
    ],
-   "mini": "Un morceau pour violon seul de Niccolò Paganini, souvent cité parmi les plus difficiles. Un petit air simple y est transformé onze fois. Des guitaristes de métal l’ont repris.",
+   "mini": "Un morceau pour violon seul de Niccolò Paganini, souvent cité parmi les plus difficiles. Un petit air simple y est transformé onze fois. Des guitaristes de metal l’ont repris.",
    "lire": [
     "sur Wikipédia (en anglais)",
     "https://en.wikipedia.org/wiki/Caprice_No._24_(Paganini)"
@@ -1823,14 +1823,14 @@ const DATA={
    "titre": "Le départ d’Andre Matos",
    "genre": "Événements",
    "info": "Août 2000",
-   "texte": "En août 2000, le chanteur Andre Matos quitte Angra avec le bassiste et le batteur. Les deux guitaristes recrutent trois nouveaux musiciens, dont le chanteur Edu Falaschi, et sortent Rebirth, « renaissance » en anglais.",
+   "texte": "En août 2000, le chanteur Andre Matos quitte Angra avec le bassiste et le batteur. Tous les trois fondent ensuite le groupe Shaman. Les deux guitaristes recrutent trois nouveaux musiciens, dont le chanteur Edu Falaschi, et sortent Rebirth, « renaissance » en anglais.",
    "sources": [
     "mat1",
     "sha1",
     "rera",
     "rers"
    ],
-   "mini": "En août 2000, le chanteur Andre Matos quitte Angra avec le bassiste et le batteur. Les deux guitaristes recrutent trois nouveaux musiciens, dont le chanteur Edu Falaschi, et sortent Rebirth, « renaissance » en anglais.",
+   "mini": "En août 2000, le chanteur Andre Matos quitte Angra avec le bassiste et le batteur. Tous les trois fondent ensuite le groupe Shaman. Les deux guitaristes recrutent trois nouveaux musiciens, dont le chanteur Edu Falaschi, et sortent Rebirth, « renaissance » en anglais.",
    "lire": [
     "sur Wikipédia (en anglais)",
     "https://en.wikipedia.org/wiki/Andre_Matos"
@@ -2027,7 +2027,7 @@ const DATA={
    "mini": "Dans les légendes du nord de l’Europe, il endort les enfants en leur jetant du sable dans les yeux.",
    "lire": [
     "sur Wikipédia",
-    "https://fr.wikipedia.org/wiki/Marchand_de_sable"
+    "https://fr.wikipedia.org/wiki/Marchand_de_sable_(folklore)"
    ]
   },
   "marcospontes": {
@@ -2591,23 +2591,23 @@ const DATA={
    "titre": "« Rescue » d’Andre Matos",
    "genre": "Musique",
    "info": "2007",
-   "mini": "Une chanson de Time to Be Free, le premier album qu’Andre Matos sort sous son propre nom, après la séparation du groupe. Il l’a composée avec les frères Hugo et Luis Mariutti.",
+   "mini": "Une chanson de Time to Be Free, le premier album qu’Andre Matos sort sous son propre nom, après avoir quitté Shaman. Il l’a composée avec les frères Hugo et Luis Mariutti.",
    "lire": [
     "sur Wikipédia (en anglais)",
     "https://en.wikipedia.org/wiki/Time_to_Be_Free"
    ],
-   "texte": "Une chanson de Time to Be Free, le premier album qu’Andre Matos sort sous son propre nom, après la séparation du groupe. Il l’a composée avec les frères Hugo et Luis Mariutti."
+   "texte": "Une chanson de Time to Be Free, le premier album qu’Andre Matos sort sous son propre nom, après avoir quitté Shaman. Il l’a composée avec les frères Hugo et Luis Mariutti."
   },
   "heureuxtoujours": {
    "titre": "« Ils vécurent heureux pour toujours »",
    "genre": "Langues",
    "info": "Formule de fin des contes",
-   "mini": "La phrase qui ferme beaucoup de contes de fées : les épreuves sont finies et le bonheur ne s’arrêtera plus. En anglais, on dit « happily ever after ». En portugais, la langue du groupe, on dit « viveram felizes para sempre ».",
+   "mini": "La phrase qui ferme beaucoup de contes de fées : les épreuves sont finies et le bonheur ne s’arrêtera plus. En anglais, on dit « happily ever after ». En portugais, la langue des musiciens, on dit « viveram felizes para sempre ».",
    "lire": [
     "sur Wikipédia (en anglais)",
     "https://en.wikipedia.org/wiki/Happy_ending"
    ],
-   "texte": "La phrase qui ferme beaucoup de contes de fées : les épreuves sont finies et le bonheur ne s’arrêtera plus. En anglais, on dit « happily ever after ». En portugais, la langue du groupe, on dit « viveram felizes para sempre »."
+   "texte": "La phrase qui ferme beaucoup de contes de fées : les épreuves sont finies et le bonheur ne s’arrêtera plus. En anglais, on dit « happily ever after ». En portugais, la langue des musiciens, on dit « viveram felizes para sempre »."
   },
   "shawadawa": {
    "titre": "Les Shawãdawa, le peuple de l’ara",
@@ -2935,7 +2935,7 @@ const DATA={
    "mini": "Dans la Bible, le pays que Dieu promet à Abraham et à ses descendants. Moïse guide son peuple jusqu’à ses portes. L’expression désigne aussi un endroit idéal, où tout ira enfin mieux.",
    "lire": [
     "sur Wikipédia",
-    "https://fr.wikipedia.org/wiki/Terre_promise"
+    "https://fr.wikipedia.org/wiki/Terre_promise_(religion)"
    ],
    "texte": "Dans la Bible, le pays que Dieu promet à Abraham et à ses descendants. Moïse guide son peuple jusqu’à ses portes. L’expression désigne aussi un endroit idéal, où tout ira enfin mieux."
   },
@@ -3540,7 +3540,7 @@ const DATA={
    "mini": "Pendant une éclipse totale, la Terre passe entre le Soleil et la Lune. La Lune devient alors rousse, parce que la lumière rouge du Soleil l’éclaire encore un peu en traversant l’air autour de la Terre.",
    "lire": [
     "sur Wikipédia",
-    "https://fr.wikipedia.org/wiki/Lune_de_sang"
+    "https://fr.wikipedia.org/wiki/Lune_cuivr%C3%A9e"
    ],
    "texte": "Pendant une éclipse totale, la Terre passe entre le Soleil et la Lune. La Lune devient alors rousse, parce que la lumière rouge du Soleil l’éclaire encore un peu en traversant l’air autour de la Terre."
   },
@@ -4244,7 +4244,7 @@ const DATA={
    "mini": "Le plus vieux quartier de la ville, fondé par les Français au 18e siècle. Il est connu pour ses balcons en fer, ses cours cachées et ses bars. Beaucoup de rues ont gardé un nom français.",
    "lire": [
     "sur Wikipédia",
-    "https://fr.wikipedia.org/wiki/Vieux_carr%C3%A9_de_La_Nouvelle-Orl%C3%A9ans"
+    "https://fr.wikipedia.org/wiki/Vieux_Carr%C3%A9_fran%C3%A7ais"
    ],
    "texte": "Le plus vieux quartier de la ville, fondé par les Français au 18e siècle. Il est connu pour ses balcons en fer, ses cours cachées et ses bars. Beaucoup de rues ont gardé un nom français."
   },
@@ -8851,7 +8851,7 @@ const DATA={
    "paroles": "Musique : Tobias Sammet",
    "duree": "0:47",
    "bref": "Retour au début",
-   "texte": "Un très court morceau instrumental. Le clavier y rejoue l’air de guitare de Reach Out for the Light, une chanson du premier album. Cinq ans après The Metal Opera Part II, Avantasia est de retour.",
+   "texte": "Un très court instrumental. Le clavier y rejoue l’air de guitare de Reach Out for the Light, une chanson du premier album. Cinq ans après The Metal Opera Part II, Avantasia est de retour.",
    "video": "P-kV7i8WFqc",
    "video_type": "piste",
    "liens": [
@@ -9733,7 +9733,7 @@ const DATA={
    "paroles": "Paroles : Tobias Sammet",
    "duree": "5:00",
    "bref": "Des rêves tout faits",
-   "texte": "La créature est perdue dans le noir, et on lui propose un rêve tout fait. C’est un piège : des gens fabriquent des rêves faciles, les mêmes pour tout le monde, et transforment la vie en cirque. Quand tout s’écroule, pour eux, tout se passe comme prévu. Hansi Kürsch, Ronnie Atkins, Jørn Lande et Mille Petrozza chantent avec Tobias Sammet.",
+   "texte": "La créature est perdue dans le noir, et on lui propose un rêve tout fait. C’est un piège : des gens fabriquent des rêves faciles, les mêmes pour tout le monde, et transforment la vie en cirque. Quand tout s’écroule, pour eux, tout se passe comme prévu. Hansi Kürsch, du groupe Blind Guardian, Mille Petrozza, du groupe Kreator, Ronnie Atkins et Jørn Lande chantent avec Tobias Sammet.",
    "video": "JUhnoSKrPLM",
    "video_type": "piste",
    "liens": [
@@ -9944,7 +9944,7 @@ const DATA={
    "paroles": "Paroles : Tobias Sammet",
    "duree": "4:30",
    "bref": "L’odeur des souvenirs",
-   "texte": "Une odeur de lavande réveille des souvenirs. La créature est ici un enfant à part. Ses proches évitaient de lui dire qu’il était différent, puis il est parti dans le monde sans être prêt. À la fin, celui qui raconte regrette de ne pas avoir parlé avant que l’autre s’en aille. Bob Catley chante avec Tobias Sammet.",
+   "texte": "Une odeur de lavande réveille des souvenirs. La créature est ici un enfant à part. Les proches de cet enfant évitaient de lui dire qu’il était différent, puis il est parti dans le monde sans être prêt. À la fin, celui qui raconte regrette de ne pas avoir parlé avant que l’autre s’en aille. Bob Catley chante avec Tobias Sammet.",
    "video": "NY0iwcXhC8k",
    "video_type": "fan",
    "liens": [
@@ -10862,7 +10862,7 @@ const DATA={
     {
      "element": "buvenu",
      "statut": "n",
-     "note": "Elle le guide vers la porte de l’amour, mais c’est celle de derrière.",
+     "note": "Elle guide l’Épouvantail vers l’amour, mais par la porte de derrière.",
      "sources": [
       "bu2",
       "buven"
@@ -10919,7 +10919,7 @@ const DATA={
    "paroles": "Paroles : Tobias Sammet",
    "duree": "5:24",
    "bref": "Le fantôme du grenier",
-   "texte": "Un fantôme habite seul un grenier, et il est ravi d’avoir de la visite. Il a vendu son âme pour être riche pour toujours. Il invite son visiteur à le rejoindre : pour lui, la mort n’est qu’une impression. Jon Oliva, du groupe Savatage, le chante. C’est le Maître des jouets de l’album The Scarecrow, revenu sous une autre forme. L’Épouvantail semble suivre le même chemin.",
+   "texte": "Un fantôme habite seul un grenier, et il est ravi d’avoir de la visite. Il a vendu son âme pour être riche pour toujours. Il invite son visiteur à le rejoindre : pour lui, la mort n’est qu’une impression. Jon Oliva, du groupe Savatage, le chante. C’est le Maître des jouets, l’homme d’affaires chanté par Alice Cooper sur The Scarecrow, revenu sous une autre forme. L’Épouvantail semble suivre le même chemin.",
    "video": "EZCrr51EmOY",
    "video_type": "piste",
    "liens": [
@@ -11224,7 +11224,7 @@ const DATA={
     {
      "element": "btjust",
      "statut": "n",
-     "note": "Dans la chanson, elle reste en équilibre à côté de l’échafaud, et on nous dit de regarder ailleurs.",
+     "note": "Dans la chanson, elle reste en équilibre à côté de l’échafaud.",
      "sources": [
       "bt3",
       "btjus"
@@ -11271,7 +11271,7 @@ const DATA={
      "element": "btaced",
      "statut": "k",
      "ok": "D’après la description des personnages",
-     "note": "C’est le rôle d’Andre Matos dans l’histoire.",
+     "note": "C’est le rôle d’Andre Matos dans l’histoire : la voix qui pousse l’Épouvantail à ne plus prendre soin de lui.",
      "sources": [
       "btpe",
       "btace"
@@ -11460,7 +11460,7 @@ const DATA={
    "paroles": "Paroles : Tobias Sammet",
    "duree": "4:12",
    "bref": "Au bord du vide",
-   "texte": "Seul au bout de la route, l’Épouvantail n’avait pas prévu d’aller si loin. Il ne veut ni gloire ni pitié. Il se tient au bord du vide, avec l’alcool pour seule compagnie. Il regrette des mots qui n’ont jamais été dits. Le premier disque s’arrête là, et la suite est sur Angel of Babylon.",
+   "texte": "Seul au bout de la route, l’Épouvantail n’avait pas prévu d’aller si loin. Il ne veut ni gloire ni pitié. Il se tient au bord du vide, avec l’alcool pour seule compagnie. Il regrette des mots qui n’ont jamais été dits. L’album s’arrête là, et la suite est sur Angel of Babylon.",
    "video": "SmxVdmlasI8",
    "video_type": "piste",
    "liens": [],
@@ -11515,7 +11515,7 @@ const DATA={
      "element": "bsfaus",
      "statut": "a",
      "ok": "Comparaison faite par le parolier",
-     "note": "Méphistophélès est le démon de Faust. Des fans donnent ce nom au personnage chanté par Jørn Lande. Tobias Sammet, lui, dit qu’il y a un peu de Faust dans son histoire.",
+     "note": "Méphistophélès est le démon de Faust. C’est aussi le nom du personnage chanté par Jørn Lande, d’après la description des personnages publiée pour la suite de l’histoire. Tobias Sammet dit qu’il y a un peu de Faust dans son récit.",
      "sources": [
       "bsbb",
       "bsgr",
@@ -11858,7 +11858,7 @@ const DATA={
     {
      "element": "fcarma",
      "statut": "n",
-     "note": "La foule des croyants dit que cette bataille approche.",
+     "note": "C’est là que doit avoir lieu la dernière grande bataille entre le bien et le mal. La foule des croyants dit qu’elle approche.",
      "sources": [
       "aw1",
       "avapo"
@@ -12384,7 +12384,7 @@ const DATA={
    "paroles": "Paroles : Tobias Sammet",
    "duree": "5:29",
    "bref": "Le voyage à Rome",
-   "texte": "Falk von Kronberg et l’évêque de Mayence apportent à Rome le livre que Gabriel a lu. L’évêque parle de gloire et de salut, et veut combattre par le feu ceux que l’Église rejette. Le pape tient dans sa main les sept parties d’un sceau. D’après une prophétie, elles ouvrent un pays de lumière.",
+   "texte": "Falk von Kronberg, l’évêque de Mayence et frère Jakob apportent à Rome le livre que Gabriel a lu. L’évêque parle de gloire et de salut, et veut combattre par le feu ceux que l’Église rejette. Le pape tient dans sa main les sept parties d’un sceau. D’après une prophétie, elles ouvrent un pays de lumière.",
    "video": "0AR_0SwMWXk",
    "video_type": "piste",
    "liens": [
@@ -12392,7 +12392,7 @@ const DATA={
      "element": "avbick",
      "statut": "k",
      "ok": "Personnage de l’album",
-     "note": "Il chante dans cette chanson. Le vrai, un archevêque, dirigeait bien Mayence en 1602, l’année de l’histoire.",
+     "note": "Il chante dans cette chanson. C’est l’évêque de l’histoire. Le vrai était archevêque, et il dirigeait bien Mayence en 1602.",
      "sources": [
       "av7",
       "avbic"
@@ -12433,7 +12433,7 @@ const DATA={
    "paroles": "Musique : Tobias Sammet",
    "duree": "1:04",
    "bref": "Sous la ville",
-   "texte": "Un morceau instrumental. Dans l’histoire, le pape emmène ses visiteurs sous la ville de Rome. Ils trouvent une porte qui porte le même sceau que le livre lu par Gabriel. Elle s’ouvre sur un autre monde.",
+   "texte": "Un instrumental. Dans l’histoire, le pape emmène ses visiteurs sous la ville de Rome. Ils trouvent une porte qui porte le même sceau que le livre lu par Gabriel. Elle s’ouvre sur un autre monde.",
    "video": "yxTTcCCYHsA",
    "video_type": "piste",
    "liens": [
@@ -12517,7 +12517,7 @@ const DATA={
    "paroles": "Musique : Tobias Sammet",
    "duree": "1:39",
    "bref": "De l’autre côté",
-   "texte": "Un morceau instrumental. Gabriel ouvre les yeux à Avantasia, dans une nature éclatante. Son vrai corps est resté dans notre monde, et il en a un nouveau ici.",
+   "texte": "Un instrumental. Gabriel ouvre les yeux à Avantasia, dans une nature éclatante. Son vrai corps est resté dans notre monde, et il en a un nouveau ici.",
    "video": "rHtgZTOfM6c",
    "video_type": "piste",
    "liens": [],
@@ -12679,7 +12679,7 @@ const DATA={
    "paroles": "Paroles : Thiago Bianchi",
    "duree": "6:11",
    "bref": "Le jour du « pour toujours »",
-   "texte": "Quelqu’un est perdu dans les bois, la nuit. Il demande un signe aux étoiles, ou une personne qui viendrait le sauver. Une silhouette apparaît alors à l’aube et lui tend les mains : c’est un chaman. Ses cicatrices commencent à guérir et il se sent renaître. Le refrain imagine le jour où le « pour toujours » arrivera enfin. Selon Thiago Bianchi, le chanteur, ce jour est déjà là. C’est la première chanson inédite du groupe depuis son arrêt, en janvier 2023.",
+   "texte": "Quelqu’un est perdu dans les bois, la nuit. Il demande un signe aux étoiles, ou une personne qui viendrait le sauver. Une silhouette apparaît alors à l’aube et lui tend les mains : c’est un chaman. Ses cicatrices commencent à guérir et il se sent renaître. Le refrain imagine le jour où le « pour toujours » arrivera enfin. Thiago Bianchi, qui chantait déjà sur Immortal et Origins, est de retour au micro. Selon lui, ce jour est déjà là. C’est la première chanson inédite du groupe depuis son arrêt, en janvier 2023.",
    "video": "0xddGIPHENI",
    "video_type": "clip",
    "liens": [
@@ -12740,7 +12740,7 @@ const DATA={
    "paroles": "Musique : Shaman",
    "duree": "3:17",
    "bref": "L’hommage",
-   "texte": "Un morceau instrumental qui ouvre l’album. « Tribute » veut dire « hommage » en anglais.",
+   "texte": "Un instrumental qui ouvre l’album. « Tribute » veut dire « hommage » en anglais.",
    "video": "5xCSWwKlR_c",
    "video_type": "piste",
    "liens": [
@@ -13007,7 +13007,7 @@ const DATA={
    "paroles": "Musique : Shaman",
    "duree": "1:03",
    "bref": "L’adieu au violon",
-   "texte": "Un morceau instrumental d’une minute, porté par le violon. Il ferme l’album, juste avant la chanson bonus.",
+   "texte": "Un instrumental d’une minute, porté par le violon. Il ferme l’album, juste avant la chanson bonus.",
    "video": "2FAwyGyiFEQ",
    "video_type": "piste",
    "liens": [
@@ -13054,7 +13054,7 @@ const DATA={
    "paroles": "Musique : Fernando Quesada et Thiago Bianchi",
    "duree": "0:59",
    "bref": "La fuite",
-   "texte": "Un morceau instrumental qui ouvre l’histoire. Amagat, jeune garçon d’une tribu de Sibérie, atteint l’âge où l’on devient guerrier. Il croit ne pas avoir sa place et s’enfuit. Un critique y entend quelqu’un qui fuit, un cheval et des cris d’animaux.",
+   "texte": "Un instrumental qui ouvre l’histoire. Amagat, jeune garçon d’une tribu de Sibérie, atteint l’âge où l’on devient guerrier. Il croit ne pas avoir sa place et s’enfuit. Un critique y entend quelqu’un qui fuit, un cheval et des cris d’animaux.",
    "video": "eHVFjxr_leQ",
    "video_type": "piste",
    "liens": [
@@ -13368,7 +13368,7 @@ const DATA={
    "paroles": "Musique : Fabrizio Di Sarno",
    "duree": "2:59",
    "bref": "L’ouverture",
-   "texte": "Un morceau instrumental qui ouvre l’album. Il est composé par Fabrizio Di Sarno, qui joue tous les claviers du disque et dirige l’orchestre. Un critique espagnol y entend des airs arabes.",
+   "texte": "Un instrumental qui ouvre l’album. Il est composé par Fabrizio Di Sarno, qui joue tous les claviers du disque et dirige l’orchestre. Un critique espagnol y entend des airs arabes.",
    "video": "dVRZl4RCONA",
    "video_type": "fan",
    "liens": [],
@@ -13648,7 +13648,7 @@ const DATA={
    "paroles": "Paroles : Andre Matos",
    "duree": "4:40",
    "bref": "La chance d’être en vie",
-   "texte": "Les fleurs de l’été sont tombées tard, comme de la neige. Quelqu’un repense au passé et supplie la seule personne qui compte pour lui de rester et de le sauver. Au milieu, une femme parle. À la fin, il se dit qu’un jour tout le monde partira, et qu’être en vie est déjà une chance.",
+   "texte": "Les fleurs de l’été sont tombées tard, comme de la neige. Quelqu’un repense au passé et supplie la seule personne qui compte pour lui de rester et de le sauver. Au milieu de la chanson, on entend une femme parler. À la fin, il se dit qu’un jour tout le monde partira, et qu’être en vie est déjà une chance.",
    "video": "LwaWb6f_bgI",
    "video_type": "clip",
    "liens": [],
@@ -13860,7 +13860,7 @@ const DATA={
    "paroles": "Musique : Andre Matos",
    "duree": "3:17",
    "bref": "Une ouverture de théâtre",
-   "texte": "Un morceau instrumental. Andre Matos l’avait écrit des années plus tôt, comme ouverture d’une pièce de théâtre. Pour l’album, le producteur Miro l’a aidé à le réorchestrer et a eu l’idée du rythme tribal.",
+   "texte": "Un instrumental. Andre Matos l’avait écrit des années plus tôt, comme ouverture d’une pièce de théâtre. Pour l’album, le producteur Miro l’a aidé à le réorchestrer et a eu l’idée du rythme tribal.",
    "video": "KbXuNXcyJ3M",
    "video_type": "piste",
    "liens": [
@@ -14137,7 +14137,7 @@ const DATA={
    "paroles": "Paroles : Andre Matos",
    "duree": "4:09",
    "bref": "Ne pas se trahir",
-   "texte": "Certains jours, on voudrait tout quitter. Faire semblant d’être un autre, c’est se trahir soi-même. Un jour, on comprendra ses rêves et on partira libre, avec sa seule fierté. Matos chante avec l’Allemand Tobias Sammet, du projet Avantasia. Il voulait finir l’album sur une note plus légère.",
+   "texte": "Certains jours, on voudrait tout quitter. Faire semblant d’être un autre, c’est se trahir soi-même. Un jour, on comprendra ses rêves et on partira libre, avec sa seule fierté. Matos chante avec l’Allemand Tobias Sammet, du projet Avantasia. Matos voulait finir l’album sur une note plus légère.",
    "video": "DaGWCkNq2dM",
    "video_type": "piste",
    "liens": [],
@@ -14738,7 +14738,7 @@ const DATA={
    "paroles": "Instrumental",
    "duree": "5:14",
    "bref": "L’adieu",
-   "texte": "Un morceau instrumental aux airs de musique de film. Il reprend des mélodies de l’album, dont celle de Black Widow’s Web, et ferme l’album comme un au revoir.",
+   "texte": "Un instrumental aux airs de musique de film. Il reprend des mélodies de l’album, dont celle de Black Widow’s Web, et ferme l’album comme un au revoir.",
    "video": "ypQm_i3jEeI",
    "video_type": "piste",
    "liens": [
@@ -14944,7 +14944,7 @@ const DATA={
    "paroles": "Paroles : Maria Ilmoniemi",
    "duree": "4:03",
    "bref": "Le jardin des rêves",
-   "texte": "La nuit, des anges mènent Morten et sa femme dans un jardin caché, où la lumière de leurs regards ne s’éteint jamais. C’est Simone Simons, du groupe Epica, qui chante. Pour Bittencourt, elle joue l’ange ; pour Fabio Lione, la femme disparue. Bittencourt dit que ce jardin est le fond de notre esprit, là où naissent les idées.",
+   "texte": "La nuit, des anges mènent Morten et sa femme dans un jardin caché, où la lumière de leurs regards ne s’éteint jamais. C’est Simone Simons, du groupe Epica, qui chante. Pour Bittencourt, elle joue l’ange ; pour Fabio Lione, le chanteur d’Angra, la femme disparue. Bittencourt dit que ce jardin est le fond de notre esprit, là où naissent les idées.",
    "video": "OAcojr7WZ0o",
    "video_type": "piste",
    "liens": [],
@@ -15030,7 +15030,7 @@ const DATA={
     {
      "element": "sgsol",
      "statut": "n",
-     "note": "Dans la chanson, il cherche des réponses sous ce soleil. L’album a été enregistré en partie en Suède, mais plus au sud.",
+     "note": "Dans la chanson, il cherche des réponses sous ce soleil. L’album a été enregistré en partie en Suède, mais trop au sud pour qu’on y voie ce soleil.",
      "sources": [
       "sg11",
       "sgen",
@@ -15446,7 +15446,7 @@ const DATA={
    "paroles": "Paroles et musique : Tony Banks, Phil Collins et Mike Rutherford",
    "duree": "5:19",
    "bref": "Une obsession",
-   "texte": "Un jeune homme est obsédé par une femme plus âgée, qu’il appelle « Mama ». C’est une reprise de Genesis.",
+   "texte": "Un jeune homme est obsédé par une prostituée plus âgée, qu’il appelle « Mama ». C’est une reprise de Genesis.",
    "video": "-6NxFjkw274",
    "video_type": "piste",
    "liens": [
@@ -15464,7 +15464,7 @@ const DATA={
      "element": "hpniv",
      "statut": "s",
      "ok": "Raconté par Phil Collins",
-     "note": "Phil Collins, le chanteur de Genesis, a rapproché l’histoire de la chanson d’un passage de ce livre.",
+     "note": "Phil Collins, le chanteur de Genesis, a rapproché l’histoire de la chanson d’un passage de ce livre, où un très jeune homme s’attache à une prostituée plus âgée.",
      "sources": [
       "mam2",
       "mam1"
@@ -15826,7 +15826,7 @@ const DATA={
    "paroles": "Paroles : Rafael Bittencourt",
    "duree": "4:31",
    "bref": "Le début de l’histoire",
-   "texte": "C’est la dernière chanson du disque, mais le début de l’histoire. Après la tempête, un survivant découvre un pays dévasté. Une vision venue de la mer lui donne l’envie de tout reconstruire.",
+   "texte": "C’est la dernière chanson de l’édition normale, mais le début de l’histoire. Après la tempête, un survivant découvre un pays dévasté. Une vision venue de la mer lui donne l’envie de tout reconstruire.",
    "video": "ITsBxM3hvDY",
    "video_type": "piste",
    "liens": [
@@ -16245,7 +16245,7 @@ const DATA={
     {
      "element": "fcarma",
      "statut": "n",
-     "note": "Vers la fin de la chanson, le héros revient d’Armageddon.",
+     "note": "Vers la fin de la chanson, le héros revient d’Armageddon. Dans la Bible, c’est le lieu de la dernière grande bataille entre le bien et le mal.",
      "sources": [
       "fcpk",
       "arm1"
@@ -16273,7 +16273,7 @@ const DATA={
     {
      "element": "hlrenais",
      "statut": "n",
-     "note": "Le refrain dit que la Renaissance est finie. L’album Holy Land raconte justement ces grands voyages.",
+     "note": "Le refrain dit que la Renaissance est finie. C’était l’époque des grands voyages sur l’océan, que raconte justement l’album Holy Land.",
      "sources": [
       "hldb"
      ]
@@ -16506,7 +16506,7 @@ const DATA={
      "element": "acasa",
      "statut": "m",
      "ok": "Mélodie reprise, selon la critique",
-     "note": "L’introduction reprend l’air d’« Asa Branca », une chanson célèbre du Nordeste du Brésil. Angra y mêle la musique brésilienne et le métal.",
+     "note": "L’introduction reprend l’air d’« Asa Branca », une chanson célèbre du Nordeste du Brésil. Angra y mêle la musique brésilienne et le metal.",
      "sources": [
       "acwp",
       "accr",
@@ -16527,7 +16527,7 @@ const DATA={
    "paroles": "Paroles : Kate Bush",
    "duree": "4:38",
    "bref": "Le fantôme à la fenêtre",
-   "texte": "Le fantôme de Cathy revient dans la nuit. Elle a froid et supplie Heathcliff de lui ouvrir la fenêtre. Kiko Loureiro raconte que le groupe voulait en faire une version métal. Le producteur a proposé d’essayer aussi une version proche de l’originale, et c’est elle qui a été gardée.",
+   "texte": "Le fantôme de Cathy revient dans la nuit. Elle a froid et supplie Heathcliff de lui ouvrir la fenêtre. Kiko Loureiro raconte que le groupe voulait en faire une version metal. Le producteur a proposé d’essayer aussi une version proche de l’originale, et c’est elle qui a été gardée.",
    "video": "pN-pE31-7xk",
    "video_type": "piste",
    "liens": [
@@ -16588,7 +16588,7 @@ const DATA={
      "element": "achiv",
      "statut": "m",
      "ok": "Mélodie reprise, selon la critique",
-     "note": "On en entend un court passage dans la chanson.",
+     "note": "On entend dans la chanson un court passage de ce concerto de Vivaldi.",
      "sources": [
       "acro",
       "acwp",
@@ -17306,7 +17306,7 @@ const DATA={
    "paroles": "Paroles : Edu Falaschi",
    "duree": "4:52",
    "bref": "Prospero déchaîne l’orage",
-   "texte": "La colère de Prospero : il tient enfin son frère à sa merci et déchaîne l’orage.",
+   "texte": "Le magicien Prospero vit depuis des années sur une île perdue, à cause de la trahison de son frère. Un jour, le bateau de ce frère passe tout près. Prospero tient enfin sa vengeance : il déchaîne une terrible tempête.",
    "video": "vNLTNISe62Q",
    "commentaire": "https://angrafrancefrenchblog.blogspot.com/2010/08/edu-falaschi-tells-about-arising.html",
    "liens": [
@@ -17358,7 +17358,7 @@ const DATA={
    "paroles": "Paroles : Felipe Andreoli",
    "duree": "5:54",
    "bref": "Prospero et sa fille à la dérive",
-   "texte": "Un retour en arrière : Prospero et Miranda, abandonnés en mer dans une barque.",
+   "texte": "Un retour en arrière. Prospero vient d’être chassé de son duché, et il dérive en mer, la nuit, avec sa petite fille, Miranda. Dans la barque, il trouve des vivres et ses livres de magie. Il reprend espoir, et ils arrivent sur l’île.",
    "video": "Ood7fU0quzs",
    "commentaire": "https://angrafrancefrenchblog.blogspot.com/2010/08/felipe-andreoli-tells-about-awake-from.html",
    "liens": [
@@ -17466,7 +17466,7 @@ const DATA={
    "paroles": "Paroles : Rafael Bittencourt",
    "duree": "5:34",
    "bref": "La mer, entre colère et calme",
-   "texte": "Le morceau le moins littéral. L’eau y devient presque un personnage, tantôt furieuse, tantôt apaisée.",
+   "texte": "La chanson qui suit le moins l’histoire de la pièce. L’eau y devient presque un personnage, tantôt furieuse, tantôt calme. Pour le parolier, l’eau déchaînée porte la colère, et l’eau calme porte le pardon.",
    "video": "p0d358ConWA",
    "liens": [
     {
@@ -17541,7 +17541,7 @@ const DATA={
    "paroles": "Paroles : Felipe Andreoli",
    "duree": "5:30",
    "bref": "Caliban veut se venger",
-   "texte": "Caliban, réduit en esclavage par Prospero, lui en veut et complote contre lui, sans succès.",
+   "texte": "Caliban était chez lui sur l’île avant que Prospero en fasse son esclave. Il se sent vide et veut se venger. Avec deux ivrognes rescapés du naufrage, il prépare un complot contre son maître, mais le plan échoue.",
    "video": "2RO7meqGbe4",
    "commentaire": "https://angrafrancefrenchblog.blogspot.com/2010/08/felipe-andreoli-tells-about-hollow.html",
    "liens": [
@@ -17592,7 +17592,7 @@ const DATA={
    "paroles": "Paroles : Rafael Bittencourt",
    "duree": "5:15",
    "bref": "Caliban refuse d’être un monstre",
-   "texte": "Caliban prend la parole et demande à être vu autrement que comme un monstre.",
+   "texte": "Cette fois, c’est Caliban qui parle. Tout le monde le traite de monstre, et il voudrait que Miranda le voie autrement. Rafael Bittencourt a voulu le rendre plus humain que dans la pièce.",
    "video": "Jp6PymwZwWc",
    "commentaire": "https://angrafrancefrenchblog.blogspot.com/2010/08/rafael-bittencourt-tells-about-monster.html",
    "liens": [
@@ -17657,7 +17657,7 @@ const DATA={
    "paroles": "Paroles : Bittencourt et Loureiro",
    "duree": "6:12",
    "bref": "Prospero face à lui-même",
-   "texte": "Prospero face à lui-même, tiraillé entre la rage et la compassion.",
+   "texte": "Prospero tient ses ennemis à sa merci, mais il hésite. Une partie de lui veut punir son frère, qui l’a trahi. L’autre a pitié. Il doit choisir entre la vengeance et le pardon.",
    "video": "T7RdoW0xgl0",
    "commentaire": "https://angrafrancefrenchblog.blogspot.com/2010/08/kiko-loureiro-tells-about-weakness-of.html",
    "liens": [
@@ -17709,7 +17709,7 @@ const DATA={
    "paroles": "Paroles : Kiko Loureiro",
    "duree": "5:11",
    "bref": "Prospero pardonne et s’en va",
-   "texte": "L’adieu. Prospero pardonne, abandonne sa magie et quitte l’île.",
+   "texte": "La fin de l’histoire. Prospero a pardonné. Il renonce à sa magie et se prépare à quitter l’île pour commencer une nouvelle vie.",
    "video": "_EyijOv2bdE",
    "commentaire": "https://angrafrancefrenchblog.blogspot.com/2010/08/kiko-loureiro-tells-about-ashes.html",
    "liens": [
@@ -17867,7 +17867,7 @@ const DATA={
    "paroles": "Paroles : U2",
    "duree": "4:15",
    "bref": "Une main tendue",
-   "texte": "Une chanson très douce au milieu d’un album de combat. Steve Wickham y joue du violon.",
+   "texte": "Une chanson très douce au milieu d’un album de combat. Une voix rassurante tend la main à quelqu’un qui va mal et lui promet d’être toujours là. Selon Songfacts, elle s’adresse sans doute à Adam Clayton, le bassiste du groupe. Steve Wickham y joue du violon.",
    "video": "NV1dLOiyvvk",
    "video_type": "piste",
    "liens": [
@@ -17926,7 +17926,7 @@ const DATA={
    "paroles": "Paroles : U2",
    "duree": "3:47",
    "bref": "Des invitées de passage",
-   "texte": "Les Coconuts, les choristes de Kid Creole, étaient de passage à Dublin. U2 les a invitées en studio, avec le trompettiste du groupe.",
+   "texte": "Selon Songfacts, la chanson vient des quartiers de prostitution que le groupe a découverts en tournée, dans des villes comme Amsterdam. On y entend les Coconuts, les choristes de Kid Creole. Elles étaient de passage à Dublin, et U2 les a invitées en studio, avec le trompettiste du groupe.",
    "video": "k3s7HqsM0Zw",
    "video_type": "piste",
    "liens": [],
@@ -17942,7 +17942,7 @@ const DATA={
    "paroles": "Paroles : U2",
    "duree": "5:34",
    "bref": "Lâcher prise",
-   "texte": "Le titre veut dire « se rendre ». On y entend encore les Coconuts dans les chœurs.",
+   "texte": "Dans une grande ville pleine de lumières, une femme, Sadie, essaie d’être une bonne épouse et une bonne mère. Elle ne trouve plus de sens à cette vie, alors elle lâche tout et se retrouve à la rue. Le titre veut dire « se rendre ». On y entend encore les Coconuts dans les chœurs.",
    "video": "UyugbMf_Qls",
    "video_type": "piste",
    "liens": [],
@@ -18118,7 +18118,7 @@ const DATA={
    "paroles": "Paroles : John Lennon",
    "duree": "3:32",
    "bref": "Dix ans pour deux joints",
-   "texte": "Une chanson écrite pour une cause précise : faire sortir un homme de prison.",
+   "texte": "John Sinclair est condamné à dix ans de prison pour deux joints de cannabis. Lennon trouve cela injuste et écrit cette chanson pour le faire libérer. Il la chante dans un grand concert de soutien, en décembre 1971. Trois jours plus tard, Sinclair sort de prison.",
    "video": "Qx1og_HqyBk",
    "video_type": "piste",
    "liens": [
@@ -18264,7 +18264,7 @@ const DATA={
    "paroles": "Paroles : Smith, Dickinson et Harris",
    "duree": "4:34",
    "bref": "Un titre signé Shakespeare",
-   "texte": "Le reste des paroles n’a pas de rapport avec la pièce. Mais le titre vient tout droit d’une des tirades les plus connues du théâtre.",
+   "texte": "Un homme vit un amour dangereux, qu’il compare à une lame de rasoir. Il est prêt à tout risquer pour cette femme. Le refrain répète que le mal que font les hommes continue après eux. L’histoire n’a pas de rapport avec la pièce de Shakespeare, mais le titre en vient.",
    "video": "M6JpxDebokM",
    "video_type": "clip",
    "liens": [
@@ -18413,7 +18413,7 @@ const DATA={
    "paroles": "Instrumental",
    "duree": "4:55",
    "bref": "Trois lettres en morse",
-   "texte": "Un morceau instrumental composé par Geddy Lee et Neil Peart. Le groupe l’a pensé autour de l’aéroport, un lieu de départs, de retours et de retrouvailles.",
+   "texte": "Un instrumental composé par Geddy Lee et Neil Peart. Le groupe l’a pensé autour de l’aéroport, un lieu de départs, de retours et de retrouvailles.",
    "video": "ftVTWDrtrlc",
    "video_type": "video",
    "liens": [
@@ -18616,7 +18616,7 @@ const DATA={
    "paroles": "Paroles : Mark Knopfler",
    "duree": "4:48",
    "bref": "Une ballade au piano",
-   "texte": "Une chanson lente, portée par le piano.",
+   "texte": "Une chanson lente, portée par le piano. Un homme repense à une histoire d’amour qui s’est terminée. Il regrette d’avoir été dur, et il se demande pourquoi ils ne marchent plus main dans la main. Mark Knopfler dit que c’est une des rares chansons où il parle vraiment de lui.",
    "video": "7N1a9W5D_EI",
    "video_type": "piste",
    "liens": [],
@@ -18648,7 +18648,7 @@ const DATA={
    "paroles": "Paroles : Mark Knopfler",
    "duree": "4:09",
    "bref": "Un soir au cabaret",
-   "texte": "Le portrait ironique d’une troupe de cabaret gay, dans une boîte de nuit en Allemagne.",
+   "texte": "Le portrait ironique de trois artistes de cabaret gays, dans une boîte de nuit en Allemagne. Selon un spectateur, Mark Knopfler racontait en concert que c’était une histoire vraie : après un spectacle, le groupe cherchait à manger et est tombé sur leur numéro, dans la discothèque de l’hôtel.",
    "video": "eJqAwJCsKA0",
    "video_type": "piste",
    "liens": [],
@@ -18728,7 +18728,7 @@ const DATA={
   "w40": {
    "court": "Wikipédia",
    "titre": "40, Wikipédia (en anglais)",
-   "url": "https://en.wikipedia.org/wiki/40_(song)",
+   "url": "https://en.wikipedia.org/wiki/40_(U2_song)",
    "album": "war"
   },
   "jl": {
@@ -20624,7 +20624,7 @@ const DATA={
   "mds1": {
    "court": "Wikipédia",
    "titre": "Marchand de sable, Wikipédia",
-   "url": "https://fr.wikipedia.org/wiki/Marchand_de_sable",
+   "url": "https://fr.wikipedia.org/wiki/Marchand_de_sable_(folklore)",
    "album": ""
   },
   "pon1": {
@@ -20769,18 +20769,6 @@ const DATA={
    "court": "Wikipédia",
    "titre": "Synchronicité, Wikipédia",
    "url": "https://fr.wikipedia.org/wiki/Synchronicit%C3%A9",
-   "album": ""
-  },
-  "syn2": {
-   "court": "Wikipédia",
-   "titre": "L’album Synchronicity, Wikipédia",
-   "url": "https://fr.wikipedia.org/wiki/Synchronicity_(album)",
-   "album": ""
-  },
-  "nes1": {
-   "court": "Wikipédia",
-   "titre": "Monstre du loch Ness, Wikipédia",
-   "url": "https://fr.wikipedia.org/wiki/Monstre_du_Loch_Ness",
    "album": ""
   },
   "agn1": {
@@ -21549,12 +21537,6 @@ const DATA={
    "court": "Wikipédia",
    "titre": "Kichwa, Wikipédia",
    "url": "https://fr.wikipedia.org/wiki/Kichwa",
-   "album": ""
-  },
-  "imque": {
-   "court": "Wikipédia",
-   "titre": "Quechua, Wikipédia",
-   "url": "https://fr.wikipedia.org/wiki/Quechua",
    "album": ""
   },
   "imchm": {
@@ -22466,7 +22448,7 @@ const DATA={
   "bster": {
    "court": "Wikipédia",
    "titre": "Terre promise, Wikipédia",
-   "url": "https://fr.wikipedia.org/wiki/Terre_promise",
+   "url": "https://fr.wikipedia.org/wiki/Terre_promise_(religion)",
    "album": ""
   },
   "bsbab": {
@@ -22796,7 +22778,7 @@ const DATA={
   "buter": {
    "court": "Wikipédia",
    "titre": "Terre promise, Wikipédia",
-   "url": "https://fr.wikipedia.org/wiki/Terre_promise",
+   "url": "https://fr.wikipedia.org/wiki/Terre_promise_(religion)",
    "album": ""
   },
   "bujer": {
@@ -23594,7 +23576,7 @@ const DATA={
   "mflun": {
    "court": "Wikipédia",
    "titre": "Lune de sang, Wikipédia",
-   "url": "https://fr.wikipedia.org/wiki/Lune_de_sang",
+   "url": "https://fr.wikipedia.org/wiki/Lune_cuivr%C3%A9e",
    "album": ""
   },
   "mfglo": {
@@ -23660,7 +23642,7 @@ const DATA={
   "mfter": {
    "court": "Wikipédia",
    "titre": "Terre promise, Wikipédia",
-   "url": "https://fr.wikipedia.org/wiki/Terre_promise",
+   "url": "https://fr.wikipedia.org/wiki/Terre_promise_(religion)",
    "album": ""
   },
   "hdwp": {
@@ -24089,12 +24071,6 @@ const DATA={
    "url": "https://rpo.library.utoronto.ca/content/burial-sir-john-moore-corunna",
    "album": ""
   },
-  "baevb": {
-   "court": "Wikipédia",
-   "titre": "The Everly Brothers, Wikipédia",
-   "url": "https://fr.wikipedia.org/wiki/The_Everly_Brothers",
-   "album": ""
-  },
   "lgwp": {
    "court": "Wikipédia (en)",
    "titre": "Love over Gold : présentation de l’album, Wikipédia (en anglais)",
@@ -24287,12 +24263,6 @@ const DATA={
    "url": "https://en.wikipedia.org/wiki/You_and_Your_Friend",
    "album": ""
   },
-  "oeelv": {
-   "court": "Wikipédia",
-   "titre": "Elvis Presley, Wikipédia",
-   "url": "https://fr.wikipedia.org/wiki/Elvis_Presley",
-   "album": ""
-  },
   "oelef": {
    "court": "Wikipédia (en)",
    "titre": "Elvis has left the building, Wikipédia (en anglais)",
@@ -24362,7 +24332,7 @@ const DATA={
   "oevie": {
    "court": "Wikipédia",
    "titre": "Vieux Carré de La Nouvelle-Orléans, Wikipédia",
-   "url": "https://fr.wikipedia.org/wiki/Vieux_carr%C3%A9_de_La_Nouvelle-Orl%C3%A9ans",
+   "url": "https://fr.wikipedia.org/wiki/Vieux_Carr%C3%A9_fran%C3%A7ais",
    "album": ""
   },
   "dswp": {
@@ -24500,7 +24470,7 @@ const DATA={
   "dshug": {
    "court": "Wikipédia",
    "titre": "Ted Hughes, Wikipédia",
-   "url": "https://fr.wikipedia.org/wiki/Ted_Hughes",
+   "url": "https://fr.wikipedia.org/wiki/Ted_Hughes_(po%C3%A8te)",
    "album": ""
   },
   "cqwp": {
