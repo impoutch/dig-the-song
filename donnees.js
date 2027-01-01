@@ -133,6 +133,19 @@ const DATA={
   }
  },
  "albums": {
+  "origins": {
+   "titre": "Origins",
+   "artiste": "shaman",
+   "annee": 2010,
+   "info": "Quatrième album studio",
+   "couleur": "#3aa7b8",
+   "texte": "L’histoire d’Amagat, le vieux chaman qu’on voit sur les pochettes précédentes du groupe. Il est ici un jeune garçon de Sibérie. Arrivé à l’âge de devenir guerrier, il croit qu’il n’a pas sa place dans sa tribu et il s’enfuit. Il passe par dix étapes, une par chanson, jusqu’à l’illumination. Il revient alors chez lui comme guide spirituel. C’est la vision du groupe, pas un vieux récit de Sibérie.",
+   "sources": [
+    "orit",
+    "orbl",
+    "orrb"
+   ]
+  },
   "immortal": {
    "titre": "Immortal",
    "artiste": "shaman",
@@ -2175,6 +2188,72 @@ const DATA={
     "https://fr.wikipedia.org/wiki/Le_Magicien_d%27Oz"
    ],
    "texte": "Une tornade emporte la petite Dorothy au pays d’Oz. Pour rentrer chez elle, elle doit suivre une route de briques jaunes jusqu’à la Cité d’Émeraude, où vit le magicien. On connaît surtout cette route par le film de 1939, avec Judy Garland."
+  },
+  "amagyat": {
+   "titre": "L’ämägyat",
+   "genre": "Croyances",
+   "info": "Iakoutes · Sibérie",
+   "mini": "Chez les Iakoutes, un peuple de Sibérie, c’est l’esprit qui protège le chaman. Il reste près de lui, le conseille et le défend. C’est en général l’esprit d’un chaman mort. Le même mot désigne le disque de fer que le chaman porte sur la poitrine.",
+   "lire": [
+    "dans le livre de Maria Czaplicka, 1914 (en anglais)",
+    "https://sacred-texts.com/sha/sis/sis04.htm"
+   ],
+   "texte": "Chez les Iakoutes, un peuple de Sibérie, c’est l’esprit qui protège le chaman. Il reste près de lui, le conseille et le défend. C’est en général l’esprit d’un chaman mort. Le même mot désigne le disque de fer que le chaman porte sur la poitrine."
+  },
+  "narcisse": {
+   "titre": "Narcisse",
+   "genre": "Croyances",
+   "info": "Mythologie grecque",
+   "mini": "Un jeune homme si beau que tout le monde l’aime, mais qui n’aime personne. Un jour, il voit son reflet dans l’eau et en tombe amoureux. Il ne peut plus s’en détacher et finit par en mourir.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Narcisse_(mythologie)"
+   ],
+   "texte": "Un jeune homme si beau que tout le monde l’aime, mais qui n’aime personne. Un jour, il voit son reflet dans l’eau et en tombe amoureux. Il ne peut plus s’en détacher et finit par en mourir."
+  },
+  "twilightzone": {
+   "titre": "The Twilight Zone",
+   "genre": "Séries télé",
+   "info": "Rod Serling · 1959-1964",
+   "mini": "Une série américaine en noir et blanc, appelée La Quatrième Dimension en français. Chaque épisode plonge des gens ordinaires dans une situation étrange, souvent avec une fin surprenante. En anglais, la série a rendu ce nom célèbre pour parler d’un moment irréel.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/La_Quatri%C3%A8me_Dimension_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e)"
+   ],
+   "texte": "Une série américaine en noir et blanc, appelée La Quatrième Dimension en français. Chaque épisode plonge des gens ordinaires dans une situation étrange, souvent avec une fin surprenante. En anglais, la série a rendu ce nom célèbre pour parler d’un moment irréel."
+  },
+  "prierecommune": {
+   "titre": "Le Livre de la prière commune",
+   "genre": "Textes sacrés",
+   "info": "Église d’Angleterre · 1549",
+   "mini": "Le livre de prières de l’Église d’Angleterre. C’est de là que vient une phrase qu’on dit encore aux enterrements : « cendres aux cendres, poussière à la poussière ». Elle rappelle que notre corps retourne à la terre.",
+   "lire": [
+    "sur GotQuestions (en anglais)",
+    "https://www.gotquestions.org/ashes-to-ashes-dust-to-dust.html"
+   ],
+   "texte": "Le livre de prières de l’Église d’Angleterre. C’est de là que vient une phrase qu’on dit encore aux enterrements : « cendres aux cendres, poussière à la poussière ». Elle rappelle que notre corps retourne à la terre."
+  },
+  "signedsealed": {
+   "titre": "Signed, sealed and delivered",
+   "genre": "Langues",
+   "info": "Expression anglaise",
+   "mini": "« Signé, scellé et remis ». Autrefois, en Angleterre, la vente d’un terrain n’était valable qu’après ces trois étapes : on signait le contrat, on y mettait son sceau, puis on le remettait à l’autre personne. Aujourd’hui, l’expression veut dire que tout est réglé.",
+   "lire": [
+    "sur The Phrase Finder (en anglais)",
+    "https://www.phrases.org.uk/bulletin_board/47/messages/154.html"
+   ],
+   "texte": "« Signé, scellé et remis ». Autrefois, en Angleterre, la vente d’un terrain n’était valable qu’après ces trois étapes : on signait le contrat, on y mettait son sceau, puis on le remettait à l’autre personne. Aujourd’hui, l’expression veut dire que tout est réglé."
+  },
+  "kurenai": {
+   "titre": "Kurenai",
+   "genre": "Musique",
+   "info": "X Japan · 1989",
+   "mini": "L’une des chansons les plus connues de X Japan, un groupe de metal japonais. Elle est écrite par Yoshiki, le batteur et pianiste. Le titre veut dire « rouge cramoisi ».",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Kurenai_(song)"
+   ],
+   "texte": "L’une des chansons les plus connues de X Japan, un groupe de metal japonais. Elle est écrite par Yoshiki, le batteur et pianiste. Le titre veut dire « rouge cramoisi »."
   }
  },
  "elements": {
@@ -3292,9 +3371,386 @@ const DATA={
    "groupe": "Livre",
    "role": "La route de briques jaunes",
    "reference": "magicienoz"
+  },
+  "orcham": {
+   "nom": "Le chamanisme",
+   "type": "croyance",
+   "groupe": "Croyance",
+   "role": "Amagat devient chaman",
+   "reference": "chamanisme"
+  },
+  "oramag": {
+   "nom": "L’ämägyat",
+   "type": "esprit protecteur",
+   "groupe": "Croyance",
+   "role": "Un mot très proche du nom d’Amagat",
+   "reference": "amagyat"
+  },
+  "ornarc": {
+   "nom": "Narcisse",
+   "type": "personnage de la mythologie",
+   "groupe": "Mythe",
+   "role": "Amoureux de son propre reflet",
+   "reference": "narcisse"
+  },
+  "ortwil": {
+   "nom": "The Twilight Zone",
+   "type": "série télé",
+   "groupe": "Série",
+   "role": "Un moment irréel",
+   "reference": "twilightzone"
+  },
+  "orandi": {
+   "nom": "La musique andine",
+   "type": "style musical",
+   "groupe": "Musique",
+   "role": "Des instruments joués sur l’album",
+   "reference": "musiqueandine"
+  },
+  "orcend": {
+   "nom": "Le Livre de la prière commune",
+   "type": "livre de prières",
+   "groupe": "Texte",
+   "role": "« Ashes to ashes »",
+   "reference": "prierecommune"
+  },
+  "orchri": {
+   "nom": "Jésus-Christ",
+   "type": "personnage de la Bible",
+   "groupe": "Croyance",
+   "role": "Un messie",
+   "reference": "christ"
+  },
+  "orsign": {
+   "nom": "Signed, sealed and delivered",
+   "type": "expression",
+   "groupe": "Culture",
+   "role": "Le titre de la chanson",
+   "reference": "signedsealed"
+  },
+  "orkure": {
+   "nom": "Kurenai",
+   "type": "chanson",
+   "groupe": "Musique",
+   "role": "L’original de X Japan",
+   "reference": "kurenai"
   }
  },
  "chansons": [
+  {
+   "id": "origins-the-day-i-died",
+   "titre": "Origins (The Day I Died)",
+   "album": "origins",
+   "no": 1,
+   "paroles": "Musique : Fernando Quesada et Thiago Bianchi",
+   "duree": "0:59",
+   "bref": "La fuite",
+   "texte": "Un morceau instrumental qui ouvre l’histoire. Amagat, jeune garçon d’une tribu de Sibérie, atteint l’âge où l’on devient guerrier. Il croit ne pas avoir sa place et s’enfuit. Un critique y entend quelqu’un qui fuit, un cheval et des cris d’animaux.",
+   "video": "eHVFjxr_leQ",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "orcham",
+     "statut": "a",
+     "ok": "Confirmé par le groupe",
+     "note": "Le groupe situe l’histoire en Sibérie, qu’il présente comme la terre des premiers chamans. C’est aussi de Sibérie que vient le mot « chaman ».",
+     "sources": [
+      "orbl",
+      "orchm",
+      "orsib"
+     ]
+    },
+    {
+     "element": "oramag",
+     "statut": "m",
+     "ok": "Nom presque identique, non confirmé par le groupe",
+     "note": "Le nom d’Amagat ressemble beaucoup à « ämägyat », un mot des chamans de Sibérie. Le groupe n’a pas expliqué ce choix, à notre connaissance.",
+     "sources": [
+      "orbl",
+      "orcz"
+     ]
+    }
+   ],
+   "no_paroles": 1,
+   "sources": [
+    "orbl",
+    "orri",
+    "orit",
+    "ordc"
+   ]
+  },
+  {
+   "id": "lethal-awakening",
+   "titre": "Lethal Awakening",
+   "album": "origins",
+   "no": 2,
+   "paroles": "Paroles : Thiago Bianchi",
+   "duree": "3:38",
+   "bref": "Le réveil",
+   "texte": "Le texte qui accompagne la chanson raconte qu’Amagat ouvre les yeux comme jamais auparavant. Le brouillard autour de lui est si épais que tout semble irréel. Dans les paroles, le tonnerre gronde et la peur rugit, mais elle ne le guidera pas. Le monstre est en lui. Mortel ou non, ce réveil a eu lieu.",
+   "video": "fcpqhXgbrBg",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "orl2",
+    "or2",
+    "orit",
+    "ordc"
+   ]
+  },
+  {
+   "id": "inferno-veil",
+   "titre": "Inferno Veil",
+   "album": "origins",
+   "no": 3,
+   "paroles": "Paroles : Thiago Bianchi",
+   "duree": "5:20",
+   "bref": "Le voile",
+   "texte": "Amagat est coincé dans un cauchemar : il ne sent plus ses bras et n’arrive pas à se réveiller. Un voile l’empêche de voir. Son propre esprit est devenu un enfer. Selon le texte qui accompagne la chanson, il doit d’abord se libérer de la peur, d’où vient toute haine.",
+   "video": "n5TV5XKCuA0",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "ortwil",
+     "statut": "t",
+     "ok": "Mêmes mots",
+     "note": "Au début, les paroles disent « twilight zone » pour décrire ce cauchemar. C’est le titre de la série, et une expression courante en anglais.",
+     "sources": [
+      "or3",
+      "ortwi"
+     ]
+    }
+   ],
+   "sources": [
+    "orl3",
+    "or3",
+    "orit",
+    "ordc"
+   ]
+  },
+  {
+   "id": "ego-pt-1",
+   "titre": "Ego Pt. 1",
+   "album": "origins",
+   "no": 4,
+   "paroles": "Paroles : Thiago Bianchi",
+   "duree": "2:19",
+   "bref": "Pris par son image",
+   "texte": "Amagat a froid, il saigne du nez, mais il est vivant. Une image flotte devant lui et il n’arrive plus à la quitter des yeux. Il se sent comme un dieu et plonge dans le noir. Puis il comprend : c’est sa propre image qui est en train de le noyer. Ricardo Confessori l’explique : Amagat s’est perdu dans son ego, puis il décide de le combattre.",
+   "video": "DzuBg6FJH34",
+   "video_type": "clip",
+   "liens": [
+    {
+     "element": "ornarc",
+     "statut": "m",
+     "ok": "Même idée, non confirmée par le groupe",
+     "note": "Être fasciné par sa propre image au point de s’y perdre : c’est aussi ce qui arrive à Narcisse devant son reflet.",
+     "sources": [
+      "or4",
+      "ornar"
+     ]
+    },
+    {
+     "element": "orandi",
+     "statut": "k",
+     "ok": "Crédité sur Metal Archives",
+     "note": "Ademar Farinha joue des flûtes de Pan andines et du charango sur l’album. On ne sait pas sur quelles chansons, mais un critique remarque une flûte dans celle-ci et dans Blind Messiah.",
+     "sources": [
+      "orma",
+      "orri",
+      "orand"
+     ]
+    }
+   ],
+   "sources": [
+    "or4",
+    "orit",
+    "ordc"
+   ]
+  },
+  {
+   "id": "ego-pt-2",
+   "titre": "Ego Pt. 2",
+   "album": "origins",
+   "no": 5,
+   "paroles": "Paroles : Thiago Bianchi",
+   "duree": "4:59",
+   "bref": "Le combat",
+   "texte": "Amagat se révolte contre quelqu’un en qui il avait confiance et qui le manipule. Cet ennemi, c’est son ego. Il se sent vidé, comme en transe, mais il refuse de nourrir la haine plus longtemps. Il chasse cet ennemi, ne se reconnaît plus dans le miroir et se sent enfin libre. Ricardo Confessori y voit un combat contre ses peurs et son propre esprit.",
+   "video": "DzuBg6FJH34",
+   "video_type": "clip",
+   "liens": [],
+   "sources": [
+    "or5",
+    "orit",
+    "ordc"
+   ]
+  },
+  {
+   "id": "finally-home",
+   "titre": "Finally Home",
+   "album": "origins",
+   "no": 6,
+   "paroles": "Paroles : Thiago Bianchi",
+   "duree": "5:50",
+   "bref": "Chez soi",
+   "texte": "Amagat se demande d’où il vient et où il va. La vie lui apparaît comme une danse sans fin. Il arrive là où la lumière et l’obscurité ne font qu’un : il est enfin chez lui. Thiago Bianchi explique qu’Amagat comprend alors que le plus important est d’aimer la vie. À propos du clip, il ajoute que notre maison est en nous.",
+   "video": "Go6u9AAg6UY",
+   "video_type": "clip",
+   "liens": [
+    {
+     "element": "orcend",
+     "statut": "t",
+     "ok": "Mêmes mots",
+     "note": "Les paroles disent « ashes to ashes », soit « cendres aux cendres », comme dans la prière des enterrements. Ici, c’est l’image d’une vie qui recommence sans cesse.",
+     "sources": [
+      "or6",
+      "orash",
+      "orcom"
+     ]
+    }
+   ],
+   "sources": [
+    "orrb",
+    "or6",
+    "orit",
+    "ordc"
+   ]
+  },
+  {
+   "id": "rising-up-to-life",
+   "titre": "Rising Up to Life",
+   "album": "origins",
+   "no": 7,
+   "paroles": "Paroles : Thiago Bianchi",
+   "duree": "3:36",
+   "bref": "Sortir du cocon",
+   "texte": "Encore une impasse. Amagat est fatigué, seul et perdu. Puis tout tremble et une brèche s’ouvre. La lumière touche son visage : le cocon est brisé. Il y était bien, mais c’est fini. Devant lui, tout est nouveau et toutes les portes sont ouvertes.",
+   "video": null,
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "or7",
+    "orit",
+    "ordc"
+   ]
+  },
+  {
+   "id": "no-mind",
+   "titre": "No Mind",
+   "album": "origins",
+   "no": 8,
+   "paroles": "Paroles : Thiago Bianchi",
+   "duree": "4:10",
+   "bref": "Vider son esprit",
+   "texte": "Une nouvelle étape du voyage d’Amagat. La chanson s’adresse à quelqu’un qui fixe son miroir, le regard vide, prisonnier d’une image que d’autres ont choisie pour lui. Son ego le met à genoux et ne laisse pas de place à son âme. Son esprit est un poids : il doit le vider pour avancer librement. Au départ, la chanson devait être un bonus d’une réédition d’Immortal.",
+   "video": null,
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "or8",
+    "orit",
+    "ordc"
+   ]
+  },
+  {
+   "id": "blind-messiah",
+   "titre": "Blind Messiah",
+   "album": "origins",
+   "no": 9,
+   "paroles": "Paroles : Thiago Bianchi",
+   "duree": "5:40",
+   "bref": "Le messie aveugle",
+   "texte": "Amagat ne peut plus fuir son chemin. Dans le miroir, il n’y a rien à voir tant qu’il ne lâche pas prise. Il dépose alors ce qui lui pèse et se sent relié à quelque chose de plus grand. Il avance comme un messie aveugle. À la fin, il sait pourquoi il est là : il voit enfin le sens de sa vie, et son aveuglement est guéri.",
+   "video": "CNN4UIvr4VM",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "orchri",
+     "statut": "g",
+     "ok": "Comparaison faite par Thiago Bianchi",
+     "note": "Un messie est un sauveur envoyé par Dieu. Pour les chrétiens, c’est Jésus. Thiago Bianchi compare le chaman à Jésus, à Krishna et à Bouddha, mais il ne parlait pas de cette chanson en particulier.",
+     "sources": [
+      "orrb",
+      "orjes"
+     ]
+    }
+   ],
+   "sources": [
+    "orrb",
+    "or9",
+    "orit",
+    "ordc"
+   ]
+  },
+  {
+   "id": "ssd-signed-sealed-and-delivered",
+   "titre": "S.S.D. (Signed, Sealed and Delivered)",
+   "album": "origins",
+   "no": 10,
+   "paroles": "Paroles : Thiago Bianchi",
+   "duree": "5:50",
+   "bref": "Le retour",
+   "texte": "Amagat est arrivé au bout. Ce voyage lui a tout pris, et il se sent comme un nouveau-né. Le lac et le vent sont anciens, mais le sol est nouveau et le vent souffle autrement. Son destin est accompli. Dans l’histoire, il retrouve sa tribu, qui le reçoit comme guide spirituel.",
+   "video": null,
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "orsign",
+     "statut": "t",
+     "ok": "Mêmes mots",
+     "note": "Le titre et le refrain reprennent cette vieille formule. Pour Amagat, tout est accompli.",
+     "sources": [
+      "or10",
+      "orssd"
+     ]
+    },
+    {
+     "element": "orcham",
+     "statut": "a",
+     "ok": "Confirmé par le groupe",
+     "note": "À la fin de l’histoire, Amagat devient le chaman de sa tribu.",
+     "sources": [
+      "orbl",
+      "orrb",
+      "orchm"
+     ]
+    }
+   ],
+   "sources": [
+    "orbl",
+    "or10",
+    "orit",
+    "ordc"
+   ]
+  },
+  {
+   "id": "kurenai",
+   "titre": "Kurenai",
+   "album": "origins",
+   "no": 11,
+   "paroles": "Paroles : Yoshiki",
+   "duree": "4:18",
+   "bref": "Reprise de X Japan",
+   "texte": "Un bonus de l’édition japonaise, sans lien avec l’histoire d’Amagat. Shaman reprend une chanson de X Japan et la chante en japonais. On dirait une chanson d’amour, mais Yoshiki, son auteur, dit qu’elle parle aussi du combat qu’on mène dans son cœur.",
+   "video": null,
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "orkure",
+     "statut": "k",
+     "ok": "C’est une reprise",
+     "note": "X Japan a sorti cette chanson en single en 1989. Shaman la joue 21 ans plus tard.",
+     "sources": [
+      "orkur"
+     ]
+    }
+   ],
+   "sources": [
+    "orkur",
+    "orri"
+   ]
+  },
   {
    "id": "renovatti",
    "titre": "Renovatti",
@@ -11520,6 +11976,174 @@ const DATA={
    "court": "Wikipédia (en)",
    "titre": "Yellow brick road, Wikipédia (en anglais)",
    "url": "https://en.wikipedia.org/wiki/Yellow_brick_road",
+   "album": ""
+  },
+  "ordc": {
+   "court": "crédits du disque",
+   "titre": "Crédits du disque (Discogs, en anglais)",
+   "url": "https://www.discogs.com/release/4451096-Shaman-Origins",
+   "album": "origins"
+  },
+  "orma": {
+   "court": "Metal Archives",
+   "titre": "Fiche de l’album et musiciens invités (Metal Archives, en anglais)",
+   "url": "https://www.metal-archives.com/albums/Shaman/Origins/271934",
+   "album": "origins"
+  },
+  "orit": {
+   "court": "Confessori (TrueMetal)",
+   "titre": "Ricardo Confessori sur l’album (TrueMetal, en italien)",
+   "url": "https://www.truemetal.it/heavy-metal-news/shaman-ricardo-confessori-10519",
+   "album": "origins"
+  },
+  "orbl": {
+   "court": "Blabbermouth (2010)",
+   "titre": "L’histoire de l’album racontée par le groupe (Blabbermouth, 2010, en anglais)",
+   "url": "https://blabbermouth.net/news/shaman-new-song-available-for-streaming",
+   "album": "origins"
+  },
+  "orrb": {
+   "court": "Bianchi (RockBizz)",
+   "titre": "Thiago Bianchi sur l’histoire d’Amagat (RockBizz, en portugais)",
+   "url": "https://www.rockbizz.com.br/shaman-angra-entrevista/",
+   "album": "origins"
+  },
+  "orri": {
+   "court": "Rise! (2011)",
+   "titre": "Critique de l’album, chanson par chanson (Rise!, 2011, en espagnol)",
+   "url": "https://risemetal.com/2011/08/02/reviews-de-cds-shaman-origins/",
+   "album": "origins"
+  },
+  "orl2": {
+   "court": "Last.fm",
+   "titre": "Le passage de l’histoire lié à Lethal Awakening (Last.fm, en anglais)",
+   "url": "https://www.last.fm/music/Shaman/_/Lethal+Awakening",
+   "album": "origins"
+  },
+  "orl3": {
+   "court": "Last.fm",
+   "titre": "Le passage de l’histoire lié à Inferno Veil (Last.fm, en anglais)",
+   "url": "https://www.last.fm/music/Shaman/_/Inferno+Veil/+wiki",
+   "album": "origins"
+  },
+  "or2": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Lethal Awakening (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/shaaman-lethal-awakening-168479",
+   "album": "origins"
+  },
+  "or3": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Inferno Veil (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/shaaman-inferno-veil-168480",
+   "album": "origins"
+  },
+  "or4": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Ego Pt. 1 (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/shaaman-ego-%28part-i%29-168481",
+   "album": "origins"
+  },
+  "or5": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Ego Pt. 2 (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/shaaman-ego-%28part-ii%29-168482",
+   "album": "origins"
+  },
+  "or6": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Finally Home (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/shaaman-finnaly-home-168483",
+   "album": "origins"
+  },
+  "or7": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Rising Up to Life (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/shaaman-rising-up-your-life-168484",
+   "album": "origins"
+  },
+  "or8": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de No Mind (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/shaaman-no-mind-168485",
+   "album": "origins"
+  },
+  "or9": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Blind Messiah (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/shaaman-blind-messiah-168486",
+   "album": "origins"
+  },
+  "or10": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de S.S.D. (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/shaaman-signed%2c-sealed-delivered-168487",
+   "album": "origins"
+  },
+  "orcz": {
+   "court": "Czaplicka (1914)",
+   "titre": "Le chamanisme en Sibérie, par l’anthropologue Maria Czaplicka (1914, en anglais)",
+   "url": "https://sacred-texts.com/sha/sis/sis04.htm",
+   "album": ""
+  },
+  "orchm": {
+   "court": "Wikipédia",
+   "titre": "Chamanisme, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Chamanisme",
+   "album": ""
+  },
+  "orsib": {
+   "court": "Wikipédia",
+   "titre": "Chamanisme en Sibérie, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Chamanisme_en_Sib%C3%A9rie",
+   "album": ""
+  },
+  "ornar": {
+   "court": "Wikipédia",
+   "titre": "Narcisse, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Narcisse_(mythologie)",
+   "album": ""
+  },
+  "orand": {
+   "court": "Wikipédia",
+   "titre": "Musique andine, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Musique_andine",
+   "album": ""
+  },
+  "orjes": {
+   "court": "Wikipédia",
+   "titre": "Jésus de Nazareth, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/J%C3%A9sus_de_Nazareth",
+   "album": ""
+  },
+  "ortwi": {
+   "court": "Wikipédia",
+   "titre": "La Quatrième Dimension, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/La_Quatri%C3%A8me_Dimension_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e)",
+   "album": ""
+  },
+  "orcom": {
+   "court": "Wikipédia",
+   "titre": "Livre de la prière commune, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Livre_de_la_pri%C3%A8re_commune",
+   "album": ""
+  },
+  "orash": {
+   "court": "GotQuestions",
+   "titre": "D’où vient « ashes to ashes, dust to dust » (GotQuestions, en anglais)",
+   "url": "https://www.gotquestions.org/ashes-to-ashes-dust-to-dust.html",
+   "album": ""
+  },
+  "orssd": {
+   "court": "Phrase Finder",
+   "titre": "Origine de l’expression « signed, sealed, and delivered » (The Phrase Finder, en anglais)",
+   "url": "https://www.phrases.org.uk/bulletin_board/47/messages/154.html",
+   "album": ""
+  },
+  "orkur": {
+   "court": "Wikipédia (en)",
+   "titre": "Kurenai, la chanson de X Japan, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Kurenai_(song)",
    "album": ""
   }
  },

@@ -1,5 +1,53 @@
 // Images libres (Wikimedia Commons)
 const IMAGES={
+ "amagyat": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Le_Tour_du_monde-02-p177.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Le_Tour_du_monde-02-p177.jpg",
+  "leg": "Des chamans iakoutes, dessinés en 1860",
+  "par": "Victor Adam",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "narcisse": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Narcissus-Caravaggio_%281594-96%29_edited.jpg/960px-Narcissus-Caravaggio_%281594-96%29_edited.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Narcissus-Caravaggio_(1594-96)_edited.jpg",
+  "leg": "Narcisse devant son reflet",
+  "par": "Caravage",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "twilightzone": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/1950s_RCA_Victor_at_the_Ohio_History_Center_June_2022.jpg/960px-1950s_RCA_Victor_at_the_Ohio_History_Center_June_2022.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1950s_RCA_Victor_at_the_Ohio_History_Center_June_2022.jpg",
+  "leg": "Une télévision américaine des années 1950 (image d’ambiance)",
+  "par": "DogsRNice",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "prierecommune": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Book_of_Common_Prayer%2C_1549_%282%29.jpg/960px-Book_of_Common_Prayer%2C_1549_%282%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Book_of_Common_Prayer,_1549_(2).jpg",
+  "leg": "Le livre, dans son édition de 1549",
+  "par": "Église d’Angleterre",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "signedsealed": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Signature_of_William_Shakespeare_-_Blackfriars_mortgage-deed_%281613%29_-_BL_Egerton_MS_1787.jpg/960px-Signature_of_William_Shakespeare_-_Blackfriars_mortgage-deed_%281613%29_-_BL_Egerton_MS_1787.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Signature_of_William_Shakespeare_-_Blackfriars_mortgage-deed_(1613)_-_BL_Egerton_MS_1787.jpg",
+  "leg": "Un acte signé par Shakespeare en 1613, avec son sceau",
+  "par": "British Library",
+  "lic": "CC0",
+  "licurl": "https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "kurenai": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/First_fall_colors_%28maple-momiji%29_%2811036141214%29.jpg/960px-First_fall_colors_%28maple-momiji%29_%2811036141214%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:First_fall_colors_(maple-momiji)_(11036141214).jpg",
+  "leg": "Des feuilles d’érable rouges (image d’ambiance)",
+  "par": "KimonBerlin",
+  "lic": "CC BY-SA 2.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
  "quichua": {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Quito_Panorama_of_the_historic_center_from_Casa_Bella_Vista_02.jpg/960px-Quito_Panorama_of_the_historic_center_from_Casa_Bella_Vista_02.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Quito_Panorama_of_the_historic_center_from_Casa_Bella_Vista_02.jpg",
@@ -883,6 +931,11 @@ const IMAGES={
 };
 // Vidéo officielle de l’album et image de la référence principale
 const YT={
+ "origins": [
+  "Go6u9AAg6UY?playlist=DzuBg6FJH34",
+  "narcisse",
+  "Les clips de Finally Home et d’Ego."
+ ],
  "immortal": [
   "L9frs5Jco9c",
   "magicienoz",
