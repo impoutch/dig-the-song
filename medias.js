@@ -828,14 +828,14 @@ const IMAGES={
 // Vidéo officielle de l’album et image de la référence principale
 const YT={
  "ritual": [
-  "JA3vMBxLeMY?playlist=6Ge21BOyips,KDBZitGrhII,kGDOqBohozA,tK4AT5uI_gg,KXtmmPF3t6k,1Hrh7ok684E,L1EznLy-5ak,DaGWCkNq2dM",
+  "JA3vMBxLeMY?playlist=kGDOqBohozA",
   "chamanisme",
-  "Des chansons de l’album, sur la chaîne officielle du groupe."
+  "Les deux clips de l’album, sur la chaîne officielle du groupe."
  ],
  "cyclesofpain": [
-  "64YSuGo_QKQ?playlist=wtkTM9vjbHM,x_kH0Php1sA,sqDmeRZpjAI,H-aXHlhi6Tc,r40WbjOQUes,gJZeWEJXuS0,D4ZIjQsOUZ8,V-v1ffchHrI,eaJ68a_Bdd4",
+  "64YSuGo_QKQ?playlist=x_kH0Php1sA,sqDmeRZpjAI,H-aXHlhi6Tc",
   "vidassecas",
-  "Des chansons de l’album, en version officielle."
+  "Des clips de l’album, en version officielle."
  ],
  "omni2018": [
   "B-FfcCUBdTc?playlist=TBV56Ky_LKo,4AFW_hcveQ4,z9AhILzH0oY,Dgor7ZuG9nU,0RvRRZeMNWc",
