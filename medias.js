@@ -552,6 +552,78 @@ const IMAGES={
   "lic": "CC BY-SA 2.0",
   "licurl": "https://creativecommons.org/licenses/by-sa/2.0"
  },
+ "johnmoore": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/P355_BURIAL_OF_SIR_JOHN_MOORE_AFTER_THE_BATTLE_OF_CORUNNA-1809.jpg/960px-P355_BURIAL_OF_SIR_JOHN_MOORE_AFTER_THE_BATTLE_OF_CORUNNA-1809.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:P355_BURIAL_OF_SIR_JOHN_MOORE_AFTER_THE_BATTLE_OF_CORUNNA-1809.jpg",
+  "leg": "L’enterrement du général, dans un livre du 19e siècle",
+  "par": "John Cassell",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "malouines": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/The_Falklands_War_Memorial_-_geograph.org.uk_-_4100072.jpg/960px-The_Falklands_War_Memorial_-_geograph.org.uk_-_4100072.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Falklands_War_Memorial_-_geograph.org.uk_-_4100072.jpg",
+  "leg": "Un monument aux marins britanniques morts pendant cette guerre",
+  "par": "Steve Daniels",
+  "lic": "CC BY-SA 2.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "mistmountains": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/1/15/Louis_Bosworth_Hurt_(1856-1929)_-_In_Glencoe%2C_Lifting_Mist_-_BORGM_2001.33_-_Russell-Cotes_Art_Gallery_%5E_Museum.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Louis_Bosworth_Hurt_(1856-1929)_-_In_Glencoe,_Lifting_Mist_-_BORGM_2001.33_-_Russell-Cotes_Art_Gallery_^_Museum.jpg",
+  "leg": "La brume se lève sur la vallée de Glencoe, en Écosse",
+  "par": "Louis Bosworth Hurt",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "bowery": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Bowery_Bar_(13499507854).jpg/960px-Bowery_Bar_(13499507854).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bowery_Bar_(13499507854).jpg",
+  "leg": "Un bar du Bowery, la nuit, de nos jours",
+  "par": "Eden, Janine and Jim",
+  "lic": "CC BY 2.0",
+  "licurl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "everly": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Everly_Brothers_1965.jpg/960px-Everly_Brothers_1965.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Everly_Brothers_1965.jpg",
+  "leg": "Les deux frères sur scène, en 1965",
+  "par": "Eric Koch, Anefo",
+  "lic": "CC0",
+  "licurl": "https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "whatdisay": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Ray_Charles_classic_piano_pose.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ray_Charles_classic_piano_pose.jpg",
+  "leg": "Ray Charles au piano",
+  "par": "Maurice Seymour",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "bebopalula": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Genevincent015e.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Genevincent015e.jpg",
+  "leg": "Gene Vincent",
+  "par": "Roland Godefroy",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "macktheknife": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Dreigroschenoper_Theaterzettel_1928_Seite_1.jpg/960px-Dreigroschenoper_Theaterzettel_1928_Seite_1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dreigroschenoper_Theaterzettel_1928_Seite_1.jpg",
+  "leg": "Le programme de la pièce, à Berlin, en 1928",
+  "par": "Auteur inconnu",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "judas": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Giotto_-_Scrovegni_-_-31-_-_Kiss_of_Judas.jpg/960px-Giotto_-_Scrovegni_-_-31-_-_Kiss_of_Judas.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Giotto_-_Scrovegni_-_-31-_-_Kiss_of_Judas.jpg",
+  "leg": "Judas embrasse Jésus, peinture de Giotto",
+  "par": "Giotto",
+  "lic": "domaine public",
+  "licurl": ""
+ },
  "malleus": {
   "src": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Malleus_maleficarum,_K%C3%B6ln_1520,_Titelseite.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Malleus_maleficarum,_Köln_1520,_Titelseite.jpg",
@@ -1667,6 +1739,11 @@ const IMAGES={
 };
 // Vidéo officielle de l’album et image de la référence principale
 const YT={
+ "brothersinarms": [
+  "jhdFe3evXpk",
+  "malouines",
+  "Le clip officiel de Brothers in Arms."
+ ],
  "lostinspace1": [
   "o26SlmROH5Q",
   "avalon",

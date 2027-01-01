@@ -149,6 +149,18 @@ const DATA={
   }
  },
  "albums": {
+  "brothersinarms": {
+   "titre": "Brothers in Arms",
+   "artiste": "direstraits",
+   "annee": 1985,
+   "info": "Cinquième album studio",
+   "couleur": "#6f93c4",
+   "texte": "",
+   "sources": [
+    "bawp",
+    "baloud"
+   ]
+  },
   "lostinspace1": {
    "titre": "Lost in Space (Part I)",
    "artiste": "avantasia",
@@ -3759,6 +3771,149 @@ const DATA={
     "https://en.wikipedia.org/wiki/Time_(musical)"
    ],
    "texte": "Un chanteur de rock et son groupe sont emmenés devant un tribunal de l’univers. Ils doivent y défendre la Terre. Le spectacle a été joué pendant deux ans à Londres."
+  },
+  "mtv": {
+   "titre": "MTV",
+   "genre": "Télévision",
+   "info": "Chaîne américaine · lancée en 1981",
+   "mini": "Une chaîne de télévision qui, à ses débuts, passait des clips toute la journée. En 1982, sa publicité demande aux gens de réclamer la chaîne avec une phrase simple : « I want my MTV », je veux ma MTV.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/MTV"
+   ],
+   "texte": "Une chaîne de télévision qui, à ses débuts, passait des clips toute la journée. En 1982, sa publicité demande aux gens de réclamer la chaîne avec une phrase simple : « I want my MTV », je veux ma MTV."
+  },
+  "dontstand": {
+   "titre": "« Don’t Stand So Close to Me » de The Police",
+   "genre": "Musique",
+   "info": "The Police · 1980",
+   "mini": "Une chanson écrite par Sting. Un professeur est troublé par une élève, et il a peur. Quand les autres adultes l’apprennent, tout le monde en parle.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Don%27t_Stand_So_Close_to_Me"
+   ],
+   "texte": "Une chanson écrite par Sting. Un professeur est troublé par une élève, et il a peur. Quand les autres adultes l’apprennent, tout le monde en parle."
+  },
+  "bebopalula": {
+   "titre": "« Be-Bop-a-Lula » de Gene Vincent",
+   "genre": "Musique",
+   "info": "Gene Vincent · 1956",
+   "mini": "Un des premiers grands succès du rock’n’roll. Gene Vincent raconte l’avoir commencée à l’hôpital, où il se remettait d’un accident de moto.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Be-Bop-a-Lula"
+   ],
+   "texte": "Un des premiers grands succès du rock’n’roll. Gene Vincent raconte l’avoir commencée à l’hôpital, où il se remettait d’un accident de moto."
+  },
+  "whatdisay": {
+   "titre": "« What’d I Say » de Ray Charles",
+   "genre": "Musique",
+   "info": "Ray Charles · 1959",
+   "mini": "Un soir de concert, Ray Charles a joué toutes ses chansons et il lui reste 12 minutes. Il invente celle-ci sur place, et le public adore. C’est une des premières chansons de musique soul.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/What%27d_I_Say"
+   ],
+   "texte": "Un soir de concert, Ray Charles a joué toutes ses chansons et il lui reste 12 minutes. Il invente celle-ci sur place, et le public adore. C’est une des premières chansons de musique soul."
+  },
+  "igotawoman": {
+   "titre": "« I Got a Woman » de Ray Charles",
+   "genre": "Musique",
+   "info": "Ray Charles · 1954",
+   "mini": "Ray Charles entend une chanson d’église à la radio. Il s’en sert pour écrire une chanson d’amour, avec le trompettiste Renald Richard.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/I_Got_a_Woman"
+   ],
+   "texte": "Ray Charles entend une chanson d’église à la radio. Il s’en sert pour écrire une chanson d’amour, avec le trompettiste Renald Richard."
+  },
+  "macktheknife": {
+   "titre": "« Mack the Knife »",
+   "genre": "Musique",
+   "info": "Kurt Weill et Bertolt Brecht · 1928",
+   "mini": "Une chanson allemande qui raconte les crimes de Mackie, un bandit toujours armé d’un couteau. Elle vient d’une pièce de théâtre avec musique, L’Opéra de quat’sous. Louis Armstrong et Bobby Darin l’ont rendue célèbre en anglais.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Mack_the_Knife"
+   ],
+   "texte": "Une chanson allemande qui raconte les crimes de Mackie, un bandit toujours armé d’un couteau. Elle vient d’une pièce de théâtre avec musique, L’Opéra de quat’sous. Louis Armstrong et Bobby Darin l’ont rendue célèbre en anglais."
+  },
+  "monstermash": {
+   "titre": "« Monster Mash »",
+   "genre": "Musique",
+   "info": "Bobby Pickett · 1962",
+   "mini": "Une chanson drôle, souvent jouée à l’Halloween. Un savant fou voit son monstre se lever et inventer une danse. Dracula et le loup-garou viennent faire la fête.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Monster_Mash"
+   ],
+   "texte": "Une chanson drôle, souvent jouée à l’Halloween. Un savant fou voit son monstre se lever et inventer une danse. Dracula et le loup-garou viennent faire la fête."
+  },
+  "bowery": {
+   "titre": "Le Bowery",
+   "genre": "Lieux",
+   "info": "Rue et quartier de New York",
+   "mini": "Un quartier du sud de Manhattan. Des années 1940 aux années 1970, il est connu pour sa misère : beaucoup d’hommes sans maison et malades de l’alcool y vivent. Aujourd’hui, il est devenu chic.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Bowery"
+   ],
+   "texte": "Un quartier du sud de Manhattan. Des années 1940 aux années 1970, il est connu pour sa misère : beaucoup d’hommes sans maison et malades de l’alcool y vivent. Aujourd’hui, il est devenu chic."
+  },
+  "judas": {
+   "titre": "Judas",
+   "genre": "Textes sacrés",
+   "info": "Bible · Évangiles",
+   "mini": "Un des douze compagnons de Jésus. Il le livre à ses ennemis contre trente pièces d’argent, et le désigne aux gardes en l’embrassant. Depuis, on appelle « Judas » quelqu’un qui trahit.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Judas_Iscariote"
+   ],
+   "texte": "Un des douze compagnons de Jésus. Il le livre à ses ennemis contre trente pièces d’argent, et le désigne aux gardes en l’embrassant. Depuis, on appelle « Judas » quelqu’un qui trahit."
+  },
+  "malouines": {
+   "titre": "La guerre des Malouines",
+   "genre": "Événements",
+   "info": "Avril à juin 1982",
+   "mini": "L’Argentine envahit les îles Malouines, un petit territoire britannique au large de ses côtes. Le Royaume-Uni envoie son armée et reprend les îles. En un peu plus de deux mois, environ 900 personnes meurent.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Guerre_des_Malouines"
+   ],
+   "texte": "L’Argentine envahit les îles Malouines, un petit territoire britannique au large de ses côtes. Le Royaume-Uni envoie son armée et reprend les îles. En un peu plus de deux mois, environ 900 personnes meurent."
+  },
+  "mistmountains": {
+   "titre": "« The Mist-Covered Mountains »",
+   "genre": "Musique",
+   "info": "Chanson écossaise · 1856",
+   "mini": "Un homme loin de chez lui rêve de revoir ses montagnes dans la brume. La chanson est en gaélique, une vieille langue d’Écosse. On a joué l’air à la cornemuse à l’enterrement du président Kennedy.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Ch%C3%AC_mi_na_m%C3%B2rbheanna"
+   ],
+   "texte": "Un homme loin de chez lui rêve de revoir ses montagnes dans la brume. La chanson est en gaélique, une vieille langue d’Écosse. On a joué l’air à la cornemuse à l’enterrement du président Kennedy."
+  },
+  "johnmoore": {
+   "titre": "L’enterrement de sir John Moore",
+   "genre": "Poèmes",
+   "info": "Charles Wolfe · 1817",
+   "mini": "Un général britannique est tué en 1809 à La Corogne, en Espagne, dans la guerre contre Napoléon. Ses soldats l’enterrent en secret, la nuit, sans tambour ni cercueil, avant de partir.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Charles_Wolfe"
+   ],
+   "texte": "Un général britannique est tué en 1809 à La Corogne, en Espagne, dans la guerre contre Napoléon. Ses soldats l’enterrent en secret, la nuit, sans tambour ni cercueil, avant de partir."
+  },
+  "everly": {
+   "titre": "The Everly Brothers",
+   "genre": "Musique",
+   "info": "Don et Phil Everly · duo américain",
+   "mini": "Deux frères qui chantent ensemble, avec des voix très proches et très douces. Leurs plus grands succès datent de la fin des années 1950. Les Beatles se sont inspirés d’eux.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/The_Everly_Brothers"
+   ],
+   "texte": "Deux frères qui chantent ensemble, avec des voix très proches et très douces. Leurs plus grands succès datent de la fin des années 1950. Les Beatles se sont inspirés d’eux."
   }
  },
  "elements": {
@@ -6069,9 +6224,414 @@ const DATA={
    "groupe": "Musique",
    "role": "Le spectacle d’où vient la chanson",
    "reference": "timemusical"
+  },
+  "bamtve": {
+   "nom": "MTV",
+   "type": "chaîne de télévision",
+   "groupe": "Culture",
+   "role": "Ce que regarde le livreur",
+   "reference": "mtv"
+  },
+  "badont": {
+   "nom": "« Don’t Stand So Close to Me »",
+   "type": "chanson de The Police",
+   "groupe": "Musique",
+   "role": "La mélodie chantée par Sting",
+   "reference": "dontstand"
+  },
+  "babebo": {
+   "nom": "« Be-Bop-a-Lula »",
+   "type": "chanson de Gene Vincent",
+   "groupe": "Musique",
+   "role": "Une chanson que joue Johnny",
+   "reference": "bebopalula"
+  },
+  "bawhat": {
+   "nom": "« What’d I Say »",
+   "type": "chanson de Ray Charles",
+   "groupe": "Musique",
+   "role": "Une chanson que joue Johnny",
+   "reference": "whatdisay"
+  },
+  "bagotw": {
+   "nom": "« I Got a Woman »",
+   "type": "chanson de Ray Charles",
+   "groupe": "Musique",
+   "role": "Une chanson que joue Johnny",
+   "reference": "igotawoman"
+  },
+  "bamack": {
+   "nom": "« Mack the Knife »",
+   "type": "chanson allemande",
+   "groupe": "Musique",
+   "role": "La chanson sur le couteau",
+   "reference": "macktheknife"
+  },
+  "bamash": {
+   "nom": "« Monster Mash »",
+   "type": "chanson drôle",
+   "groupe": "Musique",
+   "role": "La danse des camions poubelles",
+   "reference": "monstermash"
+  },
+  "babowe": {
+   "nom": "Le Bowery",
+   "type": "quartier de New York",
+   "groupe": "Lieu",
+   "role": "L’homme à la bouteille vide",
+   "reference": "bowery"
+  },
+  "badogs": {
+   "nom": "Jules César",
+   "type": "pièce de Shakespeare",
+   "groupe": "Livre",
+   "role": "D’où viennent les « chiens de guerre »",
+   "reference": "cesar"
+  },
+  "bajuda": {
+   "nom": "Judas",
+   "type": "celui qui trahit Jésus",
+   "groupe": "Personnage",
+   "role": "L’insulte faite au traître",
+   "reference": "judas"
+  },
+  "bamalo": {
+   "nom": "La guerre des Malouines",
+   "type": "guerre de 1982",
+   "groupe": "Événement",
+   "role": "La guerre dont parlait son père",
+   "reference": "malouines"
+  },
+  "bamist": {
+   "nom": "« The Mist-Covered Mountains »",
+   "type": "chanson écossaise",
+   "groupe": "Musique",
+   "role": "Les premiers mots",
+   "reference": "mistmountains"
+  },
+  "bamoor": {
+   "nom": "L’enterrement de sir John Moore",
+   "type": "poème",
+   "groupe": "Texte",
+   "role": "Un soldat entouré de ses amis",
+   "reference": "johnmoore"
+  },
+  "baever": {
+   "nom": "The Everly Brothers",
+   "type": "duo de chanteurs",
+   "groupe": "Musique",
+   "role": "Ils l’ont chantée à leur tour",
+   "reference": "everly"
   }
  },
  "chansons": [
+  {
+   "id": "so-far-away",
+   "titre": "So Far Away",
+   "album": "brothersinarms",
+   "no": 1,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "5:12",
+   "bref": "S’aimer de loin",
+   "texte": "Un homme est seul dans une ville triste, et la personne qu’il aime est très loin. Il en a assez de vivre son amour au téléphone. Mark Knopfler dit que la chanson peut parler à tout le monde, car beaucoup de familles sont séparées par les voyages.",
+   "video": "YIHMPc6ZCuI",
+   "video_type": "clip",
+   "liens": [],
+   "sources": [
+    "bapar",
+    "basfa",
+    "bawp"
+   ]
+  },
+  {
+   "id": "money-for-nothing",
+   "titre": "Money for Nothing",
+   "album": "brothersinarms",
+   "no": 2,
+   "paroles": "Écrite par Mark Knopfler et Sting",
+   "duree": "8:25",
+   "bref": "De l’argent sans rien faire",
+   "texte": "Un homme livre des fours à micro-ondes et des frigos. En regardant des clips à la télé, il râle : ces musiciens deviennent riches sans vraiment travailler. Mark Knopfler a entendu un vrai livreur parler comme ça dans un magasin de New York, et il a noté ses phrases. C’est ce personnage qui parle, pas lui. Il emploie même une insulte homophobe, et la chanson a été critiquée pour ça.",
+   "video": "wTP2RUD_cL0",
+   "video_type": "clip",
+   "liens": [
+    {
+     "element": "bamtve",
+     "statut": "n",
+     "note": "Les télés du magasin étaient réglées sur cette chaîne. Sting chante aussi sa phrase de publicité au début.",
+     "sources": [
+      "bapar",
+      "bamfn",
+      "bamtv"
+     ]
+    },
+    {
+     "element": "badont",
+     "statut": "k",
+     "ok": "Mélodie reprise, Sting est crédité",
+     "note": "Sting chante « I want my MTV » sur la mélodie de cette chanson, qu’il avait écrite pour The Police. Son éditeur a demandé une part, et il est donc crédité comme coauteur.",
+     "sources": [
+      "bamfn",
+      "badss"
+     ]
+    }
+   ],
+   "sources": [
+    "bapar",
+    "bafilm",
+    "bamfn",
+    "baloud",
+    "bawp"
+   ]
+  },
+  {
+   "id": "walk-of-life",
+   "titre": "Walk of Life",
+   "album": "brothersinarms",
+   "no": 3,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "4:12",
+   "bref": "Le musicien du métro",
+   "texte": "Johnny joue de vieilles chansons dans les couloirs du métro pour gagner un peu d’argent. Mark Knopfler a eu l’idée en voyant la photo d’un jeune guitariste dans le métro, tourné vers le mur pour que le son résonne mieux.",
+   "video": "kd9TlGDZGkI",
+   "video_type": "clip",
+   "liens": [
+    {
+     "element": "babebo",
+     "statut": "n",
+     "note": "Le titre est dans les paroles.",
+     "sources": [
+      "bapar",
+      "bawol",
+      "babeb"
+     ]
+    },
+    {
+     "element": "bagotw",
+     "statut": "n",
+     "note": "Le titre est dans les paroles, à peine changé.",
+     "sources": [
+      "bapar",
+      "bawol",
+      "baigw"
+     ]
+    },
+    {
+     "element": "bawhat",
+     "statut": "n",
+     "ok": "Allusion dans la chanson",
+     "note": "La chanson en reprend les mots, à peine changés.",
+     "sources": [
+      "bapar",
+      "bawol",
+      "bawis"
+     ]
+    },
+    {
+     "element": "bamack",
+     "statut": "n",
+     "ok": "Allusion dans la chanson",
+     "note": "Johnny chante une chanson sur un couteau. Le titre n’est pas donné, mais c’est sans doute celle-là.",
+     "sources": [
+      "bapar",
+      "bawol",
+      "bamac"
+     ]
+    }
+   ],
+   "sources": [
+    "bapar",
+    "bawol",
+    "bawp"
+   ]
+  },
+  {
+   "id": "your-latest-trick",
+   "titre": "Your Latest Trick",
+   "album": "brothersinarms",
+   "no": 4,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "6:33",
+   "bref": "Trompé, au bout de la nuit",
+   "texte": "C’est la fin de la nuit dans une grande ville. Les bars ferment, et les camions poubelles font un bruit de dinosaures. Un homme a le cœur brisé : la personne qu’il aimait l’a trompé. Le célèbre solo de saxophone est joué par Michael Brecker sur l’album.",
+   "video": "AKiVttFnqkY",
+   "video_type": "concert",
+   "liens": [
+    {
+     "element": "bamash",
+     "statut": "n",
+     "note": "Les camions poubelles, comparés à des dinosaures, dansent le « monster mash ».",
+     "sources": [
+      "bapar",
+      "bamon"
+     ]
+    },
+    {
+     "element": "babowe",
+     "statut": "n",
+     "note": "L’homme se compare à un clochard de ce quartier, qui comprend que sa bouteille est vide.",
+     "sources": [
+      "bapar",
+      "babow"
+     ]
+    }
+   ],
+   "sources": [
+    "bapar",
+    "baylt",
+    "bawp"
+   ]
+  },
+  {
+   "id": "why-worry",
+   "titre": "Why Worry",
+   "album": "brothersinarms",
+   "no": 5,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "8:31",
+   "bref": "Après la pluie",
+   "texte": "Quelqu’un console la personne qu’il aime. Le monde peut être méchant, mais le rire revient après la peine, comme le soleil après la pluie. La moitié de la chanson est instrumentale.",
+   "video": "YMh4jMVSO1Q",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "baever",
+     "statut": "s",
+     "ok": "Chantée ensuite par eux",
+     "note": "Les deux frères l’ont chantée à leur tour peu après. Mark Knopfler écoutait leurs disques quand il était adolescent. Il aurait écrit la chanson en pensant à eux, mais ce n’est pas confirmé.",
+     "sources": [
+      "basww",
+      "bafilm",
+      "baeve"
+     ]
+    }
+   ],
+   "sources": [
+    "bapar",
+    "basww",
+    "bawp"
+   ]
+  },
+  {
+   "id": "ride-across-the-river",
+   "titre": "Ride Across the River",
+   "album": "brothersinarms",
+   "no": 6,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "6:58",
+   "bref": "Deux façons de faire la guerre",
+   "texte": "Au début, un soldat dit se battre pour la liberté et croit sa cause juste. Ensuite, celui qui parle se bat pour l’argent et se moque de savoir pour qui il tue. Est-ce un autre homme, ou le même ? La chanson ne le dit pas. La trompette et la flûte rappellent l’Amérique latine, mais aucun pays n’est nommé.",
+   "video": "VW5abTdVVu8",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "badogs",
+     "statut": "t",
+     "note": "Le soldat payé se dit « chien de guerre ». L’expression vient de cette pièce. En 1974, Frederick Forsyth en a aussi fait le titre d’un roman sur des soldats payés.",
+     "sources": [
+      "bapar",
+      "badog"
+     ]
+    }
+   ],
+   "sources": [
+    "bapar",
+    "bawp"
+   ]
+  },
+  {
+   "id": "the-mans-too-strong",
+   "titre": "The Man’s Too Strong",
+   "album": "brothersinarms",
+   "no": 7,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "4:40",
+   "bref": "La confession d’un criminel de guerre",
+   "texte": "Un vieil homme, autrefois tambour à l’armée, se confesse, sans doute à un prêtre. On l’accuse de crimes de guerre. Il a participé à des tortures, volé, brûlé des livres et changé l’histoire à son avantage. Il entend encore le rire et le chant d’un homme plus fort que lui.",
+   "video": "tmatuQxzF4w",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "bajuda",
+     "statut": "n",
+     "note": "Dans une cour, au lever du soleil, quelqu’un est traité de Judas. La chanson ne dit pas clairement par qui. On parle aussi de l’argent qu’il a reçu, comme dans la Bible.",
+     "sources": [
+      "bapar",
+      "bajud"
+     ]
+    }
+   ],
+   "sources": [
+    "bapar",
+    "bawp"
+   ]
+  },
+  {
+   "id": "one-world",
+   "titre": "One World",
+   "album": "brothersinarms",
+   "no": 8,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "3:40",
+   "bref": "Pas de remède",
+   "texte": "Un homme a le cafard et ne trouve rien pour le guérir, ni dans sa musique ni à la télé. Il ne comprend pas ce qui pousse les autres à agir. Et il voit que les gens n’arrivent pas à former un seul monde, en paix.",
+   "video": "QQmGbxgSNCM",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "bapar",
+    "bawp"
+   ]
+  },
+  {
+   "id": "brothers-in-arms",
+   "titre": "Brothers in Arms",
+   "album": "brothersinarms",
+   "no": 9,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "7:00",
+   "bref": "Les adieux d’un soldat",
+   "texte": "Un soldat va mourir sur le champ de bataille, loin de chez lui. Il dit adieu à ses compagnons, qui ne l’ont pas abandonné. Pour lui, il faut être fou pour faire la guerre à ses frères. En 2007, Mark Knopfler l’a réenregistrée pour aider d’anciens soldats britanniques.",
+   "video": "jhdFe3evXpk",
+   "video_type": "clip",
+   "liens": [
+    {
+     "element": "bamalo",
+     "statut": "g",
+     "note": "Pendant cette guerre, le père de Mark Knopfler s’étonne que les Russes soient devenus les « frères d’armes » de l’Argentine. Son fils garde l’expression. La chanson, elle, ne nomme aucune guerre.",
+     "sources": [
+      "bafilm",
+      "baloud",
+      "babia",
+      "bamal"
+     ]
+    },
+    {
+     "element": "bamoor",
+     "statut": "g",
+     "note": "Mark Knopfler a lu ce poème quand il était enfant. Il le cite quand il explique l’image du soldat blessé à mort, entouré de ses amis.",
+     "sources": [
+      "bafilm",
+      "bajmo"
+     ]
+    },
+    {
+     "element": "bamist",
+     "statut": "g",
+     "note": "Mark Knopfler dit que le premier vers reprend le titre de ce vieil air écossais.",
+     "sources": [
+      "bafilm",
+      "bamis"
+     ]
+    }
+   ],
+   "sources": [
+    "bapar",
+    "bafilm",
+    "babia",
+    "bawp"
+   ]
+  },
   {
    "id": "lay-all-your-love-on-me",
    "titre": "Lay All Your Love on Me",
@@ -21217,6 +21777,156 @@ const DATA={
    "court": "Wikipédia (en)",
    "titre": "Time (musical), Wikipédia (en anglais)",
    "url": "https://en.wikipedia.org/wiki/Time_(musical)",
+   "album": ""
+  },
+  "bawp": {
+   "court": "Wikipédia (en)",
+   "titre": "Brothers in Arms : présentation de l’album, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Brothers_in_Arms_(Dire_Straits_album)",
+   "album": "brothersinarms"
+  },
+  "bapar": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de l’album (dire-straits.org)",
+   "url": "https://dire-straits.org/Lyrics_Brothers_%20In_%20Arms.html",
+   "album": "brothersinarms"
+  },
+  "baloud": {
+   "court": "Louder",
+   "titre": "L’aventure de Brothers in Arms, avec Mark Knopfler (Louder, en anglais)",
+   "url": "https://www.loudersound.com/bands-artists/dire-straits-brothers-in-arms",
+   "album": "brothersinarms"
+  },
+  "bafilm": {
+   "court": "A Life in Songs (2011)",
+   "titre": "Mark Knopfler raconte ses chansons, documentaire de 2011 (transcription, en anglais)",
+   "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=mark-knopfler-a-life-in-songs",
+   "album": "brothersinarms"
+  },
+  "basfa": {
+   "court": "Songfacts",
+   "titre": "So Far Away, Songfacts (en anglais)",
+   "url": "https://www.songfacts.com/facts/dire-straits/so-far-away",
+   "album": "brothersinarms"
+  },
+  "basww": {
+   "court": "Songfacts",
+   "titre": "Why Worry, Songfacts (en anglais)",
+   "url": "https://www.songfacts.com/facts/dire-straits/why-worry",
+   "album": "brothersinarms"
+  },
+  "baeve": {
+   "court": "The Cinch Review",
+   "titre": "Why Worry et les Everly Brothers (The Cinch Review, en anglais)",
+   "url": "https://cinchreview.com/why-worry/9730/",
+   "album": "brothersinarms"
+  },
+  "bamfn": {
+   "court": "Wikipédia (en)",
+   "titre": "Money for Nothing, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Money_for_Nothing_(song)",
+   "album": ""
+  },
+  "bawol": {
+   "court": "Wikipédia (en)",
+   "titre": "Walk of Life, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Walk_of_Life",
+   "album": ""
+  },
+  "baylt": {
+   "court": "Wikipédia (en)",
+   "titre": "Your Latest Trick, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Your_Latest_Trick",
+   "album": ""
+  },
+  "babia": {
+   "court": "Wikipédia (en)",
+   "titre": "Brothers in Arms (chanson), Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Brothers_in_Arms_(song)",
+   "album": ""
+  },
+  "bamtv": {
+   "court": "Wikipédia (en)",
+   "titre": "MTV, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/MTV",
+   "album": ""
+  },
+  "badss": {
+   "court": "Wikipédia (en)",
+   "titre": "Don’t Stand So Close to Me, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Don%27t_Stand_So_Close_to_Me",
+   "album": ""
+  },
+  "babeb": {
+   "court": "Wikipédia (en)",
+   "titre": "Be-Bop-a-Lula, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Be-Bop-a-Lula",
+   "album": ""
+  },
+  "bawis": {
+   "court": "Wikipédia (en)",
+   "titre": "What’d I Say, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/What%27d_I_Say",
+   "album": ""
+  },
+  "baigw": {
+   "court": "Wikipédia (en)",
+   "titre": "I Got a Woman, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/I_Got_a_Woman",
+   "album": ""
+  },
+  "bamac": {
+   "court": "Wikipédia (en)",
+   "titre": "Mack the Knife, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Mack_the_Knife",
+   "album": ""
+  },
+  "bamon": {
+   "court": "Wikipédia (en)",
+   "titre": "Monster Mash, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Monster_Mash",
+   "album": ""
+  },
+  "babow": {
+   "court": "Wikipédia (en)",
+   "titre": "Bowery, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Bowery",
+   "album": ""
+  },
+  "badog": {
+   "court": "Wikipédia (en)",
+   "titre": "The Dogs of War, le roman de Frederick Forsyth, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/The_Dogs_of_War_(novel)",
+   "album": ""
+  },
+  "bajud": {
+   "court": "Wikipédia",
+   "titre": "Judas Iscariote, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Judas_Iscariote",
+   "album": ""
+  },
+  "bamal": {
+   "court": "Wikipédia",
+   "titre": "Guerre des Malouines, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Guerre_des_Malouines",
+   "album": ""
+  },
+  "bamis": {
+   "court": "Wikipédia (en)",
+   "titre": "Chì mi na mòrbheanna, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Ch%C3%AC_mi_na_m%C3%B2rbheanna",
+   "album": ""
+  },
+  "bajmo": {
+   "court": "Université de Toronto",
+   "titre": "The Burial of Sir John Moore at Corunna, texte et notes (en anglais)",
+   "url": "https://rpo.library.utoronto.ca/content/burial-sir-john-moore-corunna",
+   "album": ""
+  },
+  "baevb": {
+   "court": "Wikipédia",
+   "titre": "The Everly Brothers, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/The_Everly_Brothers",
    "album": ""
   }
  },
