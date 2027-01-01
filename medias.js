@@ -624,6 +624,70 @@ const IMAGES={
   "lic": "domaine public",
   "licurl": ""
  },
+ "telegraphroad": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Telegraph_Road_near_Mixing_Bowl.jpg/960px-Telegraph_Road_near_Mixing_Bowl.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Telegraph_Road_near_Mixing_Bowl.jpg",
+  "leg": "Telegraph Road aujourd’hui, près de Detroit",
+  "par": "Doug Kerr",
+  "lic": "CC BY-SA 2.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "chandler": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Raymond_Chandler_(Lady_in_the_Lake_portrait%2C_1943).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Raymond_Chandler_(Lady_in_the_Lake_portrait,_1943).jpg",
+  "leg": "Raymond Chandler, en 1943",
+  "par": "Auteur inconnu",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "speakerscorner": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Orator_at_Speakers_Corner%2C_London%2C_with_crowd%2C_1974.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Orator_at_Speakers_Corner,_London,_with_crowd,_1974.jpg",
+  "leg": "Un orateur et son public, en 1974",
+  "par": "GeorgeLouis",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "deptford": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/0/05/Crossfield_Estate%2C_Deptford_-_geograph.org.uk_-_2393939.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Crossfield_Estate,_Deptford_-_geograph.org.uk_-_2393939.jpg",
+  "leg": "Le quartier de Crossfields, à Deptford",
+  "par": "Derek Harper",
+  "lic": "CC BY-SA 2.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "septpeches": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Hieronymus_Bosch-_The_Seven_Deadly_Sins_(detail).jpg/960px-Hieronymus_Bosch-_The_Seven_Deadly_Sins_(detail).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hieronymus_Bosch-_The_Seven_Deadly_Sins_(detail).jpg",
+  "leg": "Les sept péchés, peints autour du Christ",
+  "par": "Jérôme Bosch ou un élève",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "tinpanalley": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Tin_Pan_Alley_Aug_2025_09.jpg/960px-Tin_Pan_Alley_Aug_2025_09.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tin_Pan_Alley_Aug_2025_09.jpg",
+  "leg": "Les immeubles de Tin Pan Alley, de nos jours",
+  "par": "Epicgenius",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "hamsun": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/1495._Knut_Hamsun_-_no-nb_digifoto_20150126_00002_bldsa_HA0239_(cropped).jpg/960px-1495._Knut_Hamsun_-_no-nb_digifoto_20150126_00002_bldsa_HA0239_(cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1495._Knut_Hamsun_-_no-nb_digifoto_20150126_00002_bldsa_HA0239_(cropped).jpg",
+  "leg": "L’écrivain Knut Hamsun",
+  "par": "Anders Beer Wilse",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "rulebritannia": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Britannia_Rules_the_Waves_%E2%80%93_Nicholas_Habbe%2C_1876.jpg/960px-Britannia_Rules_the_Waves_%E2%80%93_Nicholas_Habbe%2C_1876.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Britannia_Rules_the_Waves_–_Nicholas_Habbe,_1876.jpg",
+  "leg": "Britannia, qui représente le Royaume-Uni, règne sur les mers",
+  "par": "Nicolai Habbe",
+  "lic": "domaine public",
+  "licurl": ""
+ },
  "malleus": {
   "src": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Malleus_maleficarum,_K%C3%B6ln_1520,_Titelseite.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Malleus_maleficarum,_Köln_1520,_Titelseite.jpg",
@@ -1739,6 +1803,11 @@ const IMAGES={
 };
 // Vidéo officielle de l’album et image de la référence principale
 const YT={
+ "loveovergold": [
+  "P9K27HvhDxA",
+  "telegraphroad",
+  "Le clip officiel de Private Investigations."
+ ],
  "brothersinarms": [
   "jhdFe3evXpk",
   "malouines",

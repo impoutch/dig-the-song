@@ -149,6 +149,18 @@ const DATA={
   }
  },
  "albums": {
+  "loveovergold": {
+   "titre": "Love over Gold",
+   "artiste": "direstraits",
+   "annee": 1982,
+   "info": "Quatrième album studio",
+   "couleur": "#8f84c9",
+   "texte": "",
+   "sources": [
+    "lgwp",
+    "lgsan"
+   ]
+  },
   "brothersinarms": {
    "titre": "Brothers in Arms",
    "artiste": "direstraits",
@@ -3914,6 +3926,160 @@ const DATA={
     "https://fr.wikipedia.org/wiki/The_Everly_Brothers"
    ],
    "texte": "Deux frères qui chantent ensemble, avec des voix très proches et très douces. Leurs plus grands succès datent de la fin des années 1950. Les Beatles se sont inspirés d’eux."
+  },
+  "telegraphroad": {
+   "titre": "Telegraph Road",
+   "genre": "Lieux",
+   "info": "Route du Michigan, aux États-Unis",
+   "mini": "Une longue route qui passe à côté de Detroit, la ville des voitures. Au 19e siècle, c’est un chemin de terre qui suit les fils du télégraphe. Plus tard, elle devient une grande route à plusieurs voies.",
+   "lire": [
+    "sur Forgotten Lands (en anglais)",
+    "https://www.frrandp.com/2021/09/telegraph-road.html"
+   ],
+   "texte": "Une longue route qui passe à côté de Detroit, la ville des voitures. Au 19e siècle, c’est un chemin de terre qui suit les fils du télégraphe. Plus tard, elle devient une grande route à plusieurs voies."
+  },
+  "hamsun": {
+   "titre": "L’Éveil de la glèbe",
+   "genre": "Romans et nouvelles",
+   "info": "Knut Hamsun · Norvège · 1917",
+   "mini": "Un homme s’installe seul dans la nature sauvage. Il défriche la terre et construit sa ferme. Puis d’autres gens arrivent, et la vie change autour de lui.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Growth_of_the_Soil"
+   ],
+   "texte": "Un homme s’installe seul dans la nature sauvage. Il défriche la terre et construit sa ferme. Puis d’autres gens arrivent, et la vie change autour de lui."
+  },
+  "chandler": {
+   "titre": "Raymond Chandler",
+   "genre": "Romans et nouvelles",
+   "info": "Écrivain américain · 1888 à 1959",
+   "mini": "L’auteur des enquêtes de Philip Marlowe, un détective privé de Los Angeles. Marlowe boit trop, parle peu et découvre partout des mensonges, mais il continue à chercher la vérité.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Raymond_Chandler"
+   ],
+   "texte": "L’auteur des enquêtes de Philip Marlowe, un détective privé de Los Angeles. Marlowe boit trop, parle peu et découvre partout des mensonges, mais il continue à chercher la vérité."
+  },
+  "speakerscorner": {
+   "titre": "Speakers’ Corner",
+   "genre": "Lieux",
+   "info": "Hyde Park · Londres",
+   "mini": "Un coin d’un grand parc de Londres où chacun peut venir parler devant les passants. On y entend de la politique, de la religion et des idées très bizarres.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Speakers%27_Corner"
+   ],
+   "texte": "Un coin d’un grand parc de Londres où chacun peut venir parler devant les passants. On y entend de la politique, de la religion et des idées très bizarres."
+  },
+  "rulebritannia": {
+   "titre": "« Rule, Britannia! »",
+   "genre": "Musique",
+   "info": "Chant patriotique britannique · 1740",
+   "mini": "Une chanson à la gloire de la Grande-Bretagne et de sa marine. Elle dit que le pays doit régner sur les mers.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Rule,_Britannia!"
+   ],
+   "texte": "Une chanson à la gloire de la Grande-Bretagne et de sa marine. Elle dit que le pays doit régner sur les mers."
+  },
+  "bettedaviseyes": {
+   "titre": "« Bette Davis Eyes » de Kim Carnes",
+   "genre": "Musique",
+   "info": "Kim Carnes · 1981",
+   "mini": "Un énorme succès, un an avant l’album de Dire Straits. La chanson parle d’une femme qui a les yeux de Bette Davis, une grande actrice américaine.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Bette_Davis_Eyes"
+   ],
+   "texte": "Un énorme succès, un an avant l’album de Dire Straits. La chanson parle d’une femme qui a les yeux de Bette Davis, une grande actrice américaine."
+  },
+  "brewersdroop": {
+   "titre": "Brewers Droop",
+   "genre": "Musique",
+   "info": "Groupe anglais · 1971 à 1973",
+   "mini": "Un petit groupe qui jouait dans les pubs. Mark Knopfler y a joué de la guitare quelques mois, en 1973, avant Dire Straits. Le nom est une blague : c’est la panne sexuelle de celui qui a trop bu.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Brewers_Droop"
+   ],
+   "texte": "Un petit groupe qui jouait dans les pubs. Mark Knopfler y a joué de la guitare quelques mois, en 1973, avant Dire Straits. Le nom est une blague : c’est la panne sexuelle de celui qui a trop bu."
+  },
+  "deptford": {
+   "titre": "Le graffiti de Deptford",
+   "genre": "Lieux",
+   "info": "Quartier du sud-est de Londres",
+   "mini": "Trois mots peints sur un mur : « love over gold », l’amour plutôt que l’or. C’est là que Mark Knopfler et son groupe habitaient, dans une cité en mauvais état. En 1989, des artistes et des enfants du quartier en ont fait une grande fresque.",
+   "lire": [
+    "sur le site du Creekside Centre (en anglais)",
+    "https://www.creeksidecentre.org.uk/love-over-gold/"
+   ],
+   "texte": "Trois mots peints sur un mur : « love over gold », l’amour plutôt que l’or. C’est là que Mark Knopfler et son groupe habitaient, dans une cité en mauvais état. En 1989, des artistes et des enfants du quartier en ont fait une grande fresque."
+  },
+  "beefheart": {
+   "titre": "Captain Beefheart",
+   "genre": "Musique",
+   "info": "Musicien américain · 1941 à 2010",
+   "mini": "Un chanteur de rock très original, aussi peintre, de son vrai nom Don Van Vliet. Les mots « love over gold » sont écrits sur la pochette d’un de ses albums, en 1974.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Captain_Beefheart"
+   ],
+   "texte": "Un chanteur de rock très original, aussi peintre, de son vrai nom Don Van Vliet. Les mots « love over gold » sont écrits sur la pochette d’un de ses albums, en 1974."
+  },
+  "proverbepluie": {
+   "titre": "« It never rains but it pours »",
+   "genre": "Langues",
+   "info": "Proverbe anglais · connu depuis le 18e siècle",
+   "mini": "Mot à mot : il ne pleut jamais sans pleuvoir à verse. Les ennuis arrivent tous en même temps. En français, on dit qu’un malheur n’arrive jamais seul.",
+   "lire": [
+    "sur The Phrase Finder (en anglais)",
+    "https://phrases.org.uk/meanings/205100.html"
+   ],
+   "texte": "Mot à mot : il ne pleut jamais sans pleuvoir à verse. Les ennuis arrivent tous en même temps. En français, on dit qu’un malheur n’arrive jamais seul."
+  },
+  "surlesquais": {
+   "titre": "Sur les quais",
+   "genre": "Films",
+   "info": "Elia Kazan · 1954",
+   "mini": "Un ancien boxeur travaille au port de New York, tenu par des bandits. Joué par Marlon Brando, il dit une phrase restée célèbre : il aurait pu devenir un « contender », un boxeur qui a sa chance pour le titre.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Sur_les_quais"
+   ],
+   "texte": "Un ancien boxeur travaille au port de New York, tenu par des bandits. Joué par Marlon Brando, il dit une phrase restée célèbre : il aurait pu devenir un « contender », un boxeur qui a sa chance pour le titre."
+  },
+  "loiparkinson": {
+   "titre": "La loi de Parkinson",
+   "genre": "Sciences",
+   "info": "C. Northcote Parkinson · 1955",
+   "mini": "Un historien britannique se moque des bureaux et des administrations. Sa loi dit qu’un travail prend toujours tout le temps qu’on lui donne, même s’il pourrait être fini bien plus vite.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Loi_de_Parkinson"
+   ],
+   "texte": "Un historien britannique se moque des bureaux et des administrations. Sa loi dit qu’un travail prend toujours tout le temps qu’on lui donne, même s’il pourrait être fini bien plus vite."
+  },
+  "septpeches": {
+   "titre": "Les sept péchés capitaux",
+   "genre": "Croyances",
+   "info": "Religion catholique",
+   "mini": "L’orgueil, l’avarice, la luxure, l’envie, la gourmandise, la colère et la paresse. On les appelle « capitaux » parce qu’ils en entraînent d’autres.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/P%C3%A9ch%C3%A9_capital"
+   ],
+   "texte": "L’orgueil, l’avarice, la luxure, l’envie, la gourmandise, la colère et la paresse. On les appelle « capitaux » parce qu’ils en entraînent d’autres."
+  },
+  "tinpanalley": {
+   "titre": "Tin Pan Alley",
+   "genre": "Lieux",
+   "info": "New York · fin du 19e siècle",
+   "mini": "La rue des éditeurs, qui vendaient les partitions des chansons. Le nom veut dire « l’allée des casseroles ». Il viendrait du bruit de tous leurs pianos. Le nom désigne aussi tout le commerce de la chanson.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Tin_Pan_Alley"
+   ],
+   "texte": "La rue des éditeurs, qui vendaient les partitions des chansons. Le nom veut dire « l’allée des casseroles ». Il viendrait du bruit de tous leurs pianos. Le nom désigne aussi tout le commerce de la chanson."
   }
  },
  "elements": {
@@ -6322,9 +6488,380 @@ const DATA={
    "groupe": "Musique",
    "role": "Ils l’ont chantée à leur tour",
    "reference": "everly"
+  },
+  "lgrout": {
+   "nom": "Telegraph Road",
+   "type": "route américaine",
+   "groupe": "Lieu",
+   "role": "La route de la chanson",
+   "reference": "telegraphroad"
+  },
+  "lghams": {
+   "nom": "L’Éveil de la glèbe",
+   "type": "roman",
+   "groupe": "Livre",
+   "role": "L’homme qui s’installe seul",
+   "reference": "hamsun"
+  },
+  "lgchan": {
+   "nom": "Raymond Chandler",
+   "type": "auteur de romans policiers",
+   "groupe": "Livre",
+   "role": "Le détective fatigué",
+   "reference": "chandler"
+  },
+  "lgspea": {
+   "nom": "Speakers’ Corner",
+   "type": "coin d’un parc de Londres",
+   "groupe": "Lieu",
+   "role": "Là où chacun crie ses idées",
+   "reference": "speakerscorner"
+  },
+  "lgjesu": {
+   "nom": "Jésus-Christ",
+   "type": "fils de Dieu pour les chrétiens",
+   "groupe": "Divinité",
+   "role": "Deux hommes disent être lui",
+   "reference": "christ"
+  },
+  "lgrule": {
+   "nom": "« Rule, Britannia! »",
+   "type": "chant patriotique",
+   "groupe": "Musique",
+   "role": "Un moyen de distraire les gens",
+   "reference": "rulebritannia"
+  },
+  "lgbett": {
+   "nom": "« Bette Davis Eyes »",
+   "type": "chanson de Kim Carnes",
+   "groupe": "Musique",
+   "role": "Une maladie pour rire",
+   "reference": "bettedaviseyes"
+  },
+  "lgbrew": {
+   "nom": "Brewers Droop",
+   "type": "ancien groupe de Mark Knopfler",
+   "groupe": "Musique",
+   "role": "L’autre diagnostic du docteur",
+   "reference": "brewersdroop"
+  },
+  "lgpark": {
+   "nom": "La loi de Parkinson",
+   "type": "idée moqueuse sur le travail",
+   "groupe": "Idée",
+   "role": "Le nom du docteur",
+   "reference": "loiparkinson"
+  },
+  "lgquai": {
+   "nom": "Sur les quais",
+   "type": "film",
+   "groupe": "Film",
+   "role": "Ils auraient pu réussir",
+   "reference": "surlesquais"
+  },
+  "lgdept": {
+   "nom": "Le graffiti de Deptford",
+   "type": "mots sur un mur",
+   "groupe": "Culture",
+   "role": "D’où vient le titre",
+   "reference": "deptford"
+  },
+  "lgbeef": {
+   "nom": "Captain Beefheart",
+   "type": "chanteur de rock",
+   "groupe": "Musique",
+   "role": "La phrase était sur sa pochette",
+   "reference": "beefheart"
+  },
+  "lgprov": {
+   "nom": "« It never rains but it pours »",
+   "type": "proverbe anglais",
+   "groupe": "Culture",
+   "role": "Le titre et le refrain",
+   "reference": "proverbepluie"
+  },
+  "lgpech": {
+   "nom": "Les sept péchés capitaux",
+   "type": "idée religieuse",
+   "groupe": "Croyance",
+   "role": "Ils viennent la voir",
+   "reference": "septpeches"
+  },
+  "lgrome": {
+   "nom": "Roméo et Juliette",
+   "type": "pièce de Shakespeare",
+   "groupe": "Livre",
+   "role": "Le nouvel amoureux",
+   "reference": "romeo"
+  },
+  "lgroue": {
+   "nom": "La roue de la Fortune",
+   "type": "image de la chance",
+   "groupe": "Mythe",
+   "role": "L’ombre où elle se débat",
+   "reference": "rouefortune"
+  },
+  "lgtinp": {
+   "nom": "Tin Pan Alley",
+   "type": "rue des chansons à New York",
+   "groupe": "Lieu",
+   "role": "Là où on l’exploite",
+   "reference": "tinpanalley"
   }
  },
  "chansons": [
+  {
+   "id": "telegraph-road",
+   "titre": "Telegraph Road",
+   "album": "loveovergold",
+   "no": 1,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "14:18",
+   "bref": "Une route, du premier homme au chômage",
+   "texte": "Un homme arrive à pied dans la nature sauvage et construit sa cabane. D’autres le rejoignent. Viennent ensuite les églises, les écoles, les lois, les mines et les usines. Puis viennent les temps durs, la guerre et le chômage. Un homme d’aujourd’hui prend la parole : il a perdu son travail, et il veut partir loin de là avec celle qu’il aime.",
+   "video": "1TTAXENxbM0",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "lgrout",
+     "statut": "g",
+     "note": "Pendant une tournée, le bus du groupe roule longtemps sur cette route. Mark Knopfler se demande à quoi elle ressemblait au tout début.",
+     "sources": [
+      "lgrok",
+      "lgtel"
+     ]
+    },
+    {
+     "element": "lghams",
+     "statut": "g",
+     "note": "Mark Knopfler lisait ce roman dans le bus. Il a mélangé l’histoire du livre et celle de la route.",
+     "sources": [
+      "lgrok",
+      "lgham"
+     ]
+    }
+   ],
+   "sources": [
+    "lg1",
+    "lgrok",
+    "lgwp"
+   ]
+  },
+  {
+   "id": "private-investigations",
+   "titre": "Private Investigations",
+   "album": "loveovergold",
+   "no": 2,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "6:46",
+   "bref": "Le détective qui n’y croit plus",
+   "texte": "Un détective privé raconte son métier. Il fouille, il lit des rapports et il découvre des trahisons. Il ne s’y habitue jamais. À la fin, il lui reste un verre de whisky, des mensonges et des blessures. Mark Knopfler dit qu’il pensait aussi au monde de la musique, où la confiance est rare.",
+   "video": "P9K27HvhDxA",
+   "video_type": "clip",
+   "liens": [
+    {
+     "element": "lgchan",
+     "statut": "g",
+     "note": "Mark Knopfler fait lui-même le rapprochement. Il parle d’épuisement, et d’une Californie sans morale où l’on ne fait confiance à personne.",
+     "sources": [
+      "lgsan",
+      "lgcha"
+     ]
+    }
+   ],
+   "sources": [
+    "lg2",
+    "lgsan",
+    "lgpri",
+    "lgwp"
+   ]
+  },
+  {
+   "id": "industrial-disease",
+   "titre": "Industrial Disease",
+   "album": "loveovergold",
+   "no": 3,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "5:50",
+   "bref": "Le pays est malade",
+   "texte": "Une usine se dérègle, les rumeurs courent et les ouvriers arrêtent le travail. Un homme va chez le docteur, qui lui trouve la « maladie industrielle ». La chanson se moque de tout le monde, au moment où les usines britanniques vont mal. Le titre a deux sens : une maladie attrapée au travail, et une industrie malade.",
+   "video": "CiT0mUDCRMU",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "lgspea",
+     "statut": "n",
+     "note": "L’homme va y écouter les gens. Il y croise des touristes, des policiers et un chanteur engagé. Selon lui, les puissants veulent une guerre pour faire tourner leurs usines.",
+     "sources": [
+      "lg3",
+      "lgspe"
+     ]
+    },
+    {
+     "element": "lgjesu",
+     "statut": "n",
+     "note": "À Speakers’ Corner, deux hommes disent qu’ils sont Jésus. Il y en a forcément un qui se trompe.",
+     "sources": [
+      "lg3"
+     ]
+    },
+    {
+     "element": "lgrule",
+     "statut": "n",
+     "note": "Le chanteur engagé dit que ce chant sert à distraire les gens, comme la bière et les vacances en Espagne.",
+     "sources": [
+      "lg3",
+      "lgrul"
+     ]
+    },
+    {
+     "element": "lgpark",
+     "statut": "n",
+     "ok": "Clin d’œil probable",
+     "note": "Le docteur s’appelle Parkinson. Selon Wikipédia, c’est un clin d’œil à cet auteur qui se moquait du travail mal organisé.",
+     "sources": [
+      "lg3",
+      "lgind",
+      "lgpar"
+     ]
+    },
+    {
+     "element": "lgbett",
+     "statut": "n",
+     "ok": "Jeu de mots probable",
+     "note": "Le docteur trouve au malade des « genoux de Bette Davis ». C’est sans doute une blague sur cette chanson, qui parle de ses yeux.",
+     "sources": [
+      "lg3",
+      "lgbet"
+     ]
+    },
+    {
+     "element": "lgbrew",
+     "statut": "n",
+     "ok": "Clin d’œil probable",
+     "note": "Le docteur nomme aussi ce problème, dû à la bière. Selon Wikipédia, c’est un clin d’œil à l’ancien groupe de Mark Knopfler.",
+     "sources": [
+      "lg3",
+      "lgind",
+      "lgbre"
+     ]
+    }
+   ],
+   "sources": [
+    "lg3",
+    "lgind",
+    "lgwp"
+   ]
+  },
+  {
+   "id": "love-over-gold",
+   "titre": "Love over Gold",
+   "album": "loveovergold",
+   "no": 4,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "6:17",
+   "bref": "L’amour plutôt que l’or",
+   "texte": "Une personne vit comme si elle marchait sur un fil. Elle n’écoute pas les conseils et donne son amour à des inconnus. Ce qu’on possède peut se casser ou filer entre les doigts. Mark Knopfler pensait à une femme qu’il connaissait et qui vivait toujours au bord du danger.",
+   "video": "Ryv5vkPqHUk",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "lgdept",
+     "statut": "g",
+     "note": "Mark Knopfler voyait ces mots sur un mur, quand il habitait là. Ils lui sont restés en tête.",
+     "sources": [
+      "lgsan",
+      "lgcro"
+     ]
+    },
+    {
+     "element": "lgbeef",
+     "statut": "s",
+     "ok": "Origine possible de la phrase",
+     "note": "La même phrase était déjà sur une de ses pochettes, en 1974. Le graffiti vient peut-être de là. Mark Knopfler, lui, ne parle que du mur.",
+     "sources": [
+      "lgbee"
+     ]
+    }
+   ],
+   "sources": [
+    "lg4",
+    "lgsan",
+    "lgwp"
+   ]
+  },
+  {
+   "id": "it-never-rains",
+   "titre": "It Never Rains",
+   "album": "loveovergold",
+   "no": 5,
+   "paroles": "Paroles : Mark Knopfler",
+   "duree": "7:59",
+   "bref": "Quand tout arrive en même temps",
+   "texte": "Une femme a tout perdu. Ses vrais amis sont partis, des profiteurs les ont remplacés, et son nouvel amoureux l’a laissée tomber. Celui qui chante l’a croisée autrefois. Il l’accuse surtout : elle a écrasé les autres pour monter, et maintenant c’est son tour de tomber.",
+   "video": "MyA_ib0sReY",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "lgprov",
+     "statut": "t",
+     "note": "Le titre coupe le proverbe en deux. La suite arrive au refrain, avec d’autres mots.",
+     "sources": [
+      "lg5",
+      "lgpro"
+     ]
+    },
+    {
+     "element": "lgpech",
+     "statut": "n",
+     "note": "Ils viennent lui rendre visite, comme des invités dont on se passerait bien.",
+     "sources": [
+      "lg5",
+      "lgpec"
+     ]
+    },
+    {
+     "element": "lgrome",
+     "statut": "n",
+     "note": "Son nouvel amoureux est appelé Roméo, mais ce n’était qu’un gigolo, un homme qui se fait payer pour aimer.",
+     "sources": [
+      "lg5"
+     ]
+    },
+    {
+     "element": "lgroue",
+     "statut": "n",
+     "ok": "Double sens possible",
+     "note": "Sa chance a tourné, et elle dit que tout n’est pas de sa faute. Comme la chanson parle aussi de manèges, la roue peut être celle d’une fête foraine.",
+     "sources": [
+      "lg5"
+     ]
+    },
+    {
+     "element": "lgquai",
+     "statut": "m",
+     "ok": "Allusion probable",
+     "note": "La femme dit qu’ils auraient pu être de grands « contenders ». Cela fait penser à la phrase de Marlon Brando, mais Mark Knopfler ne l’a pas confirmé.",
+     "sources": [
+      "lg5",
+      "lgqua"
+     ]
+    },
+    {
+     "element": "lgtinp",
+     "statut": "n",
+     "note": "C’est là que des gens profitent d’elle.",
+     "sources": [
+      "lg5",
+      "lgtin"
+     ]
+    }
+   ],
+   "sources": [
+    "lg5",
+    "lgwp"
+   ]
+  },
   {
    "id": "so-far-away",
    "titre": "So Far Away",
@@ -21927,6 +22464,150 @@ const DATA={
    "court": "Wikipédia",
    "titre": "The Everly Brothers, Wikipédia",
    "url": "https://fr.wikipedia.org/wiki/The_Everly_Brothers",
+   "album": ""
+  },
+  "lgwp": {
+   "court": "Wikipédia (en)",
+   "titre": "Love over Gold : présentation de l’album, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Love_over_Gold",
+   "album": "loveovergold"
+  },
+  "lgsan": {
+   "court": "Robert Sandall",
+   "titre": "Mark Knopfler répond à Robert Sandall (transcription, en anglais)",
+   "url": "https://www.oocities.org/shoaib_knopfler/interview/sultan.html",
+   "album": "loveovergold"
+  },
+  "lgrok": {
+   "court": "Forgotten Lands",
+   "titre": "Mark Knopfler raconte Telegraph Road, avec l’histoire de la route (Forgotten Lands, en anglais)",
+   "url": "https://www.frrandp.com/2021/09/telegraph-road.html",
+   "album": "loveovergold"
+  },
+  "lg1": {
+   "court": "paroles",
+   "titre": "Paroles de Telegraph Road (Songfacts)",
+   "url": "https://www.songfacts.com/lyrics/dire-straits/telegraph-road",
+   "album": "loveovergold"
+  },
+  "lg2": {
+   "court": "paroles",
+   "titre": "Paroles de Private Investigations (Songfacts)",
+   "url": "https://www.songfacts.com/lyrics/dire-straits/private-investigations",
+   "album": "loveovergold"
+  },
+  "lg3": {
+   "court": "paroles",
+   "titre": "Paroles de Industrial Disease (Songfacts)",
+   "url": "https://www.songfacts.com/lyrics/dire-straits/industrial-disease",
+   "album": "loveovergold"
+  },
+  "lg4": {
+   "court": "paroles",
+   "titre": "Paroles de Love over Gold (paroles.cc)",
+   "url": "https://www.paroles.cc/chanson,love-over-gold,49034",
+   "album": "loveovergold"
+  },
+  "lg5": {
+   "court": "paroles",
+   "titre": "Paroles de It Never Rains (Vagalume)",
+   "url": "https://www.vagalume.com.br/dire-straits/it-never-rains.html",
+   "album": "loveovergold"
+  },
+  "lgtel": {
+   "court": "Wikipédia (en)",
+   "titre": "Telegraph Road (chanson), Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Telegraph_Road_(song)",
+   "album": ""
+  },
+  "lgpri": {
+   "court": "Wikipédia (en)",
+   "titre": "Private Investigations, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Private_Investigations_(song)",
+   "album": ""
+  },
+  "lgind": {
+   "court": "Wikipédia (en)",
+   "titre": "Industrial Disease, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Industrial_Disease_(song)",
+   "album": ""
+  },
+  "lgham": {
+   "court": "Wikipédia (en)",
+   "titre": "Growth of the Soil, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Growth_of_the_Soil",
+   "album": ""
+  },
+  "lgcha": {
+   "court": "Wikipédia",
+   "titre": "Raymond Chandler, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Raymond_Chandler",
+   "album": ""
+  },
+  "lgspe": {
+   "court": "Wikipédia (en)",
+   "titre": "Speakers’ Corner, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Speakers%27_Corner",
+   "album": ""
+  },
+  "lgrul": {
+   "court": "Wikipédia",
+   "titre": "Rule, Britannia!, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Rule,_Britannia!",
+   "album": ""
+  },
+  "lgbet": {
+   "court": "Wikipédia (en)",
+   "titre": "Bette Davis Eyes, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Bette_Davis_Eyes",
+   "album": ""
+  },
+  "lgbre": {
+   "court": "Wikipédia (en)",
+   "titre": "Brewers Droop, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Brewers_Droop",
+   "album": ""
+  },
+  "lgbee": {
+   "court": "Sounds (1975)",
+   "titre": "Article sur Captain Beefheart (Sounds, 1975, en anglais)",
+   "url": "https://www.beefheart.xyz/argue/mother.html",
+   "album": ""
+  },
+  "lgcro": {
+   "court": "Creekside Centre",
+   "titre": "Love Over Gold : du graffiti à la fresque (Creekside Centre, en anglais)",
+   "url": "https://www.creeksidecentre.org.uk/love-over-gold/",
+   "album": ""
+  },
+  "lgqua": {
+   "court": "Wikipédia",
+   "titre": "Sur les quais, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Sur_les_quais",
+   "album": ""
+  },
+  "lgpar": {
+   "court": "Wikipédia",
+   "titre": "Loi de Parkinson, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Loi_de_Parkinson",
+   "album": ""
+  },
+  "lgpro": {
+   "court": "The Phrase Finder",
+   "titre": "« It never rains but it pours » : sens et origine (en anglais)",
+   "url": "https://phrases.org.uk/meanings/205100.html",
+   "album": ""
+  },
+  "lgpec": {
+   "court": "Wikipédia",
+   "titre": "Péché capital, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/P%C3%A9ch%C3%A9_capital",
+   "album": ""
+  },
+  "lgtin": {
+   "court": "Wikipédia",
+   "titre": "Tin Pan Alley, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Tin_Pan_Alley",
    "album": ""
   }
  },
