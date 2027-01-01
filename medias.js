@@ -1,5 +1,37 @@
 // Images libres (Wikimedia Commons)
 const IMAGES={
+ "synchronicite": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Goldgl%C3%A4nzender_Rosenk%C3%A4fer_%28Cetonia_aurata%29-20080817-RM-165332.jpg/960px-Goldgl%C3%A4nzender_Rosenk%C3%A4fer_%28Cetonia_aurata%29-20080817-RM-165332.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Goldgl%C3%A4nzender_Rosenk%C3%A4fer_%28Cetonia_aurata%29-20080817-RM-165332.jpg",
+  "leg": "Un scarabée doré sur une rose, dans un jardin",
+  "par": "Ermell",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "soleilminuit": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Ausulsjokk_stream_during_golden_hour_%28DSCF3045-DSCF3072%29.jpg/960px-Ausulsjokk_stream_during_golden_hour_%28DSCF3045-DSCF3072%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ausulsjokk_stream_during_golden_hour_%28DSCF3045-DSCF3072%29.jpg",
+  "leg": "Un torrent éclairé par le soleil de minuit, dans le nord de la Suède",
+  "par": "Benoit Brummer",
+  "lic": "CC BY 4.0",
+  "licurl": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "agnusdei": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Agnus_Dei%2C_por_Francisco_de_Zurbar%C3%A1n.jpg/960px-Agnus_Dei%2C_por_Francisco_de_Zurbar%C3%A1n.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Agnus_Dei%2C_por_Francisco_de_Zurbar%C3%A1n.jpg",
+  "leg": "Agnus Dei, l’agneau de Dieu",
+  "par": "Francisco de Zurbarán",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "lochness": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Urquhart_Castle_Loch_Ness_Inverness_Scotland_United_Kingdom_%28106734437%29.jpeg/960px-Urquhart_Castle_Loch_Ness_Inverness_Scotland_United_Kingdom_%28106734437%29.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:Urquhart_Castle_Loch_Ness_Inverness_Scotland_United_Kingdom_%28106734437%29.jpeg",
+  "leg": "Le loch Ness et les ruines du château d’Urquhart",
+  "par": "Giuseppe Milo",
+  "lic": "CC BY 3.0",
+  "licurl": "https://creativecommons.org/licenses/by/3.0"
+ },
  "auroralivre": {
   "src": "https://upload.wikimedia.org/wikipedia/commons/2/22/Aurora_consurgens_zurich_048_f-23v-48_firebird.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Aurora_consurgens_zurich_048_f-23v-48_firebird.jpg",
@@ -611,6 +643,11 @@ const IMAGES={
 };
 // Vidéo officielle de l’album et image de la référence principale
 const YT={
+ "secretgarden": [
+  "0wIqIRK5ynM?playlist=4VIteJzGCr8,yp1vXOiKVgk,s99o09I7jNs,-SHcPw4Rfjo,X3SHwWc4_0Q,OAcojr7WZ0o,362XpqvJiUQ,SOK5jxj0MT8,bpvkkQXyt-c",
+  "synchronicite",
+  "Des chansons de l’album, en version officielle."
+ ],
  "auroraconsurgens": [
   "0sSH_eP9zwk?playlist=7sxPCgPwOmc,O1Ca0BK8fZM,aca47S_j-1k,qgKxLOnwiXY,WNGdpPYa-5U,ztEKvbVe970,Vb_LeHfMNnc",
   "auroralivre",

@@ -117,6 +117,19 @@ const DATA={
   }
  },
  "albums": {
+  "secretgarden": {
+   "titre": "Secret Garden",
+   "artiste": "angra",
+   "annee": 2014,
+   "info": "Huitième album studio",
+   "couleur": "#8f7bd0",
+   "texte": "L’album raconte une histoire inventée. Morten, un scientifique qui ne croit pas en Dieu, perd sa femme dans un accident de voiture. Il conduisait et se sent coupable. Un ange vient le consoler, mais il se demande si c’est son cerveau qui l’invente.",
+   "sources": [
+    "sgmm",
+    "sgwh",
+    "sgan"
+   ]
+  },
   "auroraconsurgens": {
    "titre": "Aurora Consurgens",
    "artiste": "angra",
@@ -1586,12 +1599,12 @@ const DATA={
    "titre": "Carl Jung",
    "genre": "Personnes",
    "info": "Psychiatre suisse · 1875-1961",
-   "texte": "Un psychiatre suisse (1875-1961) qui cherchait dans les rêves ce que l’esprit nous cache. C’est lui qui a fait redécouvrir le livre Aurora consurgens.",
+   "texte": "Il cherchait dans les rêves ce que l’esprit nous cache. C’est lui qui a fait redécouvrir le livre Aurora consurgens.",
    "sources": [
     "jun1",
     "aur1"
    ],
-   "mini": "Un psychiatre suisse (1875-1961) qui cherchait dans les rêves ce que l’esprit nous cache. C’est lui qui a fait redécouvrir le livre Aurora consurgens.",
+   "mini": "Il cherchait dans les rêves ce que l’esprit nous cache. C’est lui qui a fait redécouvrir le livre Aurora consurgens.",
    "lire": [
     "sur Wikipédia",
     "https://fr.wikipedia.org/wiki/Carl_Gustav_Jung"
@@ -1668,6 +1681,83 @@ const DATA={
     "sur Wikipédia",
     "https://fr.wikipedia.org/wiki/La_Bille_bleue"
    ]
+  },
+  "policesync": {
+   "titre": "« Synchronicity II » de The Police",
+   "genre": "Musique",
+   "info": "1983",
+   "mini": "Une chanson de The Police, le groupe de Sting. Un père de famille étouffe entre sa maison et son travail. Au même moment, très loin de là, un monstre sort d’un lac écossais.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Synchronicity_II"
+   ],
+   "texte": "Une chanson de The Police, le groupe de Sting. Un père de famille étouffe entre sa maison et son travail. Au même moment, très loin de là, un monstre sort d’un lac écossais."
+  },
+  "synchronicite": {
+   "titre": "La synchronicité",
+   "genre": "Croyances",
+   "info": "Idée de Carl Jung",
+   "mini": "Deux événements arrivent ensemble, sans que l’un cause l’autre, et la coïncidence semble avoir un sens. Jung racontait qu’une patiente lui décrivait un rêve de scarabée doré quand un insecte presque pareil a cogné à la fenêtre. Ce n’est pas prouvé par la science.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Synchronicit%C3%A9"
+   ],
+   "texte": "Deux événements arrivent ensemble, sans que l’un cause l’autre, et la coïncidence semble avoir un sens. Jung racontait qu’une patiente lui décrivait un rêve de scarabée doré quand un insecte presque pareil a cogné à la fenêtre. Ce n’est pas prouvé par la science."
+  },
+  "lochness": {
+   "titre": "Le monstre du loch Ness",
+   "genre": "Croyances",
+   "info": "Écosse",
+   "mini": "Une créature géante qui vivrait dans un lac d’Écosse, le loch Ness. Elle est devenue célèbre dans les années 1930. La photo la plus connue, publiée en 1934, était un trucage.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Monstre_du_Loch_Ness"
+   ],
+   "texte": "Une créature géante qui vivrait dans un lac d’Écosse, le loch Ness. Elle est devenue célèbre dans les années 1930. La photo la plus connue, publiée en 1934, était un trucage."
+  },
+  "agnusdei": {
+   "titre": "Agnus Dei",
+   "genre": "Textes sacrés",
+   "info": "Prière de la messe en latin",
+   "mini": "« Agneau de Dieu » en latin : un nom donné à Jésus. C’est aussi une prière de la messe, qui demande à Dieu d’avoir pitié de nous et de nous donner la paix.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Agnus_Dei"
+   ],
+   "texte": "« Agneau de Dieu » en latin : un nom donné à Jésus. C’est aussi une prière de la messe, qui demande à Dieu d’avoir pitié de nous et de nous donner la paix."
+  },
+  "hemispheres": {
+   "titre": "Les deux côtés du cerveau",
+   "genre": "Sciences",
+   "info": "Hémisphère gauche et hémisphère droit",
+   "mini": "Notre cerveau a deux moitiés qui travaillent ensemble. Le langage, par exemple, dépend surtout de la gauche. Mais dire que certains sont « cerveau gauche » et d’autres « cerveau droit » est un mythe.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Asym%C3%A9trie_c%C3%A9r%C3%A9brale"
+   ],
+   "texte": "Notre cerveau a deux moitiés qui travaillent ensemble. Le langage, par exemple, dépend surtout de la gauche. Mais dire que certains sont « cerveau gauche » et d’autres « cerveau droit » est un mythe."
+  },
+  "soleilminuit": {
+   "titre": "Le soleil de minuit",
+   "genre": "Sciences",
+   "info": "Près des pôles, en été",
+   "mini": "Tout au nord de la Terre, en été, le Soleil ne se couche pas : il fait jour même à minuit. C’est parce que la Terre est penchée. On peut le voir dans le nord de la Suède.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Soleil_de_minuit"
+   ],
+   "texte": "Tout au nord de la Terre, en été, le Soleil ne se couche pas : il fait jour même à minuit. C’est parce que la Terre est penchée. On peut le voir dans le nord de la Suède."
+  },
+  "atabaque": {
+   "titre": "L’atabaque",
+   "genre": "Musique",
+   "info": "Tambour du Brésil",
+   "mini": "Un grand tambour en bois qu’on frappe avec les mains. Au Brésil, il accompagne la capoeira et les cérémonies des religions afro-brésiliennes.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Atabaque"
+   ],
+   "texte": "Un grand tambour en bois qu’on frappe avec les mains. Au Brésil, il accompagne la capoeira et les cérémonies des religions afro-brésiliennes."
   }
  },
  "elements": {
@@ -2498,9 +2588,342 @@ const DATA={
    "groupe": "Science",
    "role": "La Terre vue de loin",
    "reference": "billebleue"
+  },
+  "sgpol": {
+   "nom": "« Synchronicity II » de The Police",
+   "type": "chanson",
+   "groupe": "Musique",
+   "role": "La chanson d’origine",
+   "reference": "policesync"
+  },
+  "sgsyn": {
+   "nom": "La synchronicité",
+   "type": "idée de Carl Jung",
+   "groupe": "Croyance",
+   "role": "Le sens du titre",
+   "reference": "synchronicite"
+  },
+  "sgnes": {
+   "nom": "Le monstre du loch Ness",
+   "type": "créature de légende",
+   "groupe": "Croyance",
+   "role": "Le monstre du lac",
+   "reference": "lochness"
+  },
+  "sgagn": {
+   "nom": "Agnus Dei",
+   "type": "prière en latin",
+   "groupe": "Croyance",
+   "role": "Le chœur du début",
+   "reference": "agnusdei"
+  },
+  "sghem": {
+   "nom": "Les deux côtés du cerveau",
+   "type": "science",
+   "groupe": "Science",
+   "role": "La bataille dans sa tête",
+   "reference": "hemispheres"
+  },
+  "sgsol": {
+   "nom": "Le soleil de minuit",
+   "type": "phénomène naturel",
+   "groupe": "Science",
+   "role": "La nuit suédoise",
+   "reference": "soleilminuit"
+  },
+  "sgata": {
+   "nom": "L’atabaque",
+   "type": "tambour du Brésil",
+   "groupe": "Musique",
+   "role": "Le son du début",
+   "reference": "atabaque"
   }
  },
  "chansons": [
+  {
+   "id": "newborn-me",
+   "titre": "Newborn Me",
+   "album": "secretgarden",
+   "no": 1,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "6:13",
+   "bref": "Renaître",
+   "texte": "Un homme s’enfonce dans la nuit, mais l’espoir le tire du désespoir. Il voit naître un nouveau lui-même. Des anges l’appellent par son nom, et il se demande s’il devient fou.",
+   "video": "0wIqIRK5ynM",
+   "video_type": "video",
+   "liens": [
+    {
+     "element": "sghem",
+     "statut": "n",
+     "note": "Dans la chanson, les deux côtés de son cerveau se disputent, et chacun croit avoir raison.",
+     "sources": [
+      "sg1",
+      "hem1"
+     ]
+    }
+   ],
+   "sources": [
+    "sgan",
+    "sg1"
+   ]
+  },
+  {
+   "id": "black-hearted-soul",
+   "titre": "Black Hearted Soul",
+   "album": "secretgarden",
+   "no": 2,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "4:48",
+   "bref": "Sortir du noir",
+   "texte": "Quelqu’un a un côté sombre et refuse de tomber dans le piège d’un autre. Chacun doit dompter son propre démon et chercher la lumière.",
+   "video": "4VIteJzGCr8",
+   "video_type": "clip",
+   "liens": [
+    {
+     "element": "sgagn",
+     "statut": "n",
+     "note": "Le chœur du début chante en latin. On y entend « Agnus Dei » et « dona nobis pacem », « donne-nous la paix », des mots de cette prière.",
+     "sources": [
+      "sg2",
+      "agn1"
+     ]
+    },
+    {
+     "element": "reex",
+     "statut": "n",
+     "note": "Le chœur du début reprend aussi les premiers mots de cette prière.",
+     "sources": [
+      "sg2"
+     ]
+    }
+   ],
+   "sources": [
+    "sg2"
+   ]
+  },
+  {
+   "id": "final-light",
+   "titre": "Final Light",
+   "album": "secretgarden",
+   "no": 3,
+   "paroles": "Paroles : Felipe Andreoli",
+   "duree": "4:24",
+   "bref": "Le chemin compte plus que la fin",
+   "texte": "Quelqu’un cherche un sens à tout, mais aucune réponse ne suffit. On tombe, on se relève et on repart : ce qui compte, c’est le chemin. Le clip montre tout autre chose : des combats d’avions de la Seconde Guerre mondiale.",
+   "video": "yp1vXOiKVgk",
+   "video_type": "clip",
+   "liens": [
+    {
+     "element": "sgata",
+     "statut": "m",
+     "ok": "Relevé par un critique",
+     "note": "Un critique de Whiplash l’entend, très discret, derrière les couplets.",
+     "sources": [
+      "sgat",
+      "ata1"
+     ]
+    }
+   ],
+   "sources": [
+    "sgfl",
+    "sg3"
+   ]
+  },
+  {
+   "id": "storm-of-emotions",
+   "titre": "Storm of Emotions",
+   "album": "secretgarden",
+   "no": 4,
+   "paroles": "Paroles : Fabio Lione, Rafael Bittencourt et Felipe Andreoli",
+   "duree": "4:56",
+   "bref": "La tempête va passer",
+   "texte": "Une voix réveille un ami et l’encourage à affronter ses peurs. Quelqu’un attend que la tempête dans son cœur se calme. Il faut laisser sortir ce qu’on ressent et reprendre sa vie en main.",
+   "video": "s99o09I7jNs",
+   "video_type": "clip",
+   "liens": [],
+   "sources": [
+    "sg4"
+   ]
+  },
+  {
+   "id": "synchronicity-ii-angra",
+   "titre": "Synchronicity II",
+   "album": "secretgarden",
+   "no": 5,
+   "paroles": "Paroles : Sting",
+   "duree": "5:03",
+   "bref": "Un père à bout, un monstre qui se réveille",
+   "texte": "Une famille qui ne s’entend plus, un travail qui écrase, un père à bout de nerfs. Pendant ce temps, loin de là, quelque chose sort d’un lac sombre. Angra reprend ici une chanson de The Police. Elle n’est pas sur toutes les éditions de l’album.",
+   "video": "-SHcPw4Rfjo",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "sgpol",
+     "statut": "s",
+     "ok": "Confirmé par le groupe",
+     "note": "Bittencourt voulait en faire le fil de l’histoire : Morten et sa femme l’écoutent à la radio, juste avant l’accident.",
+     "sources": [
+      "sgmm",
+      "sgdc"
+     ]
+    },
+    {
+     "element": "sgsyn",
+     "statut": "g",
+     "ok": "Confirmé par Sting",
+     "note": "Le titre vient de cette idée. Sting explique que l’histoire du père et celle du monstre ne se touchent pas, mais se répondent. Angra cite aussi la synchronicité parmi les thèmes de son album.",
+     "sources": [
+      "sg5",
+      "sgan"
+     ]
+    },
+    {
+     "element": "acujung",
+     "statut": "g",
+     "ok": "Confirmé par Sting",
+     "note": "C’est lui qui a inventé la synchronicité. Angra l’avait déjà croisé huit ans plus tôt, avec l’album Aurora Consurgens.",
+     "sources": [
+      "sg5",
+      "syn1"
+     ]
+    },
+    {
+     "element": "sgnes",
+     "statut": "m",
+     "note": "La chanson parle d’un lac d’Écosse sans dire son nom, mais on pense tout de suite au loch Ness. Le monstre est l’image de l’angoisse du père.",
+     "sources": [
+      "sg5"
+     ]
+    }
+   ],
+   "recherche": "Angra Synchronicity II",
+   "sources": [
+    "sg5"
+   ]
+  },
+  {
+   "id": "violet-sky",
+   "titre": "Violet Sky",
+   "album": "secretgarden",
+   "no": 6,
+   "paroles": "Paroles : Kiko Loureiro et Rafael Bittencourt",
+   "duree": "4:48",
+   "bref": "Laisser partir le passé",
+   "texte": "Sous un ciel violet, quelqu’un revient sans cesse sur son passé. On ne peut pas le changer, alors il faut le laisser partir. Un passage en italien l’invite à briller dans le noir comme une étoile.",
+   "video": "X3SHwWc4_0Q",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "sg6"
+   ]
+  },
+  {
+   "id": "secret-garden",
+   "titre": "Secret Garden",
+   "album": "secretgarden",
+   "no": 7,
+   "paroles": "Paroles : Maria Ilmoniemi",
+   "duree": "4:03",
+   "bref": "Le jardin des rêves",
+   "texte": "La nuit, des anges mènent deux amoureux dans un jardin caché, où la lumière de leurs regards ne s’éteint jamais. C’est Simone Simons, du groupe Epica, qui chante. Pour Bittencourt, elle joue l’ange ; pour Fabio Lione, la femme disparue. Bittencourt dit que ce jardin est le fond de notre esprit, là où naissent les idées.",
+   "video": "OAcojr7WZ0o",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "sgmm",
+    "sglm",
+    "sgtm",
+    "sg7"
+   ]
+  },
+  {
+   "id": "upper-levels",
+   "titre": "Upper Levels",
+   "album": "secretgarden",
+   "no": 8,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "6:28",
+   "bref": "Tout est lié",
+   "texte": "Une voix demande d’ouvrir les yeux : nos vies sont liées les unes aux autres. L’étoile et le grain de sable ont la même origine. La vie serait bien plus grande que notre corps.",
+   "video": "362XpqvJiUQ",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "sgata",
+     "statut": "m",
+     "ok": "Relevé par un critique",
+     "note": "Un critique de Whiplash l’entend dans la petite introduction de la chanson.",
+     "sources": [
+      "sgat",
+      "ata1"
+     ]
+    }
+   ],
+   "sources": [
+    "sg8"
+   ]
+  },
+  {
+   "id": "crushing-room",
+   "titre": "Crushing Room",
+   "album": "secretgarden",
+   "no": 9,
+   "paroles": "Paroles : Maria Ilmoniemi et Rafael Bittencourt",
+   "duree": "5:07",
+   "bref": "La pièce qui se referme",
+   "texte": "Un homme ne se reconnaît plus dans le miroir. Sans sa femme, la pièce devient trop petite et l’écrase. Il demande pardon et veut revenir vers elle. Bittencourt chante avec l’Allemande Doro Pesch, qui joue la femme de Morten.",
+   "video": "SOK5jxj0MT8",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "sglm",
+    "sg9"
+   ]
+  },
+  {
+   "id": "perfect-symmetry",
+   "titre": "Perfect Symmetry",
+   "album": "secretgarden",
+   "no": 10,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "4:22",
+   "bref": "Partager ce qu’on a compris",
+   "texte": "Ce qu’on apprend, il faut le partager et le transformer en actes d’amour. Les étoiles annoncent que l’âme survit. Certains se moquent et refusent d’y croire, mais leur esprit est tout petit face à l’univers.",
+   "video": null,
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "sg10"
+   ]
+  },
+  {
+   "id": "silent-call",
+   "titre": "Silent Call",
+   "album": "secretgarden",
+   "no": 11,
+   "paroles": "Paroles : Rafael Bittencourt",
+   "duree": "3:48",
+   "bref": "L’appel des anges",
+   "texte": "Un homme est perdu dans la nuit suédoise, avec un sac plein de souvenirs. Au loin, il entend l’appel des anges. Il déploie ses ailes et s’envole, guidé seulement par sa foi. Le clip a été tourné au Japon.",
+   "video": "bpvkkQXyt-c",
+   "video_type": "clip",
+   "liens": [
+    {
+     "element": "sgsol",
+     "statut": "n",
+     "note": "Dans la chanson, il cherche des réponses sous ce soleil. L’album a été enregistré en partie en Suède, mais plus au sud.",
+     "sources": [
+      "sg11",
+      "sgen",
+      "smi1"
+     ]
+    }
+   ],
+   "sources": [
+    "sgsc",
+    "sg11"
+   ]
+  },
   {
    "id": "the-course-of-nature",
    "titre": "The Course of Nature",
@@ -8095,6 +8518,174 @@ const DATA={
    "court": "Wikipédia",
    "titre": "La Bille bleue, Wikipédia",
    "url": "https://fr.wikipedia.org/wiki/La_Bille_bleue",
+   "album": ""
+  },
+  "sgmm": {
+   "court": "Bittencourt (2015)",
+   "titre": "Rafael Bittencourt raconte toute l’histoire (Metalmessage, 2015, en anglais)",
+   "url": "https://metalmessage.de/interview_angra_2015_en.php",
+   "album": "secretgarden"
+  },
+  "sgtm": {
+   "court": "Lione (2015)",
+   "titre": "Fabio Lione sur l’histoire de l’album (Time for Metal, 2015)",
+   "url": "https://time-for-metal.eu/?p=39663",
+   "album": "secretgarden"
+  },
+  "sgsc": {
+   "court": "Blabbermouth (2016)",
+   "titre": "Le clip de Silent Call (Blabbermouth, 2016, en anglais)",
+   "url": "https://blabbermouth.net/news/angra-feat-megadeth-guitarist-kiko-loureiro-silent-call-video-released",
+   "album": "secretgarden"
+  },
+  "sgen": {
+   "court": "Wikipédia (en)",
+   "titre": "L’album Secret Garden, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Secret_Garden_(album)",
+   "album": "secretgarden"
+  },
+  "sgdc": {
+   "court": "crédits du disque",
+   "titre": "Crédits de l’édition européenne (Discogs)",
+   "url": "https://www.discogs.com/release/9116424-Angra-Secret-Garden",
+   "album": "secretgarden"
+  },
+  "sgan": {
+   "court": "annonce (2014)",
+   "titre": "L’histoire de l’album racontée à sa sortie (Dead Rhetoric, 2014, en anglais)",
+   "url": "https://deadrhetoric.com/news/angra-reveals-details-for-new-secret-garden-album/",
+   "album": "secretgarden"
+  },
+  "sgwh": {
+   "court": "Bittencourt",
+   "titre": "Rafael Bittencourt sur l’histoire de l’album (Whiplash, en portugais)",
+   "url": "https://whiplash.net/materias/news_676/375193-angra.html",
+   "album": "secretgarden"
+  },
+  "sglm": {
+   "court": "Bittencourt (2015)",
+   "titre": "Rafael Bittencourt sur les personnages (Ligado à Música, 2015, en portugais)",
+   "url": "https://ligadoamusica.com.br/rafael-bittencourt-nao-tenho-planos-de-seguir-com-o-angra-em-grandes-projetos-sem-o-kiko/",
+   "album": "secretgarden"
+  },
+  "sgfl": {
+   "court": "Blabbermouth (2015)",
+   "titre": "Le clip de Final Light (Blabbermouth, 2015, en anglais)",
+   "url": "https://blabbermouth.net/news/angra-final-light-video-released",
+   "album": "secretgarden"
+  },
+  "sgat": {
+   "court": "Whiplash (2015)",
+   "titre": "Critique de l’album (Whiplash, 2015, en portugais)",
+   "url": "https://whiplash.net/materias/cds/231319-angra.html",
+   "album": "secretgarden"
+  },
+  "sg1": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Newborn Me (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/angra-newborn-me-131536",
+   "album": "secretgarden"
+  },
+  "sg2": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Black Hearted Soul (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/angra-black-hearted-soul-131537",
+   "album": "secretgarden"
+  },
+  "sg3": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Final Light (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/angra-final-light-131538",
+   "album": "secretgarden"
+  },
+  "sg4": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Storm of Emotions (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/angra-storm-of-emotions-131539",
+   "album": "secretgarden"
+  },
+  "sg6": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Violet Sky (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/angra-violet-sky-131540",
+   "album": "secretgarden"
+  },
+  "sg7": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Secret Garden (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/angra-secret-garden-131541",
+   "album": "secretgarden"
+  },
+  "sg8": {
+   "court": "paroles",
+   "titre": "Transcription des paroles d’Upper Levels (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/angra-upper-levels-131542",
+   "album": "secretgarden"
+  },
+  "sg9": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Crushing Room (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/angra-crushing-room-131543",
+   "album": "secretgarden"
+  },
+  "sg10": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Perfect Symmetry (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/angra-perfect-symmetry-131544",
+   "album": "secretgarden"
+  },
+  "sg11": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Silent Call (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/angra-silent-call-131545",
+   "album": "secretgarden"
+  },
+  "sg5": {
+   "court": "Wikipédia (en)",
+   "titre": "Synchronicity II, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Synchronicity_II",
+   "album": "secretgarden"
+  },
+  "syn1": {
+   "court": "Wikipédia",
+   "titre": "Synchronicité, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Synchronicit%C3%A9",
+   "album": ""
+  },
+  "syn2": {
+   "court": "Wikipédia",
+   "titre": "L’album Synchronicity, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Synchronicity_(album)",
+   "album": ""
+  },
+  "nes1": {
+   "court": "Wikipédia",
+   "titre": "Monstre du loch Ness, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Monstre_du_Loch_Ness",
+   "album": ""
+  },
+  "agn1": {
+   "court": "Wikipédia",
+   "titre": "Agnus Dei, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Agnus_Dei",
+   "album": ""
+  },
+  "hem1": {
+   "court": "Wikipédia",
+   "titre": "Asymétrie cérébrale, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Asym%C3%A9trie_c%C3%A9r%C3%A9brale",
+   "album": ""
+  },
+  "smi1": {
+   "court": "Wikipédia",
+   "titre": "Soleil de minuit, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Soleil_de_minuit",
+   "album": ""
+  },
+  "ata1": {
+   "court": "Wikipédia",
+   "titre": "Atabaque, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Atabaque",
    "album": ""
   }
  },
