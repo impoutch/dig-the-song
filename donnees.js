@@ -4413,8 +4413,8 @@ const DATA={
    "duree": "6:08",
    "bref": "La musique comme abri",
    "texte": "L’Épouvantail découvre ce qui le rend heureux : les sons. Même par une nuit froide, il n’a plus peur et il suit une musique qui le protège, comme un abri contre la pluie. Deux voix l’encouragent : son mentor, chanté par Michael Kiske, et sa bonne conscience, chantée par Bob Catley.",
-   "video": null,
-   "video_type": "piste",
+   "video": "kSvikFvKY1I",
+   "video_type": "fan",
    "liens": [
     {
      "element": "bsneff",
@@ -4477,8 +4477,8 @@ const DATA={
    "duree": "4:55",
    "bref": "Un amour qui fait mal",
    "texte": "Une ballade avec Amanda Somerville, la voix de la femme que l’Épouvantail aime, et Michael Kiske, son mentor. Un amour qui fait aussi mal, est-ce vraiment de l’amour ? La fin donne un conseil : accepter la douleur pour guérir, et en faire une chanson.",
-   "video": null,
-   "video_type": "piste",
+   "video": "u9ULkQw9htQ",
+   "video_type": "fan",
    "liens": [],
    "sources": [
     "bs5",
@@ -4523,8 +4523,8 @@ const DATA={
    "duree": "6:20",
    "bref": "Le marchand de rêves",
    "texte": "Ici, c’est le Maître des jouets qui parle. Il est chanté par Alice Cooper. Dans l’histoire de l’Épouvantail, c’est un homme d’affaires qui vend du rêve aux malheureux. Il promet la joie et de quoi ne plus sentir la douleur. En réalité, il se moque des foules, qui attendent un héros et qui suivent sans réfléchir.",
-   "video": null,
-   "video_type": "piste",
+   "video": "kJhJaayK3Jk",
+   "video_type": "fan",
    "liens": [
     {
      "element": "bsrock",
@@ -4571,8 +4571,8 @@ const DATA={
    "duree": "4:41",
    "bref": "La gloire et la vengeance",
    "texte": "L’Épouvantail est devenu une vedette. Le monde entier crie son nom, sauf la femme qui ne l’a pas aimé. Il ne lui pardonne pas : il veut hanter ses nuits et assombrir sa vie. Il se présente comme le diable dans le clocher, que tout le monde doit admirer. Jørn Lande, la voix de Méphistophélès, chante avec lui.",
-   "video": null,
-   "video_type": "piste",
+   "video": "bzrB8pI7484",
+   "video_type": "fan",
    "liens": [
     {
      "element": "bspoed",
@@ -4611,8 +4611,8 @@ const DATA={
    "duree": "5:15",
    "bref": "Quand les projecteurs s’éteignent",
    "texte": "Après le spectacle, l’Épouvantail se retrouve seul. Il a eu du succès, mais pas l’amour. Il voudrait que la femme qu’il aime pleure un peu pour lui. Bob Catley, la voix de sa conscience, chante avec lui.",
-   "video": null,
-   "video_type": "piste",
+   "video": "ZY8JBsUxz3o",
+   "video_type": "fan",
    "liens": [
     {
      "element": "bsterr",
@@ -4639,8 +4639,8 @@ const DATA={
    "duree": "5:33",
    "bref": "Le choix de l’ombre",
    "texte": "L’Épouvantail en a assez d’attendre une femme qui lui a fait tant de mal. Il ne croit plus à son amour et veut l’oublier. Il demande à l’ange de la tentation de lui ouvrir la porte. Oliver Hartmann est la voix qui l’attire vers le côté sombre de la vie.",
-   "video": null,
-   "video_type": "piste",
+   "video": "NV7Ex0afqDs",
+   "video_type": "fan",
    "liens": [
     {
      "element": "bsbaby",
@@ -4782,8 +4782,8 @@ const DATA={
    "duree": "4:53",
    "bref": "Face au miroir",
    "texte": "Gabriel a trouvé l’Arbre de la connaissance. Il espère des réponses. Dans un miroir, quelqu’un le regarde, et il se demande ce que cet autre voit. L’arbre parle, et il se moque un peu de lui. Il le prévient : chercher à tout savoir a rendu fous bien des génies, et personne ne saura jamais tout.",
-   "video": null,
-   "video_type": "piste",
+   "video": "ibU9zsrbF5A",
+   "video_type": "fan",
    "liens": [
     {
      "element": "awarbr",
@@ -4813,8 +4813,8 @@ const DATA={
    "duree": "3:54",
    "bref": "Le secret, c’est de chercher",
    "texte": "La conversation continue. L’arbre dit à Gabriel qu’il vient d’un monde où l’on enferme les esprits : on lui demande de croire sans voir, et celui qui veut vérifier est traité d’hérétique. Gabriel est perdu, car plus il essaie de comprendre, moins il y arrive. L’arbre lui répond que le secret, c’est de chercher. Cette quête n’a pas de fin.",
-   "video": null,
-   "video_type": "piste",
+   "video": "z5Nza4LPKnI",
+   "video_type": "fan",
    "liens": [
     {
      "element": "awarbr",
@@ -4942,8 +4942,8 @@ const DATA={
    "duree": "5:29",
    "bref": "Loin d’Anna",
    "texte": "Une ballade chantée par Gabriel seul. Anna lui manque et il voudrait rentrer la retrouver. Mais il a décidé d’aider d’abord Jakob, dont l’âme est prisonnière. Il attend un jour meilleur et se demande si Anna est encore là, quelque part.",
-   "video": null,
-   "video_type": "piste",
+   "video": "Vg_JZErKhOA",
+   "video_type": "fan",
    "liens": [],
    "sources": [
     "aw7",
@@ -5659,7 +5659,7 @@ const DATA={
    "duree": "3:44",
    "bref": "Après la pluie",
    "texte": "Le ciel est gris et on attend la chaleur. Quelqu’un parle à un proche qui souffre : ne cache pas tes cicatrices, elles montrent que tu vivras encore. Avec le temps, la douleur s’apaise. Lui aussi a perdu ceux qu’il aimait, mais il continue. Selon un critique, la musique était prévue pour un album solo d’Andre Matos.",
-   "video": null,
+   "video": "icx6X7k0F24",
    "video_type": "piste",
    "liens": [],
    "sources": [
@@ -5677,7 +5677,7 @@ const DATA={
    "duree": "5:32",
    "bref": "Aucune réponse",
    "texte": "Quelqu’un parle à une personne qui n’est plus là. Serais-tu fier de moi ? Me pardonnerais-tu ? Il n’y a eu ni derniers mots, ni réponse. Ceux qui restent se sentent à peine vivants, et la question revient sans cesse : où es-tu maintenant ?",
-   "video": null,
+   "video": "n__grqFRkPk",
    "video_type": "piste",
    "liens": [
     {
@@ -5832,7 +5832,7 @@ const DATA={
    "duree": "5:06",
    "bref": "Et si ?",
    "texte": "Quelqu’un semble avoir perdu un proche et refuse d’y croire : ce serait une mauvaise blague. Il ne veut pas d’explication. L’autre est-il mieux là-bas, enfin libre ? Il imagine leurs retrouvailles, avec les mêmes rires et les mêmes larmes. Il a l’impression que l’autre est encore là, mais la douleur reste.",
-   "video": null,
+   "video": "pQpkfVzPb9U",
    "video_type": "piste",
    "liens": [
     {
@@ -5861,7 +5861,7 @@ const DATA={
    "duree": "1:03",
    "bref": "L’adieu au violon",
    "texte": "Un morceau instrumental d’une minute, porté par le violon. Il ferme l’album, juste avant la chanson bonus.",
-   "video": null,
+   "video": "2FAwyGyiFEQ",
    "video_type": "piste",
    "liens": [
     {
@@ -6088,8 +6088,8 @@ const DATA={
    "duree": "3:36",
    "bref": "Sortir du cocon",
    "texte": "Encore une impasse. Amagat est fatigué, seul et perdu. Puis tout tremble et une brèche s’ouvre. La lumière touche son visage : le cocon est brisé. Il y était bien, mais c’est fini. Devant lui, tout est nouveau et toutes les portes sont ouvertes.",
-   "video": null,
-   "video_type": "piste",
+   "video": "v8KCSjWEjfk",
+   "video_type": "fan",
    "liens": [],
    "sources": [
     "or7",
@@ -6106,8 +6106,8 @@ const DATA={
    "duree": "4:10",
    "bref": "Vider son esprit",
    "texte": "Une nouvelle étape du voyage d’Amagat. La chanson s’adresse à quelqu’un qui fixe son miroir, le regard vide, prisonnier d’une image que d’autres ont choisie pour lui. Son ego le met à genoux et ne laisse pas de place à son âme. Son esprit est un poids : il doit le vider pour avancer librement. Au départ, la chanson devait être un bonus d’une réédition d’Immortal.",
-   "video": null,
-   "video_type": "piste",
+   "video": "QlGQLPMIPT0",
+   "video_type": "fan",
    "liens": [],
    "sources": [
     "or8",
@@ -6154,8 +6154,8 @@ const DATA={
    "duree": "5:50",
    "bref": "Le retour",
    "texte": "Amagat est arrivé au bout. Ce voyage lui a tout pris, et il se sent comme un nouveau-né. Le lac et le vent sont anciens, mais le sol est nouveau et le vent souffle autrement. Son destin est accompli. Dans l’histoire, il retrouve sa tribu, qui le reçoit comme guide spirituel.",
-   "video": null,
-   "video_type": "piste",
+   "video": "fWRt6p2Z7UI",
+   "video_type": "fan",
    "liens": [
     {
      "element": "orsign",
@@ -6195,8 +6195,8 @@ const DATA={
    "duree": "4:18",
    "bref": "Reprise de X Japan",
    "texte": "Un bonus de l’édition japonaise, sans lien avec l’histoire d’Amagat. Shaman reprend une chanson de X Japan et la chante en japonais. On dirait une chanson d’amour, mais Yoshiki, son auteur, dit qu’elle parle aussi du combat qu’on mène dans son cœur.",
-   "video": null,
-   "video_type": "piste",
+   "video": "5A6UZgJCytg",
+   "video_type": "fan",
    "liens": [
     {
      "element": "orkure",
@@ -6222,8 +6222,8 @@ const DATA={
    "duree": "2:59",
    "bref": "L’ouverture",
    "texte": "Un morceau instrumental qui ouvre l’album. Il est composé par Fabrizio Di Sarno, qui joue tous les claviers du disque et dirige l’orchestre. Un critique espagnol y entend des airs arabes.",
-   "video": null,
-   "video_type": "piste",
+   "video": "dVRZl4RCONA",
+   "video_type": "fan",
    "liens": [],
    "no_paroles": 1,
    "sources": [
@@ -6240,8 +6240,8 @@ const DATA={
    "duree": "4:23",
    "bref": "Briser ses chaînes",
    "texte": "Quelqu’un tombe dans un puits de ténèbres. Des voix hurlent dans sa tête, et la haine lui empoisonne le cœur. On lui dit de chercher la lumière et de recommencer. Ses chaînes sont en lui : c’est à lui de les briser.",
-   "video": null,
-   "video_type": "piste",
+   "video": "PztG9RqEekg",
+   "video_type": "fan",
    "liens": [
     {
      "element": "imcave",
@@ -6268,8 +6268,8 @@ const DATA={
    "duree": "4:17",
    "bref": "À l’affût",
    "texte": "Un chasseur rampe et attend en silence. Il se sent lié à la terre, se fond dans la brume et devient autre chose. Il vise, prêt à attaquer. Ricardo Confessori raconte que la chanson parle de cet instant où tous les sens se concentrent pour abattre une proie.",
-   "video": null,
-   "video_type": "piste",
+   "video": "A0LdZGwAQ3w",
+   "video_type": "fan",
    "liens": [
     {
      "element": "imcham",
@@ -7528,8 +7528,8 @@ const DATA={
    "duree": "4:43",
    "bref": "Toujours plus à apprendre",
    "texte": "Il reste toujours plus à apprendre, à ressentir et à aimer. Pour Bittencourt, la chanson rappelle qu’on contrôle peu de choses dans la vie. Il l’avait écrite à l’époque de l’album Secret Garden.",
-   "video": null,
-   "video_type": "piste",
+   "video": "W_L0mLGEhpM",
+   "video_type": "concert",
    "liens": [],
    "sources": [
     "omla",
@@ -7592,8 +7592,8 @@ const DATA={
    "duree": "5:14",
    "bref": "L’adieu",
    "texte": "Un morceau instrumental aux airs de musique de film. Il reprend des mélodies de l’album, dont celle de Black Widow’s Web, et ferme l’album comme un au revoir.",
-   "video": null,
-   "video_type": "piste",
+   "video": "5YLmhFh7wM4",
+   "video_type": "fan",
    "liens": [
     {
      "element": "ombig",
@@ -7861,8 +7861,8 @@ const DATA={
    "duree": "4:22",
    "bref": "Partager ce qu’on a compris",
    "texte": "Morten, qui ne croyait à rien, veut maintenant partager ce qu’il a compris et le transformer en actes d’amour. Les étoiles annoncent que l’âme survit. Certains se moquent et refusent d’y croire, mais leur esprit est tout petit face à l’univers.",
-   "video": null,
-   "video_type": "piste",
+   "video": "NW7J2AqGOYI",
+   "video_type": "fan",
    "liens": [],
    "sources": [
     "sg10"
@@ -7979,8 +7979,8 @@ const DATA={
    "duree": "5:38",
    "bref": "Tout devient gris",
    "texte": "Quelqu’un souffre mais cache ses larmes. Il compte les jours, ne dort plus et attend un signe de Dieu. Sa colère monte et il appelle à l’aide.",
-   "video": null,
-   "video_type": "piste",
+   "video": "UUyUAkBFFDc",
+   "video_type": "fan",
    "liens": [
     {
      "element": "acupsy",
@@ -8022,8 +8022,8 @@ const DATA={
    "duree": "4:21",
    "bref": "Contre la dépression",
    "texte": "Quelqu’un a perdu espoir et lutte contre la dépression. L’idée du suicide le hante. Une partie de la chanson lui demande pourquoi se détruire et lui dit de tenir bon, mais la fin reste sombre. Le suicide n’est pas une solution, et la dépression se soigne. Si tu as des idées noires, parles-en à quelqu’un de confiance, ou appelle le 3114 en France ou le 9-8-8 au Canada.",
-   "video": null,
-   "video_type": "piste",
+   "video": "d0frcfvs98s",
+   "video_type": "fan",
    "liens": [
     {
      "element": "acupsy",
@@ -8140,8 +8140,8 @@ const DATA={
    "duree": "4:36",
    "bref": "La Terre vue d’en haut",
    "texte": "Un homme file dans l’espace et regarde la Terre, minuscule. En bas, les gens sont perdus et abîment leur monde, alors qu’il n’y en a pas de meilleur. C’est un bonus de l’édition japonaise, chanté par Rafael Bittencourt lui-même.",
-   "video": null,
-   "video_type": "piste",
+   "video": "UOVNOBsbiBc",
+   "video_type": "fan",
    "liens": [
     {
      "element": "acupon",
@@ -8300,8 +8300,8 @@ const DATA={
    "duree": "5:19",
    "bref": "Une obsession",
    "texte": "Un jeune homme est obsédé par une femme plus âgée, qu’il appelle « Mama ». C’est une reprise de Genesis.",
-   "video": null,
-   "video_type": "piste",
+   "video": "ns-3laL3YSk",
+   "video_type": "fan",
    "liens": [
     {
      "element": "hpmam",
@@ -8349,8 +8349,8 @@ const DATA={
    "duree": "6:30",
    "bref": "Proie ou chasseur ?",
    "texte": "« Hunters and Prey » en portugais. Ce n’est pas une simple traduction : cette version nomme le carcará, un oiseau de proie du Brésil. Quelqu’un suit le fleuve sans savoir s’il est la proie ou le chasseur.",
-   "video": null,
-   "video_type": "piste",
+   "video": "2WWGFVUaX6M",
+   "video_type": "fan",
    "liens": [
     {
      "element": "hpcar",
@@ -8680,8 +8680,8 @@ const DATA={
    "duree": "4:31",
    "bref": "Le début de l’histoire",
    "texte": "C’est la dernière chanson du disque, mais le début de l’histoire. Après la tempête, un survivant découvre un pays dévasté. Une vision venue de la mer lui donne l’envie de tout reconstruire.",
-   "video": null,
-   "video_type": "piste",
+   "video": "-So8DACbn6Q",
+   "video_type": "fan",
    "liens": [
     {
      "element": "recho",
@@ -8968,8 +8968,8 @@ const DATA={
    "duree": "5:02",
    "bref": "Prise par les promesses",
    "texte": "Les jours d’une femme se ressemblent, puis des promesses l’attirent et un feu la brûle peu à peu. Elle s’y consume, mais elle apporte l’espoir et l’amour. Sur l’album, la chanson n’apparaît qu’en bonus de l’édition japonaise.",
-   "video": null,
-   "video_type": "piste",
+   "video": "rfl8NM2CNvA",
+   "video_type": "fan",
    "liens": [
     {
      "element": "fwphi",
