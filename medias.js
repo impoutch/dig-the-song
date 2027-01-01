@@ -932,9 +932,9 @@ const IMAGES={
 // Vidéo officielle de l’album et image de la référence principale
 const YT={
  "origins": [
-  "Go6u9AAg6UY?playlist=DzuBg6FJH34",
+  "DzuBg6FJH34",
   "narcisse",
-  "Les clips de Finally Home et d’Ego."
+  "Le clip d’Ego, parties 1 et 2."
  ],
  "immortal": [
   "L9frs5Jco9c",

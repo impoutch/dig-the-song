@@ -188,7 +188,7 @@ const DATA={
    "annee": 2023,
    "info": "Dixième album studio",
    "couleur": "#d9694f",
-   "texte": "« Les cycles de la douleur ». En 2019, le guitariste Rafael Bittencourt perd son père, puis Andre Matos, le premier chanteur d’Angra. La pandémie arrive ensuite. L’album regarde la douleur sous plusieurs angles : ce qui blesse, ce qui reste et ce qui guérit.",
+   "texte": "« Les cycles de la douleur ». En 2019, le guitariste Rafael Bittencourt perd son père, puis Andre Matos, le premier chanteur d’Angra. La pandémie arrive ensuite. L’album regarde la douleur sous plusieurs angles : ce qui blesse, ce qui reste et ce qui guérit.",
    "sources": [
     "cphf",
     "cprm"
@@ -200,7 +200,7 @@ const DATA={
    "annee": 2018,
    "info": "Neuvième album studio",
    "couleur": "#5fb0c9",
-   "texte": "« Omni » veut dire « tout » en latin. L’album raconte de petites histoires de science-fiction qui se passent toutes en même temps, à des époques différentes. En 2046, une intelligence artificielle permet aux humains d’aujourd’hui de parler avec ceux du futur. On croise des voyageurs du temps, des hommes des cavernes et des guerriers.",
+   "texte": "« Omni » veut dire « tout » en latin. L’album raconte de petites histoires de science-fiction qui se passent toutes en même temps, à des époques différentes. En 2046, une intelligence artificielle permet aux humains d’aujourd’hui de parler avec ceux du futur. On croise des voyageurs du temps, des hommes des cavernes et des guerriers.",
    "sources": [
     "oman",
     "omot"
@@ -250,7 +250,7 @@ const DATA={
    "annee": 2001,
    "info": "Quatrième album studio",
    "couleur": "#6fb1d6",
-   "texte": "Une histoire racontée à l’envers. Le monde a été détruit, et les survivants le reconstruisent. Elle commence avec la dernière chanson, « Visions Prelude », et se termine avec « Nova Era ». C’est aussi l’histoire du groupe, qui venait de perdre trois musiciens sur cinq.",
+   "texte": "Une histoire racontée à l’envers. Le monde a été détruit, et les survivants le reconstruisent. Elle commence avec la dernière chanson, « Visions Prelude », et se termine avec « Nova Era ». C’est aussi l’histoire du groupe, qui venait de perdre trois musiciens sur cinq.",
    "sources": [
     "rewh",
     "rers",
@@ -314,7 +314,7 @@ const DATA={
    "annee": 1996,
    "info": "Deuxième album studio",
    "couleur": "#e3b35c",
-   "texte": "Un album sur l’arrivée des Européens au Brésil. Pour l’écrire, Andre Matos s’est plongé dans de vieilles encyclopédies et des livres, puis le groupe a imaginé la rencontre avec les peuples autochtones et la nature sauvage. Le livret cite deux vers de « <a href=\"https://en.wikipedia.org/wiki/Mar_Português\">Mar Português</a> », de Fernando Pessoa : la mer porte le danger, mais le ciel s’y reflète.",
+   "texte": "Un album sur l’arrivée des Européens au Brésil. Pour l’écrire, Andre Matos s’est plongé dans de vieilles encyclopédies et des livres, puis le groupe a imaginé la rencontre avec les peuples autochtones et la nature sauvage. Le livret cite deux vers de « <a href=\"https://en.wikipedia.org/wiki/Mar_Português\">Mar Português</a> », de Fernando Pessoa : la mer porte le danger, mais le ciel s’y reflète.",
    "sources": [
     "hlrc",
     "hlrh",
@@ -578,11 +578,11 @@ const DATA={
    "titre": "La trilogie U.S.A.",
    "genre": "Romans et nouvelles",
    "info": "John Dos Passos · Trois romans · 1930-1936",
-   "texte": "Trois romans de John Dos Passos sur l’Amérique du début du 20e siècle. L’histoire est montée comme un film. Dans les passages appelés « The Camera Eye », l’auteur livre ses propres souvenirs.",
+   "texte": "Trois romans de John Dos Passos sur l’Amérique du début du 20e siècle. L’histoire est montée comme un film. Dans les passages appelés « The Camera Eye », l’auteur livre ses propres souvenirs.",
    "sources": [
     "wusa"
    ],
-   "mini": "Trois romans de John Dos Passos sur l’Amérique du début du 20e siècle. L’histoire est montée comme un film. Dans les passages appelés « The Camera Eye », l’auteur livre ses propres souvenirs.",
+   "mini": "Trois romans de John Dos Passos sur l’Amérique du début du 20e siècle. L’histoire est montée comme un film. Dans les passages appelés « The Camera Eye », l’auteur livre ses propres souvenirs.",
    "lire": [
     "sur Wikipédia",
     "https://fr.wikipedia.org/wiki/U.S.A._(trilogie)"
@@ -822,7 +822,7 @@ const DATA={
    ]
   },
   "bebe": {
-   "titre": "« Bebê »",
+   "titre": "« Bebê »",
    "genre": "Musique",
    "info": "Hermeto Pascoal · 1973",
    "texte": "Un morceau instrumental de Hermeto Pascoal, sorti en 1973. Ce Brésilien très inventif jouait de presque tout, même avec des objets du quotidien.",
@@ -854,12 +854,12 @@ const DATA={
    "titre": "Le chaman, ou pajé",
    "genre": "Croyances",
    "info": "Peuples autochtones du Brésil",
-   "texte": "Chez de nombreux peuples autochtones du Brésil, le pajé est la personne qui soigne et qui parle avec les esprits. On dit aussi « chaman », un mot venu de Sibérie.",
+   "texte": "Chez de nombreux peuples autochtones du Brésil, le pajé est la personne qui soigne et qui parle avec les esprits. On dit aussi « chaman », un mot venu de Sibérie.",
    "sources": [
     "paj1",
     "paj2"
    ],
-   "mini": "Chez de nombreux peuples autochtones du Brésil, le pajé est la personne qui soigne et qui parle avec les esprits. On dit aussi « chaman », un mot venu de Sibérie.",
+   "mini": "Chez de nombreux peuples autochtones du Brésil, le pajé est la personne qui soigne et qui parle avec les esprits. On dit aussi « chaman », un mot venu de Sibérie.",
    "lire": [
     "sur Wikipédia",
     "https://fr.wikipedia.org/wiki/Peuples_indigènes_du_Brésil"
@@ -883,20 +883,20 @@ const DATA={
   "lucifer": {
    "titre": "Lucifer",
    "genre": "Croyances",
-   "info": "Du latin, « porteur de lumière »",
-   "texte": "En latin, ce nom veut dire « porteur de lumière ». C’était d’abord celui de l’étoile du matin, la planète Vénus. Il est devenu peu à peu un nom du diable.",
+   "info": "Du latin, « porteur de lumière »",
+   "texte": "En latin, ce nom veut dire « porteur de lumière ». C’était d’abord celui de l’étoile du matin, la planète Vénus. Il est devenu peu à peu un nom du diable.",
    "sources": [
     "luc1",
     "luc2"
    ],
-   "mini": "En latin, ce nom veut dire « porteur de lumière ». C’était d’abord celui de l’étoile du matin, la planète Vénus. Il est devenu peu à peu un nom du diable.",
+   "mini": "En latin, ce nom veut dire « porteur de lumière ». C’était d’abord celui de l’étoile du matin, la planète Vénus. Il est devenu peu à peu un nom du diable.",
    "lire": [
     "sur Wikipédia",
     "https://fr.wikipedia.org/wiki/Lucifer"
    ]
   },
   "dieuleveut": {
-   "titre": "« Dieu le veut »",
+   "titre": "« Dieu le veut »",
    "genre": "Événements",
    "info": "Clermont · 1095",
    "texte": "Le cri des croisés, des chrétiens partis prendre Jérusalem. On raconte que la foule l’a lancé en 1095, quand le pape a appelé à la première croisade.",
@@ -990,12 +990,12 @@ const DATA={
    "titre": "L’Ecclésiaste",
    "genre": "Textes sacrés",
    "info": "Bible",
-   "texte": "Un livre de la Bible. Un sage regarde le travail, la richesse et le plaisir, et conclut que tout passe. On lui doit la phrase « vanité des vanités, tout est vanité ».",
+   "texte": "Un livre de la Bible. Un sage regarde le travail, la richesse et le plaisir, et conclut que tout passe. On lui doit la phrase « vanité des vanités, tout est vanité ».",
    "sources": [
     "ecc1",
     "ecc2"
    ],
-   "mini": "Un livre de la Bible. Un sage regarde le travail, la richesse et le plaisir, et conclut que tout passe. On lui doit la phrase « vanité des vanités, tout est vanité ».",
+   "mini": "Un livre de la Bible. Un sage regarde le travail, la richesse et le plaisir, et conclut que tout passe. On lui doit la phrase « vanité des vanités, tout est vanité ».",
    "lire": [
     "sur Wikipédia",
     "https://fr.wikipedia.org/wiki/Eccl%C3%A9siaste"
@@ -1005,12 +1005,12 @@ const DATA={
    "titre": "Le Graal",
    "genre": "Romans et nouvelles",
    "info": "À partir du 12e siècle",
-   "texte": "L’objet mystérieux que cherchent les chevaliers du roi Arthur. Dans beaucoup de récits, c’est la coupe du dernier repas de Jésus. « Chercher le Graal » veut dire poursuivre un but presque impossible.",
+   "texte": "L’objet mystérieux que cherchent les chevaliers du roi Arthur. Dans beaucoup de récits, c’est la coupe du dernier repas de Jésus. « Chercher le Graal » veut dire poursuivre un but presque impossible.",
    "sources": [
     "gra1",
     "gra2"
    ],
-   "mini": "L’objet mystérieux que cherchent les chevaliers du roi Arthur. Dans beaucoup de récits, c’est la coupe du dernier repas de Jésus. « Chercher le Graal » veut dire poursuivre un but presque impossible.",
+   "mini": "L’objet mystérieux que cherchent les chevaliers du roi Arthur. Dans beaucoup de récits, c’est la coupe du dernier repas de Jésus. « Chercher le Graal » veut dire poursuivre un but presque impossible.",
    "lire": [
     "sur Wikipédia",
     "https://fr.wikipedia.org/wiki/Graal"
@@ -1020,13 +1020,13 @@ const DATA={
    "titre": "L’Apocalypse",
    "genre": "Textes sacrés",
    "info": "Bible · 1er siècle",
-   "texte": "Le dernier livre de la Bible chrétienne. Un homme appelé Jean y raconte ses visions : des catastrophes, des monstres, puis la victoire de Dieu. Le mot veut dire « révélation » en grec.",
+   "texte": "Le dernier livre de la Bible chrétienne. Un homme appelé Jean y raconte ses visions : des catastrophes, des monstres, puis la victoire de Dieu. Le mot veut dire « révélation » en grec.",
    "sources": [
     "apo1",
     "apo2",
     "arm1"
    ],
-   "mini": "Le dernier livre de la Bible chrétienne. Un homme appelé Jean y raconte ses visions : des catastrophes, des monstres, puis la victoire de Dieu. Le mot veut dire « révélation » en grec.",
+   "mini": "Le dernier livre de la Bible chrétienne. Un homme appelé Jean y raconte ses visions : des catastrophes, des monstres, puis la victoire de Dieu. Le mot veut dire « révélation » en grec.",
    "lire": [
     "sur Wikipédia",
     "https://fr.wikipedia.org/wiki/Apocalypse"
@@ -1078,7 +1078,7 @@ const DATA={
    ]
   },
   "katebush": {
-   "titre": "« Wuthering Heights » de Kate Bush",
+   "titre": "« Wuthering Heights » de Kate Bush",
    "genre": "Musique",
    "info": "1978",
    "texte": "La chanson qui a rendu Kate Bush célèbre à 19 ans, en 1978. Elle y joue Catherine, le fantôme du roman Les Hauts de Hurlevent, qui demande qu’on lui ouvre la fenêtre.",
@@ -1137,7 +1137,7 @@ const DATA={
    ]
   },
   "asabranca": {
-   "titre": "« Asa Branca »",
+   "titre": "« Asa Branca »",
    "genre": "Musique",
    "info": "Luiz Gonzaga et Humberto Teixeira · 1947",
    "texte": "Une des chansons les plus connues du Brésil, sortie en 1947. Dans une région très sèche, il ne pleut plus. Même l’asa branca, un pigeon sauvage, est parti. Un homme s’en va à son tour et promet à celle qu’il aime de revenir.",
@@ -1212,7 +1212,7 @@ const DATA={
    ]
   },
   "painkiller": {
-   "titre": "« Painkiller » de Judas Priest",
+   "titre": "« Painkiller » de Judas Priest",
    "genre": "Musique",
    "info": "1990",
    "texte": "Un des morceaux les plus célèbres du heavy metal, sorti en 1990 par les Anglais de Judas Priest. Un héros mi-homme, mi-machine descend du ciel et sauve l’humanité.",
@@ -1227,7 +1227,7 @@ const DATA={
    ]
   },
   "chainoffools": {
-   "titre": "« Chain of Fools »",
+   "titre": "« Chain of Fools »",
    "genre": "Musique",
    "info": "Aretha Franklin · 1967",
    "texte": "Un grand succès d’Aretha Franklin, sorti en 1967. Une femme découvre que l’homme qu’elle aime en a beaucoup d’autres : elle n’est qu’un maillon de la chaîne.",
@@ -1256,16 +1256,16 @@ const DATA={
    ]
   },
   "boncombat": {
-   "titre": "Le « bon combat »",
+   "titre": "Le « bon combat »",
    "genre": "Textes sacrés",
    "info": "Lettres à Timothée, dans la Bible",
-   "texte": "Une expression venue de la Bible : « combattre le bon combat ». Dans une lettre qui porte le nom de l’apôtre Paul, elle invite son compagnon Timothée à tenir bon dans sa foi. En anglais, elle se dit de toute personne qui défend une cause juste.",
+   "texte": "Une expression venue de la Bible : « combattre le bon combat ». Dans une lettre qui porte le nom de l’apôtre Paul, elle invite son compagnon Timothée à tenir bon dans sa foi. En anglais, elle se dit de toute personne qui défend une cause juste.",
    "sources": [
     "bon3",
     "bon1",
     "bon2"
    ],
-   "mini": "Une expression venue de la Bible : « combattre le bon combat ». Dans une lettre qui porte le nom de l’apôtre Paul, elle invite son compagnon Timothée à tenir bon dans sa foi. En anglais, elle se dit de toute personne qui défend une cause juste.",
+   "mini": "Une expression venue de la Bible : « combattre le bon combat ». Dans une lettre qui porte le nom de l’apôtre Paul, elle invite son compagnon Timothée à tenir bon dans sa foi. En anglais, elle se dit de toute personne qui défend une cause juste.",
    "lire": [
     "sur Wikipédia",
     "https://fr.wikipedia.org/wiki/Premi%C3%A8re_%C3%A9p%C3%AEtre_%C3%A0_Timoth%C3%A9e"
@@ -1290,12 +1290,12 @@ const DATA={
    "titre": "Le fado",
    "genre": "Musique",
    "info": "Portugal · depuis le 19e siècle",
-   "texte": "Un chant né dans les quartiers populaires de Lisbonne, souvent triste. Il parle d’exil, d’amours perdues et de « saudade », le manque de ce qu’on a aimé.",
+   "texte": "Un chant né dans les quartiers populaires de Lisbonne, souvent triste. Il parle d’exil, d’amours perdues et de « saudade », le manque de ce qu’on a aimé.",
    "sources": [
     "fad1",
     "fad2"
    ],
-   "mini": "Un chant né dans les quartiers populaires de Lisbonne, souvent triste. Il parle d’exil, d’amours perdues et de « saudade », le manque de ce qu’on a aimé.",
+   "mini": "Un chant né dans les quartiers populaires de Lisbonne, souvent triste. Il parle d’exil, d’amours perdues et de « saudade », le manque de ce qu’on a aimé.",
    "lire": [
     "sur Wikipédia",
     "https://fr.wikipedia.org/wiki/Fado"
@@ -1316,7 +1316,7 @@ const DATA={
    ]
   },
   "flightoficarus": {
-   "titre": "« Flight of Icarus » d’Iron Maiden",
+   "titre": "« Flight of Icarus » d’Iron Maiden",
    "genre": "Musique",
    "info": "1983",
    "texte": "Une chanson d’Iron Maiden de 1983, tirée du mythe d’Icare. En janvier 1999, à Paris, le chanteur Bruce Dickinson est monté sur scène avec Angra pour la chanter.",
@@ -1392,11 +1392,11 @@ const DATA={
    "titre": "Gloria in excelsis Deo",
    "genre": "Textes sacrés",
    "info": "Prière chrétienne en latin",
-   "texte": "Une vieille prière chrétienne en latin. Elle commence par « Gloire à Dieu au plus haut des cieux », les mots des anges la nuit où Jésus naît. On entend aussi ces mots latins dans le refrain des « Anges dans nos campagnes ».",
+   "texte": "Une vieille prière chrétienne en latin. Elle commence par « Gloire à Dieu au plus haut des cieux », les mots des anges la nuit où Jésus naît. On entend aussi ces mots latins dans le refrain des « Anges dans nos campagnes ».",
    "sources": [
     "glo1"
    ],
-   "mini": "Une vieille prière chrétienne en latin. Elle commence par « Gloire à Dieu au plus haut des cieux », les mots des anges la nuit où Jésus naît. On entend aussi ces mots latins dans le refrain des « Anges dans nos campagnes ».",
+   "mini": "Une vieille prière chrétienne en latin. Elle commence par « Gloire à Dieu au plus haut des cieux », les mots des anges la nuit où Jésus naît. On entend aussi ces mots latins dans le refrain des « Anges dans nos campagnes ».",
    "lire": [
     "sur Wikipédia",
     "https://fr.wikipedia.org/wiki/Gloria_in_excelsis_Deo"
@@ -1487,7 +1487,7 @@ const DATA={
    ]
   },
   "pardonneleur": {
-   "titre": "« Pardonne-leur, car ils ne savent pas ce qu’ils font »",
+   "titre": "« Pardonne-leur, car ils ne savent pas ce qu’ils font »",
    "genre": "Textes sacrés",
    "info": "Évangile de Luc, dans la Bible",
    "texte": "Une phrase de Jésus dans la Bible. Cloué à la croix, il demande à Dieu de pardonner à ses bourreaux. On la cite quand des gens font du mal sans s’en rendre compte.",
@@ -1535,14 +1535,14 @@ const DATA={
    "titre": "Le départ d’Andre Matos",
    "genre": "Événements",
    "info": "Août 2000",
-   "texte": "En août 2000, le chanteur Andre Matos quitte Angra avec le bassiste et le batteur. Les deux guitaristes recrutent trois nouveaux musiciens, dont le chanteur Edu Falaschi, et sortent Rebirth, « renaissance » en anglais.",
+   "texte": "En août 2000, le chanteur Andre Matos quitte Angra avec le bassiste et le batteur. Les deux guitaristes recrutent trois nouveaux musiciens, dont le chanteur Edu Falaschi, et sortent Rebirth, « renaissance » en anglais.",
    "sources": [
     "mat1",
     "sha1",
     "rera",
     "rers"
    ],
-   "mini": "En août 2000, le chanteur Andre Matos quitte Angra avec le bassiste et le batteur. Les deux guitaristes recrutent trois nouveaux musiciens, dont le chanteur Edu Falaschi, et sortent Rebirth, « renaissance » en anglais.",
+   "mini": "En août 2000, le chanteur Andre Matos quitte Angra avec le bassiste et le batteur. Les deux guitaristes recrutent trois nouveaux musiciens, dont le chanteur Edu Falaschi, et sortent Rebirth, « renaissance » en anglais.",
    "lire": [
     "sur Wikipédia (en anglais)",
     "https://en.wikipedia.org/wiki/Andre_Matos"
@@ -1552,13 +1552,13 @@ const DATA={
    "titre": "Le Prélude nº 20 de Chopin",
    "genre": "Musique",
    "info": "Frédéric Chopin · publié en 1839",
-   "texte": "Un morceau de piano très court, lent et triste, publié en 1839. De gros accords y avancent comme un cortège. Un chef d’orchestre l’a surnommé « Marche funèbre ».",
+   "texte": "Un morceau de piano très court, lent et triste, publié en 1839. De gros accords y avancent comme un cortège. Un chef d’orchestre l’a surnommé « Marche funèbre ».",
    "sources": [
     "cho1",
     "cho2",
     "cho3"
    ],
-   "mini": "Un morceau de piano très court, lent et triste, publié en 1839. De gros accords y avancent comme un cortège. Un chef d’orchestre l’a surnommé « Marche funèbre ».",
+   "mini": "Un morceau de piano très court, lent et triste, publié en 1839. De gros accords y avancent comme un cortège. Un chef d’orchestre l’a surnommé « Marche funèbre ».",
    "lire": [
     "sur Wikipédia (en anglais)",
     "https://en.wikipedia.org/wiki/Prelude,_Op._28,_No._20_(Chopin)"
@@ -1595,7 +1595,7 @@ const DATA={
    ]
   },
   "provchasse": {
-   "titre": "« Un jour pour la proie, un jour pour le chasseur »",
+   "titre": "« Un jour pour la proie, un jour pour le chasseur »",
    "genre": "Croyances",
    "info": "Proverbe en portugais",
    "texte": "Un dicton courant au Brésil et au Portugal. Il veut dire que la chance tourne : un jour on gagne, un jour on perd.",
@@ -1624,16 +1624,16 @@ const DATA={
    ]
   },
   "mamagenesis": {
-   "titre": "« Mama » de Genesis",
+   "titre": "« Mama » de Genesis",
    "genre": "Musique",
    "info": "1983",
-   "texte": "Une chanson inquiétante de Genesis, sortie en 1983. Un très jeune homme est obsédé par une prostituée plus âgée, qu’il appelle « Mama ».",
+   "texte": "Une chanson inquiétante de Genesis, sortie en 1983. Un très jeune homme est obsédé par une prostituée plus âgée, qu’il appelle « Mama ».",
    "sources": [
     "mam1",
     "mam2",
     "mam3"
    ],
-   "mini": "Une chanson inquiétante de Genesis, sortie en 1983. Un très jeune homme est obsédé par une prostituée plus âgée, qu’il appelle « Mama ».",
+   "mini": "Une chanson inquiétante de Genesis, sortie en 1983. Un très jeune homme est obsédé par une prostituée plus âgée, qu’il appelle « Mama ».",
    "lire": [
     "sur Wikipédia (en anglais)",
     "https://en.wikipedia.org/wiki/Mama_(Genesis_song)"
@@ -1656,7 +1656,7 @@ const DATA={
    ]
   },
   "themessage": {
-   "titre": "« The Message »",
+   "titre": "« The Message »",
    "genre": "Musique",
    "info": "Grandmaster Flash and the Furious Five · 1982",
    "texte": "Un des premiers grands raps à parler de la misère dans les villes, sorti en 1982. Il décrit la vie dure dans un quartier pauvre de New York.",
@@ -1772,7 +1772,7 @@ const DATA={
    ]
   },
   "policesync": {
-   "titre": "« Synchronicity II » de The Police",
+   "titre": "« Synchronicity II » de The Police",
    "genre": "Musique",
    "info": "1983",
    "mini": "Une chanson de The Police, le groupe de Sting. Un père de famille étouffe entre sa maison et son travail. Au même moment, très loin de là, un monstre sort d’un lac écossais.",
@@ -1808,12 +1808,12 @@ const DATA={
    "titre": "Agnus Dei",
    "genre": "Textes sacrés",
    "info": "Prière de la messe en latin",
-   "mini": "« Agneau de Dieu » en latin : un nom donné à Jésus. C’est aussi une prière de la messe, qui demande à Dieu d’avoir pitié de nous et de nous donner la paix.",
+   "mini": "« Agneau de Dieu » en latin : un nom donné à Jésus. C’est aussi une prière de la messe, qui demande à Dieu d’avoir pitié de nous et de nous donner la paix.",
    "lire": [
     "sur Wikipédia",
     "https://fr.wikipedia.org/wiki/Agnus_Dei"
    ],
-   "texte": "« Agneau de Dieu » en latin : un nom donné à Jésus. C’est aussi une prière de la messe, qui demande à Dieu d’avoir pitié de nous et de nous donner la paix."
+   "texte": "« Agneau de Dieu » en latin : un nom donné à Jésus. C’est aussi une prière de la messe, qui demande à Dieu d’avoir pitié de nous et de nous donner la paix."
   },
   "hemispheres": {
    "titre": "Les hémisphères du cerveau",
@@ -1992,7 +1992,7 @@ const DATA={
    "texte": "Le virus arrive au Brésil au début de 2020. Le pays devient l’un des plus touchés du monde, avec plus de 700 000 morts."
   },
   "soislechangement": {
-   "titre": "« Sois le changement que tu veux voir dans le monde »",
+   "titre": "« Sois le changement que tu veux voir dans le monde »",
    "genre": "Personnes",
    "info": "Phrase attribuée à Gandhi",
    "mini": "On la prête souvent à Gandhi, qui a mené l’Inde à l’indépendance par la non-violence. On n’en a trouvé aucune trace dans ses écrits, même si sa famille affirme qu’il le disait. Une enseignante américaine, Arleen Lorrance, a publié une phrase très proche en 1974.",
@@ -2113,15 +2113,15 @@ const DATA={
    "texte": "Un tambour en forme de vase, en terre cuite ou en métal, qu’on frappe avec les mains. C’est un des instruments de base de la musique arabe. On écrit aussi derbouka ou derbak."
   },
   "moresisters": {
-   "titre": "« More » de The Sisters of Mercy",
+   "titre": "« More » de The Sisters of Mercy",
    "genre": "Musique",
    "info": "1990",
-   "mini": "Une chanson des Anglais de The Sisters of Mercy, un groupe très influent du rock gothique. Le groupe n’a pas de batteur : il joue avec une boîte à rythmes. Le chanteur, Andrew Eldritch, l’a écrite avec Jim Steinman, l’auteur de « Total Eclipse of the Heart ».",
+   "mini": "Une chanson des Anglais de The Sisters of Mercy, un groupe très influent du rock gothique. Le groupe n’a pas de batteur : il joue avec une boîte à rythmes. Le chanteur, Andrew Eldritch, l’a écrite avec Jim Steinman, l’auteur de « Total Eclipse of the Heart ».",
    "lire": [
     "sur Wikipédia (en anglais)",
     "https://en.wikipedia.org/wiki/More_(The_Sisters_of_Mercy_song)"
    ],
-   "texte": "Une chanson des Anglais de The Sisters of Mercy, un groupe très influent du rock gothique. Le groupe n’a pas de batteur : il joue avec une boîte à rythmes. Le chanteur, Andrew Eldritch, l’a écrite avec Jim Steinman, l’auteur de « Total Eclipse of the Heart »."
+   "texte": "Une chanson des Anglais de The Sisters of Mercy, un groupe très influent du rock gothique. Le groupe n’a pas de batteur : il joue avec une boîte à rythmes. Le chanteur, Andrew Eldritch, l’a écrite avec Jim Steinman, l’auteur de « Total Eclipse of the Heart »."
   },
   "sitar": {
    "titre": "Le sitar",
@@ -2226,34 +2226,34 @@ const DATA={
    "titre": "Le Livre de la prière commune",
    "genre": "Textes sacrés",
    "info": "Église d’Angleterre · 1549",
-   "mini": "Le livre de prières de l’Église d’Angleterre. C’est de là que vient une phrase qu’on dit encore aux enterrements : « cendres aux cendres, poussière à la poussière ». Elle rappelle que notre corps retourne à la terre.",
+   "mini": "Le livre de prières de l’Église d’Angleterre. C’est de là que vient une phrase qu’on dit encore aux enterrements : « cendres aux cendres, poussière à la poussière ». Elle rappelle que notre corps retourne à la terre.",
    "lire": [
     "sur GotQuestions (en anglais)",
     "https://www.gotquestions.org/ashes-to-ashes-dust-to-dust.html"
    ],
-   "texte": "Le livre de prières de l’Église d’Angleterre. C’est de là que vient une phrase qu’on dit encore aux enterrements : « cendres aux cendres, poussière à la poussière ». Elle rappelle que notre corps retourne à la terre."
+   "texte": "Le livre de prières de l’Église d’Angleterre. C’est de là que vient une phrase qu’on dit encore aux enterrements : « cendres aux cendres, poussière à la poussière ». Elle rappelle que notre corps retourne à la terre."
   },
   "signedsealed": {
    "titre": "Signed, sealed and delivered",
    "genre": "Langues",
    "info": "Expression anglaise",
-   "mini": "« Signé, scellé et remis ». Autrefois, en Angleterre, la vente d’un terrain n’était valable qu’après ces trois étapes : on signait le contrat, on y mettait son sceau, puis on le remettait à l’autre personne. Aujourd’hui, l’expression veut dire que tout est réglé.",
+   "mini": "« Signé, scellé et remis ». Autrefois, en Angleterre, la vente d’un terrain n’était valable qu’après ces trois étapes : on signait le contrat, on y mettait son sceau, puis on le remettait à l’autre personne. Aujourd’hui, l’expression veut dire que tout est réglé.",
    "lire": [
     "sur The Phrase Finder (en anglais)",
     "https://www.phrases.org.uk/bulletin_board/47/messages/154.html"
    ],
-   "texte": "« Signé, scellé et remis ». Autrefois, en Angleterre, la vente d’un terrain n’était valable qu’après ces trois étapes : on signait le contrat, on y mettait son sceau, puis on le remettait à l’autre personne. Aujourd’hui, l’expression veut dire que tout est réglé."
+   "texte": "« Signé, scellé et remis ». Autrefois, en Angleterre, la vente d’un terrain n’était valable qu’après ces trois étapes : on signait le contrat, on y mettait son sceau, puis on le remettait à l’autre personne. Aujourd’hui, l’expression veut dire que tout est réglé."
   },
   "kurenai": {
    "titre": "Kurenai",
    "genre": "Musique",
    "info": "X Japan · 1989",
-   "mini": "L’une des chansons les plus connues de X Japan, un groupe de metal japonais. Elle est écrite par Yoshiki, le batteur et pianiste. Le titre veut dire « rouge cramoisi ».",
+   "mini": "L’une des chansons les plus connues de X Japan, un groupe de metal japonais. Elle est écrite par Yoshiki, le batteur et pianiste. Le titre veut dire « rouge cramoisi ».",
    "lire": [
     "sur Wikipédia (en anglais)",
     "https://en.wikipedia.org/wiki/Kurenai_(song)"
    ],
-   "texte": "L’une des chansons les plus connues de X Japan, un groupe de metal japonais. Elle est écrite par Yoshiki, le batteur et pianiste. Le titre veut dire « rouge cramoisi »."
+   "texte": "L’une des chansons les plus connues de X Japan, un groupe de metal japonais. Elle est écrite par Yoshiki, le batteur et pianiste. Le titre veut dire « rouge cramoisi »."
   }
  },
  "elements": {
@@ -2359,7 +2359,7 @@ const DATA={
    "groupe": "Thèmes",
    "role": "De la colère au calme",
    "reference": "tempete",
-   "mini": "Dans la pièce, elle emporte Prospero en exil, fait échouer ses ennemis, puis se calme. Angra en a fait le centre de l’album : « aqua » veut dire « eau » en latin."
+   "mini": "Dans la pièce, elle emporte Prospero en exil, fait échouer ses ennemis, puis se calme. Angra en a fait le centre de l’album : « aqua » veut dire « eau » en latin."
   },
   "psa": {
    "nom": "Le psaume 77",
@@ -2584,12 +2584,12 @@ const DATA={
    "mini": "Angra a réenregistré Z.I.T.O. pour son album ØMNI, sorti en 2018. On l’entend en bonus sur certaines éditions, avec l’Italien Fabio Lione au chant."
   },
   "hlcrux": {
-   "nom": "« O Crux ave » de Palestrina",
+   "nom": "« O Crux ave » de Palestrina",
    "type": "chant sacré",
    "groupe": "Musique",
    "role": "Une prière ancienne, mise en musique au 16e siècle",
    "reference": "cruxave",
-   "mini": "« Salut, ô Croix » : un couplet en latin ajouté au Moyen Âge à un très vieux chant d’église. Au 16e siècle, l’Italien Palestrina lui a donné une nouvelle musique pour chœur."
+   "mini": "« Salut, ô Croix » : un couplet en latin ajouté au Moyen Âge à un très vieux chant d’église. Au 16e siècle, l’Italien Palestrina lui a donné une nouvelle musique pour chœur."
   },
   "hliemanja": {
    "nom": "Iemanjá",
@@ -2599,7 +2599,7 @@ const DATA={
    "reference": "iemanja"
   },
   "hlbebe": {
-   "nom": "« Bebê » de Hermeto Pascoal",
+   "nom": "« Bebê » de Hermeto Pascoal",
    "type": "morceau instrumental",
    "groupe": "Musique",
    "role": "Le solo de flûte",
@@ -2630,23 +2630,23 @@ const DATA={
    "nom": "Lucifer",
    "type": "figure religieuse",
    "groupe": "Croyance",
-   "role": "« Porteur de lumière », puis nom du diable",
+   "role": "« Porteur de lumière », puis nom du diable",
    "reference": "lucifer"
   },
   "tscri": {
-   "nom": "« Dieu le veut »",
+   "nom": "« Dieu le veut »",
    "type": "cri des croisés",
    "groupe": "Événement",
    "role": "Le cri de la première croisade",
    "reference": "dieuleveut"
   },
   "tssalve": {
-   "nom": "« Salve ara »",
+   "nom": "« Salve ara »",
    "type": "chant sacré",
    "groupe": "Musique",
    "role": "Un couplet en latin du 6e siècle",
    "reference": "cruxave",
-   "mini": "« Salut, autel » : un couplet en latin d’un chant d’église du 6e siècle sur la croix de Jésus. Il a longtemps été remplacé par d’autres."
+   "mini": "« Salut, autel » : un couplet en latin d’un chant d’église du 6e siècle sur la croix de Jésus. Il a longtemps été remplacé par d’autres."
   },
   "tsordre": {
    "nom": "L’ordre du Temple",
@@ -2666,7 +2666,7 @@ const DATA={
    "nom": "L’Apocalypse",
    "type": "livre de la Bible",
    "groupe": "Texte",
-   "role": "« Revelation » en anglais",
+   "role": "« Revelation » en anglais",
    "reference": "apocalypse"
   },
   "tsxer": {
@@ -2725,7 +2725,7 @@ const DATA={
    "groupe": "Croyance",
    "role": "Le signe annoncé au héros",
    "reference": "lucifer",
-   "mini": "Le nom donné à la planète Vénus quand elle brille avant le lever du soleil. En latin, on l’appelait « lucifer », « porteur de lumière », bien avant que ce soit un nom du diable."
+   "mini": "Le nom donné à la planète Vénus quand elle brille avant le lever du soleil. En latin, on l’appelait « lucifer », « porteur de lumière », bien avant que ce soit un nom du diable."
   },
   "tsserpent": {
    "nom": "Le serpent qui se mord la queue",
@@ -2763,14 +2763,14 @@ const DATA={
    "reference": "jugementdernier"
   },
   "acasa": {
-   "nom": "« Asa Branca »",
+   "nom": "« Asa Branca »",
    "type": "chanson brésilienne",
    "groupe": "Musique",
    "role": "De Luiz Gonzaga et Humberto Teixeira",
    "reference": "asabranca"
   },
   "ackate": {
-   "nom": "« Wuthering Heights » de Kate Bush",
+   "nom": "« Wuthering Heights » de Kate Bush",
    "type": "chanson originale",
    "groupe": "Musique",
    "role": "La version d’origine",
@@ -2805,7 +2805,7 @@ const DATA={
    "reference": "esclavagebresil"
   },
   "fcpain": {
-   "nom": "« Painkiller » de Judas Priest",
+   "nom": "« Painkiller » de Judas Priest",
    "type": "chanson originale",
    "groupe": "Musique",
    "role": "La version d’origine",
@@ -2820,7 +2820,7 @@ const DATA={
    "mini": "Dans l’Apocalypse, le dernier livre de la Bible, c’est le lieu où les rois de la terre se rassemblent pour la dernière bataille."
   },
   "fcchain": {
-   "nom": "« Chain of Fools »",
+   "nom": "« Chain of Fools »",
    "type": "chanson",
    "groupe": "Musique",
    "role": "D’Aretha Franklin",
@@ -2834,7 +2834,7 @@ const DATA={
    "reference": "hymnebresil"
   },
   "fwbon": {
-   "nom": "Le « bon combat »",
+   "nom": "Le « bon combat »",
    "type": "expression de la Bible",
    "groupe": "Croyance",
    "role": "Se battre pour une cause juste",
@@ -2862,7 +2862,7 @@ const DATA={
    "reference": "icare"
   },
   "fwfoi": {
-   "nom": "« Flight of Icarus » d’Iron Maiden",
+   "nom": "« Flight of Icarus » d’Iron Maiden",
    "type": "chanson",
    "groupe": "Musique",
    "role": "Le groupe salué",
@@ -2953,7 +2953,7 @@ const DATA={
    "reference": "notrepere"
   },
   "repar": {
-   "nom": "« Pardonne-leur, car ils ne savent pas ce qu’ils font »",
+   "nom": "« Pardonne-leur, car ils ne savent pas ce qu’ils font »",
    "type": "parole de Jésus dans la Bible",
    "groupe": "Croyance",
    "role": "L’excuse des guerriers",
@@ -3002,7 +3002,7 @@ const DATA={
    "reference": "carcara"
   },
   "hppro": {
-   "nom": "« Un jour pour la proie, un jour pour le chasseur »",
+   "nom": "« Un jour pour la proie, un jour pour le chasseur »",
    "type": "proverbe en portugais",
    "groupe": "Croyance",
    "role": "L’idée derrière le titre",
@@ -3016,7 +3016,7 @@ const DATA={
    "reference": "christ"
   },
   "hpmam": {
-   "nom": "« Mama » de Genesis",
+   "nom": "« Mama » de Genesis",
    "type": "chanson",
    "groupe": "Musique",
    "role": "L’original",
@@ -3030,7 +3030,7 @@ const DATA={
    "reference": "niven"
   },
   "hpmsg": {
-   "nom": "« The Message »",
+   "nom": "« The Message »",
    "type": "rap",
    "groupe": "Musique",
    "role": "D’où vient le rire",
@@ -3086,7 +3086,7 @@ const DATA={
    "reference": "billebleue"
   },
   "sgpol": {
-   "nom": "« Synchronicity II » de The Police",
+   "nom": "« Synchronicity II » de The Police",
    "type": "chanson",
    "groupe": "Musique",
    "role": "La chanson d’origine",
@@ -3226,7 +3226,7 @@ const DATA={
    "reference": "covidbresil"
   },
   "cpgan": {
-   "nom": "« Sois le changement que tu veux voir dans le monde »",
+   "nom": "« Sois le changement que tu veux voir dans le monde »",
    "type": "phrase célèbre",
    "groupe": "Texte",
    "role": "L’idée du refrain",
@@ -3303,7 +3303,7 @@ const DATA={
    "reference": "darbouka"
   },
   "rnmore": {
-   "nom": "« More » de The Sisters of Mercy",
+   "nom": "« More » de The Sisters of Mercy",
    "type": "chanson",
    "groupe": "Musique",
    "role": "L’original",
@@ -3411,7 +3411,7 @@ const DATA={
    "nom": "Le Livre de la prière commune",
    "type": "livre de prières",
    "groupe": "Texte",
-   "role": "« Ashes to ashes »",
+   "role": "« Ashes to ashes »",
    "reference": "prierecommune"
   },
   "orchri": {
@@ -3453,7 +3453,7 @@ const DATA={
      "element": "orcham",
      "statut": "a",
      "ok": "Confirmé par le groupe",
-     "note": "Le groupe situe l’histoire en Sibérie, qu’il présente comme la terre des premiers chamans. C’est aussi de Sibérie que vient le mot « chaman ».",
+     "note": "Le groupe situe l’histoire en Sibérie, qu’il présente comme la terre des premiers chamans. C’est aussi de Sibérie que vient le mot « chaman ».",
      "sources": [
       "orbl",
       "orchm",
@@ -3464,7 +3464,7 @@ const DATA={
      "element": "oramag",
      "statut": "m",
      "ok": "Nom presque identique, non confirmé par le groupe",
-     "note": "Le nom d’Amagat ressemble beaucoup à « ämägyat », un mot des chamans de Sibérie. Le groupe n’a pas expliqué ce choix, à notre connaissance.",
+     "note": "Le nom d’Amagat ressemble beaucoup à « ämägyat », un mot des chamans de Sibérie. Le groupe n’a pas expliqué ce choix, à notre connaissance.",
      "sources": [
       "orbl",
       "orcz"
@@ -3514,7 +3514,7 @@ const DATA={
      "element": "ortwil",
      "statut": "t",
      "ok": "Mêmes mots",
-     "note": "Au début, les paroles disent « twilight zone » pour décrire ce cauchemar. C’est le titre de la série, et une expression courante en anglais.",
+     "note": "Au début, les paroles disent « twilight zone » pour décrire ce cauchemar. C’est le titre de la série, et une expression courante en anglais.",
      "sources": [
       "or3",
       "ortwi"
@@ -3602,7 +3602,7 @@ const DATA={
      "element": "orcend",
      "statut": "t",
      "ok": "Mêmes mots",
-     "note": "Les paroles disent « ashes to ashes », soit « cendres aux cendres », comme dans la prière des enterrements. Ici, c’est l’image d’une vie qui recommence sans cesse.",
+     "note": "Les paroles disent « ashes to ashes », soit « cendres aux cendres », comme dans la prière des enterrements. Ici, c’est l’image d’une vie qui recommence sans cesse.",
      "sources": [
       "or6",
       "orash",
@@ -4642,7 +4642,7 @@ const DATA={
    "paroles": "Paroles : Felipe Andreoli et Rafael Bittencourt",
    "duree": "5:11",
    "bref": "Naître pauvre",
-   "texte": "« Vie sèche » en portugais. Quelqu’un se sent perdu et n’a jamais trouvé sa place. Le bassiste Felipe Andreoli raconte que c’est un enfant né pauvre, à qui la vie offre ensuite de meilleures chances. Pour lui, il est injuste d’attendre la même réussite de gens qui ne partent pas du même endroit. Lenine, un grand chanteur brésilien, chante le début en portugais.",
+   "texte": "« Vie sèche » en portugais. Quelqu’un se sent perdu et n’a jamais trouvé sa place. Le bassiste Felipe Andreoli raconte que c’est un enfant né pauvre, à qui la vie offre ensuite de meilleures chances. Pour lui, il est injuste d’attendre la même réussite de gens qui ne partent pas du même endroit. Lenine, un grand chanteur brésilien, chante le début en portugais.",
    "video": "sqDmeRZpjAI",
    "video_type": "clip",
    "liens": [
@@ -4872,7 +4872,7 @@ const DATA={
     {
      "element": "omveu",
      "statut": "g",
-     "note": "Bittencourt explique que l’araignée représente les réseaux sociaux : on y livre sa vie et on publie sans arrêt en attendant des « j’aime ».",
+     "note": "Bittencourt explique que l’araignée représente les réseaux sociaux : on y livre sa vie et on publie sans arrêt en attendant des « j’aime ».",
      "sources": [
       "omot",
       "veu1"
@@ -5136,7 +5136,7 @@ const DATA={
     {
      "element": "ombig",
      "statut": "a",
-     "note": "Bittencourt explique que le passage entre le tout et le rien crée le mouvement, l’Univers et le Big Bang. C’est l’idée de tout l’album. Ce titre, « le rien infini », y fait penser.",
+     "note": "Bittencourt explique que le passage entre le tout et le rien crée le mouvement, l’Univers et le Big Bang. C’est l’idée de tout l’album. Ce titre, « le rien infini », y fait penser.",
      "sources": [
       "omot",
       "big1"
@@ -5192,7 +5192,7 @@ const DATA={
     {
      "element": "sgagn",
      "statut": "n",
-     "note": "Le chœur du début chante en latin. On y entend « Agnus Dei » et « dona nobis pacem », « donne-nous la paix », des mots de cette prière.",
+     "note": "Le chœur du début chante en latin. On y entend « Agnus Dei » et « dona nobis pacem », « donne-nous la paix », des mots de cette prière.",
      "sources": [
       "sg2",
       "agn1"
@@ -5567,7 +5567,7 @@ const DATA={
      "element": "acupsy",
      "statut": "a",
      "ok": "Thème de l’album",
-     "note": "Le mot « dépression » est dans la chanson. C’est une maladie, et elle se soigne.",
+     "note": "Le mot « dépression » est dans la chanson. C’est une maladie, et elle se soigne.",
      "sources": [
       "acurb",
       "ac5",
@@ -5642,7 +5642,7 @@ const DATA={
     {
      "element": "acusab",
      "statut": "n",
-     "note": "Au milieu des cauchemars, la chanson parle de la douleur du « sandman », le marchand de sable en anglais.",
+     "note": "Au milieu des cauchemars, la chanson parle de la douleur du « sandman », le marchand de sable en anglais.",
      "sources": [
       "ac9",
       "mds1"
@@ -5732,7 +5732,7 @@ const DATA={
    "paroles": "Paroles : Rafael Bittencourt",
    "duree": "4:04",
    "bref": "Une rupture",
-   "texte": "Une histoire d’amour se termine, et celui qui reste finit par l’accepter. La chanson était d’abord un bonus japonais de Rebirth. En 2003, le groupe Calcinha Preta en a fait une version en portugais, « Agora Estou Sofrendo », devenue un succès du forró, une musique à danser du Nordeste du Brésil.",
+   "texte": "Une histoire d’amour se termine, et celui qui reste finit par l’accepter. La chanson était d’abord un bonus japonais de Rebirth. En 2003, le groupe Calcinha Preta en a fait une version en portugais, « Agora Estou Sofrendo », devenue un succès du forró, une musique à danser du Nordeste du Brésil.",
    "video": "D5egqmK7EsM",
    "video_type": "piste",
    "liens": [],
@@ -5837,7 +5837,7 @@ const DATA={
    "paroles": "Paroles et musique : Tony Banks, Phil Collins et Mike Rutherford",
    "duree": "5:19",
    "bref": "Une obsession",
-   "texte": "Un jeune homme est obsédé par une femme plus âgée, qu’il appelle « Mama ». C’est une reprise de Genesis.",
+   "texte": "Un jeune homme est obsédé par une femme plus âgée, qu’il appelle « Mama ». C’est une reprise de Genesis.",
    "video": null,
    "video_type": "piste",
    "liens": [
@@ -5886,7 +5886,7 @@ const DATA={
    "paroles": "Paroles : Rafael Bittencourt",
    "duree": "6:30",
    "bref": "Proie ou chasseur ?",
-   "texte": "« Hunters and Prey » en portugais. Ce n’est pas une simple traduction : cette version nomme le carcará, un oiseau de proie du Brésil. Quelqu’un suit le fleuve sans savoir s’il est la proie ou le chasseur.",
+   "texte": "« Hunters and Prey » en portugais. Ce n’est pas une simple traduction : cette version nomme le carcará, un oiseau de proie du Brésil. Quelqu’un suit le fleuve sans savoir s’il est la proie ou le chasseur.",
    "video": null,
    "video_type": "piste",
    "liens": [
@@ -5931,7 +5931,7 @@ const DATA={
    "paroles": "Musique : Kiko Loureiro",
    "duree": "1:03",
    "bref": "L’ouverture",
-   "texte": "Une courte introduction instrumentale, qui s’enchaîne avec « Nova Era ». Dans l’histoire de l’album, une force venue du ciel aide les survivants à reconstruire le monde.",
+   "texte": "Une courte introduction instrumentale, qui s’enchaîne avec « Nova Era ». Dans l’histoire de l’album, une force venue du ciel aide les survivants à reconstruire le monde.",
    "video": "RLPNmD88f3E",
    "video_type": "piste",
    "liens": [
@@ -5942,7 +5942,7 @@ const DATA={
      "ref": "Gloria in excelsis Deo, prière de la messe en latin",
      "trad": "au plus haut des cieux",
      "exact": 1,
-     "note": "Le titre reprend deux mots de cette prière. Ils veulent dire « au plus haut des cieux ».",
+     "note": "Le titre reprend deux mots de cette prière. Ils veulent dire « au plus haut des cieux ».",
      "sources": [
       "rewh",
       "glo1"
@@ -5962,7 +5962,7 @@ const DATA={
    "paroles": "Paroles : Felipe Andreoli et Rafael Bittencourt",
    "duree": "4:52",
    "bref": "La fin de l’histoire",
-   "texte": "Le titre veut dire « nouvelle ère » en portugais. Les gens retrouvent l’espoir, et les anges tombés se relèvent. Ces anges qui reviennent à la vie, c’est aussi l’esprit des débuts d’Angra qui revient, selon le site Whiplash.",
+   "texte": "Le titre veut dire « nouvelle ère » en portugais. Les gens retrouvent l’espoir, et les anges tombés se relèvent. Ces anges qui reviennent à la vie, c’est aussi l’esprit des débuts d’Angra qui revient, selon le site Whiplash.",
    "video": "tDU-G4o0XV8",
    "video_type": "piste",
    "liens": [
@@ -6023,7 +6023,7 @@ const DATA={
     {
      "element": "replu",
      "statut": "n",
-     "note": "Le titre veut dire « pluie acide » en anglais. Dans l’histoire de l’album, ces pluies font partie des catastrophes qui ont détruit le monde.",
+     "note": "Le titre veut dire « pluie acide » en anglais. Dans l’histoire de l’album, ces pluies font partie des catastrophes qui ont détruit le monde.",
      "sources": [
       "re4",
       "rewh"
@@ -6036,7 +6036,7 @@ const DATA={
      "ref": "Sanctus, prière de la messe en latin",
      "trad": "(Dieu) des armées",
      "exact": 1,
-     "note": "Le chœur du début chante dans un latin déformé. On y entend « sanctus » (saint) et « Deo Sabaoth », proche du « Deus Sabaoth » de la prière : « Dieu de l’univers ».",
+     "note": "Le chœur du début chante dans un latin déformé. On y entend « sanctus » (saint) et « Deo Sabaoth », proche du « Deus Sabaoth » de la prière : « Dieu de l’univers ».",
      "sources": [
       "re4",
       "san1"
@@ -6073,7 +6073,7 @@ const DATA={
    "paroles": "Paroles : Rafael Bittencourt",
    "duree": "8:13",
    "bref": "Des guerres pas si saintes",
-   "texte": "La nuit, quelqu’un a peur et lutte pour rentrer chez lui pendant que la guerre divise les terres. Le titre veut dire « guerres profanes », le contraire de « guerres saintes ». La chanson critique les guerres qu’on dit saintes. L’album était prêt avant les attentats du 11 septembre 2001. Bittencourt raconte pourtant qu’il avait rêvé d’une scène qui leur ressemblait.",
+   "texte": "La nuit, quelqu’un a peur et lutte pour rentrer chez lui pendant que la guerre divise les terres. Le titre veut dire « guerres profanes », le contraire de « guerres saintes ». La chanson critique les guerres qu’on dit saintes. L’album était prêt avant les attentats du 11 septembre 2001. Bittencourt raconte pourtant qu’il avait rêvé d’une scène qui leur ressemblait.",
    "video": "NBJPtRlgHYI",
    "video_type": "piste",
    "liens": [
@@ -6090,7 +6090,7 @@ const DATA={
     {
      "element": "retup",
      "statut": "n",
-     "note": "Le chœur répète « Tupana », une autre forme de ce nom.",
+     "note": "Le chœur répète « Tupana », une autre forme de ce nom.",
      "sources": [
       "re6",
       "tup2"
@@ -6116,7 +6116,7 @@ const DATA={
      "ref": "Luc, chapitre 23, verset 34, dans la Bible en anglais",
      "trad": "ne savent pas ce que",
      "exact": 1,
-     "note": "Jésus le dit de ses bourreaux. Ici, les pécheurs le disent d’eux-mêmes : « nous ».",
+     "note": "Jésus le dit de ses bourreaux. Ici, les pécheurs le disent d’eux-mêmes : « nous ».",
      "sources": [
       "re6",
       "luc3"
@@ -6225,7 +6225,7 @@ const DATA={
      "element": "recho",
      "statut": "k",
      "ok": "Crédité sur le disque",
-     "note": "Kiko Loureiro en a adapté la musique, et Bittencourt y a mis des paroles. Le disque indique « Opus 24 », mais c’est une erreur : ce prélude porte le numéro d’œuvre (opus) 28.",
+     "note": "Kiko Loureiro en a adapté la musique, et Bittencourt y a mis des paroles. Le disque indique « Opus 24 », mais c’est une erreur : ce prélude porte le numéro d’œuvre (opus) 28.",
      "sources": [
       "redc",
       "cho1"
@@ -6246,7 +6246,7 @@ const DATA={
    "paroles": "Paroles : Rafael Bittencourt",
    "duree": "4:04",
    "bref": "Une rupture",
-   "texte": "Une histoire d’amour se termine. Celui qui reste a le cœur en morceaux, puis il accepte la fin et laisse tout derrière lui. C’est un bonus de l’édition japonaise, paru en 2002 sur le disque « Hunters and Prey ».",
+   "texte": "Une histoire d’amour se termine. Celui qui reste a le cœur en morceaux, puis il accepte la fin et laisse tout derrière lui. C’est un bonus de l’édition japonaise, paru en 2002 sur le disque « Hunters and Prey ».",
    "video": "D5egqmK7EsM",
    "video_type": "piste",
    "liens": [],
@@ -6355,7 +6355,7 @@ const DATA={
     {
      "element": "fwica",
      "statut": "n",
-     "note": "La personne admirée, qui s’est brûlé les ailes, est appelée « Icare de métal ».",
+     "note": "La personne admirée, qui s’est brûlé les ailes, est appelée « Icare de métal ».",
      "sources": [
       "fw4"
      ]
@@ -6364,7 +6364,7 @@ const DATA={
      "element": "fwfoi",
      "statut": "m",
      "ok": "Même mythe, et hommage au groupe raconté par le parolier",
-     "note": "Bittencourt explique que l’album salue les groupes qui ont marqué Angra. Pour Iron Maiden, il cite « Metal Icarus ». Il ne nomme pas de chanson précise, mais Iron Maiden en a une sur le même mythe.",
+     "note": "Bittencourt explique que l’album salue les groupes qui ont marqué Angra. Pour Iron Maiden, il cite « Metal Icarus ». Il ne nomme pas de chanson précise, mais Iron Maiden en a une sur le même mythe.",
      "sources": [
       "fwrf"
      ]
@@ -6709,7 +6709,7 @@ const DATA={
      "element": "fcchain",
      "statut": "m",
      "ok": "Relevé par un chercheur",
-     "note": "Quand arrive le mot « chain » (chaîne), Matos le répète trois fois. Sa façon de chanter rappelle la chanson d’Aretha Franklin.",
+     "note": "Quand arrive le mot « chain » (chaîne), Matos le répète trois fois. Sa façon de chanter rappelle la chanson d’Aretha Franklin.",
      "sources": [
       "fcub"
      ]
@@ -6745,7 +6745,7 @@ const DATA={
      "element": "acasa",
      "statut": "m",
      "ok": "Mélodie reprise, selon la critique",
-     "note": "Avant la chanson, le groupe joue des extraits d’« Asa Branca », un classique du Nordeste du Brésil.",
+     "note": "Avant la chanson, le groupe joue des extraits d’« Asa Branca », un classique du Nordeste du Brésil.",
      "sources": [
       "fcwc"
      ]
@@ -6765,7 +6765,7 @@ const DATA={
    "paroles": "Musique : Franz Schubert et Andre Matos",
    "duree": "1:14",
    "bref": "L’ouverture",
-   "texte": "Une courte ouverture instrumentale pour orchestre, qui mène tout droit à « Carry On ».",
+   "texte": "Une courte ouverture instrumentale pour orchestre, qui mène tout droit à « Carry On ».",
    "video": "TBegfRKsgtA",
    "video_type": "piste",
    "liens": [
@@ -6773,7 +6773,7 @@ const DATA={
      "element": "acinach",
      "statut": "m",
      "ok": "Mélodie reprise, selon la critique",
-     "note": "Le morceau adapte un passage de la première partie de la Symphonie inachevée de Schubert. Le titre y fait écho : « unfinished » veut dire « inachevé ».",
+     "note": "Le morceau adapte un passage de la première partie de la Symphonie inachevée de Schubert. Le titre y fait écho : « unfinished » veut dire « inachevé ».",
      "sources": [
       "acwp",
       "accr",
@@ -6795,7 +6795,7 @@ const DATA={
    "paroles": "Paroles : Andre Matos",
    "duree": "5:03",
    "bref": "Avancer quand même",
-   "texte": "Un encouragement à continuer malgré la solitude et les épreuves. André Bastos, guitariste du groupe à ses débuts, raconte que Matos inventait des paroles sur-le-champ pendant que le groupe composait la chanson. Selon lui, le refrain doit beaucoup à « Guardians », du groupe allemand Helloween.",
+   "texte": "Un encouragement à continuer malgré la solitude et les épreuves. André Bastos, guitariste du groupe à ses débuts, raconte que Matos inventait des paroles sur-le-champ pendant que le groupe composait la chanson. Selon lui, le refrain doit beaucoup à « Guardians », du groupe allemand Helloween.",
    "video": "LqaDmOLRhME",
    "video_type": "clip",
    "liens": [],
@@ -6897,7 +6897,7 @@ const DATA={
      "element": "acasa",
      "statut": "m",
      "ok": "Mélodie reprise, selon la critique",
-     "note": "L’introduction reprend l’air d’« Asa Branca », une chanson célèbre du Nordeste du Brésil. Angra y mêle la musique brésilienne et le métal.",
+     "note": "L’introduction reprend l’air d’« Asa Branca », une chanson célèbre du Nordeste du Brésil. Angra y mêle la musique brésilienne et le métal.",
      "sources": [
       "acwp",
       "accr",
@@ -7000,7 +7000,7 @@ const DATA={
    "paroles": "Paroles : Andre Matos",
    "duree": "7:37",
    "bref": "L’enfant qu’on reste",
-   "texte": "Quelqu’un regarde les années passées et sent que l’enfant qu’il était vit encore en lui. La chanson a deux parties : « The Parting Words », chantée, puis « Renaissance », instrumentale.",
+   "texte": "Quelqu’un regarde les années passées et sent que l’enfant qu’il était vit encore en lui. La chanson a deux parties : « The Parting Words », chantée, puis « Renaissance », instrumentale.",
    "video": "px8Ca6bYKh4",
    "video_type": "piste",
    "liens": [
@@ -7036,7 +7036,7 @@ const DATA={
      "element": "tscri",
      "statut": "k",
      "ok": "Nommé dans le livret",
-     "note": "Le titre est une des formes de ce cri. On trouve aussi « Deus vult » et « Deus lo volt ».",
+     "note": "Le titre est une des formes de ce cri. On trouve aussi « Deus vult » et « Deus lo volt ».",
      "sources": [
       "tsli",
       "dlv1"
@@ -7063,7 +7063,7 @@ const DATA={
      "vers": "Salve ara, salve victima",
      "ref": "Vexilla Regis, dernier couplet du texte d’origine",
      "trad": "Salut, autel ! Salut, victime !",
-     "note": "Les phrases en latin du refrain sont ce couplet, tiré du Vexilla Regis. L’autel, c’est la croix ; la « victime », c’est Jésus. Un autre couplet du même chant ouvre l’album Holy Land.",
+     "note": "Les phrases en latin du refrain sont ce couplet, tiré du Vexilla Regis. L’autel, c’est la croix ; la « victime », c’est Jésus. Un autre couplet du même chant ouvre l’album Holy Land.",
      "sources": [
       "tssf",
       "vex1"
@@ -7214,7 +7214,7 @@ const DATA={
      "vers": "Vanitas vanitatum, et omnia vanitas",
      "ref": "L’Ecclésiaste, chapitre 1, en latin",
      "trad": "Vanité des vanités, tout est vanité",
-     "note": "La chanson reprend le mot latin « vanitas » et une autre image du même livre : courir après le vent.",
+     "note": "La chanson reprend le mot latin « vanitas » et une autre image du même livre : courir après le vent.",
      "sources": [
       "tssh",
       "ecc1"
@@ -7467,7 +7467,7 @@ const DATA={
    "paroles": "Paroles : Andre Matos et Rafael Bittencourt",
    "duree": "10:37",
    "bref": "Un bateau qui était un autobus",
-   "texte": "L’histoire inventée d’un bateau qui disparaît en mer. Bittencourt explique que ses marins ne savent pas qu’ils sont morts et suivent une rivière jusqu’au ciel. « Carolina IV », raconte-t-il aussi, était en fait le nom d’un autobus : loué pour aller faire une photo en montagne, il est resté coincé au bord du vide.",
+   "texte": "L’histoire inventée d’un bateau qui disparaît en mer. Bittencourt explique que ses marins ne savent pas qu’ils sont morts et suivent une rivière jusqu’au ciel. « Carolina IV », raconte-t-il aussi, était en fait le nom d’un autobus : loué pour aller faire une photo en montagne, il est resté coincé au bord du vide.",
    "video": "eVHNVyVyPKU",
    "video_type": "piste",
    "liens": [
@@ -7514,7 +7514,7 @@ const DATA={
     {
      "element": "hlbresil",
      "statut": "a",
-     "note": "Matos raconte que Colomb et les Espagnols croyaient avoir trouvé le paradis, une « terre sacrée », et que la même chose est arrivée plus tard au Brésil.",
+     "note": "Matos raconte que Colomb et les Espagnols croyaient avoir trouvé le paradis, une « terre sacrée », et que la même chose est arrivée plus tard au Brésil.",
      "sources": [
       "hlrc",
       "hlhl"
@@ -7545,7 +7545,7 @@ const DATA={
     {
      "element": "hlpaje",
      "statut": "n",
-     "note": "« Shaman », dans le titre, veut dire « chaman » en anglais. Les paroles ne disent pas de quel peuple il s’agit.",
+     "note": "« Shaman », dans le titre, veut dire « chaman » en anglais. Les paroles ne disent pas de quel peuple il s’agit.",
      "ok": "Nommé dans le titre",
      "sources": [
       "hlsh",
@@ -7596,7 +7596,7 @@ const DATA={
     {
      "element": "hlreve",
      "statut": "g",
-     "note": "Bittencourt a fait ce rêve dans la ferme où le groupe préparait l’album. Il dit qu’il l’a inspiré, et que « Z.I.T.O. » lui revenait sans cesse en tête.",
+     "note": "Bittencourt a fait ce rêve dans la ferme où le groupe préparait l’album. Il dit qu’il l’a inspiré, et que « Z.I.T.O. » lui revenait sans cesse en tête.",
      "ok": "Raconté par le parolier",
      "sources": [
       "hlrv"
@@ -7654,7 +7654,7 @@ const DATA={
     {
      "element": "hllucifer",
      "statut": "n",
-     "note": "Le nom n’est que dans le titre, pas dans les paroles. Bittencourt raconte un rêve où un extraterrestre lui parlait de mots religieux qui font peur, comme « Lucifer ». Ce rêve l’a aidé à écrire certaines paroles de l’album, mais il ne dit pas si cette chanson en fait partie.",
+     "note": "Le nom n’est que dans le titre, pas dans les paroles. Bittencourt raconte un rêve où un extraterrestre lui parlait de mots religieux qui font peur, comme « Lucifer ». Ce rêve l’a aidé à écrire certaines paroles de l’album, mais il ne dit pas si cette chanson en fait partie.",
      "ok": "Nommé dans le titre",
      "sources": [
       "hllu",
@@ -7681,7 +7681,7 @@ const DATA={
      "vers": "Viderunt te aquæ, Deus",
      "ref": "Psaume 77, verset 17 (76 dans la Vulgate)",
      "trad": "Les eaux t’ont vu, ô Dieu",
-     "note": "Bittencourt dit que les paroles viennent de ce psaume. Le titre en latin aussi : « Les eaux t’ont vu ». L’eau y reflète les changements d’humeur de cet homme, qu’il compare à ceux de Prospero, le magicien de La Tempête.",
+     "note": "Bittencourt dit que les paroles viennent de ce psaume. Le titre en latin aussi : « Les eaux t’ont vu ». L’eau y reflète les changements d’humeur de cet homme, qu’il compare à ceux de Prospero, le magicien de La Tempête.",
      "sources": [
       "bl"
      ],
@@ -8918,7 +8918,7 @@ const DATA={
     {
      "element": "carousel",
      "statut": "s",
-     "note": "Le morceau s’ouvre sur un extrait de cette valse, « The Carousel Waltz ». Les auteurs du spectacle, Rodgers et Hammerstein, sont crédités.",
+     "note": "Le morceau s’ouvre sur un extrait de cette valse, « The Carousel Waltz ». Les auteurs du spectacle, Rodgers et Hammerstein, sont crédités.",
      "sources": [
       "wtol",
       "sftol"
@@ -8960,7 +8960,7 @@ const DATA={
     {
      "element": "wss",
      "statut": "t",
-     "note": "La chanson reprend aussi des mots de « Somewhere », une chanson du spectacle qui rêve d’un endroit où s’aimer en paix.",
+     "note": "La chanson reprend aussi des mots de « Somewhere », une chanson du spectacle qui rêve d’un endroit où s’aimer en paix.",
      "sources": [
       "wrj"
      ]
@@ -9676,7 +9676,7 @@ const DATA={
   },
   "hlhm": {
    "court": "Correio (2025)",
-   "titre": "Hermeto Pascoal, le « sorcier » de la musique (Correio, 2025, en portugais)",
+   "titre": "Hermeto Pascoal, le « sorcier » de la musique (Correio, 2025, en portugais)",
    "url": "https://www.correio24horas.com.br/asteriscao/bruxo-genial-hermeto-pascoal-deixa-musica-experimental-orfa-0925",
    "album": "holyland"
   },
@@ -10438,7 +10438,7 @@ const DATA={
   },
   "bon1": {
    "court": "Phrase Finder",
-   "titre": "L’origine de l’expression « Fight the good fight » (Phrase Finder, en anglais)",
+   "titre": "L’origine de l’expression « Fight the good fight » (Phrase Finder, en anglais)",
    "url": "https://phrases.org.uk/meanings/136600.html",
    "album": ""
   },
@@ -11548,7 +11548,7 @@ const DATA={
   },
   "gan1": {
    "court": "Quote Investigator",
-   "titre": "D’où vient la phrase « Sois le changement » (Quote Investigator, en anglais)",
+   "titre": "D’où vient la phrase « Sois le changement » (Quote Investigator, en anglais)",
    "url": "https://quoteinvestigator.com/2017/10/23/be-change/",
    "album": ""
   },
@@ -12130,13 +12130,13 @@ const DATA={
   },
   "orash": {
    "court": "GotQuestions",
-   "titre": "D’où vient « ashes to ashes, dust to dust » (GotQuestions, en anglais)",
+   "titre": "D’où vient « ashes to ashes, dust to dust » (GotQuestions, en anglais)",
    "url": "https://www.gotquestions.org/ashes-to-ashes-dust-to-dust.html",
    "album": ""
   },
   "orssd": {
    "court": "Phrase Finder",
-   "titre": "Origine de l’expression « signed, sealed, and delivered » (The Phrase Finder, en anglais)",
+   "titre": "Origine de l’expression « signed, sealed, and delivered » (The Phrase Finder, en anglais)",
    "url": "https://www.phrases.org.uk/bulletin_board/47/messages/154.html",
    "album": ""
   },
