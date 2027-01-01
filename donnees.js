@@ -149,6 +149,20 @@ const DATA={
   }
  },
  "albums": {
+  "moonflower": {
+   "titre": "A Paranormal Evening with the Moonflower Society",
+   "artiste": "avantasia",
+   "annee": 2022,
+   "info": "Neuvième album studio",
+   "couleur": "#8a7fb8",
+   "texte": "Un album proche de Moonglow, par son ambiance et ses thèmes. Il n’y a pas une seule grande histoire : chaque chanson raconte la sienne. La « Moonflower Society », la société de la fleur de lune, ce sont les amis invisibles que Tobias Sammet imaginait autour de lui, la nuit, dans son studio, pendant la pandémie. Un thème revient souvent : rester soi-même dans un monde qui veut nous mettre dans un moule.",
+   "sources": [
+    "mfwp",
+    "mflg",
+    "mflm",
+    "mfm1"
+   ]
+  },
   "moonglow": {
    "titre": "Moonglow",
    "artiste": "avantasia",
@@ -3394,6 +3408,127 @@ const DATA={
     "https://fr.wikipedia.org/wiki/Flashdance"
    ],
    "texte": "Alex est soudeuse dans une usine le jour et danseuse dans un cabaret le soir. Elle rêve d’entrer dans une grande école de danse. La chanson « Maniac » accompagne une scène où elle s’entraîne."
+  },
+  "lunesang": {
+   "titre": "La lune de sang",
+   "genre": "Sciences",
+   "info": "Éclipse de Lune",
+   "mini": "Pendant une éclipse totale, la Terre passe entre le Soleil et la Lune. La Lune devient alors rousse, parce que la lumière rouge du Soleil l’éclaire encore un peu en traversant l’air autour de la Terre.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Lune_de_sang"
+   ],
+   "texte": "Pendant une éclipse totale, la Terre passe entre le Soleil et la Lune. La Lune devient alors rousse, parce que la lumière rouge du Soleil l’éclaire encore un peu en traversant l’air autour de la Terre."
+  },
+  "parlerlangues": {
+   "titre": "Le parler en langues",
+   "genre": "Croyances",
+   "info": "Christianisme",
+   "mini": "Prier à voix haute avec des mots que personne ne comprend, comme dans une langue inconnue. La Bible en parle déjà, et des chrétiens le font encore aujourd’hui. Ils y voient un don de Dieu.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Glossolalie"
+   ],
+   "texte": "Prier à voix haute avec des mots que personne ne comprend, comme dans une langue inconnue. La Bible en parle déjà, et des chrétiens le font encore aujourd’hui. Ils y voient un don de Dieu."
+  },
+  "inmostlight": {
+   "titre": "The Inmost Light",
+   "genre": "Romans et nouvelles",
+   "info": "Arthur Machen · 1894",
+   "mini": "Un médecin de Londres enferme l’âme de sa femme dans un bijou brillant. Quelque chose d’inhumain prend alors la place de l’âme dans son corps. L’histoire est parue dans le même livre que Le Grand Dieu Pan.",
+   "lire": [
+    "sur Standard Ebooks, le texte complet (en anglais)",
+    "https://standardebooks.org/ebooks/arthur-machen/short-fiction/text/the-inmost-light"
+   ],
+   "texte": "Un médecin de Londres enferme l’âme de sa femme dans un bijou brillant. Quelque chose d’inhumain prend alors la place de l’âme dans son corps. L’histoire est parue dans le même livre que Le Grand Dieu Pan."
+  },
+  "fleurdelune": {
+   "titre": "La fleur de lune",
+   "genre": "Sciences",
+   "info": "Plante d’Amérique tropicale",
+   "mini": "Une plante grimpante aux grandes fleurs blanches et parfumées. Elles s’ouvrent au début de la nuit, quand les autres fleurs sont fermées. C’est de là que vient son nom : « moonflower », en anglais.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Ipomoea_alba"
+   ],
+   "texte": "Une plante grimpante aux grandes fleurs blanches et parfumées. Elles s’ouvrent au début de la nuit, quand les autres fleurs sont fermées. C’est de là que vient son nom : « moonflower », en anglais."
+  },
+  "chantdenoel": {
+   "titre": "Un chant de Noël",
+   "genre": "Romans et nouvelles",
+   "info": "Charles Dickens · 1843",
+   "mini": "Scrooge est un vieil avare qui déteste Noël. Une nuit, trois esprits viennent le voir : celui des Noëls passés, celui du Noël présent et celui des Noëls à venir. Au matin, il est devenu généreux.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Un_chant_de_No%C3%ABl"
+   ],
+   "texte": "Scrooge est un vieil avare qui déteste Noël. Une nuit, trois esprits viennent le voir : celui des Noëls passés, celui du Noël présent et celui des Noëls à venir. Au matin, il est devenu généreux."
+  },
+  "cabinetcuriosites": {
+   "titre": "Le cabinet de curiosités",
+   "genre": "Lieux",
+   "info": "Europe · à partir de la Renaissance",
+   "mini": "Une pièce ou un meuble où l’on rangeait des objets rares et étranges : coquillages, fossiles, animaux empaillés, statues, machines. Ces collections sont les ancêtres de nos musées.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Cabinet_de_curiosit%C3%A9s"
+   ],
+   "texte": "Une pièce ou un meuble où l’on rangeait des objets rares et étranges : coquillages, fossiles, animaux empaillés, statues, machines. Ces collections sont les ancêtres de nos musées."
+  },
+  "alcyone": {
+   "titre": "Les jours d’Alcyone",
+   "genre": "Croyances",
+   "info": "Mythologie grecque",
+   "mini": "Alcyone perd son mari en mer, et les dieux les changent tous les deux en martins-pêcheurs. Chaque hiver, les vents se calment pour qu’elle puisse faire son nid. En anglais, « halcyon days » veut dire une époque heureuse et tranquille.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Alcyone_and_Ceyx"
+   ],
+   "texte": "Alcyone perd son mari en mer, et les dieux les changent tous les deux en martins-pêcheurs. Chaque hiver, les vents se calment pour qu’elle puisse faire son nid. En anglais, « halcyon days » veut dire une époque heureuse et tranquille."
+  },
+  "snark": {
+   "titre": "La Chasse au Snark",
+   "genre": "Poèmes",
+   "info": "Lewis Carroll · 1876",
+   "mini": "Une équipe absurde, avec un boucher, un castor et un boulanger, part en bateau chasser le Snark. Personne ne sait vraiment à quoi ressemble cet animal. Un long poème drôle où rien n’a de sens, par l’auteur d’Alice.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/La_Chasse_au_Snark"
+   ],
+   "texte": "Une équipe absurde, avec un boucher, un castor et un boulanger, part en bateau chasser le Snark. Personne ne sait vraiment à quoi ressemble cet animal. Un long poème drôle où rien n’a de sens, par l’auteur d’Alice."
+  },
+  "goutteeau": {
+   "titre": "La goutte d’eau creuse la pierre",
+   "genre": "Langues",
+   "info": "Proverbe latin · poète Ovide",
+   "mini": "« Gutta cavat lapidem », en latin. Une petite chose finit par faire un grand effet si elle se répète assez longtemps.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/List_of_Latin_phrases_(G)"
+   ],
+   "texte": "« Gutta cavat lapidem », en latin. Une petite chose finit par faire un grand effet si elle se répète assez longtemps."
+  },
+  "arabesque": {
+   "titre": "L’arabesque",
+   "genre": "Arts",
+   "info": "Art islamique · à partir du 10e siècle environ",
+   "mini": "Un décor fait de tiges et de feuilles qui s’enroulent et se croisent. Le motif se répète et semble ne jamais finir. On en trouve sur les murs des palais et des mosquées.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Arabesque"
+   ],
+   "texte": "Un décor fait de tiges et de feuilles qui s’enroulent et se croisent. Le motif se répète et semble ne jamais finir. On en trouve sur les murs des palais et des mosquées."
+  },
+  "carminaburana": {
+   "titre": "Carmina Burana",
+   "genre": "Musique",
+   "info": "Carl Orff · composé en 1935 et 1936",
+   "mini": "Une grande œuvre pour chœur et orchestre, sur des poèmes du Moyen Âge. Son début, « O Fortuna », est très connu : on l’entend souvent dans les films et les publicités.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Carmina_Burana_(Orff)"
+   ],
+   "texte": "Une grande œuvre pour chœur et orchestre, sur des poèmes du Moyen Âge. Son début, « O Fortuna », est très connu : on l’entend souvent dans les films et les publicités."
   }
  },
  "elements": {
@@ -5466,9 +5601,451 @@ const DATA={
    "groupe": "Culture",
    "role": "Le bateau sans pilote",
    "reference": "nefdesfous"
+  },
+  "mfalic": {
+   "nom": "Alice au pays des merveilles",
+   "type": "roman",
+   "groupe": "Livre",
+   "role": "Tomber dans le terrier du lapin",
+   "reference": "alice"
+  },
+  "mflune": {
+   "nom": "La lune de sang",
+   "type": "éclipse",
+   "groupe": "Science",
+   "role": "Elle éclaire la fête des ombres",
+   "reference": "lunesang"
+  },
+  "mflang": {
+   "nom": "Le parler en langues",
+   "type": "pratique religieuse",
+   "groupe": "Croyance",
+   "role": "Des mots que personne ne comprend",
+   "reference": "parlerlangues"
+  },
+  "mfinmo": {
+   "nom": "The Inmost Light",
+   "type": "nouvelle",
+   "groupe": "Livre",
+   "role": "Le même titre",
+   "reference": "inmostlight"
+  },
+  "mfburt": {
+   "nom": "Les films de Tim Burton",
+   "type": "films",
+   "groupe": "Film",
+   "role": "L’expérience de la réalisatrice du clip",
+   "reference": "timburton"
+  },
+  "mffleu": {
+   "nom": "La fleur de lune",
+   "type": "plante",
+   "groupe": "Science",
+   "role": "Le symbole de l’album",
+   "reference": "fleurdelune"
+  },
+  "mfnoel": {
+   "nom": "Un chant de Noël",
+   "type": "roman court",
+   "groupe": "Livre",
+   "role": "Les fantômes des Noëls passés",
+   "reference": "chantdenoel"
+  },
+  "mfcabi": {
+   "nom": "Le cabinet de curiosités",
+   "type": "collection d’objets",
+   "groupe": "Lieu",
+   "role": "Là où sont rangés les souvenirs",
+   "reference": "cabinetcuriosites"
+  },
+  "mfalcy": {
+   "nom": "Les jours d’Alcyone",
+   "type": "mythe grec",
+   "groupe": "Mythe",
+   "role": "Le bon vieux temps",
+   "reference": "alcyone"
+  },
+  "mfsnar": {
+   "nom": "La Chasse au Snark",
+   "type": "poème",
+   "groupe": "Livre",
+   "role": "L’animal à chasser",
+   "reference": "snark"
+  },
+  "mfgout": {
+   "nom": "La goutte d’eau creuse la pierre",
+   "type": "proverbe",
+   "groupe": "Culture",
+   "role": "Ce qui use petit à petit",
+   "reference": "goutteeau"
+  },
+  "mfarab": {
+   "nom": "L’arabesque",
+   "type": "décor",
+   "groupe": "Culture",
+   "role": "Des fils qui forment un motif",
+   "reference": "arabesque"
+  },
+  "mfcarm": {
+   "nom": "Carmina Burana",
+   "type": "œuvre de Carl Orff",
+   "groupe": "Musique",
+   "role": "Le son des chœurs",
+   "reference": "carminaburana"
+  },
+  "mfterr": {
+   "nom": "La Terre promise",
+   "type": "récit de la Bible",
+   "groupe": "Lieu",
+   "role": "Un paradis qui déçoit",
+   "reference": "terrepromise"
   }
  },
  "chansons": [
+  {
+   "id": "welcome-to-the-shadows",
+   "titre": "Welcome to the Shadows",
+   "album": "moonflower",
+   "no": 1,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "5:05",
+   "bref": "Entre, si tu l’oses",
+   "texte": "Tout commence dans une vieille pièce à la lumière bleue. Des voix venues de l’ombre invitent celui qui écoute à entrer dans la danse. Encore un pas, et il passe dans leur monde, où il n’a rien à craindre. Pour Tobias Sammet, c’est l’ouverture d’un théâtre tenu par la Moonflower Society. Il chante seul.",
+   "video": "yxok6Ws6B80",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "mfalic",
+     "statut": "g",
+     "ok": "Comparaison faite par le parolier",
+     "note": "Pour décrire ce voyage, Tobias Sammet parle de descendre dans le terrier du lapin, et il cite Lewis Carroll, l’auteur d’Alice.",
+     "sources": [
+      "mflm",
+      "mfali"
+     ]
+    },
+    {
+     "element": "mflune",
+     "statut": "n",
+     "note": "Elle sourit au-dessus de la danse.",
+     "sources": [
+      "mf1",
+      "mflun"
+     ]
+    }
+   ],
+   "sources": [
+    "mf1",
+    "mflm",
+    "mfwp"
+   ]
+  },
+  {
+   "id": "the-wicked-rule-the-night",
+   "titre": "The Wicked Rule the Night",
+   "album": "moonflower",
+   "no": 2,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "4:25",
+   "bref": "La nuit appartient aux méchants",
+   "texte": "Des créatures mauvaises arrivent avec l’orage. Elles sèment la peur et le désordre, et elles promettent de revenir dans les rêves de celui qui écoute. Tourner la page ou la brûler n’y changera rien : l’image restera. Ralf Scheepers chante avec Tobias Sammet.",
+   "video": "IfbIAJy9kF8",
+   "video_type": "video",
+   "liens": [
+    {
+     "element": "mflang",
+     "statut": "n",
+     "note": "C’est ainsi que parlent les créatures quand elles jettent leurs malédictions.",
+     "sources": [
+      "mf2",
+      "mfglo"
+     ]
+    }
+   ],
+   "sources": [
+    "mf2",
+    "mfwp"
+   ]
+  },
+  {
+   "id": "kill-the-pain-away",
+   "titre": "Kill the Pain Away",
+   "album": "moonflower",
+   "no": 3,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "3:44",
+   "bref": "Continuer malgré tout",
+   "texte": "Quelqu’un est à la dérive, loin de chez lui, et se sent seul. Il se demande qui il est devenu et si tous ses efforts servent à quelque chose. Il voudrait pourtant affronter avec courage le jour qui se lève. Tobias Sammet a écrit cette chanson pour la voix de Floor Jansen, du groupe Nightwish, qui chante avec lui.",
+   "video": "dj50YIwoFLc",
+   "video_type": "clip",
+   "liens": [],
+   "sources": [
+    "mf3",
+    "mflg",
+    "mfwp"
+   ]
+  },
+  {
+   "id": "the-inmost-light",
+   "titre": "The Inmost Light",
+   "album": "moonflower",
+   "no": 4,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "3:27",
+   "bref": "La lumière au fond de soi",
+   "texte": "On pousse quelqu’un à monter sur scène et à jouer un rôle. Va-t-il dire adieu à celui qu’il est vraiment ? Au fond de lui, une lumière continue de briller. Tobias Sammet parle d’un monde qui veut nous transformer en autre chose. Michael Kiske chante avec lui.",
+   "video": "xnID23e0TSY",
+   "video_type": "video",
+   "liens": [
+    {
+     "element": "mfinmo",
+     "statut": "t",
+     "ok": "Même titre",
+     "note": "La chanson a le même titre que cette nouvelle d’Arthur Machen. Tobias Sammet avait cité cet écrivain parmi ses inspirations pour l’album précédent, Moonglow. Mais nous n’avons pas trouvé d’entretien où il relie cette histoire à la chanson.",
+     "sources": [
+      "mf4",
+      "mftu",
+      "mfmac"
+     ]
+    }
+   ],
+   "sources": [
+    "mf4",
+    "mflg",
+    "mfm1",
+    "mfwp"
+   ]
+  },
+  {
+   "id": "misplaced-among-the-angels",
+   "titre": "Misplaced Among the Angels",
+   "album": "moonflower",
+   "no": 5,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "5:17",
+   "bref": "Pas à sa place",
+   "texte": "Deux voix racontent la solitude au milieu de la foule. Celle de Tobias Sammet repense à un amour perdu et a peur que la pluie efface un cœur dessiné à la craie. Celle de Floor Jansen parle de gens qui veulent crier sans qu’aucun son ne sorte, puis appelle la lune. Ensemble, elles demandent qu’on les emmène loin d’ici.",
+   "video": "RRG0DO1YFic",
+   "video_type": "video",
+   "liens": [],
+   "sources": [
+    "mf5",
+    "mfwp"
+   ]
+  },
+  {
+   "id": "i-tame-the-storm",
+   "titre": "I Tame the Storm",
+   "album": "moonflower",
+   "no": 6,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "3:53",
+   "bref": "Dompter la tempête",
+   "texte": "Un marcheur avance pieds nus, sans s’occuper de ceux qui se moquent de lui. Dans la nuit, sous le vent et la pluie, il dompte la tempête. Pour Tobias Sammet, la chanson invite à se mettre à la place des autres avant de les juger. Jørn Lande chante avec lui.",
+   "video": "WI0qJzPuoM8",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "mf6",
+    "mflg",
+    "mftt",
+    "mfwp"
+   ]
+  },
+  {
+   "id": "paper-plane",
+   "titre": "Paper Plane",
+   "album": "moonflower",
+   "no": 7,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "3:54",
+   "bref": "Léger comme du papier",
+   "texte": "Quelqu’un se laisse porter par le vent comme un avion en papier. Une musique lui rappelle un bonheur qu’il ne retrouve plus. Il ne comprend plus le monde et s’éloigne, sans savoir où il va. Tobias Sammet l’avait d’abord appelée « Ronny’s Pop Song », un clin d’œil à une vieille émission de télé allemande. Ronnie Atkins chante avec lui.",
+   "video": "wZgpyH_ceLI",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "mf7",
+    "mftt",
+    "mfwp"
+   ]
+  },
+  {
+   "id": "the-moonflower-society",
+   "titre": "The Moonflower Society",
+   "album": "moonflower",
+   "no": 8,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "5:14",
+   "bref": "Les fleurs de la nuit",
+   "texte": "La nuit tombe, et de vieux souvenirs reviennent d’un coup. Quelqu’un marche dans la brume parmi les restes de son passé : les traces d’une époque magique, d’anciens compagnons, l’insouciance de l’enfance. Il retrouve une société secrète que l’on avait chassée. Puis le passé se referme comme une porte. Bob Catley chante avec Tobias Sammet.",
+   "video": "pLZ_za4a-88",
+   "video_type": "clip",
+   "liens": [
+    {
+     "element": "mffleu",
+     "statut": "g",
+     "note": "Tobias Sammet la voit comme un être de la nuit, qui fleurit quand le monde dort. Elle représente ses personnages bizarres et les chanteurs qui l’entourent.",
+     "sources": [
+      "mfbb",
+      "mffle"
+     ]
+    },
+    {
+     "element": "mfnoel",
+     "statut": "n",
+     "ok": "Allusion probable",
+     "note": "Des fantômes de Noëls passés traversent les souvenirs, comme dans ce livre.",
+     "sources": [
+      "mf8",
+      "mfdic"
+     ]
+    },
+    {
+     "element": "mfcabi",
+     "statut": "n",
+     "note": "Les vieux souvenirs y sont rangés.",
+     "sources": [
+      "mf8",
+      "mfcab"
+     ]
+    },
+    {
+     "element": "mfalcy",
+     "statut": "n",
+     "ok": "Mot tiré du mythe",
+     "note": "Le mot anglais « halcyon », qui vient de ce mythe, décrit ce passé heureux.",
+     "sources": [
+      "mf8",
+      "mfalc"
+     ]
+    },
+    {
+     "element": "mfburt",
+     "statut": "s",
+     "ok": "Lien avec le clip",
+     "note": "Jess Cope a réalisé le clip. Elle avait été animatrice sur Frankenweenie, un film de Tim Burton.",
+     "sources": [
+      "mfsp",
+      "mfjc",
+      "mftt"
+     ]
+    }
+   ],
+   "sources": [
+    "mf8",
+    "mfbb",
+    "mfwp"
+   ]
+  },
+  {
+   "id": "rhyme-and-reason",
+   "titre": "Rhyme and Reason",
+   "album": "moonflower",
+   "no": 9,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "4:42",
+   "bref": "Ni rime ni raison",
+   "texte": "Une porte inconnue s’ouvre, et un bateau part vers la lune, avec le diable pour guide. Rien n’a de sens, et c’est très bien comme ça. Mais certains voudraient faire fondre les gens pour les verser dans un moule. Tobias Sammet dit que tout ne doit pas avoir un sens pour les adultes, et que cela peut quand même compter pour lui. Eric Martin chante avec lui.",
+   "video": "9rNyQawwSQQ",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "mfsnar",
+     "statut": "n",
+     "note": "On encourage quelqu’un à partir le chasser.",
+     "sources": [
+      "mf9",
+      "mfsna"
+     ]
+    }
+   ],
+   "sources": [
+    "mf9",
+    "mfm1",
+    "mfwp"
+   ]
+  },
+  {
+   "id": "scars",
+   "titre": "Scars",
+   "album": "moonflower",
+   "no": 10,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "4:13",
+   "bref": "Ce qui pousse sur les cicatrices",
+   "texte": "Une chose sans nom revient et met tout dans l’ombre. Impossible de bouger ou de fuir. La chanson demande pourtant de ne pas avoir peur et de laisser briller ses cicatrices. Tobias Sammet y parle de la pression dont il a souffert pendant des années. Pour lui, de belles choses peuvent pousser sur la douleur. Geoff Tate chante avec lui.",
+   "video": "4pCLV8UQ4VQ",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "mfgout",
+     "statut": "t",
+     "note": "La chanson dit la même chose : à force de tomber, l’eau use la pierre.",
+     "sources": [
+      "mf10",
+      "mfgut"
+     ]
+    }
+   ],
+   "sources": [
+    "mf10",
+    "mfm1",
+    "mflg",
+    "mfwp"
+   ]
+  },
+  {
+   "id": "arabesque",
+   "titre": "Arabesque",
+   "album": "moonflower",
+   "no": 11,
+   "paroles": "Paroles : Tobias Sammet",
+   "duree": "10:10",
+   "bref": "Tous les fils d’une vie",
+   "texte": "Un voyageur traverse des plaines, des montagnes, des mers et un désert. Il doute, et sa carte ne montre pas le vrai chemin, mais il continue. Tobias Sammet dit qu’elle est très personnelle. Elle parle de la pression et de ce que les autres attendent de lui. Jørn Lande et Michael Kiske chantent avec lui.",
+   "video": "a8ct6d51dsY",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "mfarab",
+     "statut": "g",
+     "note": "Les envies, les devoirs et les attentes sont comme des fils. Ensemble, ils forment un motif. La musique aussi mélange beaucoup de styles.",
+     "sources": [
+      "mflg",
+      "mflm",
+      "mfara"
+     ]
+    },
+    {
+     "element": "mfcarm",
+     "statut": "c",
+     "ok": "Comparaison faite par le compositeur",
+     "note": "Tobias Sammet trouve que les chœurs y ressemblent par moments.",
+     "sources": [
+      "mflg",
+      "mflm",
+      "mforf"
+     ]
+    },
+    {
+     "element": "mfterr",
+     "statut": "n",
+     "note": "Ici, elle mène au désespoir.",
+     "sources": [
+      "mf11",
+      "mfter"
+     ]
+    }
+   ],
+   "sources": [
+    "mf11",
+    "mflg",
+    "mflm",
+    "mfm1",
+    "mfwp"
+   ]
+  },
   {
    "id": "ghost-in-the-moon",
    "titre": "Ghost in the Moon",
@@ -19254,6 +19831,204 @@ const DATA={
    "court": "Wikipédia (en)",
    "titre": "Maniac (Michael Sembello song), Wikipédia (en anglais)",
    "url": "https://en.wikipedia.org/wiki/Maniac_(Michael_Sembello_song)",
+   "album": ""
+  },
+  "mfwp": {
+   "court": "Wikipédia (en)",
+   "titre": "A Paranormal Evening with the Moonflower Society : chanteurs et durées, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/A_Paranormal_Evening_with_the_Moonflower_Society",
+   "album": "moonflower"
+  },
+  "mflg": {
+   "court": "La Grosse Radio (2022)",
+   "titre": "Entretien avec Tobias Sammet (La Grosse Radio, 2022)",
+   "url": "https://www.lagrosseradio.com/webzine-metal/interview-metal/p140693-entretien-avec-tobias-sammet-leader-davantasia/",
+   "album": "moonflower"
+  },
+  "mflm": {
+   "court": "Lords of Metal (2022)",
+   "titre": "Entretien avec Tobias Sammet (Lords of Metal, 2022, en anglais)",
+   "url": "https://arrowlordsofmetal.nl/avantasia-interview-met-tobias-sammet-vocals-guitars/",
+   "album": "moonflower"
+  },
+  "mfm1": {
+   "court": "Metal1 (2022)",
+   "titre": "Entretien avec Tobias Sammet (Metal1.info, 2022, en allemand)",
+   "url": "https://www.metal1.info/interviews/avantasia-moonflower-society/",
+   "album": "moonflower"
+  },
+  "mftt": {
+   "court": "TuttoRock (2022)",
+   "titre": "Entretien avec Tobias Sammet (TuttoRock, 2022, en italien et en anglais)",
+   "url": "https://www.tuttorock.com/avantasia-intervista-a-tobias-sammet/",
+   "album": "moonflower"
+  },
+  "mfbb": {
+   "court": "Blabbermouth (2022)",
+   "titre": "Tobias Sammet parle de la chanson The Moonflower Society (Blabbermouth, 2022, en anglais)",
+   "url": "https://blabbermouth.net/news/avantasia-releases-new-single-the-moonflower-society",
+   "album": "moonflower"
+  },
+  "mfjc": {
+   "court": "Partizan",
+   "titre": "Jess Cope, réalisatrice du clip, et son travail sur Frankenweenie (Partizan, en anglais)",
+   "url": "https://www.partizan.com/director/jess-cope",
+   "album": "moonflower"
+  },
+  "mfsp": {
+   "court": "Sputnikmusic (2022)",
+   "titre": "Jess Cope, réalisatrice du clip de The Moonflower Society (Sputnikmusic, 2022, en anglais)",
+   "url": "https://www.sputnikmusic.com/news/44190/Avantasias-The-Moonflower-Society/",
+   "album": "moonflower"
+  },
+  "mftu": {
+   "court": "Tuonela Magazine (2019)",
+   "titre": "Entretien avec Tobias Sammet sur les écrivains qui ont inspiré Moonglow (Tuonela Magazine, 2019, en anglais)",
+   "url": "https://tuonelamagazine.com/interview-with-avantasia-im-blessed-to-work-with-the-best/",
+   "album": "moonflower"
+  },
+  "mf1": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Welcome to the Shadows (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-welcome-to-the-shadows-257047",
+   "album": "moonflower"
+  },
+  "mf2": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de The Wicked Rule the Night (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-the-wicked-rule-the-night-257048",
+   "album": "moonflower"
+  },
+  "mf3": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Kill the Pain Away (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-kill-the-pain-away-257049",
+   "album": "moonflower"
+  },
+  "mf4": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de The Inmost Light (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-the-inmost-light-257050",
+   "album": "moonflower"
+  },
+  "mf5": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Misplaced Among the Angels (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-misplaced-among-the-angels-257051",
+   "album": "moonflower"
+  },
+  "mf6": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de I Tame the Storm (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-i-tame-the-storm-257052",
+   "album": "moonflower"
+  },
+  "mf7": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Paper Plane (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-paper-plane-257053",
+   "album": "moonflower"
+  },
+  "mf8": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de The Moonflower Society (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-the-moonflower-society-257054",
+   "album": "moonflower"
+  },
+  "mf9": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Rhyme and Reason (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-rhyme-and-reason-257055",
+   "album": "moonflower"
+  },
+  "mf10": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Scars (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-scars-257056",
+   "album": "moonflower"
+  },
+  "mf11": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Arabesque (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/avantasia-arabesque-257057",
+   "album": "moonflower"
+  },
+  "mfali": {
+   "court": "Wikipédia",
+   "titre": "Les Aventures d’Alice au pays des merveilles, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Les_Aventures_d%27Alice_au_pays_des_merveilles",
+   "album": ""
+  },
+  "mflun": {
+   "court": "Wikipédia",
+   "titre": "Lune de sang, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Lune_de_sang",
+   "album": ""
+  },
+  "mfglo": {
+   "court": "Wikipédia",
+   "titre": "Glossolalie, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Glossolalie",
+   "album": ""
+  },
+  "mfmac": {
+   "court": "The Inmost Light",
+   "titre": "The Inmost Light, texte complet de la nouvelle (Standard Ebooks, en anglais)",
+   "url": "https://standardebooks.org/ebooks/arthur-machen/short-fiction/text/the-inmost-light",
+   "album": "moonflower"
+  },
+  "mffle": {
+   "court": "Wikipédia",
+   "titre": "Ipomoea alba, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Ipomoea_alba",
+   "album": ""
+  },
+  "mfdic": {
+   "court": "Wikipédia",
+   "titre": "Un chant de Noël, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Un_chant_de_No%C3%ABl",
+   "album": ""
+  },
+  "mfcab": {
+   "court": "Wikipédia",
+   "titre": "Cabinet de curiosités, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Cabinet_de_curiosit%C3%A9s",
+   "album": ""
+  },
+  "mfalc": {
+   "court": "Wikipédia (en)",
+   "titre": "Alcyone and Ceyx, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Alcyone_and_Ceyx",
+   "album": ""
+  },
+  "mfsna": {
+   "court": "Wikipédia",
+   "titre": "La Chasse au Snark, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/La_Chasse_au_Snark",
+   "album": ""
+  },
+  "mfgut": {
+   "court": "Wikipédia (en)",
+   "titre": "Gutta cavat lapidem, liste de phrases latines, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/List_of_Latin_phrases_(G)",
+   "album": "moonflower"
+  },
+  "mfara": {
+   "court": "Wikipédia (en)",
+   "titre": "Arabesque, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Arabesque",
+   "album": ""
+  },
+  "mforf": {
+   "court": "Wikipédia",
+   "titre": "Carmina Burana (Orff), Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Carmina_Burana_(Orff)",
+   "album": ""
+  },
+  "mfter": {
+   "court": "Wikipédia",
+   "titre": "Terre promise, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Terre_promise",
    "album": ""
   }
  },

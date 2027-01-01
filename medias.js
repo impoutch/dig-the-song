@@ -408,6 +408,86 @@ const IMAGES={
   "lic": "domaine public",
   "licurl": ""
  },
+ "lunesang": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Total_Lunar_Eclipse_2026_%E2%80%93_New_Orleans_(MAF_20260303_LunarEclipse_03).jpg/960px-Total_Lunar_Eclipse_2026_%E2%80%93_New_Orleans_(MAF_20260303_LunarEclipse_03).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Total_Lunar_Eclipse_2026_–_New_Orleans_(MAF_20260303_LunarEclipse_03).jpg",
+  "leg": "Éclipse de Lune du 3 mars 2026",
+  "par": "NASA, Michael DeMocker",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "parlerlangues": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/El_Greco_006.jpg/960px-El_Greco_006.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:El_Greco_006.jpg",
+  "leg": "La Pentecôte : les apôtres se mettent à parler d’autres langues, tableau vers 1600",
+  "par": "Le Greco",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "inmostlight": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/The_Great_God_Pan_Title_Page.jpg/960px-The_Great_God_Pan_Title_Page.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Great_God_Pan_Title_Page.jpg",
+  "leg": "La page de titre du livre, 1894",
+  "par": "Aubrey Beardsley",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "fleurdelune": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Ipomoea_alba_Alhambra_Spain.jpg/960px-Ipomoea_alba_Alhambra_Spain.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ipomoea_alba_Alhambra_Spain.jpg",
+  "leg": "Une fleur de lune ouverte",
+  "par": "Jebulon",
+  "lic": "CC0",
+  "licurl": "https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "chantdenoel": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Ghost_of_Christmas_Present_John_Leech_1843.jpg/960px-Ghost_of_Christmas_Present_John_Leech_1843.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ghost_of_Christmas_Present_John_Leech_1843.jpg",
+  "leg": "Scrooge devant l’esprit du Noël présent, dessin de 1843",
+  "par": "John Leech",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "cabinetcuriosites": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Domenico_Remps_-_Cabinet_of_Curiosities.jpg/960px-Domenico_Remps_-_Cabinet_of_Curiosities.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Domenico_Remps_-_Cabinet_of_Curiosities.jpg",
+  "leg": "Un cabinet de curiosités, tableau du 17e siècle",
+  "par": "Domenico Remps",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "alcyone": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Common_Kingfisher_perching_(Alcedo_atthis).jpg/960px-Common_Kingfisher_perching_(Alcedo_atthis).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Common_Kingfisher_perching_(Alcedo_atthis).jpg",
+  "leg": "Un martin-pêcheur, l’oiseau du mythe",
+  "par": "Roland Riedel",
+  "lic": "CC BY 4.0",
+  "licurl": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "snark": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Lewis_Carroll_-_Henry_Holiday_-_Hunting_of_the_Snark_-_Plate_8.jpg/960px-Lewis_Carroll_-_Henry_Holiday_-_Hunting_of_the_Snark_-_Plate_8.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lewis_Carroll_-_Henry_Holiday_-_Hunting_of_the_Snark_-_Plate_8.jpg",
+  "leg": "Le Snark en avocat, de dos, dans un rêve. Dessin de 1876",
+  "par": "Henry Holiday",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "arabesque": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Detail_arabesque_Alhambra_Granada_Spain.jpg/960px-Detail_arabesque_Alhambra_Granada_Spain.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Detail_arabesque_Alhambra_Granada_Spain.jpg",
+  "leg": "Un mur de l’Alhambra, à Grenade, en Espagne",
+  "par": "Jebulon",
+  "lic": "CC0",
+  "licurl": "https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "carminaburana": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Carmina_Burana_Wheel_of_Fortune_(detail).jpg/960px-Carmina_Burana_Wheel_of_Fortune_(detail).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Carmina_Burana_Wheel_of_Fortune_(detail).jpg",
+  "leg": "La roue de la Fortune, dans le manuscrit du Moyen Âge",
+  "par": "Inconnu",
+  "lic": "domaine public",
+  "licurl": ""
+ },
  "malleus": {
   "src": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Malleus_maleficarum,_K%C3%B6ln_1520,_Titelseite.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Malleus_maleficarum,_Köln_1520,_Titelseite.jpg",
@@ -1523,6 +1603,11 @@ const IMAGES={
 };
 // Vidéo officielle de l’album et image de la référence principale
 const YT={
+ "moonflower": [
+  "pLZ_za4a-88",
+  "fleurdelune",
+  "Le clip officiel de The Moonflower Society."
+ ],
  "moonglow": [
   "Mk0FTHqmO9o",
   "grimshaw",
