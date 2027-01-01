@@ -114,9 +114,37 @@ const DATA={
      "note": "En français"
     }
    ]
+  },
+  "shaman": {
+   "nom": "Shaman",
+   "info": "Power métal progressif · Brésil",
+   "liens": [
+    {
+     "titre": "Chaîne officielle de Shaman",
+     "url": "https://www.youtube.com/channel/UC8CDQoCmPXX4XnWlLplQ1OA",
+     "note": "Sur YouTube"
+    },
+    {
+     "titre": "Shaman, Wikipédia",
+     "url": "https://en.wikipedia.org/wiki/Shaman_(band)",
+     "note": "En anglais"
+    }
+   ]
   }
  },
  "albums": {
+  "ritual": {
+   "titre": "Ritual",
+   "artiste": "shaman",
+   "annee": 2002,
+   "info": "Premier album studio",
+   "couleur": "#e0662f",
+   "texte": "Pendant un an, Andre Matos lit des livres sur les rites et les croyances du monde entier. Il en retient une idée : partout et à toutes les époques, les humains ont les mêmes besoins spirituels. Il compare l’album à un livre. Chaque chanson est un chapitre, entre chamanisme, mysticisme, rituels et religions.",
+   "sources": [
+    "rimt",
+    "riwh"
+   ]
+  },
   "cyclesofpain": {
    "titre": "Cycles of Pain",
    "artiste": "angra",
@@ -1936,6 +1964,116 @@ const DATA={
     "https://quoteinvestigator.com/2017/10/23/be-change/"
    ],
    "texte": "On la prête souvent à Gandhi, qui a mené l’Inde à l’indépendance par la non-violence. On n’en a trouvé aucune trace dans ses écrits, même si sa famille affirme qu’il le disait. Une enseignante américaine, Arleen Lorrance, a publié une phrase très proche en 1974."
+  },
+  "chamanisme": {
+   "titre": "Le chamanisme",
+   "genre": "Croyances",
+   "info": "Le mot vient de Sibérie",
+   "mini": "Un ensemble de croyances où une personne, le chaman, sert d’intermédiaire entre les humains et les esprits. Il entre en transe pour leur parler et aider sa communauté. On trouve des pratiques de ce type en Sibérie, en Mongolie, dans les Amériques et ailleurs.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Chamanisme"
+   ],
+   "texte": "Un ensemble de croyances où une personne, le chaman, sert d’intermédiaire entre les humains et les esprits. Il entre en transe pour leur parler et aider sa communauté. On trouve des pratiques de ce type en Sibérie, en Mongolie, dans les Amériques et ailleurs."
+  },
+  "peuplementamerique": {
+   "titre": "Le premier peuplement de l’Amérique",
+   "genre": "Événements",
+   "info": "Préhistoire",
+   "mini": "Les premiers habitants de l’Amérique sont venus d’Asie. Pendant la dernière glaciation, la mer était plus basse : une bande de terre reliait la Sibérie à l’Alaska, là où se trouve aujourd’hui le détroit de Béring. Les scientifiques discutent encore de la date et du chemin suivi.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Premier_peuplement_de_l%27Am%C3%A9rique"
+   ],
+   "texte": "Les premiers habitants de l’Amérique sont venus d’Asie. Pendant la dernière glaciation, la mer était plus basse : une bande de terre reliait la Sibérie à l’Alaska, là où se trouve aujourd’hui le détroit de Béring. Les scientifiques discutent encore de la date et du chemin suivi."
+  },
+  "musiqueandine": {
+   "titre": "La musique andine",
+   "genre": "Musique",
+   "info": "Pérou, Bolivie, Équateur…",
+   "mini": "La musique traditionnelle des Andes, née chez des peuples comme les Quechuas et les Aymaras. On la reconnaît à ses flûtes en roseau (la quena et la flûte de Pan), à son grand tambour et au charango, une petite guitare aiguë.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Musique_andine"
+   ],
+   "texte": "La musique traditionnelle des Andes, née chez des peuples comme les Quechuas et les Aymaras. On la reconnaît à ses flûtes en roseau (la quena et la flûte de Pan), à son grand tambour et au charango, une petite guitare aiguë."
+  },
+  "westernspaghetti": {
+   "titre": "Le western spaghetti",
+   "genre": "Films",
+   "info": "Surtout les années 1960 et 1970",
+   "mini": "Des westerns faits par des Italiens, souvent tournés dans le désert de Tabernas, en Espagne. Les plus célèbres sont ceux de Sergio Leone, comme Il était une fois dans l’Ouest. Ennio Morricone en a composé la musique, avec des sons inattendus comme la guimbarde ou les carillons.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Western_spaghetti"
+   ],
+   "texte": "Des westerns faits par des Italiens, souvent tournés dans le désert de Tabernas, en Espagne. Les plus célèbres sont ceux de Sergio Leone, comme Il était une fois dans l’Ouest. Ennio Morricone en a composé la musique, avec des sons inattendus comme la guimbarde ou les carillons."
+  },
+  "tchaikovski": {
+   "titre": "Tchaïkovski",
+   "genre": "Personnes",
+   "info": "Compositeur russe · 1840-1893",
+   "mini": "Un des grands compositeurs de musique classique. On lui doit les ballets Le Lac des cygnes et Casse-Noisette, et un concerto pour piano très célèbre.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Piotr_Ilitch_Tcha%C3%AFkovski"
+   ],
+   "texte": "Un des grands compositeurs de musique classique. On lui doit les ballets Le Lac des cygnes et Casse-Noisette, et un concerto pour piano très célèbre."
+  },
+  "faust": {
+   "titre": "Faust",
+   "genre": "Théâtre",
+   "info": "Goethe · 1808 et 1832",
+   "mini": "Un savant, déçu par tout ce qu’il a appris, fait un pacte avec un démon, Méphistophélès. Le démon le servira sur terre et lui fera goûter tous les plaisirs. En échange, il aura son âme après sa mort. Mais à la fin de la seconde partie, Faust est sauvé.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Faust_(Goethe)"
+   ],
+   "texte": "Un savant, déçu par tout ce qu’il a appris, fait un pacte avec un démon, Méphistophélès. Le démon le servira sur terre et lui fera goûter tous les plaisirs. En échange, il aura son âme après sa mort. Mais à la fin de la seconde partie, Faust est sauvé."
+  },
+  "rouefortune": {
+   "titre": "La roue de la Fortune",
+   "genre": "Croyances",
+   "info": "Antiquité et Moyen Âge",
+   "mini": "Chez les Romains, Fortuna est la déesse du hasard. Elle fait tourner une roue : ceux qui sont en haut finissent en bas, et l’inverse. Au Moyen Âge, l’image sert à rappeler que la chance ne dure pas.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Wheel_of_Fortune_(medieval)"
+   ],
+   "texte": "Chez les Romains, Fortuna est la déesse du hasard. Elle fait tourner une roue : ceux qui sont en haut finissent en bas, et l’inverse. Au Moyen Âge, l’image sert à rappeler que la chance ne dure pas."
+  },
+  "dilruba": {
+   "titre": "Le dilruba",
+   "genre": "Musique",
+   "info": "Instrument indien",
+   "mini": "Un instrument à cordes qu’on joue avec un archet, comme un violon, mais assis par terre. Sous les cordes frottées, d’autres cordes vibrent toutes seules et donnent un son qui résonne longtemps.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Dilruba"
+   ],
+   "texte": "Un instrument à cordes qu’on joue avec un archet, comme un violon, mais assis par terre. Sous les cordes frottées, d’autres cordes vibrent toutes seules et donnent un son qui résonne longtemps."
+  },
+  "cornemuse": {
+   "titre": "La cornemuse écossaise",
+   "genre": "Musique",
+   "info": "Instrument écossais",
+   "mini": "Un instrument à vent avec une poche qu’on remplit d’air. Un tuyau joue la mélodie, et trois autres, les bourdons, tiennent toujours la même note. On l’entend aussi dans l’armée britannique.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Great_Highland_bagpipe"
+   ],
+   "texte": "Un instrument à vent avec une poche qu’on remplit d’air. Un tuyau joue la mélodie, et trois autres, les bourdons, tiennent toujours la même note. On l’entend aussi dans l’armée britannique."
+  },
+  "darbouka": {
+   "titre": "La darbouka",
+   "genre": "Musique",
+   "info": "Afrique du Nord et Moyen-Orient",
+   "mini": "Un tambour en forme de vase, en terre cuite ou en métal, qu’on frappe avec les mains. C’est un des instruments de base de la musique arabe. On écrit aussi derbouka ou derbak.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Darbouka"
+   ],
+   "texte": "Un tambour en forme de vase, en terre cuite ou en métal, qu’on frappe avec les mains. C’est un des instruments de base de la musique arabe. On écrit aussi derbouka ou derbak."
   }
  },
  "elements": {
@@ -2913,9 +3051,374 @@ const DATA={
    "groupe": "Texte",
    "role": "L’idée du refrain",
    "reference": "soislechangement"
+  },
+  "richam": {
+   "nom": "Le chamanisme",
+   "type": "croyance",
+   "groupe": "Croyance",
+   "role": "L’idée de départ de l’album",
+   "reference": "chamanisme"
+  },
+  "ripeup": {
+   "nom": "Le premier peuplement de l’Amérique",
+   "type": "préhistoire",
+   "groupe": "Événement",
+   "role": "Le voyage raconté",
+   "reference": "peuplementamerique"
+  },
+  "riandi": {
+   "nom": "La musique andine",
+   "type": "style musical",
+   "groupe": "Musique",
+   "role": "L’introduction de la chanson",
+   "reference": "musiqueandine"
+  },
+  "riwest": {
+   "nom": "Le western spaghetti",
+   "type": "genre de films",
+   "groupe": "Film",
+   "role": "L’inspiration de la musique",
+   "reference": "westernspaghetti"
+  },
+  "ritcha": {
+   "nom": "Tchaïkovski",
+   "type": "compositeur",
+   "groupe": "Musique",
+   "role": "L’inspiration d’un passage",
+   "reference": "tchaikovski"
+  },
+  "rifaus": {
+   "nom": "Faust",
+   "type": "pièce de théâtre",
+   "groupe": "Livre",
+   "role": "Une âme à prendre",
+   "reference": "faust"
+  },
+  "riroue": {
+   "nom": "La roue de la Fortune",
+   "type": "symbole",
+   "groupe": "Croyance",
+   "role": "Nommée dans les paroles",
+   "reference": "rouefortune"
+  },
+  "ridilr": {
+   "nom": "Le dilruba",
+   "type": "instrument",
+   "groupe": "Musique",
+   "role": "Joué sur le morceau",
+   "reference": "dilruba"
+  },
+  "ricorn": {
+   "nom": "La cornemuse écossaise",
+   "type": "instrument",
+   "groupe": "Musique",
+   "role": "Jouée dans la chanson",
+   "reference": "cornemuse"
+  },
+  "ridarb": {
+   "nom": "La darbouka",
+   "type": "instrument",
+   "groupe": "Musique",
+   "role": "Jouée dans la chanson",
+   "reference": "darbouka"
   }
  },
  "chansons": [
+  {
+   "id": "ancient-winds",
+   "titre": "Ancient Winds",
+   "album": "ritual",
+   "no": 1,
+   "paroles": "Musique : Andre Matos",
+   "duree": "3:17",
+   "bref": "Une ouverture de théâtre",
+   "texte": "Un morceau instrumental. Andre Matos l’avait écrit des années plus tôt, comme ouverture d’une pièce de théâtre. Pour l’album, le producteur Miro l’a aidé à le réorchestrer et a eu l’idée du rythme tribal.",
+   "video": "KbXuNXcyJ3M",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "ridilr",
+     "statut": "k",
+     "note": "Le violoniste brésilien Marcus Viana en joue ici, en plus de son violon électrique.",
+     "sources": [
+      "ridc",
+      "ridil"
+     ]
+    }
+   ],
+   "sources": [
+    "rimt",
+    "riwh",
+    "ridc"
+   ]
+  },
+  {
+   "id": "here-i-am",
+   "titre": "Here I Am",
+   "album": "ritual",
+   "no": 2,
+   "paroles": "Paroles : Andre Matos",
+   "duree": "5:59",
+   "bref": "Une présence dans la nuit",
+   "texte": "Quelqu’un souffre en silence et croit que sa vie est finie. La nuit tombe, les esprits se lèvent et la pluie le bénit. Il voit alors un rayon de lumière dans le ciel : une présence est là, les bras ouverts, pour apaiser sa solitude.",
+   "video": "6Ge21BOyips",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "richam",
+     "statut": "a",
+     "note": "Un vent ancien rappelle le passé, et la nuit est pleine d’esprits. Pour un critique brésilien, la chanson montre la naissance du chamanisme.",
+     "sources": [
+      "rimt",
+      "riga"
+     ]
+    },
+    {
+     "element": "ritcha",
+     "statut": "s",
+     "ok": "Selon deux critiques",
+     "note": "Deux critiques reconnaissent Tchaïkovski dans cette chanson. Le Français parle de la partie de piano, le Brésilien d’un passage pour orchestre. Ils ne précisent pas de quelle œuvre.",
+     "sources": [
+      "rimc",
+      "riga",
+      "ritch"
+     ]
+    }
+   ],
+   "sources": [
+    "ri2",
+    "ridc"
+   ]
+  },
+  {
+   "id": "distant-thunder",
+   "titre": "Distant Thunder",
+   "album": "ritual",
+   "no": 3,
+   "paroles": "Paroles : Andre Matos",
+   "duree": "6:22",
+   "bref": "L’orage qui approche",
+   "texte": "Un orage menace à l’horizon, et quelqu’un cherche comment garder espoir. Un maître des ténèbres prépare une potion au-dessus d’un feu. Quelqu’un y goûte et danse toute la nuit, puis le jour revient. Au loin, le tonnerre ressemble à une voix dans le ciel.",
+   "video": "KDBZitGrhII",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "riwest",
+     "statut": "c",
+     "ok": "Rapporté par une critique de 2002",
+     "note": "Une critique de 2002 rapporte que Matos parlait des westerns spaghettis comme inspiration. La même année, il cite Ennio Morricone parmi les compositeurs qu’il admire.",
+     "sources": [
+      "rimc",
+      "rimt",
+      "riwes"
+     ]
+    }
+   ],
+   "sources": [
+    "ritr",
+    "ri3",
+    "ridc"
+   ]
+  },
+  {
+   "id": "for-tomorrow",
+   "titre": "For Tomorrow",
+   "album": "ritual",
+   "no": 4,
+   "paroles": "Paroles : Andre Matos",
+   "duree": "6:46",
+   "bref": "La longue marche",
+   "texte": "Un peuple traverse la glace vers une terre inconnue. Au-delà d’une mer d’arbres, il bâtit un royaume et honore ses dieux dans le sang. Un jour, trois étoiles s’alignent. Un grand prêtre vêtu de noir attend un sacrifice en haut des marches, et il faut repartir.",
+   "video": "kGDOqBohozA",
+   "video_type": "clip",
+   "liens": [
+    {
+     "element": "ripeup",
+     "statut": "m",
+     "ok": "Selon un critique",
+     "note": "La chanson commence quand le monde ne faisait qu’un, par une marche sur la glace. Un critique brésilien y lit l’arrivée des premiers humains en Amérique, par le détroit de Béring.",
+     "sources": [
+      "ri4",
+      "riga",
+      "ripeu"
+     ]
+    },
+    {
+     "element": "riandi",
+     "statut": "s",
+     "ok": "Confirmé par Ricardo Confessori",
+     "note": "Le batteur raconte qu’ils ont invité un groupe de São Paulo qui joue de la musique des Andes. Les crédits du disque citent la quena, la flûte de Pan et le charango.",
+     "sources": [
+      "riit",
+      "ridc",
+      "riand"
+     ]
+    }
+   ],
+   "sources": [
+    "ri4",
+    "ridc"
+   ]
+  },
+  {
+   "id": "time-will-come",
+   "titre": "Time Will Come",
+   "album": "ritual",
+   "no": 5,
+   "paroles": "Paroles : Andre Matos",
+   "duree": "5:33",
+   "bref": "Celui qui prend les âmes",
+   "texte": "Une voix sombre parle à quelqu’un qui fait semblant d’être fort. Elle voit tout ce qu’il cache. Elle lui promet qu’un jour elle viendra prendre son âme, et que plus rien ne sera comme avant.",
+   "video": "tK4AT5uI_gg",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "rifaus",
+     "statut": "m",
+     "ok": "Selon un critique",
+     "note": "Comme Méphistophélès, la voix attend l’heure de prendre une âme. Le critique brésilien Gleiner Ambrosio écrit que la chanson s’inspire du Faust de Goethe.",
+     "sources": [
+      "ri5",
+      "riga",
+      "rifau"
+     ]
+    },
+    {
+     "element": "ricorn",
+     "statut": "k",
+     "note": "Deux sonneurs, Cristiano Bicudo et Vanessa Desiderio, en jouent sur ce morceau.",
+     "sources": [
+      "ridc",
+      "ricor",
+      "ricog"
+     ]
+    }
+   ],
+   "sources": [
+    "ri5",
+    "ridc"
+   ]
+  },
+  {
+   "id": "over-your-head",
+   "titre": "Over Your Head",
+   "album": "ritual",
+   "no": 6,
+   "paroles": "Paroles : Andre Matos",
+   "duree": "6:35",
+   "bref": "L’élu du désert",
+   "texte": "Dans le désert, un homme a des visions. Il se dit qu’il est peut-être l’élu d’une prophétie, et rêve d’un homme qui l’appelle vers sa tente. Un matin comme les autres, il se lave le visage, met des chaussures neuves et veut être le premier à mourir. Un critique brésilien y voit le thème du jihad, pris ici au sens de guerre sainte.",
+   "video": "KXtmmPF3t6k",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "ridarb",
+     "statut": "k",
+     "note": "George Mouzayek joue de plusieurs percussions du Moyen-Orient sur ce morceau, dont la darbouka. Andre Matos dit que, sur l’album, la musique suit les thèmes des textes.",
+     "sources": [
+      "ridc",
+      "rimt",
+      "ridar"
+     ]
+    }
+   ],
+   "sources": [
+    "riga",
+    "ri6",
+    "ridc"
+   ]
+  },
+  {
+   "id": "fairy-tale",
+   "titre": "Fairy Tale",
+   "album": "ritual",
+   "no": 7,
+   "paroles": "Paroles : Andre Matos",
+   "duree": "6:58",
+   "bref": "La dame sur les remparts",
+   "texte": "Une dame attend son amour sur les remparts. Elle croit entendre revenir les chevaux, mais c’était son propre cœur. Il est mort et brille maintenant parmi les étoiles. Matos avait écrit la chanson pour Fireworks, d’Angra. Selon le bassiste Luis Mariutti, le producteur a ri en l’entendant, et elle n’a pas été gardée. Devenue un succès de Shaman, elle passe en 2002 dans O Beijo do Vampiro, un feuilleton brésilien avec des vampires.",
+   "video": "JA3vMBxLeMY",
+   "video_type": "clip",
+   "liens": [],
+   "sources": [
+    "rift",
+    "riga",
+    "ri7",
+    "ridc"
+   ]
+  },
+  {
+   "id": "blind-spell",
+   "titre": "Blind Spell",
+   "album": "ritual",
+   "no": 8,
+   "paroles": "Paroles : Andre Matos",
+   "duree": "4:34",
+   "bref": "Ensorcelé",
+   "texte": "Quelqu’un est sous l’emprise d’une personne qui l’a recueilli et qui a enfermé ses secrets dans un sort. Parfois, dit-il, on fuit, on se cache et on devient pierre, usé par le temps. Il supplie qu’on brise le sort et qu’on l’aide à ouvrir les yeux.",
+   "video": "1Hrh7ok684E",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "ri8",
+    "ridc"
+   ]
+  },
+  {
+   "id": "ritual",
+   "titre": "Ritual",
+   "album": "ritual",
+   "no": 9,
+   "paroles": "Paroles : Andre Matos",
+   "duree": "6:36",
+   "bref": "Autour du feu sacré",
+   "texte": "Un feu sacré brûle au milieu d’un cercle magique. Des gens prient main dans la main et voient le futur. Un visage très ancien sort de la fumée, et une voix invite à s’abandonner au rituel. À la fin, le feu brûle encore et tout recommence.",
+   "video": "L1EznLy-5ak",
+   "video_type": "piste",
+   "liens": [
+    {
+     "element": "richam",
+     "statut": "a",
+     "note": "Andre Matos dit que l’idée de départ de l’album est le chamanisme, depuis ses débuts en Sibérie. Feu, cercle, visions : cette chanson raconte une cérémonie.",
+     "sources": [
+      "rimt",
+      "ri9",
+      "richa"
+     ]
+    },
+    {
+     "element": "riroue",
+     "statut": "n",
+     "note": "Autour du feu, tout tourne comme la roue de la Fortune. Plus loin, c’est le destin qui fait se croiser les chemins.",
+     "sources": [
+      "ri9",
+      "rirou"
+     ]
+    }
+   ],
+   "sources": [
+    "ri9",
+    "ridc"
+   ]
+  },
+  {
+   "id": "pride",
+   "titre": "Pride",
+   "album": "ritual",
+   "no": 10,
+   "paroles": "Paroles : Andre Matos",
+   "duree": "4:09",
+   "bref": "Ne pas se trahir",
+   "texte": "Certains jours, on voudrait tout quitter. Faire semblant d’être un autre, c’est se trahir soi-même. Un jour, on comprendra ses rêves et on partira libre, avec sa seule fierté. Matos chante avec l’Allemand Tobias Sammet, du projet Avantasia. Il voulait finir l’album sur une note plus légère.",
+   "video": "DaGWCkNq2dM",
+   "video_type": "piste",
+   "liens": [],
+   "sources": [
+    "rimt",
+    "ri10",
+    "ridc"
+   ]
+  },
   {
    "id": "cyclus-doloris",
    "titre": "Cyclus Doloris",
@@ -9928,6 +10431,174 @@ const DATA={
    "court": "Quote Investigator",
    "titre": "D’où vient la phrase « Sois le changement » (Quote Investigator, en anglais)",
    "url": "https://quoteinvestigator.com/2017/10/23/be-change/",
+   "album": ""
+  },
+  "ridc": {
+   "court": "crédits du disque",
+   "titre": "Crédits du disque (Discogs, en anglais)",
+   "url": "https://www.discogs.com/release/12903798-Shaman-Ritual",
+   "album": "ritual"
+  },
+  "rimt": {
+   "court": "Matos (2002)",
+   "titre": "Andre Matos sur l’album (Metallus, 2002, en italien)",
+   "url": "https://www.metallus.it/andre-matos/",
+   "album": "ritual"
+  },
+  "riwh": {
+   "court": "Matos (2002)",
+   "titre": "Andre Matos sur l’album (Whiplash, 2002, en portugais)",
+   "url": "https://whiplash.net/materias/entrevistas/001425-shaman.html",
+   "album": "ritual"
+  },
+  "riit": {
+   "court": "Confessori (2002)",
+   "titre": "Ricardo Confessori sur l’album (Metalitalia, 2002, en italien)",
+   "url": "https://metalitalia.com/intervista/shaman-il-rituale-di-andre-matos-e-ricardo-confessori/",
+   "album": "ritual"
+  },
+  "rimc": {
+   "court": "Metal Chroniques (2002)",
+   "titre": "Critique de l’album (Metal Chroniques, 2002)",
+   "url": "https://metalchroniques.fr/wp3/2002/05/shaman-ritual/",
+   "album": "ritual"
+  },
+  "riga": {
+   "court": "Whiplash (2026)",
+   "titre": "Critique de l’album, chanson par chanson (Whiplash, 2026, en portugais)",
+   "url": "https://whiplash.net/materias/cds/376492-shaman.html",
+   "album": "ritual"
+  },
+  "rift": {
+   "court": "Mariutti (2022)",
+   "titre": "Luis Mariutti sur Fairy Tale (Whiplash, 2022, en portugais)",
+   "url": "https://whiplash.net/materias/news_723/337963-andrematos.html",
+   "album": "ritual"
+  },
+  "ritr": {
+   "court": "paroles traduites",
+   "titre": "Paroles de l’album traduites (Whiplash, en portugais)",
+   "url": "https://whiplash.net/materias/traducoes/004714-shaman.html",
+   "album": "ritual"
+  },
+  "ri2": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Here I Am (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/shaman-here-i-am-96391",
+   "album": "ritual"
+  },
+  "ri3": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Distant Thunder (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/shaman-distant-thunder-96392",
+   "album": "ritual"
+  },
+  "ri4": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de For Tomorrow (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/shaman-for-tomorrow-96393",
+   "album": "ritual"
+  },
+  "ri5": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Time Will Come (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/shaman-time-will-come-96394",
+   "album": "ritual"
+  },
+  "ri6": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Over Your Head (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/shaman-over-your-head-96395",
+   "album": "ritual"
+  },
+  "ri7": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Fairy Tale (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/shaman-fairy-tale-96396",
+   "album": "ritual"
+  },
+  "ri8": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Blind Spell (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/shaman-blind-spell-96397",
+   "album": "ritual"
+  },
+  "ri9": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Ritual (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/shaman-ritual-96398",
+   "album": "ritual"
+  },
+  "ri10": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de Pride (Metal Kingdom)",
+   "url": "https://www.metalkingdom.net/lyrics-song/shaman-pride-96399",
+   "album": "ritual"
+  },
+  "richa": {
+   "court": "Wikipédia",
+   "titre": "Chamanisme, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Chamanisme",
+   "album": ""
+  },
+  "ripeu": {
+   "court": "Wikipédia",
+   "titre": "Premier peuplement de l’Amérique, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Premier_peuplement_de_l%27Am%C3%A9rique",
+   "album": ""
+  },
+  "riand": {
+   "court": "Wikipédia",
+   "titre": "Musique andine, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Musique_andine",
+   "album": ""
+  },
+  "riwes": {
+   "court": "Wikipédia",
+   "titre": "Western spaghetti, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Western_spaghetti",
+   "album": ""
+  },
+  "ritch": {
+   "court": "Wikipédia",
+   "titre": "Piotr Ilitch Tchaïkovski, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Piotr_Ilitch_Tcha%C3%AFkovski",
+   "album": ""
+  },
+  "rifau": {
+   "court": "Wikipédia",
+   "titre": "Faust (Goethe), Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Faust_(Goethe)",
+   "album": ""
+  },
+  "ridil": {
+   "court": "Wikipédia",
+   "titre": "Dilruba, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Dilruba",
+   "album": ""
+  },
+  "ricor": {
+   "court": "Wikipédia",
+   "titre": "Great Highland bagpipe, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Great_Highland_bagpipe",
+   "album": ""
+  },
+  "ricog": {
+   "court": "Wikipédia",
+   "titre": "Cornemuse, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Cornemuse",
+   "album": ""
+  },
+  "ridar": {
+   "court": "Wikipédia",
+   "titre": "Darbouka, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Darbouka",
+   "album": ""
+  },
+  "rirou": {
+   "court": "Wikipédia (en)",
+   "titre": "Wheel of Fortune (medieval), Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Wheel_of_Fortune_(medieval)",
    "album": ""
   }
  },

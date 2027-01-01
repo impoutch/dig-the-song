@@ -1,5 +1,85 @@
 // Images libres (Wikimedia Commons)
 const IMAGES={
+ "chamanisme": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Shamanic_ritual_pillars_at_Cape_Burhan%2C_Olkhon_Island%2C_Lake_Baikal.jpg/960px-Shamanic_ritual_pillars_at_Cape_Burhan%2C_Olkhon_Island%2C_Lake_Baikal.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Shamanic_ritual_pillars_at_Cape_Burhan,_Olkhon_Island,_Lake_Baikal.jpg",
+  "leg": "Des poteaux sacrés au bord du lac Baïkal, en Sibérie",
+  "par": "Vyacheslav Argenberg",
+  "lic": "CC BY 4.0",
+  "licurl": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "peuplementamerique": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Bering_Strait.jpeg/960px-Bering_Strait.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bering_Strait.jpeg",
+  "leg": "Le détroit de Béring vu de l’espace, entre la Sibérie à gauche et l’Alaska à droite",
+  "par": "NASA",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "musiqueandine": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Bolivian_charango_001.jpg/960px-Bolivian_charango_001.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bolivian_charango_001.jpg",
+  "leg": "Un charango de Bolivie",
+  "par": "Villanueva",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "westernspaghetti": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Oeste_02.jpg/960px-Oeste_02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Oeste_02.jpg",
+  "leg": "Un décor de western dans le désert de Tabernas, en Espagne",
+  "par": "CarlosVdeHabsburgo",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "tchaikovski": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Portr%C3%A4t_des_Komponisten_Pjotr_I._Tschaikowski_%281840-1893%29.jpg/960px-Portr%C3%A4t_des_Komponisten_Pjotr_I._Tschaikowski_%281840-1893%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Portr%C3%A4t_des_Komponisten_Pjotr_I._Tschaikowski_(1840-1893).jpg",
+  "leg": "Tchaïkovski, peint en 1893",
+  "par": "Nikolaï Kouznetsov",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "faust": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/M%C3%A9phistoph%C3%A9l%C3%A8s_apparaissant_%C3%A0_Faust_%28Mephistopheles_appearing_to_Faust%29_%28BM_1924%2C1014.7.6%29.jpg/960px-M%C3%A9phistoph%C3%A9l%C3%A8s_apparaissant_%C3%A0_Faust_%28Mephistopheles_appearing_to_Faust%29_%28BM_1924%2C1014.7.6%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:M%C3%A9phistoph%C3%A9l%C3%A8s_apparaissant_%C3%A0_Faust_(Mephistopheles_appearing_to_Faust)_(BM_1924,1014.7.6).jpg",
+  "leg": "Méphistophélès apparaît à Faust, 1827",
+  "par": "Eugène Delacroix",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "rouefortune": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Hortus_deliciarum_Bastard_folio_16.jpg/960px-Hortus_deliciarum_Bastard_folio_16.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hortus_deliciarum_Bastard_folio_16.jpg",
+  "leg": "La roue de la Fortune, copie d’un manuscrit alsacien du Moyen Âge",
+  "par": "d’après Herrade de Landsberg",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "dilruba": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Dilruba_detail.jpg/960px-Dilruba_detail.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dilruba_detail.jpg",
+  "leg": "Un dilruba vu de près",
+  "par": "gurmatsangeetorg",
+  "lic": "CC BY 2.0",
+  "licurl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "cornemuse": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Great_Highlands_Bagpipe_%28rotated%29.jpg/960px-Great_Highlands_Bagpipe_%28rotated%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Great_Highlands_Bagpipe_(rotated).jpg",
+  "leg": "Une cornemuse écossaise",
+  "par": "Christiane Menger",
+  "lic": "CC0",
+  "licurl": "https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "darbouka": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Derbouka.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Derbouka.jpg",
+  "leg": "Une darbouka égyptienne",
+  "par": "Abdelouali",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
  "hemispheres": {
   "src": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Sobo_1909_628.png",
   "page": "https://commons.wikimedia.org/wiki/File:Sobo_1909_628.png",
@@ -747,6 +827,11 @@ const IMAGES={
 };
 // Vidéo officielle de l’album et image de la référence principale
 const YT={
+ "ritual": [
+  "JA3vMBxLeMY?playlist=6Ge21BOyips,KDBZitGrhII,kGDOqBohozA,tK4AT5uI_gg,KXtmmPF3t6k,1Hrh7ok684E,L1EznLy-5ak,DaGWCkNq2dM",
+  "chamanisme",
+  "Des chansons de l’album, sur la chaîne officielle du groupe."
+ ],
  "cyclesofpain": [
   "64YSuGo_QKQ?playlist=wtkTM9vjbHM,x_kH0Php1sA,sqDmeRZpjAI,H-aXHlhi6Tc,r40WbjOQUes,gJZeWEJXuS0,D4ZIjQsOUZ8,V-v1ffchHrI,eaJ68a_Bdd4",
   "vidassecas",
