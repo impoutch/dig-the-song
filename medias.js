@@ -2167,10 +2167,79 @@ const IMAGES={
   "par": "Winfried Bruenken",
   "lic": "CC BY-SA 2.5",
   "licurl": "https://creativecommons.org/licenses/by-sa/2.5"
+ },
+ "vikings": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Nicholas_Roerich%2C_Guests_from_Overseas.jpg/960px-Nicholas_Roerich%2C_Guests_from_Overseas.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nicholas_Roerich,_Guests_from_Overseas.jpg",
+  "leg": "Des Vikings en bateau, tableau de 1901",
+  "par": "Nicolas Roerich",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "anglosaxons": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Replica_of_the_Anglo_Saxon_helmet_found_at_Sutton_Hoo_-_geograph.org.uk_-_5895236.jpg/960px-Replica_of_the_Anglo_Saxon_helmet_found_at_Sutton_Hoo_-_geograph.org.uk_-_5895236.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Replica_of_the_Anglo_Saxon_helmet_found_at_Sutton_Hoo_-_geograph.org.uk_-_5895236.jpg",
+  "leg": "Copie d’un casque anglo-saxon trouvé à Sutton Hoo, en Angleterre",
+  "par": "Neil Theasby",
+  "lic": "CC BY-SA 2.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "villagedamnes": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Letchmore_Heath.jpg/960px-Letchmore_Heath.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Letchmore_Heath.jpg",
+  "leg": "Letchmore Heath, le village anglais où le film a été tourné",
+  "par": "Welkinridge",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "tamoshanter": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Tam_O%27Shanter-Delacroix.jpg/960px-Tam_O%27Shanter-Delacroix.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tam_O'Shanter-Delacroix.jpg",
+  "leg": "Tam poursuivi par les sorcières, tableau de Delacroix",
+  "par": "Eugène Delacroix",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "nosferatufilm": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Nosferatu_(1922)_-_Count_Orlok_Standing_In_A_Wooden_Doorway_(Greyscale).png/960px-Nosferatu_(1922)_-_Count_Orlok_Standing_In_A_Wooden_Doorway_(Greyscale).png",
+  "page": "https://commons.wikimedia.org/wiki/File:Nosferatu_(1922)_-_Count_Orlok_Standing_In_A_Wooden_Doorway_(Greyscale).png",
+  "leg": "Le vampire du film",
+  "par": "F. W. Murnau",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "guerresindiennes": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Cavalry_Charge_on_the_Southern_Plains.jpg/960px-Cavalry_Charge_on_the_Southern_Plains.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cavalry_Charge_on_the_Southern_Plains.jpg",
+  "leg": "La cavalerie américaine dans les Plaines, tableau de Remington",
+  "par": "Frederic Remington",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "louislamour": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Louis_L%27Amour_1970.jpg/960px-Louis_L%27Amour_1970.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Louis_L'Amour_1970.jpg",
+  "leg": "Louis L’Amour en 1970",
+  "par": "Thomas J. Kravitz, Los Angeles Times",
+  "lic": "CC BY 4.0",
+  "licurl": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "cris": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Group_of_Crees_(HS85-10-27756).jpg/960px-Group_of_Crees_(HS85-10-27756).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Group_of_Crees_(HS85-10-27756).jpg",
+  "leg": "Un groupe de Cris devant un tipi",
+  "par": "A. W. Gelston",
+  "lic": "domaine public",
+  "licurl": ""
  }
 };
 // Vidéo officielle de l’album et image de la référence principale
 const YT={
+ "numberofthebeast": [
+  "WxnN05vOuSM",
+  "nosferatufilm",
+  "Le clip officiel de « The Number of the Beast »."
+ ],
  "pieceofmind": [
   "X4bgXH3sJ2Q",
   "brigadelegere",

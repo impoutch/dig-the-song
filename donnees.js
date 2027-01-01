@@ -149,6 +149,18 @@ const DATA={
   }
  },
  "albums": {
+  "numberofthebeast": {
+   "titre": "The Number of the Beast",
+   "artiste": "maiden",
+   "annee": 1982,
+   "info": "Troisième album studio",
+   "couleur": "#4f7fb0",
+   "texte": "",
+   "sources": [
+    "nbwp",
+    "nbit"
+   ]
+  },
   "pieceofmind": {
    "titre": "Piece of Mind",
    "artiste": "maiden",
@@ -4898,6 +4910,160 @@ const DATA={
     "https://fr.wikipedia.org/wiki/Asturias_(%C5%93uvre_musicale)"
    ],
    "texte": "Un morceau espagnol écrit pour le piano, mais surtout connu à la guitare. Une même note y revient très vite, comme dans le flamenco."
+  },
+  "vikings": {
+   "titre": "Les Vikings",
+   "genre": "Personnes",
+   "info": "Scandinavie · 8e au 11e siècle",
+   "mini": "Des navigateurs venus du Danemark, de Norvège et de Suède. Certains faisaient du commerce, d’autres pillaient les côtes d’Europe avec leurs longs bateaux rapides.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Vikings"
+   ],
+   "texte": "Des navigateurs venus du Danemark, de Norvège et de Suède. Certains faisaient du commerce, d’autres pillaient les côtes d’Europe avec leurs longs bateaux rapides."
+  },
+  "anglosaxons": {
+   "titre": "Les Anglo-Saxons",
+   "genre": "Personnes",
+   "info": "Angleterre · à partir du 5e siècle",
+   "mini": "Des peuples venus du nord de l’Europe, comme les Angles et les Saxons, qui se sont installés en Grande-Bretagne. L’Angleterre doit son nom aux Angles.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Anglo-Saxons"
+   ],
+   "texte": "Des peuples venus du nord de l’Europe, comme les Angles et les Saxons, qui se sont installés en Grande-Bretagne. L’Angleterre doit son nom aux Angles."
+  },
+  "enfantsdamnes": {
+   "titre": "Les Enfants des damnés",
+   "genre": "Films",
+   "info": "Anton M. Leader · 1964",
+   "mini": "Six enfants de pays différents ont la même intelligence hors du commun et communiquent par la pensée. Les gouvernements veulent s’en servir, puis les voient comme un danger.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Les_Enfants_des_damn%C3%A9s"
+   ],
+   "texte": "Six enfants de pays différents ont la même intelligence hors du commun et communiquent par la pensée. Les gouvernements veulent s’en servir, puis les voient comme un danger."
+  },
+  "villagedamnes": {
+   "titre": "Le Village des damnés",
+   "genre": "Films",
+   "info": "Wolf Rilla · 1960",
+   "mini": "Dans un village anglais, tout le monde s’endort d’un coup. Plus tard, des femmes mettent au monde des enfants étranges, sans émotions, qui contrôlent les gens par la pensée. Le film est tiré d’un roman de John Wyndham.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Le_Village_des_damn%C3%A9s_(film,_1960)"
+   ],
+   "texte": "Dans un village anglais, tout le monde s’endort d’un coup. Plus tard, des femmes mettent au monde des enfants étranges, sans émotions, qui contrôlent les gens par la pensée. Le film est tiré d’un roman de John Wyndham."
+  },
+  "childrensea": {
+   "titre": "« Children of the Sea » de Black Sabbath",
+   "genre": "Musique",
+   "info": "Album Heaven and Hell · 1980",
+   "mini": "Une chanson de Black Sabbath, un des groupes qui ont inventé le heavy metal. Elle est chantée par Ronnie James Dio, qui en a écrit les paroles.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Children_of_the_Sea_(song)"
+   ],
+   "texte": "Une chanson de Black Sabbath, un des groupes qui ont inventé le heavy metal. Elle est chantée par Ronnie James Dio, qui en a écrit les paroles."
+  },
+  "acaciaavenue": {
+   "titre": "Acacia Avenue",
+   "genre": "Langues",
+   "info": "Cliché britannique",
+   "mini": "En Grande-Bretagne, c’est le nom de rue qu’on invente pour parler d’une rue de banlieue banale, tranquille, où il ne se passe rien.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Acacia_Avenue"
+   ],
+   "texte": "En Grande-Bretagne, c’est le nom de rue qu’on invente pour parler d’une rue de banlieue banale, tranquille, où il ne se passe rien."
+  },
+  "charlotteharlot": {
+   "titre": "« Charlotte the Harlot » d’Iron Maiden",
+   "genre": "Musique",
+   "info": "Premier album du groupe · 1980",
+   "mini": "Une chanson du guitariste Dave Murray sur Charlotte, une prostituée. Le personnage est revenu ensuite dans d’autres chansons d’Iron Maiden.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Iron_Maiden_(album)"
+   ],
+   "texte": "Une chanson du guitariste Dave Murray sur Charlotte, une prostituée. Le personnage est revenu ensuite dans d’autres chansons d’Iron Maiden."
+  },
+  "damien2": {
+   "titre": "Damien : La Malédiction 2",
+   "genre": "Films",
+   "info": "Don Taylor · 1978",
+   "mini": "Damien, un adolescent élevé par son oncle, découvre qu’il est le fils du Diable. C’est la suite du film d’horreur La Malédiction.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Damien_:_La_Mal%C3%A9diction_2"
+   ],
+   "texte": "Damien, un adolescent élevé par son oncle, découvre qu’il est le fils du Diable. C’est la suite du film d’horreur La Malédiction."
+  },
+  "tamoshanter": {
+   "titre": "« Tam o’ Shanter »",
+   "genre": "Poèmes",
+   "info": "Robert Burns · 1790",
+   "mini": "Un fermier écossais rentre ivre du pub, la nuit, à cheval. Il surprend des sorcières qui dansent dans une église en ruine, pendant que le Diable joue de la cornemuse. Elles le voient et le poursuivent.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Tam_o%27_Shanter_(poem)"
+   ],
+   "texte": "Un fermier écossais rentre ivre du pub, la nuit, à cheval. Il surprend des sorcières qui dansent dans une église en ruine, pendant que le Diable joue de la cornemuse. Elles le voient et le poursuivent."
+  },
+  "nosferatufilm": {
+   "titre": "Nosferatu le vampire",
+   "genre": "Films",
+   "info": "F. W. Murnau · 1922",
+   "mini": "Un film muet allemand, adapté du roman Dracula sans autorisation. Le vampire y est chauve, avec de longs doigts et des oreilles pointues.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Nosferatu_le_vampire"
+   ],
+   "texte": "Un film muet allemand, adapté du roman Dracula sans autorisation. Le vampire y est chauve, avec de longs doigts et des oreilles pointues."
+  },
+  "guerresindiennes": {
+   "titre": "Les guerres indiennes",
+   "genre": "Événements",
+   "info": "Amérique du Nord · surtout 18e et 19e siècles",
+   "mini": "Une longue suite de combats entre les peuples autochtones et les colons, puis l’armée américaine. Les autochtones y ont perdu la plus grande partie de leurs terres.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Guerres_indiennes"
+   ],
+   "texte": "Une longue suite de combats entre les peuples autochtones et les colons, puis l’armée américaine. Les autochtones y ont perdu la plus grande partie de leurs terres."
+  },
+  "louislamour": {
+   "titre": "Louis L’Amour",
+   "genre": "Personnes",
+   "info": "Écrivain américain · 1908-1988",
+   "mini": "Un auteur américain très lu, connu surtout pour ses romans western : des cow-boys, des pionniers et les grands espaces de l’Ouest.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Louis_L%27Amour"
+   ],
+   "texte": "Un auteur américain très lu, connu surtout pour ses romans western : des cow-boys, des pionniers et les grands espaces de l’Ouest."
+  },
+  "cris": {
+   "titre": "Les Cris",
+   "genre": "Personnes",
+   "info": "Peuple autochtone du Canada",
+   "mini": "Un des plus grands peuples autochtones du Canada. Ils vivent du Québec jusqu’aux Rocheuses et sont formés de plusieurs nations, chacune avec son nom.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Cris"
+   ],
+   "texte": "Un des plus grands peuples autochtones du Canada. Ils vivent du Québec jusqu’aux Rocheuses et sont formés de plusieurs nations, chacune avec son nom."
+  },
+  "lifesshadow": {
+   "titre": "« Life’s Shadow » de Beckett",
+   "genre": "Musique",
+   "info": "Groupe anglais · 1973",
+   "mini": "Une chanson de Beckett, un groupe de rock progressif du nord de l’Angleterre qui n’a sorti qu’un seul album.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Beckett_(band)"
+   ],
+   "texte": "Une chanson de Beckett, un groupe de rock progressif du nord de l’Angleterre qui n’a sorti qu’un seul album."
   }
  },
  "elements": {
@@ -7950,9 +8116,453 @@ const DATA={
    "groupe": "Musique",
    "role": "Un air de guitare",
    "reference": "asturias"
+  },
+  "nbviki": {
+   "nom": "Les Vikings",
+   "type": "guerriers et marins scandinaves",
+   "groupe": "Personne",
+   "role": "Les envahisseurs",
+   "reference": "vikings"
+  },
+  "nbsaxo": {
+   "nom": "Les Anglo-Saxons",
+   "type": "habitants de l’Angleterre",
+   "groupe": "Personne",
+   "role": "Le camp du narrateur",
+   "reference": "anglosaxons"
+  },
+  "nbenfa": {
+   "nom": "Les Enfants des damnés",
+   "type": "film d’horreur de 1964",
+   "groupe": "Film",
+   "role": "La source de la chanson",
+   "reference": "enfantsdamnes"
+  },
+  "nbvill": {
+   "nom": "Le Village des damnés",
+   "type": "film d’horreur de 1960",
+   "groupe": "Film",
+   "role": "Le film d’avant",
+   "reference": "villagedamnes"
+  },
+  "nbsea": {
+   "nom": "« Children of the Sea »",
+   "type": "chanson de Black Sabbath",
+   "groupe": "Musique",
+   "role": "Le modèle pour la musique",
+   "reference": "childrensea"
+  },
+  "nbpris": {
+   "nom": "Le Prisonnier",
+   "type": "série télé britannique",
+   "groupe": "Série",
+   "role": "La source de la chanson",
+   "reference": "leprisonnier"
+  },
+  "nbacac": {
+   "nom": "Acacia Avenue",
+   "type": "rue banale par excellence",
+   "groupe": "Culture",
+   "role": "L’adresse",
+   "reference": "acaciaavenue"
+  },
+  "nbchar": {
+   "nom": "« Charlotte the Harlot »",
+   "type": "chanson d’Iron Maiden",
+   "groupe": "Musique",
+   "role": "Le début de l’histoire de Charlotte",
+   "reference": "charlotteharlot"
+  },
+  "nbdami": {
+   "nom": "Damien : La Malédiction 2",
+   "type": "film d’horreur de 1978",
+   "groupe": "Film",
+   "role": "Le film avant le cauchemar",
+   "reference": "damien2"
+  },
+  "nbtam": {
+   "nom": "« Tam o’ Shanter »",
+   "type": "poème de Robert Burns",
+   "groupe": "Texte",
+   "role": "Une autre inspiration",
+   "reference": "tamoshanter"
+  },
+  "nbapoc": {
+   "nom": "L’Apocalypse",
+   "type": "dernier livre de la Bible",
+   "groupe": "Texte",
+   "role": "La voix du début et le nombre 666",
+   "reference": "apocalypse"
+  },
+  "nbnosf": {
+   "nom": "Nosferatu le vampire",
+   "type": "film muet de 1922",
+   "groupe": "Film",
+   "role": "Des images du clip",
+   "reference": "nosferatufilm"
+  },
+  "nbguer": {
+   "nom": "Les guerres indiennes",
+   "type": "conflits en Amérique du Nord",
+   "groupe": "Événement",
+   "role": "Le combat raconté",
+   "reference": "guerresindiennes"
+  },
+  "nblamo": {
+   "nom": "Louis L’Amour",
+   "type": "auteur de romans western",
+   "groupe": "Personne",
+   "role": "Les livres qui ont inspiré le début",
+   "reference": "louislamour"
+  },
+  "nbcris": {
+   "nom": "Les Cris",
+   "type": "peuple autochtone",
+   "groupe": "Personne",
+   "role": "Le peuple qui parle au début",
+   "reference": "cris"
+  },
+  "nbpere": {
+   "nom": "Le Notre Père",
+   "type": "prière chrétienne",
+   "groupe": "Texte",
+   "role": "Le titre",
+   "reference": "notrepere"
+  },
+  "nbpein": {
+   "nom": "La peine de mort",
+   "type": "punition",
+   "groupe": "Événement",
+   "role": "Le sort du prisonnier",
+   "reference": "peinedemort"
+  },
+  "nblife": {
+   "nom": "« Life’s Shadow »",
+   "type": "chanson du groupe Beckett",
+   "groupe": "Musique",
+   "role": "Des mots empruntés",
+   "reference": "lifesshadow"
   }
  },
  "chansons": [
+  {
+   "id": "invaders",
+   "no": 1,
+   "titre": "Invaders",
+   "duree": "3:23",
+   "paroles": "Paroles : Steve Harris",
+   "bref": "Les Vikings débarquent",
+   "texte": "Des bateaux vikings approchent de la côte. Un Saxon appelle les siens à se battre et on envoie chercher des renforts, mais la bataille est perdue. Les survivants doivent fuir pour pouvoir se battre un autre jour. Elle développe une vieille chanson du groupe, « Invasion ».",
+   "video": "ttYYODfH-QY",
+   "video_type": "piste",
+   "sources": [
+    "nbly",
+    "nblw",
+    "nbwp"
+   ],
+   "liens": [
+    {
+     "element": "nbviki",
+     "statut": "g",
+     "note": "Le bassiste Steve Harris, qui l’a écrite, dit que la chanson raconte l’invasion de l’Angleterre. Les envahisseurs sont les Vikings, nommés dans les paroles.",
+     "sources": [
+      "nbit",
+      "nbly"
+     ]
+    },
+    {
+     "element": "nbsaxo",
+     "statut": "g",
+     "note": "L’histoire est vue par un Saxon, selon Steve Harris. On est donc du côté de ceux qui perdent.",
+     "sources": [
+      "nbit",
+      "nbly"
+     ]
+    }
+   ],
+   "album": "numberofthebeast"
+  },
+  {
+   "id": "children-of-the-damned",
+   "no": 2,
+   "titre": "Children of the Damned",
+   "duree": "4:35",
+   "paroles": "Paroles : Steve Harris",
+   "bref": "Un être au regard dangereux",
+   "texte": "Un être au regard menaçant finit brûlé vif, et il rit dans les flammes. La chanson s’adresse ensuite aux autres enfants maudits : ils brûleront comme lui, sans pouvoir y échapper.",
+   "video": "7SWSaJzk58U",
+   "video_type": "piste",
+   "sources": [
+    "nbly",
+    "nblw",
+    "nbwp"
+   ],
+   "liens": [
+    {
+     "element": "nbenfa",
+     "statut": "g",
+     "note": "La chanson a le titre anglais du film. Steve Harris dit qu’elle s’en inspire, mais assez librement.",
+     "sources": [
+      "nblw",
+      "nbit",
+      "nbedw"
+     ]
+    },
+    {
+     "element": "nbvill",
+     "statut": "m",
+     "ok": "Premier film, cité par la presse",
+     "note": "Les Enfants des damnés est la suite de ce film. Plusieurs articles citent les deux comme source de la chanson.",
+     "sources": [
+      "nblw",
+      "nbwp"
+     ]
+    },
+    {
+     "element": "nbsea",
+     "statut": "s",
+     "note": "Le chanteur Bruce Dickinson dit que la musique a été très influencée par cette chanson, surtout sa construction.",
+     "sources": [
+      "nbih",
+      "nblw"
+     ]
+    }
+   ],
+   "album": "numberofthebeast"
+  },
+  {
+   "id": "the-prisoner",
+   "no": 3,
+   "titre": "The Prisoner",
+   "duree": "6:02",
+   "paroles": "Paroles : Smith et Harris",
+   "bref": "Un homme refuse d’être un numéro",
+   "texte": "Un prisonnier s’est échappé et on le poursuit. Il court sans s’arrêter et se dit prêt à tuer pour se venger. Il est libre, ne veut plus être un numéro et refuse qu’on l’enferme de nouveau.",
+   "video": "F-uQmvoIzW4",
+   "video_type": "piste",
+   "sources": [
+    "nbprl",
+    "nbly",
+    "nbwp"
+   ],
+   "liens": [
+    {
+     "element": "nbpris",
+     "statut": "s",
+     "ok": "On l’entend au début",
+     "note": "La chanson s’ouvre sur le générique de la série, où le héros crie qu’il n’est pas un numéro. Il a fallu téléphoner à l’acteur Patrick McGoohan pour avoir son accord. Il a demandé le nom du groupe, a dit oui et a raccroché.",
+     "sources": [
+      "nbih",
+      "nblw"
+     ]
+    }
+   ],
+   "album": "numberofthebeast"
+  },
+  {
+   "id": "22-acacia-avenue",
+   "no": 4,
+   "titre": "22 Acacia Avenue",
+   "duree": "6:36",
+   "paroles": "Paroles : Harris et Smith",
+   "bref": "L’adresse de Charlotte",
+   "texte": "Le narrateur donne l’adresse de Charlotte, une prostituée de Londres, aux hommes qui se sentent seuls. Puis il s’adresse à elle : en vieillissant elle le regrettera, elle se met en danger et on la maltraite. À la fin, il l’emmène avec lui. Le guitariste Adrian Smith avait écrit une première version à 18 ans, pour son ancien groupe, Urchin.",
+   "video": "t7LKvIZHkQw",
+   "video_type": "piste",
+   "sources": [
+    "nbacl",
+    "nblw",
+    "nbwp"
+   ],
+   "liens": [
+    {
+     "element": "nbchar",
+     "statut": "g",
+     "note": "Steve Harris dit que c’est un prolongement de cette chanson. Il précise que les deux sont ironiques : elles se moquent des groupes qui jouent les machos avec les femmes.",
+     "sources": [
+      "nblw",
+      "nbit",
+      "nbimw"
+     ]
+    },
+    {
+     "element": "nbacac",
+     "statut": "n",
+     "note": "Pour un Anglais, cette adresse évoque une rue sans histoire. C’est justement là que travaille Charlotte.",
+     "sources": [
+      "nbacw",
+      "nbacl"
+     ]
+    }
+   ],
+   "album": "numberofthebeast"
+  },
+  {
+   "id": "the-number-of-the-beast",
+   "no": 5,
+   "titre": "The Number of the Beast",
+   "duree": "4:50",
+   "paroles": "Paroles : Steve Harris",
+   "bref": "Un cauchemar avec le Diable",
+   "texte": "Un homme ne sait plus s’il a rêvé. La nuit, il a vu des torches, des chants et un rituel pour le Diable. Il veut prévenir la police, mais il se sent attiré. À la fin, c’est sans doute la Bête qui parle : elle reviendra et prendra possession de ton corps.",
+   "video": "WxnN05vOuSM",
+   "video_type": "clip",
+   "sources": [
+    "nbly",
+    "nbnsw",
+    "nbwp"
+   ],
+   "liens": [
+    {
+     "element": "nbdami",
+     "statut": "g",
+     "note": "Steve Harris a fait un cauchemar après avoir regardé ce film tard le soir. Il en a tiré la chanson.",
+     "sources": [
+      "nbnsw",
+      "nblw"
+     ]
+    },
+    {
+     "element": "nbtam",
+     "statut": "g",
+     "note": "L’autre inspiration citée par Steve Harris. Dans les deux histoires, un homme tombe la nuit sur une fête du Diable.",
+     "sources": [
+      "nbrs",
+      "nbtaw",
+      "nbnsw"
+     ]
+    },
+    {
+     "element": "nbapoc",
+     "statut": "n",
+     "ok": "On l’entend au début",
+     "note": "La voix du début lit deux passages de ce livre, dont celui sur le 666, le nombre de la Bête. Le groupe voulait l’acteur Vincent Price, mais il était trop cher. C’est Barry Clayton qu’on entend.",
+     "sources": [
+      "nbnsw"
+     ]
+    },
+    {
+     "element": "nbnosf",
+     "statut": "n",
+     "ok": "On le voit dans le clip",
+     "note": "Le clip montre des extraits de vieux films de monstres, dont celui-ci.",
+     "sources": [
+      "nbnsw"
+     ]
+    }
+   ],
+   "album": "numberofthebeast"
+  },
+  {
+   "id": "run-to-the-hills",
+   "no": 6,
+   "titre": "Run to the Hills",
+   "duree": "3:53",
+   "paroles": "Paroles : Steve Harris",
+   "bref": "Les colons contre les autochtones",
+   "texte": "Au début, un autochtone raconte l’arrivée des Blancs, qui tuent les siens et prennent de quoi vivre. Puis ce sont les soldats qui parlent, fiers de leur chasse. À la fin, un témoin décrit les massacres et l’alcool vendu aux vaincus. Le refrain leur crie de fuir.",
+   "video": "86URGgqONvA",
+   "video_type": "clip",
+   "sources": [
+    "nbly",
+    "nbrhs",
+    "nbrhw"
+   ],
+   "liens": [
+    {
+     "element": "nbguer",
+     "statut": "n",
+     "note": "C’est le sujet de la chanson. Steve Harris voulait aussi que la musique donne l’impression de chevaux au galop.",
+     "sources": [
+      "nbly",
+      "nbrhs",
+      "nbrhw"
+     ]
+    },
+    {
+     "element": "nblamo",
+     "statut": "g",
+     "note": "Steve Harris lisait beaucoup ses romans. Il dit que les premières lignes de la chanson viennent de là. Il n’avait encore jamais mis les pieds en Amérique.",
+     "sources": [
+      "nbrs"
+     ]
+    },
+    {
+     "element": "nbcris",
+     "statut": "n",
+     "note": "C’est le seul peuple nommé dans les paroles. Ils se sont battus, mais ont été submergés.",
+     "sources": [
+      "nbly",
+      "nbrhs"
+     ]
+    }
+   ],
+   "album": "numberofthebeast"
+  },
+  {
+   "id": "gangland",
+   "no": 7,
+   "titre": "Gangland",
+   "duree": "3:49",
+   "paroles": "Paroles : Smith et Burr",
+   "bref": "Traqué par les gangs",
+   "texte": "La chanson parle à un homme traqué par des tueurs. Il se cache et tremble devant son propre reflet. Elle lui rappelle le temps où il était libre et heureux. Le bassiste Steve Harris a regretté de l’avoir mise sur l’album : il aurait préféré « Total Eclipse », une autre chanson du groupe.",
+   "video": "viKML-1iIXQ",
+   "video_type": "piste",
+   "sources": [
+    "nbly",
+    "nbrhw",
+    "nbwp"
+   ],
+   "liens": [],
+   "album": "numberofthebeast"
+  },
+  {
+   "id": "hallowed-be-thy-name",
+   "no": 8,
+   "titre": "Hallowed Be Thy Name",
+   "duree": "7:11",
+   "paroles": "Paroles : Steve Harris",
+   "bref": "Les dernières heures d’un condamné",
+   "texte": "Un prisonnier attend d’être pendu. Il a toujours cru en Dieu, mais à deux heures de la mort, il n’est plus sûr de rien. Il a peur et pleure, puis se calme peu à peu. À la fin, il semble parler après sa mort : il dit que son âme vit toujours et que la vie sur terre n’était qu’une étrange illusion.",
+   "video": "55ISbbSopXA",
+   "video_type": "piste",
+   "sources": [
+    "nbhal",
+    "nbit",
+    "nbwp"
+   ],
+   "liens": [
+    {
+     "element": "nbpein",
+     "statut": "g",
+     "note": "Steve Harris dit que la chanson parle d’un prisonnier dans le couloir de la mort, qui se met à douter deux heures avant la fin.",
+     "sources": [
+      "nbit",
+      "nbhal"
+     ]
+    },
+    {
+     "element": "nbpere",
+     "statut": "n",
+     "note": "Le titre est une phrase de cette prière : « que ton nom soit sanctifié ».",
+     "sources": [
+      "nbhaw",
+      "nbhal"
+     ]
+    },
+    {
+     "element": "nblife",
+     "statut": "m",
+     "ok": "Emprunt établi, réglé à l’amiable",
+     "note": "Quelques vers viennent de cette chanson, que Steve Harris avait vue en concert adolescent. Un de ses auteurs a poursuivi le groupe, et l’affaire s’est réglée hors du tribunal en 2018.",
+     "sources": [
+      "nbhaw"
+     ]
+    }
+   ],
+   "album": "numberofthebeast"
+  },
   {
    "id": "where-eagles-dare",
    "no": 1,
@@ -26224,6 +26834,108 @@ const DATA={
    "court": "Norselands Rock",
    "titre": "L’histoire de « To Tame a Land » (Norselands Rock, en anglais)",
    "url": "https://norselandsrock.com/to-tame-a-land-iron-maiden/",
+   "album": ""
+  },
+  "nbwp": {
+   "court": "Wikipédia (en)",
+   "titre": "The Number of the Beast, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/The_Number_of_the_Beast_(album)",
+   "album": ""
+  },
+  "nbly": {
+   "court": "paroles",
+   "titre": "Paroles de l’album (Iron Maiden Bulgaria, en anglais)",
+   "url": "https://ironmaiden-bg.com/web/index.php/en/tnotb-lyrycs-en",
+   "album": ""
+  },
+  "nbit": {
+   "court": "Steve Harris",
+   "titre": "Interview de Steve Harris, 1982 (Iron Maiden Bulgaria, en anglais)",
+   "url": "https://www.ironmaiden-bg.com/web/index.php/en/tnotb-interviews-and-articles-en/1073-steve-harris-05051982-en",
+   "album": ""
+  },
+  "nblw": {
+   "court": "Loudwire",
+   "titre": "Dix faits sur l’album, avec les propos du groupe (Loudwire, en anglais)",
+   "url": "https://loudwire.com/iron-maiden-number-of-the-beast-superfan-facts/",
+   "album": ""
+  },
+  "nbih": {
+   "court": "iHeart",
+   "titre": "Les chansons d’Iron Maiden inspirées de films et de séries (iHeart, en anglais)",
+   "url": "https://www.iheart.com/content/2017-05-16-12-iron-maiden-songs-inspired-by-tv-and-movies/",
+   "album": ""
+  },
+  "nbprl": {
+   "court": "paroles",
+   "titre": "Paroles de « The Prisoner » (en anglais)",
+   "url": "https://www.songfacts.com/lyrics/iron-maiden/the-prisoner",
+   "album": ""
+  },
+  "nbacl": {
+   "court": "paroles",
+   "titre": "Paroles de « 22 Acacia Avenue » (en anglais)",
+   "url": "https://www.songfacts.com/lyrics/iron-maiden/22-acacia-avenue",
+   "album": ""
+  },
+  "nbhal": {
+   "court": "paroles",
+   "titre": "Paroles de « Hallowed Be Thy Name » (en anglais)",
+   "url": "https://www.songfacts.com/lyrics/iron-maiden/hallowed-be-thy-name",
+   "album": ""
+  },
+  "nbacw": {
+   "court": "Wikipédia (en)",
+   "titre": "Acacia Avenue, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Acacia_Avenue",
+   "album": ""
+  },
+  "nbimw": {
+   "court": "Wikipédia (en)",
+   "titre": "Iron Maiden (l’album), Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Iron_Maiden_(album)",
+   "album": ""
+  },
+  "nbedw": {
+   "court": "Wikipédia",
+   "titre": "Les Enfants des damnés, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Les_Enfants_des_damn%C3%A9s",
+   "album": ""
+  },
+  "nbnsw": {
+   "court": "Wikipédia (en)",
+   "titre": "The Number of the Beast (la chanson), Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/The_Number_of_the_Beast_(song)",
+   "album": ""
+  },
+  "nbtaw": {
+   "court": "Wikipédia (en)",
+   "titre": "Tam o’ Shanter, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Tam_o%27_Shanter_(poem)",
+   "album": ""
+  },
+  "nbrhw": {
+   "court": "Wikipédia (en)",
+   "titre": "Run to the Hills, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Run_to_the_Hills",
+   "album": ""
+  },
+  "nbrhs": {
+   "court": "Songfacts",
+   "titre": "Run to the Hills (Songfacts, en anglais)",
+   "url": "https://www.songfacts.com/facts/iron-maiden/run-to-the-hills",
+   "album": ""
+  },
+  "nbrs": {
+   "court": "Rolling Stone",
+   "titre": "Interview de Steve Harris (Rolling Stone, en anglais)",
+   "url": "https://www.rollingstone.com/music/music-features/iron-maiden-interview-steve-harris-legacy-beast-tour-858230/",
+   "album": ""
+  },
+  "nbhaw": {
+   "court": "Wikipédia (en)",
+   "titre": "Hallowed Be Thy Name, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Hallowed_Be_Thy_Name_(song)",
    "album": ""
   }
  },
