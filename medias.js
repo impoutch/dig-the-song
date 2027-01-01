@@ -1951,10 +1951,119 @@ const IMAGES={
   "par": "Rupert Kittinger-Sereinig",
   "lic": "CC0",
   "licurl": "https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "batailleangleterre": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Spitfire_and_He_111_during_Battle_of_Britain_1940.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Spitfire_and_He_111_during_Battle_of_Britain_1940.jpg",
+  "leg": "Un chasseur britannique Spitfire et un bombardier allemand, 1940",
+  "par": "Forces armées australiennes",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "aceshighfilm": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Royal_Aircraft_Factory_SE5a_%27F904%27_(G-EBIA)_(12850563043).jpg/960px-Royal_Aircraft_Factory_SE5a_%27F904%27_(G-EBIA)_(12850563043).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Royal_Aircraft_Factory_SE5a_'F904'_(G-EBIA)_(12850563043).jpg",
+  "leg": "Un chasseur britannique de la Première Guerre mondiale",
+  "par": "Alan Wilson",
+  "lic": "CC BY-SA 2.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "churchillplages": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Dunkirk_26-29_May_1940_NYP68075.jpg/960px-Dunkirk_26-29_May_1940_NYP68075.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dunkirk_26-29_May_1940_NYP68075.jpg",
+  "leg": "Des soldats attendent d’être évacués de Dunkerque, mai 1940",
+  "par": "Auteur inconnu",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "dispatches": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/UH-1D_air_assault_during_Operation_Wahiawa.jpg/960px-UH-1D_air_assault_during_Operation_Wahiawa.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:UH-1D_air_assault_during_Operation_Wahiawa.jpg",
+  "leg": "Des hélicoptères américains pendant la guerre du Viêt Nam",
+  "par": "James K. F. Dung",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "bergenbelsen": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Gedenkst%C3%A4tte_KZ_Bergen-Belsen_IMG_8407.jpg/960px-Gedenkst%C3%A4tte_KZ_Bergen-Belsen_IMG_8407.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gedenkstätte_KZ_Bergen-Belsen_IMG_8407.jpg",
+  "leg": "Le mémorial de Bergen-Belsen",
+  "par": "Losch",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "pouleoeufsor": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/8/80/The_Goose_That_Laid_the_Golden_Eggs_-_Project_Gutenberg_etext_19994.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Goose_That_Laid_the_Golden_Eggs_-_Project_Gutenberg_etext_19994.jpg",
+  "leg": "L’oie aux œufs d’or, dans un livre de fables",
+  "par": "Milo Winter",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "davidgoliath": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/071A.David_Slays_Goliath.jpg/960px-071A.David_Slays_Goliath.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:071A.David_Slays_Goliath.jpg",
+  "leg": "David et Goliath, gravure",
+  "par": "Gustave Doré",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "duellistes": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Duel_au_sabre_(L%C3%A9on_Chwistek_(%C3%A0_g.)%2C_W%C5%82adys%C5%82aw_Dunin-Borkowski%2C_pr%C3%A8s_du_Champ-de-Mars_%C3%A0_Paris%2C_le_06_avril_1914)_-_btv1b90413794.jpg/960px-Duel_au_sabre_(L%C3%A9on_Chwistek_(%C3%A0_g.)%2C_W%C5%82adys%C5%82aw_Dunin-Borkowski%2C_pr%C3%A8s_du_Champ-de-Mars_%C3%A0_Paris%2C_le_06_avril_1914)_-_btv1b90413794.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Duel_au_sabre_(Léon_Chwistek_(à_g.),_Władysław_Dunin-Borkowski,_près_du_Champ-de-Mars_à_Paris,_le_06_avril_1914)_-_btv1b90413794.jpg",
+  "leg": "Un vrai duel au sabre, à Paris, en 1914",
+  "par": "Agence Meurisse",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "leprisonnier": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Portmeirion%2C_Wales_(49828526636).jpg/960px-Portmeirion%2C_Wales_(49828526636).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Portmeirion,_Wales_(49828526636).jpg",
+  "leg": "Portmeirion, au pays de Galles, où la série a été tournée",
+  "par": "Mike McBey",
+  "lic": "CC BY 2.0",
+  "licurl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "pharaon": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Templo_de_Rams%C3%A9s_II%2C_Abu_Simbel%2C_Egipto%2C_2022-04-02%2C_DD_03.jpg/960px-Templo_de_Rams%C3%A9s_II%2C_Abu_Simbel%2C_Egipto%2C_2022-04-02%2C_DD_03.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Templo_de_Ramsés_II,_Abu_Simbel,_Egipto,_2022-04-02,_DD_03.jpg",
+  "leg": "Le temple du pharaon Ramsès II, à Abou Simbel",
+  "par": "Diego Delso",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "osiris": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Osiris-tomb-of-Nefertari.jpg/960px-Osiris-tomb-of-Nefertari.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Osiris-tomb-of-Nefertari.jpg",
+  "leg": "Osiris, dans la tombe de la reine Néfertari",
+  "par": "mursal",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "oeilhorus": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Wedjat_Eye_Amulet_MET_11.215.128.jpg/960px-Wedjat_Eye_Amulet_MET_11.215.128.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wedjat_Eye_Amulet_MET_11.215.128.jpg",
+  "leg": "Une amulette en forme d’œil d’Horus",
+  "par": "Metropolitan Museum of Art",
+  "lic": "CC0",
+  "licurl": "https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "vieuxmarin": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Rime_of_the_Ancient_Mariner-Albatross-Dore.jpg/960px-Rime_of_the_Ancient_Mariner-Albatross-Dore.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rime_of_the_Ancient_Mariner-Albatross-Dore.jpg",
+  "leg": "L’albatros et l’équipage, gravure pour le poème",
+  "par": "Gustave Doré",
+  "lic": "domaine public",
+  "licurl": ""
  }
 };
 // Vidéo officielle de l’album et image de la référence principale
 const YT={
+ "powerslave": [
+  "Xg9aQvjMS60",
+  "pharaon",
+  "Le clip officiel d’« Aces High »."
+ ],
  "communique": [
   "BlD6jCGVU4A",
   "cuttysark",

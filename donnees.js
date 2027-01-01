@@ -149,6 +149,18 @@ const DATA={
   }
  },
  "albums": {
+  "powerslave": {
+   "titre": "Powerslave",
+   "artiste": "maiden",
+   "annee": 1984,
+   "info": "Cinquième album studio",
+   "couleur": "#d9a441",
+   "texte": "",
+   "sources": [
+    "pswp",
+    "pshf"
+   ]
+  },
   "communique": {
    "titre": "Communiqué",
    "artiste": "direstraits",
@@ -4533,6 +4545,160 @@ const DATA={
     "sur Wikipédia",
     "https://fr.wikipedia.org/wiki/Superman_(film)"
    ]
+  },
+  "batailleangleterre": {
+   "titre": "La bataille d’Angleterre",
+   "genre": "Événements",
+   "info": "Royaume-Uni · 1940",
+   "mini": "Pendant la Seconde Guerre mondiale, l’aviation allemande attaque le Royaume-Uni pour préparer une invasion. Les pilotes de l’armée de l’air britannique lui résistent pendant des mois. L’Allemagne renonce à envahir le pays.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Bataille_d%27Angleterre"
+   ],
+   "texte": "Pendant la Seconde Guerre mondiale, l’aviation allemande attaque le Royaume-Uni pour préparer une invasion. Les pilotes de l’armée de l’air britannique lui résistent pendant des mois. L’Allemagne renonce à envahir le pays."
+  },
+  "aceshighfilm": {
+   "titre": "Aces High",
+   "genre": "Films",
+   "info": "Jack Gold · 1976",
+   "mini": "Un film sur des pilotes de chasse britanniques pendant la Première Guerre mondiale. En une semaine, un tout jeune pilote découvre une escadrille où l’on meurt très vite.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Aces_High_(film)"
+   ],
+   "texte": "Un film sur des pilotes de chasse britanniques pendant la Première Guerre mondiale. En une semaine, un tout jeune pilote découvre une escadrille où l’on meurt très vite."
+  },
+  "churchillplages": {
+   "titre": "« Nous nous battrons sur les plages »",
+   "genre": "Événements",
+   "info": "Discours de Winston Churchill · juin 1940",
+   "mini": "Les soldats britanniques viennent d’être évacués en catastrophe de Dunkerque, en France. Le premier ministre Winston Churchill reconnaît un désastre militaire, mais promet que le pays se battra partout et ne se rendra jamais.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/We_shall_fight_on_the_beaches"
+   ],
+   "texte": "Les soldats britanniques viennent d’être évacués en catastrophe de Dunkerque, en France. Le premier ministre Winston Churchill reconnaît un désastre militaire, mais promet que le pays se battra partout et ne se rendra jamais."
+  },
+  "horlogefin": {
+   "titre": "L’horloge de la fin du monde",
+   "genre": "Sciences",
+   "info": "Bulletin of the Atomic Scientists · depuis 1947",
+   "mini": "Une horloge symbolique, tenue par une revue américaine fondée par des spécialistes de l’atome. Minuit représente une catastrophe mondiale causée par les humains. Plus l’aiguille s’en approche, plus le danger est grand.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Horloge_de_la_fin_du_monde"
+   ],
+   "texte": "Une horloge symbolique, tenue par une revue américaine fondée par des spécialistes de l’atome. Minuit représente une catastrophe mondiale causée par les humains. Plus l’aiguille s’en approche, plus le danger est grand."
+  },
+  "dispatches": {
+   "titre": "Putain de mort",
+   "genre": "Romans et nouvelles",
+   "info": "Michael Herr · 1977",
+   "mini": "Un reporter américain raconte la guerre du Viêt Nam au milieu des soldats, entre souvenirs et fiction. Il a ensuite travaillé sur les films Apocalypse Now et Full Metal Jacket. Le titre anglais est « Dispatches ».",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Dispatches_(book)"
+   ],
+   "texte": "Un reporter américain raconte la guerre du Viêt Nam au milieu des soldats, entre souvenirs et fiction. Il a ensuite travaillé sur les films Apocalypse Now et Full Metal Jacket. Le titre anglais est « Dispatches »."
+  },
+  "bergenbelsen": {
+   "titre": "Le camp de Bergen-Belsen",
+   "genre": "Lieux",
+   "info": "Allemagne · Seconde Guerre mondiale",
+   "mini": "Un camp de concentration nazi, dans le nord de l’Allemagne. Des dizaines de milliers de personnes y sont mortes, dont Anne Frank. Les images de sa libération, en 1945, ont fait le tour du monde.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Bergen-Belsen"
+   ],
+   "texte": "Un camp de concentration nazi, dans le nord de l’Allemagne. Des dizaines de milliers de personnes y sont mortes, dont Anne Frank. Les images de sa libération, en 1945, ont fait le tour du monde."
+  },
+  "pouleoeufsor": {
+   "titre": "La Poule aux œufs d’or",
+   "genre": "Romans et nouvelles",
+   "info": "Fable d’Ésope, reprise par La Fontaine",
+   "mini": "Un homme possède un oiseau qui pond des œufs d’or. Pour tout avoir d’un coup, il le tue, et ne trouve rien à l’intérieur. Chez La Fontaine, c’est une poule ; en anglais, c’est une oie.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/La_Poule_aux_%C5%93ufs_d%27or_(La_Fontaine)"
+   ],
+   "texte": "Un homme possède un oiseau qui pond des œufs d’or. Pour tout avoir d’un coup, il le tue, et ne trouve rien à l’intérieur. Chez La Fontaine, c’est une poule ; en anglais, c’est une oie."
+  },
+  "davidgoliath": {
+   "titre": "David et Goliath",
+   "genre": "Textes sacrés",
+   "info": "Bible · Premier livre de Samuel",
+   "mini": "Goliath, un géant en armure, défie toute une armée. Seul le jeune berger David ose l’affronter. Il l’abat avec une fronde et un caillou, puis l’achève à l’épée.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Goliath_(Bible)"
+   ],
+   "texte": "Goliath, un géant en armure, défie toute une armée. Seul le jeune berger David ose l’affronter. Il l’abat avec une fronde et un caillou, puis l’achève à l’épée."
+  },
+  "duellistes": {
+   "titre": "Les Duellistes",
+   "genre": "Films",
+   "info": "Ridley Scott · 1977",
+   "mini": "Le premier film de Ridley Scott, tiré d’une nouvelle de Joseph Conrad. Deux officiers de Napoléon se battent en duel pour une affaire d’honneur, puis recommencent pendant des années, à chaque fois qu’ils se croisent.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Les_Duellistes"
+   ],
+   "texte": "Le premier film de Ridley Scott, tiré d’une nouvelle de Joseph Conrad. Deux officiers de Napoléon se battent en duel pour une affaire d’honneur, puis recommencent pendant des années, à chaque fois qu’ils se croisent."
+  },
+  "leprisonnier": {
+   "titre": "Le Prisonnier",
+   "genre": "Séries télé",
+   "info": "Patrick McGoohan · 1967-1968",
+   "mini": "Un agent secret britannique démissionne. Il se réveille dans un village étrange dont on ne peut pas sortir, où chacun porte un numéro. Lui devient le Numéro 6, et il refuse d’être « un numéro ».",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Le_Prisonnier"
+   ],
+   "texte": "Un agent secret britannique démissionne. Il se réveille dans un village étrange dont on ne peut pas sortir, où chacun porte un numéro. Lui devient le Numéro 6, et il refuse d’être « un numéro »."
+  },
+  "pharaon": {
+   "titre": "Le pharaon",
+   "genre": "Croyances",
+   "info": "Égypte antique",
+   "mini": "Le roi de l’Égypte antique. De son vivant, on voyait en lui le dieu Horus. Après sa mort, on conservait son corps en momie pour qu’il vive dans l’au-delà.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Pharaon"
+   ],
+   "texte": "Le roi de l’Égypte antique. De son vivant, on voyait en lui le dieu Horus. Après sa mort, on conservait son corps en momie pour qu’il vive dans l’au-delà."
+  },
+  "osiris": {
+   "titre": "Osiris",
+   "genre": "Croyances",
+   "info": "Égypte antique",
+   "mini": "Le dieu égyptien des morts. Son frère Seth le tue et découpe son corps. Sa femme Isis le rassemble et le ranime, et il règne ensuite sur l’au-delà.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Osiris"
+   ],
+   "texte": "Le dieu égyptien des morts. Son frère Seth le tue et découpe son corps. Sa femme Isis le rassemble et le ranime, et il règne ensuite sur l’au-delà."
+  },
+  "oeilhorus": {
+   "titre": "L’œil d’Horus",
+   "genre": "Croyances",
+   "info": "Égypte antique",
+   "mini": "Le dieu faucon Horus perd un œil en combattant Seth, puis l’œil est réparé. Les Égyptiens en faisaient des amulettes pour se protéger, et le dessinaient sur les cercueils.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/%C5%92il_oudjat"
+   ],
+   "texte": "Le dieu faucon Horus perd un œil en combattant Seth, puis l’œil est réparé. Les Égyptiens en faisaient des amulettes pour se protéger, et le dessinaient sur les cercueils."
+  },
+  "vieuxmarin": {
+   "titre": "La Complainte du vieux marin",
+   "genre": "Poèmes",
+   "info": "Samuel Taylor Coleridge · 1798",
+   "mini": "Un marin tue sans raison l’albatros qui portait chance à son navire. Une malédiction s’abat sur l’équipage, et lui seul survit. Il doit ensuite errer et raconter son histoire.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/La_Complainte_du_vieux_marin"
+   ],
+   "texte": "Un marin tue sans raison l’albatros qui portait chance à son navire. Une malédiction s’abat sur l’équipage, et lui seul survit. Il doit ensuite errer et raconter son histoire."
   }
  },
  "elements": {
@@ -7333,9 +7499,404 @@ const DATA={
    "groupe": "Film",
    "role": "Les bruits de la ville",
    "reference": "superman78"
+  },
+  "psbata": {
+   "nom": "La bataille d’Angleterre",
+   "type": "bataille aérienne de 1940",
+   "groupe": "Événement",
+   "role": "Le combat que vit le pilote",
+   "reference": "batailleangleterre"
+  },
+  "psfilm": {
+   "nom": "Aces High",
+   "type": "film de 1976",
+   "groupe": "Film",
+   "role": "Le titre de la chanson",
+   "reference": "aceshighfilm"
+  },
+  "pschur": {
+   "nom": "Le discours de Churchill",
+   "type": "discours de juin 1940",
+   "groupe": "Événement",
+   "role": "La voix au début du clip",
+   "reference": "churchillplages"
+  },
+  "pshorl": {
+   "nom": "L’horloge de la fin du monde",
+   "type": "symbole du danger nucléaire",
+   "groupe": "Science",
+   "role": "L’origine du titre",
+   "reference": "horlogefin"
+  },
+  "psdisp": {
+   "nom": "Putain de mort",
+   "type": "livre de Michael Herr",
+   "groupe": "Livre",
+   "role": "Une phrase de la chanson",
+   "reference": "dispatches"
+  },
+  "psbels": {
+   "nom": "Bergen-Belsen",
+   "type": "camp de concentration nazi",
+   "groupe": "Lieu",
+   "role": "Un nom pour dire l’horreur",
+   "reference": "bergenbelsen"
+  },
+  "psoie": {
+   "nom": "La Poule aux œufs d’or",
+   "type": "fable d’Ésope",
+   "groupe": "Texte",
+   "role": "Une image du profit",
+   "reference": "pouleoeufsor"
+  },
+  "psgeor": {
+   "nom": "Saint Georges",
+   "type": "chevalier qui tue un dragon",
+   "groupe": "Croyance",
+   "role": "Un héros de l’enfant",
+   "reference": "saintgeorges"
+  },
+  "psdavi": {
+   "nom": "David",
+   "type": "vainqueur du géant Goliath",
+   "groupe": "Personnage",
+   "role": "Un héros de l’enfant",
+   "reference": "davidgoliath"
+  },
+  "psduel": {
+   "nom": "Les Duellistes",
+   "type": "film de Ridley Scott",
+   "groupe": "Film",
+   "role": "Le film du même titre",
+   "reference": "duellistes"
+  },
+  "pspris": {
+   "nom": "Le Prisonnier",
+   "type": "série télé britannique",
+   "groupe": "Série",
+   "role": "Le village du titre",
+   "reference": "leprisonnier"
+  },
+  "psphar": {
+   "nom": "Le pharaon",
+   "type": "roi de l’Égypte antique",
+   "groupe": "Personnage",
+   "role": "Celui qui parle",
+   "reference": "pharaon"
+  },
+  "psosir": {
+   "nom": "Osiris",
+   "type": "dieu égyptien des morts",
+   "groupe": "Divinité",
+   "role": "Le dieu qui revient à la vie",
+   "reference": "osiris"
+  },
+  "pshoru": {
+   "nom": "L’œil d’Horus",
+   "type": "symbole égyptien de protection",
+   "groupe": "Croyance",
+   "role": "L’œil cité au premier vers",
+   "reference": "oeilhorus"
+  },
+  "psmari": {
+   "nom": "La Complainte du vieux marin",
+   "type": "poème de Coleridge",
+   "groupe": "Livre",
+   "role": "La source de la chanson",
+   "reference": "vieuxmarin"
   }
  },
  "chansons": [
+  {
+   "id": "aces-high",
+   "no": 1,
+   "titre": "Aces High",
+   "duree": "4:31",
+   "paroles": "Paroles : Steve Harris",
+   "bref": "Un pilote au combat",
+   "texte": "L’alerte sonne et des pilotes courent vers leurs avions avant l’attaque. En l’air, ils tirent sur des bombardiers. Puis des chasseurs ennemis leur tombent dessus par derrière, et ils font demi-tour pour les affronter.",
+   "video": "Xg9aQvjMS60",
+   "video_type": "clip",
+   "sources": [
+    "psacp",
+    "psacw",
+    "pswp"
+   ],
+   "liens": [
+    {
+     "element": "psbata",
+     "statut": "m",
+     "ok": "Avions de cette bataille nommés",
+     "note": "Les paroles ne nomment pas la bataille, mais elles opposent des Spitfire britanniques à des Messerschmitt 109 allemands. Le batteur Nicko McBrain, qui apprenait alors à piloter, pense avoir un peu donné à Steve Harris l’idée d’écrire sur les pilotes de Spitfire.",
+     "sources": [
+      "psacp",
+      "psacw",
+      "psacu"
+     ]
+    },
+    {
+     "element": "pschur",
+     "statut": "s",
+     "ok": "On l’entend dans le clip",
+     "note": "Un extrait du discours ouvre le clip et, d’habitude, la chanson en concert. Il n’est pas sur l’album : le bassiste Steve Harris trouve même que la chanson sonne bizarrement sans lui.",
+     "sources": [
+      "psacw",
+      "pshf"
+     ]
+    },
+    {
+     "element": "psfilm",
+     "statut": "t",
+     "ok": "Même titre, inspiration possible",
+     "note": "Le titre est le même et les deux parlent de pilotes de chasse britanniques, mais pas pendant la même guerre. Le magazine Kerrang! y voit la source de la chanson, sans citer Steve Harris.",
+     "sources": [
+      "psacf",
+      "pswp"
+     ]
+    }
+   ],
+   "album": "powerslave"
+  },
+  {
+   "id": "2-minutes-to-midnight",
+   "no": 2,
+   "titre": "2 Minutes to Midnight",
+   "duree": "6:03",
+   "paroles": "Paroles : Smith et Dickinson",
+   "bref": "La guerre fascine et tue",
+   "texte": "La guerre rapporte de l’argent et de la fierté à certains. Ensuite viennent les enfants morts et les survivants brisés. Pendant que des gens ont faim, les dirigeants paient des armes, et le monde s’approche de la catastrophe nucléaire. Pour le chanteur Bruce Dickinson, elle parle à la fois de la gloire et de l’inutilité de la guerre.",
+   "video": "9qbRHY1l0vc",
+   "video_type": "clip",
+   "sources": [
+    "ps2mp",
+    "pshf",
+    "pswp"
+   ],
+   "liens": [
+    {
+     "element": "pshorl",
+     "statut": "g",
+     "note": "Bruce Dickinson raconte que l’horloge, réglée à deux minutes de minuit, lui a donné le titre. En 1984, elle marquait plutôt minuit moins trois : minuit moins deux, c’était en 1953.",
+     "sources": [
+      "ps2mu",
+      "ps2mw"
+     ]
+    },
+    {
+     "element": "psdisp",
+     "statut": "g",
+     "note": "Bruce Dickinson lisait ce livre et y a pris une phrase de la chanson, qui dit que le sang est la tache de la liberté. Selon lui, elle vient d’un général américain.",
+     "sources": [
+      "pshf"
+     ]
+    },
+    {
+     "element": "psoie",
+     "statut": "n",
+     "note": "En anglais, la poule aux œufs d’or est une oie, et les paroles la nomment. Comme la chanson parle de tuer pour s’enrichir, l’image fait penser à l’argent de la guerre.",
+     "sources": [
+      "ps2mp",
+      "psgow"
+     ]
+    },
+    {
+     "element": "psbels",
+     "statut": "n",
+     "note": "Les paroles citent le nom du camp, à côté du napalm, pour dénoncer l’horreur montrée en spectacle à la télévision.",
+     "sources": [
+      "ps2mp"
+     ]
+    }
+   ],
+   "album": "powerslave"
+  },
+  {
+   "id": "losfer-words",
+   "no": 3,
+   "titre": "Losfer Words (Big ’Orra)",
+   "duree": "4:15",
+   "paroles": "Musique : Steve Harris",
+   "bref": "À court de mots",
+   "texte": "Un instrumental. Le titre est une blague : prononcé vite, il ressemble à l’anglais « lost for words », « à court de mots ». Steve Harris raconte que le groupe n’arrivait pas à trouver de paroles.",
+   "video": "4DrjwpI7PPc",
+   "video_type": "piste",
+   "sources": [
+    "pshf",
+    "pswp"
+   ],
+   "liens": [],
+   "album": "powerslave",
+   "no_paroles": 1
+  },
+  {
+   "id": "flash-of-the-blade",
+   "no": 4,
+   "titre": "Flash of the Blade",
+   "duree": "4:05",
+   "paroles": "Paroles : Bruce Dickinson",
+   "bref": "Un enfant devient escrimeur",
+   "texte": "Un petit garçon joue à tuer des dragons avec une épée de bois. Il doit grandir d’un coup : sa maison est en ruine et des morts sont à ses pieds. Un maître d’armes lui apprend à se battre sans craindre personne, et il veut se venger. Le refrain lui prédit une mort au combat. Bruce Dickinson, qui l’a écrite, fait lui-même de l’escrime.",
+   "video": "iSqtYXRc9CA",
+   "video_type": "piste",
+   "sources": [
+    "psflp",
+    "pslo",
+    "pswp"
+   ],
+   "liens": [
+    {
+     "element": "psgeor",
+     "statut": "n",
+     "note": "L’enfant se prend pour saint Georges quand il joue à tuer des dragons.",
+     "sources": [
+      "psflp"
+     ]
+    },
+    {
+     "element": "psdavi",
+     "statut": "n",
+     "note": "Dans la Bible, David bat le géant Goliath. L’enfant s’imagine aussi fort que lui.",
+     "sources": [
+      "psflp",
+      "psgol"
+     ]
+    }
+   ],
+   "album": "powerslave"
+  },
+  {
+   "id": "the-duellists",
+   "no": 5,
+   "titre": "The Duellists",
+   "duree": "6:08",
+   "paroles": "Paroles : Steve Harris",
+   "bref": "Un duel jusqu’à la mort",
+   "texte": "Un homme jette son gant pour provoquer un duel, et un autre fait l’erreur de le ramasser. Celui qui l’a ramassé n’a aucune chance. Blessé une première fois, il reprend le combat, puis reçoit un coup d’épée en plein cœur. On se battait pour l’honneur, mais aussi pour le plaisir.",
+   "video": "58y4Iww0USk",
+   "video_type": "piste",
+   "sources": [
+    "psdup",
+    "pshf",
+    "pswp"
+   ],
+   "liens": [
+    {
+     "element": "psduel",
+     "statut": "t",
+     "ok": "Même titre, source citée par la presse",
+     "note": "La chanson porte le titre anglais du film et raconte aussi un duel d’honneur. Bruce Dickinson ajoute qu’il s’entraînait dans le club d’escrime de Bill Hobbs, qui a réglé les combats du film.",
+     "sources": [
+      "pslo",
+      "pshf",
+      "psduw"
+     ]
+    }
+   ],
+   "album": "powerslave"
+  },
+  {
+   "id": "back-in-the-village",
+   "no": 6,
+   "titre": "Back in the Village",
+   "duree": "5:02",
+   "paroles": "Paroles : Smith et Dickinson",
+   "bref": "Retour dans la prison",
+   "texte": "Un homme se retrouve de nouveau dans le village, au milieu d’images de guerre. Un ennemi se cache parmi les siens. On cherche à le briser, mais il tient bon et refuse d’être réduit à un numéro. C’est une sorte de suite à « The Prisoner », une chanson du groupe de 1982, déjà tirée de la même série télé.",
+   "video": "tsHGhluN1wU",
+   "video_type": "piste",
+   "sources": [
+    "psvip",
+    "pshf",
+    "pslo"
+   ],
+   "liens": [
+    {
+     "element": "pspris",
+     "statut": "g",
+     "note": "Bruce Dickinson imagine quelqu’un qui est renvoyé dans le passé et redevient le Prisonnier. Les paroles reprennent une devise affichée dans le village de la série : les questions sont un fardeau, les réponses une prison.",
+     "sources": [
+      "pshf",
+      "psvip",
+      "psdev"
+     ]
+    }
+   ],
+   "album": "powerslave"
+  },
+  {
+   "id": "powerslave",
+   "no": 7,
+   "titre": "Powerslave",
+   "duree": "7:11",
+   "paroles": "Paroles : Bruce Dickinson",
+   "bref": "Un roi-dieu qui va mourir",
+   "texte": "Un pharaon est en train de mourir et ne comprend pas : tout le monde l’adorait comme un dieu. Enfermé dans la pierre, il menace encore de sortir de sa tombe. Le chanteur, Bruce Dickinson, parle aussi du groupe, devenu esclave des tournées et du succès. Le titre joue sur les « amplis esclaves », qui servent seulement à donner plus de puissance.",
+   "video": "4IgoitlgZOI",
+   "video_type": "piste",
+   "sources": [
+    "pspop",
+    "pshf",
+    "pslo"
+   ],
+   "liens": [
+    {
+     "element": "psphar",
+     "statut": "g",
+     "note": "C’est lui qui parle. Bruce Dickinson l’a choisi parce que même un homme aussi puissant finit par mourir.",
+     "sources": [
+      "pshf",
+      "pslo"
+     ]
+    },
+    {
+     "element": "psosir",
+     "statut": "n",
+     "note": "Le pharaon voit entrer dans le temple Osiris revenu à la vie. Lui aussi voudrait échapper à la mort.",
+     "sources": [
+      "pspop",
+      "psosi"
+     ]
+    },
+    {
+     "element": "pshoru",
+     "statut": "n",
+     "note": "L’œil est cité dès le premier vers, au moment où le pharaon tombe dans le vide.",
+     "sources": [
+      "pspop",
+      "psoud"
+     ]
+    }
+   ],
+   "album": "powerslave"
+  },
+  {
+   "id": "rime-of-the-ancient-mariner",
+   "no": 8,
+   "titre": "Rime of the Ancient Mariner",
+   "duree": "13:38",
+   "paroles": "Paroles : Steve Harris",
+   "bref": "Le marin et l’albatros",
+   "texte": "Un vieux marin raconte son malheur à un invité d’un mariage. Il a tué un albatros, et son navire est resté bloqué sans vent ni eau à boire. La Mort est venue jouer l’équipage aux dés : tous sont morts en le maudissant du regard, sauf lui. La malédiction se lève quand il bénit les créatures de la mer. Depuis, il doit raconter son histoire partout.",
+   "video": "T1P3HDSVogg",
+   "video_type": "piste",
+   "sources": [
+    "psrip",
+    "pshf",
+    "pslo"
+   ],
+   "liens": [
+    {
+     "element": "psmari",
+     "statut": "g",
+     "note": "Steve Harris avait étudié ce poème à l’école. Il en a fait un résumé chanté, avec quelques vers d’origine. Il est ravi que la chanson ait aidé des élèves à le réviser.",
+     "sources": [
+      "pshf",
+      "pswp"
+     ]
+    }
+   ],
+   "album": "powerslave"
+  },
   {
    "id": "once-upon-a-time-in-the-west",
    "titre": "Once Upon a Time in the West",
@@ -24671,6 +25232,132 @@ const DATA={
    "titre": "Moving Pictures, Wikipédia (en anglais)",
    "url": "https://en.wikipedia.org/wiki/Moving_Pictures_(Rush_album)",
    "album": ""
+  },
+  "pswp": {
+   "court": "Wikipédia (en)",
+   "titre": "Powerslave, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Powerslave",
+   "album": ""
+  },
+  "pshf": {
+   "court": "Hard Force",
+   "titre": "Le groupe commente Powerslave chanson par chanson (Hard Force, 2021)",
+   "url": "https://hardforce.com/actu/35742/iron-maiden-powerslave-track-by-track",
+   "album": ""
+  },
+  "pslo": {
+   "court": "Louder",
+   "titre": "L’histoire de Powerslave (Louder, en anglais)",
+   "url": "https://www.loudersound.com/bands-artists/the-tours-were-getting-longer-and-crazier-and-the-expectations-around-us-were-astronomical-how-powerslave-cemented-iron-maiden-as-the-biggest-metal-band-on-the-planet-in-1984",
+   "album": ""
+  },
+  "psacw": {
+   "court": "Wikipédia (en)",
+   "titre": "Aces High, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Aces_High_(song)",
+   "album": ""
+  },
+  "psacf": {
+   "court": "Wikipédia (en)",
+   "titre": "Aces High, le film, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Aces_High_(film)",
+   "album": ""
+  },
+  "psacu": {
+   "court": "Ultimate Classic Rock",
+   "titre": "L’histoire d’« Aces High » (Ultimate Classic Rock, en anglais)",
+   "url": "https://ultimateclassicrock.com/iron-maiden-aces-high/",
+   "album": ""
+  },
+  "psacp": {
+   "court": "paroles",
+   "titre": "Paroles de « Aces High » (en anglais)",
+   "url": "https://www.songfacts.com/lyrics/iron-maiden/aces-high",
+   "album": ""
+  },
+  "ps2mp": {
+   "court": "paroles",
+   "titre": "Paroles de « 2 Minutes to Midnight » (en anglais)",
+   "url": "https://www.songfacts.com/lyrics/iron-maiden/two-minutes-to-midnight",
+   "album": ""
+  },
+  "ps2mu": {
+   "court": "Ultimate Classic Rock",
+   "titre": "L’histoire de « 2 Minutes to Midnight » (Ultimate Classic Rock, en anglais)",
+   "url": "https://ultimateclassicrock.com/iron-maiden-2-minutes-to-midnight/",
+   "album": ""
+  },
+  "ps2mw": {
+   "court": "Wikipédia (en)",
+   "titre": "2 Minutes to Midnight, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/2_Minutes_to_Midnight",
+   "album": ""
+  },
+  "psgow": {
+   "court": "Wikipédia (en)",
+   "titre": "La fable de l’oie aux œufs d’or, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/The_Goose_that_Laid_the_Golden_Eggs",
+   "album": ""
+  },
+  "psflp": {
+   "court": "paroles",
+   "titre": "Paroles de « Flash of the Blade » (en anglais)",
+   "url": "https://www.songfacts.com/lyrics/iron-maiden/flash-of-the-blade",
+   "album": ""
+  },
+  "psgol": {
+   "court": "Wikipédia",
+   "titre": "Goliath, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Goliath_(Bible)",
+   "album": ""
+  },
+  "psdup": {
+   "court": "paroles",
+   "titre": "Paroles de « The Duellists » (en anglais)",
+   "url": "https://www.metalkingdom.net/lyrics-song/iron-maiden-the-duellists-9166",
+   "album": ""
+  },
+  "psduw": {
+   "court": "Wikipédia",
+   "titre": "Les Duellistes, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Les_Duellistes",
+   "album": ""
+  },
+  "psdev": {
+   "court": "la devise",
+   "titre": "La devise du village dans Le Prisonnier (WIST, en anglais)",
+   "url": "https://wist.info/markstein-george/74475/",
+   "album": ""
+  },
+  "psvip": {
+   "court": "paroles",
+   "titre": "Paroles de « Back in the Village » (en anglais)",
+   "url": "https://www.metalkingdom.net/lyrics-song/iron-maiden-back-in-the-village-9167",
+   "album": ""
+  },
+  "pspop": {
+   "court": "paroles",
+   "titre": "Paroles de « Powerslave » (en anglais)",
+   "url": "https://www.metalkingdom.net/lyrics-song/iron-maiden-powerslave-9168",
+   "album": ""
+  },
+  "psosi": {
+   "court": "Wikipédia",
+   "titre": "Osiris, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Osiris",
+   "album": ""
+  },
+  "psoud": {
+   "court": "Wikipédia",
+   "titre": "Œil oudjat, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/%C5%92il_oudjat",
+   "album": ""
+  },
+  "psrip": {
+   "court": "paroles",
+   "titre": "Paroles de « Rime of the Ancient Mariner » (en anglais)",
+   "url": "https://www.songfacts.com/lyrics/iron-maiden/rime-of-the-ancient-mariner",
+   "album": ""
   }
  },
  "auteurs": {
@@ -24705,7 +25392,11 @@ const DATA={
    "art": "livre"
   },
   {
-   "lien": "reference-tempete","titre": "La Tempête","sous": "Shakespeare, vers 1611","texte": "La pièce derrière l’album Aqua d’Angra","art": "tempete"
+   "lien": "reference-tempete",
+   "titre": "La Tempête",
+   "sous": "Shakespeare, vers 1611",
+   "texte": "La pièce derrière l’album Aqua d’Angra",
+   "art": "tempete"
   }
  ]
 };
