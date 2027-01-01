@@ -16,6 +16,30 @@ const IMAGES={
   "lic": "domaine public",
   "licurl": ""
  },
+ "shawadawa": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/190_Red-and-green_macaw_flying_in_Chapada_dos_Guimar%C3%A3es_National_Park_Photo_by_Giles_Laurent.jpg/960px-190_Red-and-green_macaw_flying_in_Chapada_dos_Guimar%C3%A3es_National_Park_Photo_by_Giles_Laurent.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:190_Red-and-green_macaw_flying_in_Chapada_dos_Guimarães_National_Park_Photo_by_Giles_Laurent.jpg",
+  "leg": "Un ara en vol, au Brésil (image d’ambiance)",
+  "par": "Giles Laurent",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "heureuxtoujours": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/O._Kubel,_pinx_-_Aschenbr%C3%B6del_-_Jack_Zipes_Historic_Fairy_Tale_Postcard_Collection_-_Kubel,_Otto_(German,_1868-1951).jpg/960px-O._Kubel,_pinx_-_Aschenbr%C3%B6del_-_Jack_Zipes_Historic_Fairy_Tale_Postcard_Collection_-_Kubel,_Otto_(German,_1868-1951).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:O._Kubel,_pinx_-_Aschenbrödel_-_Jack_Zipes_Historic_Fairy_Tale_Postcard_Collection_-_Kubel,_Otto_(German,_1868-1951).jpg",
+  "leg": "Cendrillon et le prince (image d’ambiance)",
+  "par": "Otto Kubel",
+  "lic": "CC BY 2.0",
+  "licurl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "ritualshaman": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Mansi_shaman_drum,_front_view_(National_Museum_of_Finland,_SU4810-170).jpg/960px-Mansi_shaman_drum,_front_view_(National_Museum_of_Finland,_SU4810-170).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mansi_shaman_drum,_front_view_(National_Museum_of_Finland,_SU4810-170).jpg",
+  "leg": "Un tambour de chaman de Sibérie (image d’ambiance)",
+  "par": "Musée national de Finlande",
+  "lic": "CC BY 4.0",
+  "licurl": "https://creativecommons.org/licenses/by/4.0"
+ },
  "fairytaleshaman": {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Thomas_Ralph_Spence_-_The_Sleeping_Beauty.jpg/960px-Thomas_Ralph_Spence_-_The_Sleeping_Beauty.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Thomas_Ralph_Spence_-_The_Sleeping_Beauty.jpg",
@@ -971,6 +995,11 @@ const IMAGES={
 };
 // Vidéo officielle de l’album et image de la référence principale
 const YT={
+ "whenforever": [
+  "0xddGIPHENI",
+  "chamanisme",
+  "Le clip officiel de la chanson."
+ ],
  "rescue": [
   "AbYNgyj1UXM?playlist=xCQmJL01Voc",
   "etapesdeuil",

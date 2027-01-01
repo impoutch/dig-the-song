@@ -133,6 +133,13 @@ const DATA={
   }
  },
  "albums": {
+  "whenforever": {
+   "titre": "When Forever Comes",
+   "artiste": "shaman",
+   "annee": 2026,
+   "info": "Single",
+   "couleur": "#5b86d8"
+  },
   "rescue": {
    "titre": "Rescue",
    "artiste": "shaman",
@@ -2324,6 +2331,39 @@ const DATA={
     "https://en.wikipedia.org/wiki/Time_to_Be_Free"
    ],
    "texte": "Une chanson de Time to Be Free, le premier album qu’Andre Matos sort sous son propre nom, après la séparation du groupe. Il l’a composée avec les frères Hugo et Luis Mariutti."
+  },
+  "heureuxtoujours": {
+   "titre": "« Ils vécurent heureux pour toujours »",
+   "genre": "Langues",
+   "info": "Formule de fin des contes",
+   "mini": "La phrase qui ferme beaucoup de contes de fées : les épreuves sont finies et le bonheur ne s’arrêtera plus. En anglais, on dit « happily ever after ». En portugais, la langue du groupe, on dit « viveram felizes para sempre ».",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Happy_ending"
+   ],
+   "texte": "La phrase qui ferme beaucoup de contes de fées : les épreuves sont finies et le bonheur ne s’arrêtera plus. En anglais, on dit « happily ever after ». En portugais, la langue du groupe, on dit « viveram felizes para sempre »."
+  },
+  "shawadawa": {
+   "titre": "Les Shawãdawa, le peuple de l’ara",
+   "genre": "Croyances",
+   "info": "Acre, Amazonie brésilienne",
+   "mini": "Un peuple autochtone du Brésil qui vit dans l’État de l’Acre, en Amazonie. Son nom est lié à l’ara, un grand perroquet coloré. Il compte quelques centaines de personnes. Sa langue est menacée, et il travaille à la faire revivre.",
+   "lire": [
+    "sur le site de la CPI-Acre (en portugais)",
+    "https://cpiacre.org.br/shawadawa/"
+   ],
+   "texte": "Un peuple autochtone du Brésil qui vit dans l’État de l’Acre, en Amazonie. Son nom est lié à l’ara, un grand perroquet coloré. Il compte quelques centaines de personnes. Sa langue est menacée, et il travaille à la faire revivre."
+  },
+  "ritualshaman": {
+   "titre": "« Ritual », le premier album de Shaman",
+   "genre": "Musique",
+   "info": "2002",
+   "mini": "Le disque qui a lancé le groupe, avec Andre Matos au chant. Il parle de chamanisme et des croyances de nombreux peuples.",
+   "lire": [
+    "sur la page de l’album",
+    "#album-ritual"
+   ],
+   "texte": "Le disque qui a lancé le groupe, avec Andre Matos au chant. Il parle de chamanisme et des croyances de nombreux peuples."
   }
  },
  "elements": {
@@ -3553,9 +3593,98 @@ const DATA={
    "groupe": "Musique",
    "role": "Le même mot dans le titre",
    "reference": "rescuematos"
+  },
+  "wfcham": {
+   "nom": "Le chamanisme",
+   "type": "croyance",
+   "groupe": "Croyance",
+   "role": "Le chaman qui vient sauver",
+   "reference": "chamanisme"
+  },
+  "wfheur": {
+   "nom": "« Ils vécurent heureux pour toujours »",
+   "type": "formule de conte",
+   "groupe": "Culture",
+   "role": "L’idée derrière le titre",
+   "reference": "heureuxtoujours"
+  },
+  "wfritu": {
+   "nom": "« Ritual » de Shaman",
+   "type": "album",
+   "groupe": "Musique",
+   "role": "L’album d’où vient le père du chaman",
+   "reference": "ritualshaman"
+  },
+  "wfshaw": {
+   "nom": "Les Shawãdawa",
+   "type": "peuple autochtone",
+   "groupe": "Culture",
+   "role": "Le peuple du chaman invité",
+   "reference": "shawadawa"
   }
  },
  "chansons": [
+  {
+   "id": "when-forever-comes",
+   "titre": "When Forever Comes",
+   "album": "whenforever",
+   "no": 1,
+   "paroles": "Paroles : Thiago Bianchi",
+   "duree": "6:11",
+   "bref": "Le jour du « pour toujours »",
+   "texte": "Quelqu’un est perdu dans les bois, la nuit. Il demande un signe aux étoiles, ou une personne qui viendrait le sauver. Une silhouette apparaît alors à l’aube et lui tend les mains : c’est un chaman. Ses cicatrices commencent à guérir et il se sent renaître. Le refrain imagine le jour où le « pour toujours » arrivera enfin. Selon Thiago Bianchi, le chanteur, ce jour est déjà là. C’est la première chanson inédite du groupe depuis son arrêt, en janvier 2023.",
+   "video": "0xddGIPHENI",
+   "video_type": "clip",
+   "liens": [
+    {
+     "element": "wfheur",
+     "statut": "g",
+     "note": "Thiago Bianchi pense à cette formule des contes et demande à quel moment de la vie ce bonheur arrive vraiment. Pour lui, ce « pour toujours » qu’on attend est déjà arrivé.",
+     "sources": [
+      "wfmt",
+      "wfrr",
+      "wfhap"
+     ]
+    },
+    {
+     "element": "wfcham",
+     "statut": "n",
+     "note": "Le mot « chaman » est dans les paroles. Celui qui parle l’appelle aussi son prêtre. C’est aussi le nom du groupe.",
+     "sources": [
+      "wfpar",
+      "wfchm"
+     ]
+    },
+    {
+     "element": "wfritu",
+     "statut": "g",
+     "ok": "Confirmé par le parolier, pour le clip",
+     "note": "Dans le clip, un chaman fait un rituel pour réunir les musiciens. Selon Thiago Bianchi, c’est le fils du chaman de Ritual, et il rend hommage à son père.",
+     "sources": [
+      "wfmt",
+      "wfrr",
+      "wfrit"
+     ]
+    },
+    {
+     "element": "wfshaw",
+     "statut": "k",
+     "ok": "Crédité par le groupe",
+     "note": "Txãda Shawã, un chaman de ce peuple, participe au clip. Le groupe dit vouloir montrer son respect pour les premiers peuples du Brésil.",
+     "sources": [
+      "wfyt",
+      "wfcpi",
+      "wfpib"
+     ]
+    }
+   ],
+   "sources": [
+    "wfmt",
+    "wfrr",
+    "wfpar",
+    "wfyt"
+   ]
+  },
   {
    "id": "tribute",
    "titre": "Tribute",
@@ -12721,6 +12850,60 @@ const DATA={
    "court": "Wikipédia (en)",
    "titre": "Time to Be Free, Wikipédia (en anglais)",
    "url": "https://en.wikipedia.org/wiki/Time_to_Be_Free",
+   "album": ""
+  },
+  "wfpar": {
+   "court": "paroles",
+   "titre": "Transcription des paroles de When Forever Comes (Letras)",
+   "url": "https://www.letras.mus.br/shaman/when-forever-comes/",
+   "album": "whenforever"
+  },
+  "wfyt": {
+   "court": "chaîne officielle de Shaman",
+   "titre": "Le clip, ses crédits et sa présentation (chaîne officielle de Shaman, 2026, en portugais et en anglais)",
+   "url": "https://www.youtube.com/watch?v=0xddGIPHENI",
+   "album": "whenforever"
+  },
+  "wfmt": {
+   "court": "Mariutti Team Zine (2026)",
+   "titre": "Entretien avec le groupe sur son retour (Mariutti Team Zine, 2026, en portugais)",
+   "url": "https://www.mariuttiteam.com/entrevistashaman9",
+   "album": "whenforever"
+  },
+  "wfrr": {
+   "court": "89 Rádio Rock (2026)",
+   "titre": "Le retour de Shaman et le sens de la chanson (89 Rádio Rock, 2026, en portugais)",
+   "url": "https://www.radiorock.com.br/noticias/shaman-volta-nova-formacao-hugo-mariutti-ricardo-confessori",
+   "album": "whenforever"
+  },
+  "wfcpi": {
+   "court": "CPI-Acre",
+   "titre": "Le peuple shawãdawa (Comissão Pró-Indígenas do Acre, en portugais)",
+   "url": "https://cpiacre.org.br/shawadawa/",
+   "album": ""
+  },
+  "wfpib": {
+   "court": "Povos Indígenas no Brasil",
+   "titre": "Le peuple Arara Shawãdawa (Povos Indígenas no Brasil, en portugais)",
+   "url": "https://pib.socioambiental.org/pt/Povo:Arara_Shaw%C3%A3dawa",
+   "album": ""
+  },
+  "wfhap": {
+   "court": "Wikipédia (en)",
+   "titre": "Happy ending, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Happy_ending",
+   "album": ""
+  },
+  "wfchm": {
+   "court": "Wikipédia",
+   "titre": "Chamanisme, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Chamanisme",
+   "album": ""
+  },
+  "wfrit": {
+   "court": "Wikipédia (en)",
+   "titre": "Ritual, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Ritual_(Shaman_album)",
    "album": ""
   }
  },
