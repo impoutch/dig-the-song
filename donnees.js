@@ -4511,6 +4511,28 @@ const DATA={
     "https://fr.wikipedia.org/wiki/Cutty_Sark"
    ],
    "texte": "Un des voiliers les plus rapides de son époque. Il transportait du thé depuis la Chine, puis de la laine depuis l’Australie. C’est aujourd’hui un musée, posé au sec à Greenwich, à Londres."
+  },
+  "genet": {
+   "titre": "Jean Genet",
+   "genre": "Personnes",
+   "info": "Écrivain français · 1910 à 1986",
+   "mini": "Un écrivain qui a connu la prison pour plusieurs vols. Ses livres et ses pièces parlent de voyous, de prisonniers et d’amours entre hommes, ce qui a souvent fait scandale.",
+   "texte": "Un écrivain qui a connu la prison pour plusieurs vols. Ses livres et ses pièces parlent de voyous, de prisonniers et d’amours entre hommes, ce qui a souvent fait scandale.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Jean_Genet"
+   ]
+  },
+  "superman78": {
+   "titre": "Superman",
+   "genre": "Films",
+   "info": "Richard Donner · 1978",
+   "mini": "Superman vient d’une autre planète. Il vit à Metropolis, où il se fait passer pour un journaliste timide, Clark Kent, et il sauve les gens grâce à ses pouvoirs.",
+   "texte": "Superman vient d’une autre planète. Il vit à Metropolis, où il se fait passer pour un journaliste timide, Clark Kent, et il sauve les gens grâce à ses pouvoirs.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Superman_(film,_1978)"
+   ]
   }
  },
  "elements": {
@@ -4857,7 +4879,7 @@ const DATA={
   },
   "hlbebe": {
    "nom": "« Bebê » de Hermeto Pascoal",
-   "type": "morceau instrumental",
+   "type": "instrumental",
    "groupe": "Musique",
    "role": "Le solo de flûte",
    "reference": "bebe"
@@ -7297,6 +7319,20 @@ const DATA={
    "groupe": "Musique",
    "role": "La phrase retournée",
    "reference": "rulebritannia"
+  },
+  "ckgene": {
+   "nom": "Jean Genet",
+   "type": "écrivain",
+   "groupe": "Personnage",
+   "role": "Le rêve des artistes",
+   "reference": "genet"
+  },
+  "cksupe": {
+   "nom": "Superman",
+   "type": "film de Richard Donner",
+   "groupe": "Film",
+   "role": "Les bruits de la ville",
+   "reference": "superman78"
   }
  },
  "chansons": [
@@ -17241,7 +17277,7 @@ const DATA={
     {
      "element": "hlrenais",
      "statut": "n",
-     "note": "Le refrain dit que la Renaissance est finie. L’album Holy Land raconte justement ces grands voyages.",
+     "note": "Le refrain dit que la Renaissance est finie. C’est l’époque des grands voyages en mer que raconte l’album.",
      "sources": [
       "hldb"
      ]
@@ -17280,7 +17316,7 @@ const DATA={
    "paroles": "Paroles : psaume 77, en latin",
    "duree": "1:00",
    "bref": "Ouverture chorale",
-   "texte": "L’ouverture chorale. Le chœur chante un psaume en latin, et non du Shakespeare. Selon Faria (2016), on entend juste avant les cris des marins, tirés des premières répliques de la pièce.",
+   "texte": "L’ouverture chorale. Le chœur chante un psaume en latin, et non du Shakespeare. Selon une étude brésilienne sur l’album, on entend juste avant les cris des marins, tirés des premières répliques de la pièce.",
    "video": "QRTkTKgeKgE",
    "commentaire": "https://angrafrancefrenchblog.blogspot.com/2010/08/rafael-bittencourt-tells-about-viderunt.html",
    "liens": [
@@ -17290,7 +17326,7 @@ const DATA={
      "vers": "Viderunt te aquæ, Deus",
      "ref": "Psaume 77, verset 17 (76 dans la Vulgate)",
      "trad": "Les eaux t’ont vu, ô Dieu",
-     "note": "Bittencourt dit que les paroles viennent de ce psaume. Le titre en latin aussi : « Les eaux t’ont vu ». L’eau y reflète les changements d’humeur de cet homme, qu’il compare à ceux de Prospero, le magicien de La Tempête.",
+     "note": "Bittencourt dit que les paroles viennent de ce psaume, où un homme perd la foi puis la retrouve. Le titre en latin aussi : « Les eaux t’ont vu ». Pour Bittencourt, l’eau représente les changements de cet homme, comme ceux de Prospero, le magicien de La Tempête.",
      "sources": [
       "bl"
      ],
@@ -17744,7 +17780,7 @@ const DATA={
      "vers": "As you from crimes would pardon'd be,\nLet your indulgence set me free.",
      "ref": "Prospero, épilogue",
      "trad": "Comme vous voudriez être pardonnés de vos fautes, que votre indulgence me libère.",
-     "note": "Le pardon est confirmé par Loureiro. De Melo (2025) et Faria (2016) relient le morceau à l’épilogue, où Prospero demande à son tour l’indulgence du public.",
+     "note": "Loureiro confirme le pardon. Deux études sur l’album relient aussi la chanson à l’épilogue, où Prospero demande à son tour l’indulgence du public.",
      "sources": [
       "bl",
       "me",
@@ -17825,7 +17861,7 @@ const DATA={
    "album": "war",
    "no": 3,
    "paroles": "Paroles : U2",
-   "duree": "4:15",
+   "duree": "5:37",
    "bref": "De l’amour à la Pologne",
    "texte": "Au départ, Bono écrit une chanson d’amour pour sa femme, Ali. Le texte change ensuite de sens et rejoint l’actualité polonaise.",
    "video": "jeYCyCaK_5k",
@@ -17867,7 +17903,7 @@ const DATA={
    "paroles": "Paroles : U2",
    "duree": "4:15",
    "bref": "Une main tendue",
-   "texte": "Une chanson très douce au milieu d’un album de combat. Une voix rassurante tend la main à quelqu’un qui va mal et lui promet d’être toujours là. Selon Songfacts, elle s’adresse sans doute à Adam Clayton, le bassiste du groupe. Steve Wickham y joue du violon.",
+   "texte": "Une chanson très douce au milieu d’un album de combat. Une voix rassurante tend la main à quelqu’un qui va mal et lui promet d’être toujours là. Le titre veut dire « l’homme qui se noie » et vient d’une pièce que Bono avait commencé à écrire. Steve Wickham y joue du violon.",
    "video": "NV1dLOiyvvk",
    "video_type": "piste",
    "liens": [
@@ -18047,7 +18083,7 @@ const DATA={
    "paroles": "Paroles : Yoko Ono",
    "duree": "4:08",
    "bref": "La société comme prison",
-   "texte": "Ici, la prison est une image. La chanson décrit une société dont les règles nous enferment dès la naissance.",
+   "texte": "Ici, la prison est une image. Yoko Ono s’en prend à l’école et à une société dont les règles nous enferment dès la naissance.",
    "video": "ABpkoWzwXSA",
    "video_type": "piste",
    "liens": [],
@@ -18125,7 +18161,7 @@ const DATA={
     {
      "element": "sinclair",
      "statut": "n",
-     "note": "Lennon raconte l’affaire et réclame sa libération. Il l’a chantée à ce concert, le 10 décembre 1971, à Ann Arbor, dans le Michigan.",
+     "note": "Lennon raconte l’affaire et réclame sa libération. Il l’a chantée à un grand concert de soutien, le 10 décembre 1971, à Ann Arbor, dans le Michigan.",
      "sources": [
       "wsin",
       "jl"
@@ -18232,7 +18268,7 @@ const DATA={
    "paroles": "Paroles : Steve Harris",
    "duree": "6:10",
    "bref": "La peur de s’endormir",
-   "texte": "Un homme fait des rêves si troublants qu’il craint de ne plus se réveiller. Steve Harris dit que lui-même fait des cauchemars quand il écrit un album.",
+   "texte": "Un homme fait des rêves si troublants qu’il craint de ne plus se réveiller. Il supplie une personne qui parle aux esprits de lui en donner le sens. Steve Harris dit que lui-même fait des cauchemars quand il écrit un album.",
    "video": "HAGdPQPD7p8",
    "video_type": "piste",
    "liens": [],
@@ -18264,7 +18300,7 @@ const DATA={
    "paroles": "Paroles : Smith, Dickinson et Harris",
    "duree": "4:34",
    "bref": "Un titre signé Shakespeare",
-   "texte": "Un homme vit un amour dangereux, qu’il compare à une lame de rasoir. Il est prêt à tout risquer pour cette femme. Le refrain répète que le mal que font les hommes continue après eux. L’histoire n’a pas de rapport avec la pièce de Shakespeare, mais le titre en vient.",
+   "texte": "Un homme aime une jeune femme, d’un amour dangereux qu’il compare à une lame de rasoir. Il est prêt à donner sa vie pour elle. Il semble ensuite parler depuis la mort : il lui demande de ne pas le pleurer. Seul le titre vient de Shakespeare.",
    "video": "M6JpxDebokM",
    "video_type": "clip",
    "liens": [
@@ -18326,7 +18362,7 @@ const DATA={
    "album": "seventhson",
    "no": 7,
    "paroles": "Paroles : Steve Harris",
-   "duree": "4:55",
+   "duree": "4:27",
    "bref": "Voir l’avenir, sauf sa mort",
    "texte": "La première chanson écrite pour l’album. Steve Harris imagine que le septième fils a aussi le don de voir l’avenir. Il sent ses pouvoirs grandir et craint de ne plus les maîtriser. Il voit l’avenir, mais pas sa propre fin.",
    "video": "s5Q_rbs9ul8",
@@ -18351,7 +18387,7 @@ const DATA={
    "paroles": "Paroles : Harris et Dickinson",
    "duree": "4:43",
    "bref": "La boucle est bouclée",
-   "texte": "Le titre est un proverbe anglais : « Seuls les bons meurent jeunes. » L’album se referme sur le court passage à la guitare acoustique qui l’avait ouvert.",
+   "texte": "La fin de l’histoire. Une voix se moque des prophètes, des évêques et des miracles, et se demande ce qu’est vraiment la mort. Le titre est un proverbe anglais : « Seuls les bons meurent jeunes. » Les méchants, eux, semblent vivre toujours. L’album se referme sur le court passage à la guitare acoustique qui l’avait ouvert.",
    "video": "9oGV86YXTfU",
    "video_type": "piste",
    "liens": [],
@@ -18411,7 +18447,7 @@ const DATA={
    "album": "moving",
    "no": 3,
    "paroles": "Instrumental",
-   "duree": "4:55",
+   "duree": "4:26",
    "bref": "Trois lettres en morse",
    "texte": "Un instrumental composé par Geddy Lee et Neil Peart. Le groupe l’a pensé autour de l’aéroport, un lieu de départs, de retours et de retrouvailles.",
    "video": "ftVTWDrtrlc",
@@ -18464,7 +18500,7 @@ const DATA={
    "paroles": "Paroles : Neil Peart",
    "duree": "11:00",
    "bref": "New York, puis Londres",
-   "texte": "Un long morceau en deux parties, une pour chaque ville. Peart l’a écrit après s’être promené dans les deux.",
+   "texte": "Une longue chanson en deux parties, une pour New York et une pour Londres. Peart l’a écrite après s’être promené dans les deux villes.",
    "video": "9o4AQe4BJr0",
    "video_type": "video",
    "liens": [
@@ -18475,6 +18511,15 @@ const DATA={
      "sources": [
       "wmp",
       "wusa"
+     ]
+    },
+    {
+     "element": "cksupe",
+     "statut": "k",
+     "ok": "On l’entend dans la chanson",
+     "note": "Les bruits de ville du début viennent de ce film. C’est l’agitation de Metropolis, la ville de Superman.",
+     "sources": [
+      "ckmov"
      ]
     }
    ]
@@ -18584,7 +18629,7 @@ const DATA={
    "paroles": "Paroles : Mark Knopfler",
    "duree": "6:37",
    "bref": "La fille aux patins",
-   "texte": "Une jeune femme file en patins à roulettes au milieu des voitures, la musique dans les oreilles. Le titre de l’album, « faire des films », vient de cette chanson.",
+   "texte": "Une jeune femme file en patins à roulettes au milieu des voitures, une station de rock dans les oreilles. Elle agace les taxis, mais beaucoup de gens l’admirent. On y entend les mots du titre de l’album, « making movies », qui veut dire « faire des films ». Ils viennent d’une chanson jamais sortie, qui portait ce nom.",
    "video": "vcwl-Q7pAtY",
    "video_type": "clip",
    "liens": [],
@@ -18632,7 +18677,7 @@ const DATA={
    "paroles": "Paroles : Mark Knopfler",
    "duree": "3:26",
    "bref": "Du solide",
-   "texte": "Un rock rapide sur l’envie de tenir bon. Le groupe l’a souvent joué en concert.",
+   "texte": "Un rock rapide. Un homme reconnaît qu’il a bâti un château de sable et qu’il ne pouvait pas durer. Il en a assez des illusions et veut vivre sur du solide. Le groupe l’a souvent joué en concert.",
    "video": "67bIRyqCcrM",
    "video_type": "piste",
    "liens": [],
@@ -18648,10 +18693,20 @@ const DATA={
    "paroles": "Paroles : Mark Knopfler",
    "duree": "4:09",
    "bref": "Un soir au cabaret",
-   "texte": "Le portrait ironique de trois artistes de cabaret gays, dans une boîte de nuit en Allemagne. Selon un spectateur, Mark Knopfler racontait en concert que c’était une histoire vraie : après un spectacle, le groupe cherchait à manger et est tombé sur leur numéro, dans la discothèque de l’hôtel.",
+   "texte": "Le portrait ironique d’une troupe de cabaret gay, dans une boîte de nuit de Munich, en Allemagne. Selon un spectateur, Mark Knopfler racontait en concert que c’était une histoire vraie : après un spectacle, le groupe cherchait à manger et est tombé sur leur numéro, dans la discothèque de l’hôtel.",
    "video": "eJqAwJCsKA0",
    "video_type": "piste",
-   "liens": [],
+   "liens": [
+    {
+     "element": "ckgene",
+     "statut": "n",
+     "note": "La chanson dit que les artistes rêvent de lui.",
+     "sources": [
+      "ckboy",
+      "ckgen"
+     ]
+    }
+   ],
    "sources": [
     "hcr",
     "gay"
@@ -24597,6 +24652,24 @@ const DATA={
    "court": "Wikipédia (en)",
    "titre": "Rule, Britannia!, Wikipédia (en anglais)",
    "url": "https://en.wikipedia.org/wiki/Rule,_Britannia!",
+   "album": ""
+  },
+  "ckgen": {
+   "court": "Wikipédia",
+   "titre": "Jean Genet, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Jean_Genet",
+   "album": ""
+  },
+  "ckboy": {
+   "court": "paroles",
+   "titre": "Les Boys : paroles (eLyrics)",
+   "url": "https://www.elyrics.net/read/d/dire-straits-lyrics/les-boys-lyrics.html",
+   "album": ""
+  },
+  "ckmov": {
+   "court": "Wikipédia (en)",
+   "titre": "Moving Pictures, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Moving_Pictures_(Rush_album)",
    "album": ""
   }
  },
