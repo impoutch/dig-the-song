@@ -2231,10 +2231,63 @@ const IMAGES={
   "par": "A. W. Gelston",
   "lic": "domaine public",
   "licurl": ""
+ },
+ "idesdemars": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Vincenzo_Camuccini_-_La_morte_di_Cesare.jpg/960px-Vincenzo_Camuccini_-_La_morte_di_Cesare.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vincenzo_Camuccini_-_La_morte_di_Cesare.jpg",
+  "leg": "La mort de Jules César",
+  "par": "Vincenzo Camuccini",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "ruemorgue": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Murders-in-the-Rue-Morgue-1841.jpg/960px-Murders-in-the-Rue-Morgue-1841.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Murders-in-the-Rue-Morgue-1841.jpg",
+  "leg": "La première page de la nouvelle, dans un magazine de 1841",
+  "par": "Graham’s Magazine",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "gengiskhan": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/YuanEmperorAlbumGenghisPortrait_(crop).jpg/960px-YuanEmperorAlbumGenghisPortrait_(crop).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:YuanEmperorAlbumGenghisPortrait_(crop).jpg",
+  "leg": "Gengis Khan, portrait peint après sa mort",
+  "par": "Auteur inconnu",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "filsprodigue": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg/960px-Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg",
+  "leg": "Le retour du fils prodigue, tableau de Rembrandt",
+  "par": "Rembrandt",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "lamia": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Lamia_and_the_Soldier.jpg/960px-Lamia_and_the_Soldier.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lamia_and_the_Soldier.jpg",
+  "leg": "Lamia et un soldat, tableau de 1905",
+  "par": "John William Waterhouse",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "purgatoire": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Carracci-Purgatory.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Carracci-Purgatory.jpg",
+  "leg": "Un ange vient chercher des âmes au purgatoire",
+  "par": "Ludovico Carracci",
+  "lic": "domaine public",
+  "licurl": ""
  }
 };
 // Vidéo officielle de l’album et image de la référence principale
 const YT={
+ "killers": [
+  "io4ObwuO24w",
+  "gengiskhan",
+  "« Wrathchild » en concert à Londres, sur la chaîne officielle du groupe."
+ ],
  "numberofthebeast": [
   "WxnN05vOuSM",
   "nosferatufilm",

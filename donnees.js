@@ -149,6 +149,18 @@ const DATA={
   }
  },
  "albums": {
+  "killers": {
+   "titre": "Killers",
+   "artiste": "maiden",
+   "annee": 1981,
+   "info": "Deuxième album studio",
+   "couleur": "#c77b3a",
+   "texte": "",
+   "sources": [
+    "klwp",
+    "klit"
+   ]
+  },
   "numberofthebeast": {
    "titre": "The Number of the Beast",
    "artiste": "maiden",
@@ -5064,6 +5076,83 @@ const DATA={
     "https://en.wikipedia.org/wiki/Beckett_(band)"
    ],
    "texte": "Une chanson de Beckett, un groupe de rock progressif du nord de l’Angleterre qui n’a sorti qu’un seul album."
+  },
+  "idesdemars": {
+   "titre": "Les ides de mars",
+   "genre": "Événements",
+   "info": "Rome · 15 mars 44 avant J.-C.",
+   "mini": "Dans le calendrier romain, c’est le 15 mars. Ce jour-là, Jules César a été poignardé à mort par un groupe de sénateurs qui le trouvaient trop puissant.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Ides_de_mars"
+   ],
+   "texte": "Dans le calendrier romain, c’est le 15 mars. Ce jour-là, Jules César a été poignardé à mort par un groupe de sénateurs qui le trouvaient trop puissant."
+  },
+  "thunderburst": {
+   "titre": "« Thunderburst » de Samson",
+   "genre": "Musique",
+   "info": "Album Head On · 1980",
+   "mini": "Un instrumental de Samson, un groupe de heavy metal anglais. Le futur chanteur d’Iron Maiden, Bruce Dickinson, en faisait alors partie.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Head_On_(Samson_album)"
+   ],
+   "texte": "Un instrumental de Samson, un groupe de heavy metal anglais. Le futur chanteur d’Iron Maiden, Bruce Dickinson, en faisait alors partie."
+  },
+  "ruemorgue": {
+   "titre": "Double assassinat dans la rue Morgue",
+   "genre": "Romans et nouvelles",
+   "info": "Edgar Allan Poe · 1841",
+   "mini": "Une mère et sa fille sont tuées à Paris, dans une pièce fermée de l’intérieur. La police n’y comprend rien, mais Auguste Dupin résout l’énigme en observant bien. C’est une des premières histoires de détective.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Double_Assassinat_dans_la_rue_Morgue"
+   ],
+   "texte": "Une mère et sa fille sont tuées à Paris, dans une pièce fermée de l’intérieur. La police n’y comprend rien, mais Auguste Dupin résout l’énigme en observant bien. C’est une des premières histoires de détective."
+  },
+  "gengiskhan": {
+   "titre": "Gengis Khan",
+   "genre": "Personnes",
+   "info": "Chef mongol · mort en 1227",
+   "mini": "Il a réuni les tribus de Mongolie, puis conquis une énorme partie de l’Asie avec une armée de cavaliers. Ses descendants ont encore agrandi son empire.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Gengis_Khan"
+   ],
+   "texte": "Il a réuni les tribus de Mongolie, puis conquis une énorme partie de l’Asie avec une armée de cavaliers. Ses descendants ont encore agrandi son empire."
+  },
+  "filsprodigue": {
+   "titre": "Le Fils prodigue",
+   "genre": "Textes sacrés",
+   "info": "Évangile de Luc",
+   "mini": "Une histoire racontée par Jésus. Un fils part avec sa part d’héritage, dépense tout et revient chez lui honteux. Son père lui pardonne et fait une grande fête.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Fils_prodigue"
+   ],
+   "texte": "Une histoire racontée par Jésus. Un fils part avec sa part d’héritage, dépense tout et revient chez lui honteux. Son père lui pardonne et fait une grande fête."
+  },
+  "lamia": {
+   "titre": "Lamia",
+   "genre": "Croyances",
+   "info": "Mythologie grecque",
+   "mini": "Une princesse de Libye aimée par Zeus. Héra, l’épouse jalouse de Zeus, tue ses enfants. Folle de douleur, Lamia devient un monstre qui s’en prend aux enfants des autres.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Lamia_(mythologie)"
+   ],
+   "texte": "Une princesse de Libye aimée par Zeus. Héra, l’épouse jalouse de Zeus, tue ses enfants. Folle de douleur, Lamia devient un monstre qui s’en prend aux enfants des autres."
+  },
+  "purgatoire": {
+   "titre": "Le purgatoire",
+   "genre": "Croyances",
+   "info": "Religion catholique",
+   "mini": "L’endroit ou l’état où les âmes se purifient après la mort, avant d’entrer au paradis.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Purgatoire"
+   ],
+   "texte": "L’endroit ou l’état où les âmes se purifient après la mort, avant d’entrer au paradis."
   }
  },
  "elements": {
@@ -8242,9 +8331,322 @@ const DATA={
    "groupe": "Musique",
    "role": "Des mots empruntés",
    "reference": "lifesshadow"
+  },
+  "klides": {
+   "nom": "Les ides de mars",
+   "type": "jour de la mort de Jules César",
+   "groupe": "Événement",
+   "role": "Le titre",
+   "reference": "idesdemars"
+  },
+  "klcesa": {
+   "nom": "Jules César",
+   "type": "pièce de Shakespeare",
+   "groupe": "Texte",
+   "role": "La phrase célèbre",
+   "reference": "cesar"
+  },
+  "klthun": {
+   "nom": "« Thunderburst »",
+   "type": "instrumental de Samson",
+   "groupe": "Musique",
+   "role": "Presque le même morceau, chez un autre groupe",
+   "reference": "thunderburst"
+  },
+  "klmorg": {
+   "nom": "Double assassinat dans la rue Morgue",
+   "type": "nouvelle d’Edgar Allan Poe",
+   "groupe": "Livre",
+   "role": "Le titre et les deux victimes",
+   "reference": "ruemorgue"
+  },
+  "klgeng": {
+   "nom": "Gengis Khan",
+   "type": "chef mongol",
+   "groupe": "Personne",
+   "role": "Son armée part au combat",
+   "reference": "gengiskhan"
+  },
+  "klfils": {
+   "nom": "Le Fils prodigue",
+   "type": "histoire de la Bible",
+   "groupe": "Texte",
+   "role": "Le titre",
+   "reference": "filsprodigue"
+  },
+  "kllami": {
+   "nom": "Lamia",
+   "type": "monstre de la mythologie grecque",
+   "groupe": "Mythe",
+   "role": "Celle à qui il demande de l’aide",
+   "reference": "lamia"
+  },
+  "klpurg": {
+   "nom": "Le purgatoire",
+   "type": "croyance catholique",
+   "groupe": "Croyance",
+   "role": "Le titre",
+   "reference": "purgatoire"
   }
  },
  "chansons": [
+  {
+   "id": "the-ides-of-march",
+   "no": 1,
+   "titre": "The Ides of March",
+   "duree": "1:45",
+   "paroles": "Musique : Steve Harris",
+   "bref": "Le morceau d’avant-concert",
+   "texte": "Un instrumental très court, avec des guitares et une batterie bien en avant. Le groupe le passait dans les haut-parleurs juste avant de monter sur scène, puis enchaînait avec « Wrathchild ».",
+   "video": "LM6hRQO3vpI",
+   "video_type": "piste",
+   "sources": [
+    "klit",
+    "klwp"
+   ],
+   "liens": [
+    {
+     "element": "klides",
+     "statut": "n",
+     "ok": "C’est le titre",
+     "note": "Le titre est le nom anglais de ce jour. Le groupe n’a pas expliqué ce choix dans les sources consultées.",
+     "sources": [
+      "klie",
+      "klan"
+     ]
+    },
+    {
+     "element": "klcesa",
+     "statut": "t",
+     "ok": "Mêmes mots, allusion possible",
+     "note": "Dans la pièce, un devin prévient César de se méfier des ides de mars. C’est une scène très célèbre.",
+     "sources": [
+      "klan",
+      "klie"
+     ]
+    },
+    {
+     "element": "klthun",
+     "statut": "m",
+     "ok": "Presque le même morceau",
+     "note": "Le morceau date de 1977, quand le batteur Thunderstick jouait dans Iron Maiden. Passé chez Samson, il l’a sorti en 1980 sous un autre nom, avec Steve Harris parmi les auteurs. Sur la version d’Iron Maiden, Steve Harris signe seul.",
+     "sources": [
+      "klwp",
+      "klho"
+     ]
+    }
+   ],
+   "album": "killers",
+   "no_paroles": 1
+  },
+  {
+   "id": "wrathchild",
+   "no": 2,
+   "titre": "Wrathchild",
+   "duree": "2:55",
+   "paroles": "Paroles : Steve Harris",
+   "bref": "Un fils cherche son père",
+   "texte": "Un jeune homme a grandi dans la colère et la violence, sans jamais connaître son père. Il le cherche partout et rien ne l’arrêtera : s’il ne trouve pas la paix, il deviendra fou. C’est une des toutes premières chansons écrites par Steve Harris, le bassiste et chef du groupe.",
+   "video": "Cgcm7OWQvg8",
+   "video_type": "piste",
+   "sources": [
+    "klly",
+    "klwp"
+   ],
+   "liens": [],
+   "album": "killers"
+  },
+  {
+   "id": "murders-in-the-rue-morgue",
+   "no": 3,
+   "titre": "Murders in the Rue Morgue",
+   "duree": "4:18",
+   "paroles": "Paroles : Steve Harris",
+   "bref": "Accusé d’un double meurtre",
+   "texte": "À Paris, la nuit, un homme entend un cri et trouve deux filles assassinées. Il a peut-être du sang sur les mains, les passants le croient coupable, et il ne sait pas s’expliquer en français. Il fuit vers l’Italie, la police derrière lui. À la fin, un doute : son médecin lui a dit qu’il avait déjà fait ça.",
+   "video": "sedQNTpZ7A0",
+   "video_type": "piste",
+   "sources": [
+    "klly",
+    "klwp"
+   ],
+   "liens": [
+    {
+     "element": "klmorg",
+     "statut": "s",
+     "note": "Le chanteur Paul Di’Anno dit que Steve Harris s’est inspiré de cette nouvelle. La chanson garde le titre et les deux mortes, mais invente la suite : chez Poe, le héros est le détective, pas un fuyard.",
+     "sources": [
+      "klsi",
+      "klrm",
+      "klrw"
+     ]
+    }
+   ],
+   "album": "killers"
+  },
+  {
+   "id": "another-life",
+   "no": 4,
+   "titre": "Another Life",
+   "duree": "3:23",
+   "paroles": "Paroles : Steve Harris",
+   "bref": "Des voix dans la nuit",
+   "texte": "Couché dans son lit, un homme entend des voix et leur demande ce qu’elles attendent de lui. Il voudrait partir loin. Il est si épuisé qu’il n’a plus envie de vivre. Le même couplet revient plusieurs fois, comme une idée qui tourne en rond.",
+   "video": "qvPSf2_equ4",
+   "video_type": "piste",
+   "sources": [
+    "klly",
+    "klwp"
+   ],
+   "liens": [],
+   "album": "killers"
+  },
+  {
+   "id": "genghis-khan",
+   "no": 5,
+   "titre": "Genghis Khan",
+   "duree": "3:07",
+   "paroles": "Musique : Steve Harris",
+   "bref": "Une armée part au combat",
+   "texte": "Un instrumental rapide, avec une cassure brutale au milieu. Steve Harris aurait pu y mettre du chant, mais il trouvait que ça l’aurait encombré. Il n’y a pas de solo de guitare non plus.",
+   "video": "tPUypo-aKDc",
+   "video_type": "piste",
+   "sources": [
+    "klit",
+    "klwp"
+   ],
+   "liens": [
+    {
+     "element": "klgeng",
+     "statut": "c",
+     "note": "Steve Harris dit que la musique devait faire sentir l’armée de Gengis Khan qui part à la bataille.",
+     "sources": [
+      "klit"
+     ]
+    }
+   ],
+   "album": "killers",
+   "no_paroles": 1
+  },
+  {
+   "id": "innocent-exile",
+   "no": 6,
+   "titre": "Innocent Exile",
+   "duree": "3:53",
+   "paroles": "Paroles : Steve Harris",
+   "bref": "En fuite, mais innocent",
+   "texte": "Un homme est en fuite, perdu et fatigué. Il a enfreint la loi, mais on l’accuse d’avoir tué une femme, et il jure que c’est faux. Il s’adresse à quelqu’un qui l’a laissé tomber au pire moment, et à cause de qui on l’accuse. C’est une des premières chansons du groupe.",
+   "video": "tqx6qA8SgdM",
+   "video_type": "piste",
+   "sources": [
+    "klly",
+    "klit",
+    "klwp"
+   ],
+   "liens": [],
+   "album": "killers"
+  },
+  {
+   "id": "killers",
+   "no": 7,
+   "titre": "Killers",
+   "duree": "5:01",
+   "paroles": "Paroles : Paul Di’Anno",
+   "bref": "Dans la tête d’un tueur",
+   "texte": "Une personne marche dans le métro, suivie par un tueur. Puis c’est le tueur qui parle : une voix en lui le pousse à tuer, et il y prend plaisir. Il se demande un instant ce qu’il a fait. À la fin, la scène du métro revient, racontée par lui, et il rit. Les paroles sont du chanteur, Paul Di’Anno.",
+   "video": "00paLybdCak",
+   "video_type": "piste",
+   "sources": [
+    "klly",
+    "klit",
+    "klwp"
+   ],
+   "liens": [],
+   "album": "killers"
+  },
+  {
+   "id": "prodigal-son",
+   "no": 8,
+   "titre": "Prodigal Son",
+   "duree": "6:13",
+   "paroles": "Paroles : Steve Harris",
+   "bref": "Un homme maudit demande de l’aide",
+   "texte": "Un homme supplie Lamia de l’aider. Il s’est mêlé de magie, il le regrette et il croit que le diable tient son âme. Il sent qu’il devient mauvais et il a très peur. Une chanson calme, surtout acoustique.",
+   "video": "iiLM3Ni5v-g",
+   "video_type": "piste",
+   "sources": [
+    "klly",
+    "klwp"
+   ],
+   "liens": [
+    {
+     "element": "kllami",
+     "statut": "n",
+     "note": "C’est le nom que l’homme appelle au secours. Les paroles ne disent pas qui elle est, mais c’est aussi celui d’un monstre grec, ce qui va bien avec le diable et la magie.",
+     "sources": [
+      "klly",
+      "klpr"
+     ]
+    },
+    {
+     "element": "klfils",
+     "statut": "t",
+     "ok": "Même titre, même regret",
+     "note": "Le titre est le nom anglais de cette histoire. Dans les deux cas, un homme regrette ses fautes et demande de l’aide, mais la chanson ne raconte pas celle de la Bible.",
+     "sources": [
+      "klpr",
+      "klly"
+     ]
+    }
+   ],
+   "album": "killers"
+  },
+  {
+   "id": "purgatory",
+   "no": 9,
+   "titre": "Purgatory",
+   "duree": "3:20",
+   "paroles": "Paroles : Steve Harris",
+   "bref": "Un rêve au-dessus des nuages",
+   "texte": "Quelqu’un rêve de lieux et de vies qu’il n’a jamais connus. Il a l’impression de flotter au-dessus des nuages et que son corps se détache de son âme. Il demande qu’on l’emmène très loin. C’est une vieille chanson du groupe, « Floating », avec des paroles changées.",
+   "video": "Fp9RsgJ_AP0",
+   "video_type": "piste",
+   "sources": [
+    "klly",
+    "klit",
+    "klpw"
+   ],
+   "liens": [
+    {
+     "element": "klpurg",
+     "statut": "t",
+     "ok": "Dans le titre seulement",
+     "note": "Le mot n’est jamais dans les paroles. Elles décrivent quand même un corps et une âme qui se séparent.",
+     "sources": [
+      "klly"
+     ]
+    }
+   ],
+   "album": "killers"
+  },
+  {
+   "id": "drifter",
+   "no": 10,
+   "titre": "Drifter",
+   "duree": "4:48",
+   "paroles": "Paroles : Steve Harris",
+   "bref": "Toujours ailleurs",
+   "texte": "Un homme qui ne tient pas en place demande à la personne qu’il aime de l’emmener ailleurs. Il promet de la rassurer, mais il veut garder sa vie errante et chanter. À la fin, il invite à chanter avec lui. Le titre veut dire « vagabond ». En concert, le groupe l’étirait pour faire chanter le public.",
+   "video": "_Kcih7nesqI",
+   "video_type": "piste",
+   "sources": [
+    "klly",
+    "klit",
+    "klwp"
+   ],
+   "liens": [],
+   "album": "killers"
+  },
   {
    "id": "invaders",
    "no": 1,
@@ -26936,6 +27338,72 @@ const DATA={
    "court": "Wikipédia (en)",
    "titre": "Hallowed Be Thy Name, Wikipédia (en anglais)",
    "url": "https://en.wikipedia.org/wiki/Hallowed_Be_Thy_Name_(song)",
+   "album": ""
+  },
+  "klwp": {
+   "court": "Wikipédia (en)",
+   "titre": "Killers, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Killers_(Iron_Maiden_album)",
+   "album": ""
+  },
+  "klly": {
+   "court": "paroles",
+   "titre": "Paroles de l’album (Iron Maiden Bulgaria, en anglais)",
+   "url": "https://www.ironmaiden-bg.com/web/index.php/en/the-killers-album-lyrics-en",
+   "album": ""
+  },
+  "klit": {
+   "court": "Steve Harris",
+   "titre": "Interview de Steve Harris, juillet 1983 (Iron Maiden Bulgaria, en anglais)",
+   "url": "https://www.ironmaiden-bg.com/web/index.php/en/piece-of-mind-interviews-and-articles/1227-steve-harris-1983-interview-en-july",
+   "album": ""
+  },
+  "klan": {
+   "court": "Iron Maiden Bulgaria",
+   "titre": "« The Ides of March », analyse d’un site de fans (en anglais)",
+   "url": "https://www.ironmaiden-bg.com/web/index.php/en/the-songs-in-the-killers-album-en/894-the-ides-of-march-song-info-en",
+   "album": ""
+  },
+  "klpr": {
+   "court": "Iron Maiden Bulgaria",
+   "titre": "« Prodigal Son », analyse d’un site de fans (en anglais)",
+   "url": "https://www.ironmaiden-bg.com/web/index.php/en/the-songs-in-the-killers-album-en/886-prodigial-son-song-info-en",
+   "album": ""
+  },
+  "klsi": {
+   "court": "Paul Di’Anno",
+   "titre": "Interview de Paul Di’Anno (Songfacts, en anglais)",
+   "url": "https://www.songfacts.com/blog/interviews/paul-dianno-ex-iron-maiden",
+   "album": ""
+  },
+  "klie": {
+   "court": "Wikipédia (en)",
+   "titre": "Ides of March, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Ides_of_March",
+   "album": ""
+  },
+  "klrw": {
+   "court": "Wikipédia (en)",
+   "titre": "The Murders in the Rue Morgue, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/The_Murders_in_the_Rue_Morgue",
+   "album": ""
+  },
+  "klho": {
+   "court": "Wikipédia (en)",
+   "titre": "Head On, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Head_On_(Samson_album)",
+   "album": ""
+  },
+  "klpw": {
+   "court": "Wikipédia (en)",
+   "titre": "Purgatory, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Purgatory_(song)",
+   "album": ""
+  },
+  "klrm": {
+   "court": "Wikipédia",
+   "titre": "Double Assassinat dans la rue Morgue, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Double_Assassinat_dans_la_rue_Morgue",
    "album": ""
   }
  },
