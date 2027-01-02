@@ -149,6 +149,18 @@ const DATA={
   }
  },
  "albums": {
+  "ironmaiden1980": {
+   "titre": "Iron Maiden",
+   "artiste": "maiden",
+   "annee": 1980,
+   "info": "Premier album studio",
+   "couleur": "#b8953f",
+   "texte": "",
+   "sources": [
+    "iawp",
+    "iait"
+   ]
+  },
   "killers": {
    "titre": "Killers",
    "artiste": "maiden",
@@ -5153,6 +5165,61 @@ const DATA={
     "https://fr.wikipedia.org/wiki/Purgatoire"
    ],
    "texte": "L’endroit ou l’état où les âmes se purifient après la mort, avant d’entrer au paradis."
+  },
+  "fantomeopera": {
+   "titre": "Le Fantôme de l’Opéra",
+   "genre": "Romans et nouvelles",
+   "info": "Gaston Leroux · 1910",
+   "mini": "Un homme au visage monstrueux vit caché sous l’Opéra de Paris et se fait passer pour un fantôme. Amoureux d’une jeune chanteuse, Christine, il sème la terreur. Le roman a donné plusieurs films d’horreur.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Le_Fant%C3%B4me_de_l%27Op%C3%A9ra"
+   ],
+   "texte": "Un homme au visage monstrueux vit caché sous l’Opéra de Paris et se fait passer pour un fantôme. Amoureux d’une jeune chanteuse, Christine, il sème la terreur. Le roman a donné plusieurs films d’horreur."
+  },
+  "transylvanie": {
+   "titre": "La Transylvanie",
+   "genre": "Lieux",
+   "info": "Région de Roumanie",
+   "mini": "Une région de montagnes et de forêts, au centre de la Roumanie. Elle est connue dans le monde entier comme le pays des vampires, à cause du roman Dracula.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Transylvanie_(r%C3%A9gion)"
+   ],
+   "texte": "Une région de montagnes et de forêts, au centre de la Roumanie. Elle est connue dans le monde entier comme le pays des vampires, à cause du roman Dracula."
+  },
+  "draculalivre": {
+   "titre": "Dracula",
+   "genre": "Romans et nouvelles",
+   "info": "Bram Stoker · 1897",
+   "mini": "Un jeune Anglais se rend dans un château de Transylvanie et découvre que le comte Dracula est un vampire. Le comte part ensuite chercher de nouvelles victimes en Angleterre.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Dracula"
+   ],
+   "texte": "Un jeune Anglais se rend dans un château de Transylvanie et découvre que le comte Dracula est un vampire. Le comte part ensuite chercher de nouvelles victimes en Angleterre."
+  },
+  "viergedefer": {
+   "titre": "La vierge de fer",
+   "genre": "Objets",
+   "info": "Instrument de torture",
+   "mini": "Une sorte de sarcophage garni de longues pointes, censées transpercer la victime quand on referme le couvercle. On la croit du Moyen Âge, mais c’est sans doute une légende inventée plus tard : rien ne prouve qu’elle ait servi.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Vierge_de_fer"
+   ],
+   "texte": "Une sorte de sarcophage garni de longues pointes, censées transpercer la victime quand on referme le couvercle. On la croit du Moyen Âge, mais c’est sans doute une légende inventée plus tard : rien ne prouve qu’elle ait servi."
+  },
+  "masquedeferfilm": {
+   "titre": "L’Homme au masque de fer",
+   "genre": "Films",
+   "info": "James Whale · 1939",
+   "mini": "Louis XIV, un roi cruel, découvre qu’il a un frère jumeau. Il le fait emprisonner, la tête enfermée dans un masque de fer. Les mousquetaires délivrent le frère et mettent le roi à sa place.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/L%27Homme_au_masque_de_fer_(film,_1939)"
+   ],
+   "texte": "Louis XIV, un roi cruel, découvre qu’il a un frère jumeau. Il le fait emprisonner, la tête enfermée dans un masque de fer. Les mousquetaires délivrent le frère et mettent le roi à sa place."
   }
  },
  "elements": {
@@ -8387,9 +8454,241 @@ const DATA={
    "groupe": "Croyance",
    "role": "Le titre",
    "reference": "purgatoire"
+  },
+  "iafant": {
+   "nom": "Le Fantôme de l’Opéra",
+   "type": "roman de Gaston Leroux",
+   "groupe": "Livre",
+   "role": "Celui à qui la chanson parle",
+   "reference": "fantomeopera"
+  },
+  "iatran": {
+   "nom": "La Transylvanie",
+   "type": "région de Roumanie",
+   "groupe": "Lieu",
+   "role": "Le titre",
+   "reference": "transylvanie"
+  },
+  "iadrac": {
+   "nom": "Dracula",
+   "type": "roman de Bram Stoker",
+   "groupe": "Livre",
+   "role": "Le vampire de Transylvanie",
+   "reference": "draculalivre"
+  },
+  "iavier": {
+   "nom": "La vierge de fer",
+   "type": "instrument de torture",
+   "groupe": "Objet",
+   "role": "Le titre et le nom du groupe",
+   "reference": "viergedefer"
+  },
+  "iamasq": {
+   "nom": "L’Homme au masque de fer",
+   "type": "film de 1939",
+   "groupe": "Film",
+   "role": "Là où Steve Harris a trouvé le nom",
+   "reference": "masquedeferfilm"
   }
  },
  "chansons": [
+  {
+   "id": "prowler",
+   "no": 1,
+   "titre": "Prowler",
+   "duree": "3:55",
+   "paroles": "Paroles : Steve Harris",
+   "bref": "Un rôdeur malsain",
+   "texte": "Un homme se promène en ville en regardant les femmes. Puis il se cache dans les buissons, le pantalon ouvert, pour se montrer à une fille. Il répète qu’il a la tête qui tourne. C’est la chanson qui a lancé le groupe : une première version, sortie en 1979, plaisait beaucoup dans un club de Londres.",
+   "video": "gJ1jeBNUR4c",
+   "video_type": "piste",
+   "sources": [
+    "ialy",
+    "iait",
+    "iawp"
+   ],
+   "liens": [],
+   "album": "ironmaiden1980"
+  },
+  {
+   "id": "remember-tomorrow",
+   "no": 2,
+   "titre": "Remember Tomorrow",
+   "duree": "5:28",
+   "paroles": "Paroles : Paul Di’Anno",
+   "bref": "Une phrase de son grand-père",
+   "texte": "Entre des passages très doux et des explosions, quelqu’un repense à ses peines et jure de se relever. Le chanteur, Paul Di’Anno, dit que le titre est une phrase de son grand-père : demain sera peut-être meilleur. Le reste des paroles, lui, ne parle pas de son grand-père.",
+   "video": "SMkQYt3u2ac",
+   "video_type": "piste",
+   "sources": [
+    "ialy",
+    "iasi",
+    "iait"
+   ],
+   "liens": [],
+   "album": "ironmaiden1980"
+  },
+  {
+   "id": "running-free",
+   "no": 3,
+   "titre": "Running Free",
+   "duree": "3:17",
+   "paroles": "Paroles : Paul Di’Anno",
+   "bref": "Seize ans et sans maison",
+   "texte": "Un garçon de seize ans part au volant d’un pick-up, sans argent et sans endroit où aller. Il passe une nuit en prison à Los Angeles. Plus tard, il boit et danse dans un bar, et d’autres garçons lui en veulent. Le chanteur Paul Di’Anno y a mis ses souvenirs d’adolescent rebelle, mais il n’a jamais fait de prison là-bas.",
+   "video": "VUHU6CpT2uc",
+   "video_type": "piste",
+   "sources": [
+    "ialy",
+    "iarw",
+    "iasi"
+   ],
+   "liens": [],
+   "album": "ironmaiden1980"
+  },
+  {
+   "id": "phantom-of-the-opera",
+   "no": 4,
+   "titre": "Phantom of the Opera",
+   "duree": "7:21",
+   "paroles": "Paroles : Steve Harris",
+   "bref": "Hanté par le Fantôme",
+   "texte": "Quelqu’un parle au Fantôme : il le cherche depuis longtemps et sait qu’il se cache derrière un masque. Mais il a aussi très peur de lui et n’arrive pas à résister à son appel. Le Fantôme le suit jusque dans ses rêves et lui abîme l’esprit.",
+   "video": "0CHW09rHyiI",
+   "video_type": "piste",
+   "sources": [
+    "ialy",
+    "iait",
+    "iawp"
+   ],
+   "liens": [
+    {
+     "element": "iafant",
+     "statut": "n",
+     "note": "Le Fantôme est nommé dans les paroles, avec son masque et le rideau de la scène. Le bassiste Steve Harris dit l’avoir écrite par amour des films d’horreur. Le magazine Kerrang! pense donc au film de 1962, d’autres au roman.",
+     "sources": [
+      "ialy",
+      "iagm",
+      "ialo",
+      "iake"
+     ]
+    }
+   ],
+   "album": "ironmaiden1980"
+  },
+  {
+   "id": "transylvania",
+   "no": 5,
+   "titre": "Transylvania",
+   "duree": "4:04",
+   "paroles": "Musique : Steve Harris",
+   "bref": "En route pour le pays des vampires",
+   "texte": "Un instrumental rapide, avec plusieurs changements de rythme et des guitares qui se répondent. Steve Harris, le bassiste et fondateur du groupe, avait prévu du chant, mais le groupe aimait tellement le morceau comme ça qu’il n’a jamais écrit de paroles.",
+   "video": "eBjpR6EczeU",
+   "video_type": "piste",
+   "sources": [
+    "iait",
+    "ialo",
+    "iawp"
+   ],
+   "liens": [
+    {
+     "element": "iatran",
+     "statut": "n",
+     "ok": "C’est le titre",
+     "note": "Transylvania est le nom anglais de cette région. Le groupe n’a pas expliqué ce choix dans les sources consultées.",
+     "sources": [
+      "iasg"
+     ]
+    },
+    {
+     "element": "iadrac",
+     "statut": "m",
+     "ok": "Allusion possible, non confirmée",
+     "note": "Le nom de la région fait tout de suite penser à ce vampire, et Steve Harris adore les films d’horreur. C’est l’idée d’un site de fans, pas du groupe.",
+     "sources": [
+      "iasg",
+      "iagm"
+     ]
+    }
+   ],
+   "album": "ironmaiden1980",
+   "no_paroles": 1
+  },
+  {
+   "id": "strange-world",
+   "no": 6,
+   "titre": "Strange World",
+   "duree": "5:47",
+   "paroles": "Paroles : Steve Harris",
+   "bref": "Un monde où personne ne vieillit",
+   "texte": "Quelqu’un s’évade dans un monde de rêve. Il y voit des choses impossibles dans le ciel, et personne n’y vieillit. Il s’y dit heureux, mais il pleure en silence et demande si on l’entend appeler.",
+   "video": "_fkD-jzgMXE",
+   "video_type": "piste",
+   "sources": [
+    "ialy",
+    "iait",
+    "iawp"
+   ],
+   "liens": [],
+   "album": "ironmaiden1980"
+  },
+  {
+   "id": "charlotte-the-harlot",
+   "no": 7,
+   "titre": "Charlotte the Harlot",
+   "duree": "4:13",
+   "paroles": "Paroles : Dave Murray",
+   "bref": "Charlotte l’a laissé seul",
+   "texte": "Un homme parle à Charlotte, une prostituée. Il la désire et il lui en veut : elle lui avait dit qu’elle l’aimait, puis elle l’a laissé. Le guitariste Dave Murray dit être parti d’une histoire vraie. Charlotte revient dans trois autres chansons du groupe, dont « 22 Acacia Avenue ».",
+   "video": "cAi-pUeZBrE",
+   "video_type": "piste",
+   "sources": [
+    "ialy",
+    "iawp",
+    "iait"
+   ],
+   "liens": [],
+   "album": "ironmaiden1980"
+  },
+  {
+   "id": "iron-maiden",
+   "no": 8,
+   "titre": "Iron Maiden",
+   "duree": "3:34",
+   "paroles": "Paroles : Steve Harris",
+   "bref": "Personne ne lui échappe",
+   "texte": "Un inconnu attire quelqu’un chez lui, avec des envies de meurtre. Le refrain prévient que personne n’échappera à la vierge de fer. La chanson porte le nom du groupe, qui la joue à tous ses concerts, souvent pour finir.",
+   "video": "MXuD3cZUpm8",
+   "video_type": "piste",
+   "sources": [
+    "ialy",
+    "iait",
+    "iawp"
+   ],
+   "liens": [
+    {
+     "element": "iavier",
+     "statut": "n",
+     "note": "Iron Maiden est le nom anglais de cet instrument. En 1981, Steve Harris racontait l’avoir vu dans un film et avoir trouvé que le nom allait bien avec sa musique.",
+     "sources": [
+      "ialy",
+      "iagm"
+     ]
+    },
+    {
+     "element": "iamasq",
+     "statut": "g",
+     "ok": "Origine du nom du groupe",
+     "note": "Steve Harris a raconté que le nom lui est venu après avoir vu L’Homme au masque de fer à la télévision. Le titre lui a fait penser à la vierge de fer. Il en existe plusieurs versions. D’après Wikipédia, c’était celle de 1939.",
+     "sources": [
+      "iagr",
+      "iamw"
+     ]
+    }
+   ],
+   "album": "ironmaiden1980"
+  },
   {
    "id": "the-ides-of-march",
    "no": 1,
@@ -27404,6 +27703,72 @@ const DATA={
    "court": "Wikipédia",
    "titre": "Double Assassinat dans la rue Morgue, Wikipédia",
    "url": "https://fr.wikipedia.org/wiki/Double_Assassinat_dans_la_rue_Morgue",
+   "album": ""
+  },
+  "iawp": {
+   "court": "Wikipédia (en)",
+   "titre": "Iron Maiden (l’album), Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Iron_Maiden_(album)",
+   "album": ""
+  },
+  "ialy": {
+   "court": "paroles",
+   "titre": "Paroles de l’album (Iron Maiden Bulgaria, en anglais)",
+   "url": "https://ironmaiden-bg.com/web/index.php/en/the-iron-maiden-lyrics",
+   "album": ""
+  },
+  "iait": {
+   "court": "Steve Harris, 1983",
+   "titre": "Interview de Steve Harris, juillet 1983 (Iron Maiden Bulgaria, en anglais)",
+   "url": "https://www.ironmaiden-bg.com/web/index.php/en/piece-of-mind-interviews-and-articles/1227-steve-harris-1983-interview-en-july",
+   "album": ""
+  },
+  "iagm": {
+   "court": "Steve Harris, 1981",
+   "titre": "Interview de Steve Harris, mai 1981 (Guitare Magazine, reprise en anglais)",
+   "url": "https://ironmaiden-bg.com/web/index.php/en/the-killers-interviews-and-articles/720-steve-harris-1981",
+   "album": ""
+  },
+  "iasg": {
+   "court": "Iron Maiden Bulgaria",
+   "titre": "Les chansons de l’album, analyse d’un site de fans (en anglais)",
+   "url": "https://ironmaiden-bg.com/web/index.php/en/the-songs-in-iron-maiden-album",
+   "album": ""
+  },
+  "iasi": {
+   "court": "Paul Di’Anno",
+   "titre": "Interview de Paul Di’Anno (Songfacts, en anglais)",
+   "url": "https://www.songfacts.com/blog/interviews/paul-dianno-ex-iron-maiden",
+   "album": ""
+  },
+  "iake": {
+   "court": "Kerrang!",
+   "titre": "Dix chansons de Steve Harris inspirées de films (Kerrang!, en anglais)",
+   "url": "https://www.kerrang.com/10-iron-maiden-songs-by-steve-harris-inspired-by-inspired-by-movies",
+   "album": ""
+  },
+  "ialo": {
+   "court": "Louder",
+   "titre": "L’album chanson par chanson (Louder, en anglais)",
+   "url": "https://www.loudersound.com/features/iron-maiden-a-track-by-track-guide-to-the-debut-album-that-reinvented-heavy-metal",
+   "album": ""
+  },
+  "iarw": {
+   "court": "Wikipédia (en)",
+   "titre": "Running Free, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Running_Free",
+   "album": ""
+  },
+  "iagr": {
+   "court": "Grunge",
+   "titre": "D’où vient le nom d’Iron Maiden (Grunge, en anglais)",
+   "url": "https://www.grunge.com/914306/how-did-iron-maiden-get-their-name",
+   "album": ""
+  },
+  "iamw": {
+   "court": "Wikipédia (en)",
+   "titre": "The Man in the Iron Mask, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/The_Man_in_the_Iron_Mask_(1939_film)",
    "album": ""
   }
  },

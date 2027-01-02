@@ -2279,10 +2279,47 @@ const IMAGES={
   "par": "Ludovico Carracci",
   "lic": "domaine public",
   "licurl": ""
+ },
+ "fantomeopera": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Lon_Chaney_as_The_Phantom.jpg/960px-Lon_Chaney_as_The_Phantom.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lon_Chaney_as_The_Phantom.jpg",
+  "leg": "Le Fantôme dans le film de 1925",
+  "par": "Universal Pictures",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "transylvanie": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Bran_Castle%2C_Transylvania_(2023).jpg/960px-Bran_Castle%2C_Transylvania_(2023).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bran_Castle,_Transylvania_(2023).jpg",
+  "leg": "Le château de Bran, surnommé le château de Dracula",
+  "par": "Paul Colin Hennig",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "draculalivre": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Dracula_1st_ed_cover_reproduction.jpg/960px-Dracula_1st_ed_cover_reproduction.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dracula_1st_ed_cover_reproduction.jpg",
+  "leg": "La couverture du livre en 1897",
+  "par": "Auteur inconnu",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "viergedefer": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Vierge_de_fer_Nuremberg.JPG/960px-Vierge_de_fer_Nuremberg.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Vierge_de_fer_Nuremberg.JPG",
+  "leg": "Une vierge de fer, gravure ancienne",
+  "par": "Graveur inconnu",
+  "lic": "domaine public",
+  "licurl": ""
  }
 };
 // Vidéo officielle de l’album et image de la référence principale
 const YT={
+ "ironmaiden1980": [
+  "0CHW09rHyiI",
+  "fantomeopera",
+  "La piste officielle de « Phantom of the Opera »."
+ ],
  "killers": [
   "io4ObwuO24w",
   "gengiskhan",
