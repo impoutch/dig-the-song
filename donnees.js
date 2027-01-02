@@ -149,6 +149,18 @@ const DATA={
   }
  },
  "albums": {
+  "somewhereintime": {
+   "titre": "Somewhere in Time",
+   "artiste": "maiden",
+   "annee": 1986,
+   "info": "Sixième album studio",
+   "couleur": "#4f7fb8",
+   "texte": "",
+   "sources": [
+    "siwp",
+    "siit"
+   ]
+  },
   "ironmaiden1980": {
    "titre": "Iron Maiden",
    "artiste": "maiden",
@@ -5220,6 +5232,171 @@ const DATA={
     "https://fr.wikipedia.org/wiki/L%27Homme_au_masque_de_fer_(film,_1939)"
    ],
    "texte": "Louis XIV, un roi cruel, découvre qu’il a un frère jumeau. Il le fait emprisonner, la tête enfermée dans un masque de fer. Les mousquetaires délivrent le frère et mettent le roi à sa place."
+  },
+  "cetaitdemain": {
+   "titre": "C’était demain",
+   "genre": "Films",
+   "info": "Nicholas Meyer · 1979",
+   "mini": "À Londres, l’écrivain H. G. Wells a construit une machine à voyager dans le temps. Jack l’Éventreur la vole et s’enfuit en 1979, à San Francisco. Wells part à sa poursuite dans un monde qu’il ne comprend pas.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/C%27%C3%A9tait_demain"
+   ],
+   "texte": "À Londres, l’écrivain H. G. Wells a construit une machine à voyager dans le temps. Jack l’Éventreur la vole et s’enfuit en 1979, à San Francisco. Wells part à sa poursuite dans un monde qu’il ne comprend pas."
+  },
+  "mortimminente": {
+   "titre": "L’expérience de mort imminente",
+   "genre": "Sciences",
+   "info": "Récits de patients",
+   "mini": "Des gens qui ont failli mourir racontent des choses semblables : ils se voient d’en haut, traversent un tunnel, aperçoivent une lumière. Les chercheurs y voient souvent un effet du cerveau en détresse, mais le débat continue.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Exp%C3%A9rience_de_mort_imminente"
+   ],
+   "texte": "Des gens qui ont failli mourir racontent des choses semblables : ils se voient d’en haut, traversent un tunnel, aperçoivent une lumière. Les chercheurs y voient souvent un effet du cerveau en détresse, mais le débat continue."
+  },
+  "coureurdefond": {
+   "titre": "La Solitude du coureur de fond",
+   "genre": "Films",
+   "info": "Tony Richardson · 1962",
+   "mini": "Colin, un jeune Anglais enfermé pour un vol, court mieux que tout le monde. Le directeur compte sur lui pour gagner une grande course. Tout près de l’arrivée, Colin s’arrête exprès et laisse gagner l’autre. Le film vient d’une nouvelle d’Alan Sillitoe.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/La_Solitude_du_coureur_de_fond_(film)"
+   ],
+   "texte": "Colin, un jeune Anglais enfermé pour un vol, court mieux que tout le monde. Le directeur compte sur lui pour gagner une grande course. Tout près de l’arrivée, Colin s’arrête exprès et laisse gagner l’autre. Le film vient d’une nouvelle d’Alan Sillitoe."
+  },
+  "toughtrack": {
+   "titre": "The Tough of the Track",
+   "genre": "Romans et nouvelles",
+   "info": "Bande dessinée britannique · dès 1949",
+   "mini": "Les aventures d’Alf Tupper, un jeune ouvrier pauvre et bagarreur qui court plus vite que les champions. Il arrive souvent en retard à la course, mais finit par gagner. Les garçons anglais l’ont suivi dans leurs magazines pendant une quarantaine d’années.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Alf_Tupper"
+   ],
+   "texte": "Les aventures d’Alf Tupper, un jeune ouvrier pauvre et bagarreur qui court plus vite que les champions. Il arrive souvent en retard à la course, mais finit par gagner. Les garçons anglais l’ont suivi dans leurs magazines pendant une quarantaine d’années."
+  },
+  "loupbrebis": {
+   "titre": "Le loup déguisé en brebis",
+   "genre": "Textes sacrés",
+   "info": "Bible · Évangile de Matthieu",
+   "mini": "Dans la Bible, Jésus dit de se méfier des faux prophètes : ils ont l’air de brebis, mais ce sont des loups. L’image désigne aujourd’hui quelqu’un qui cache de mauvaises intentions sous un air gentil.",
+   "lire": [
+    "sur Wikipédia (en anglais)",
+    "https://en.wikipedia.org/wiki/Wolf_in_sheep%27s_clothing"
+   ],
+   "texte": "Dans la Bible, Jésus dit de se méfier des faux prophètes : ils ont l’air de brebis, mais ce sont des loups. L’image désigne aujourd’hui quelqu’un qui cache de mauvaises intentions sous un air gentil."
+  },
+  "franklin": {
+   "titre": "L’expédition Franklin",
+   "genre": "Événements",
+   "info": "Arctique · 1845",
+   "mini": "Deux navires anglais partent chercher un passage par le nord du Canada. Les glaces les bloquent et aucun des 129 hommes ne revient. En 1984, des chercheurs ouvrent la tombe du marin John Torrington : le froid a conservé son corps.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Exp%C3%A9dition_Franklin"
+   ],
+   "texte": "Deux navires anglais partent chercher un passage par le nord du Canada. Les glaces les bloquent et aucun des 129 hommes ne revient. En 1984, des chercheurs ouvrent la tombe du marin John Torrington : le froid a conservé son corps."
+  },
+  "terreetrangere": {
+   "titre": "En terre étrangère",
+   "genre": "Romans et nouvelles",
+   "info": "Robert A. Heinlein · 1961",
+   "mini": "Un garçon né pendant une mission vers Mars est élevé par les Martiens. Ramené adulte sur la Terre, il découvre les humains et fonde sa propre religion. Le titre anglais, Stranger in a Strange Land, vient de la Bible.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/En_terre_%C3%A9trang%C3%A8re_(roman)"
+   ],
+   "texte": "Un garçon né pendant une mission vers Mars est élevé par les Martiens. Ramené adulte sur la Terre, il découvre les humains et fonde sa propre religion. Le titre anglais, Stranger in a Strange Land, vient de la Bible."
+  },
+  "dejavu": {
+   "titre": "Le déjà-vu",
+   "genre": "Sciences",
+   "info": "Phénomène de la mémoire",
+   "mini": "L’impression d’avoir déjà vécu ce qui est en train d’arriver. Beaucoup de gens la ressentent un jour. On ne sait pas vraiment pourquoi. Une idée : le cerveau se trompe et prend une chose nouvelle pour un souvenir.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/D%C3%A9j%C3%A0-vu"
+   ],
+   "texte": "L’impression d’avoir déjà vécu ce qui est en train d’arriver. Beaucoup de gens la ressentent un jour. On ne sait pas vraiment pourquoi. Une idée : le cerveau se trompe et prend une chose nouvelle pour un souvenir."
+  },
+  "alexandre": {
+   "titre": "Alexandre le Grand",
+   "genre": "Personnes",
+   "info": "Roi de Macédoine · 356-323 avant J.-C.",
+   "mini": "Roi à vingt ans, il part du nord de la Grèce et conquiert en dix ans environ l’immense Empire perse, de l’Égypte jusqu’aux portes de l’Inde. Il meurt à Babylone à 32 ans, sans doute de maladie.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Alexandre_le_Grand"
+   ],
+   "texte": "Roi à vingt ans, il part du nord de la Grèce et conquiert en dix ans environ l’immense Empire perse, de l’Égypte jusqu’aux portes de l’Inde. Il meurt à Babylone à 32 ans, sans doute de maladie."
+  },
+  "philippe2": {
+   "titre": "Philippe II de Macédoine",
+   "genre": "Personnes",
+   "info": "Père d’Alexandre le Grand",
+   "mini": "Le roi qui a fait de la Macédoine, au nord de la Grèce, une grande puissance. Il meurt assassiné, et son fils Alexandre prend sa place.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Philippe_II_(roi_de_Mac%C3%A9doine)"
+   ],
+   "texte": "Le roi qui a fait de la Macédoine, au nord de la Grèce, une grande puissance. Il meurt assassiné, et son fils Alexandre prend sa place."
+  },
+  "darius3": {
+   "titre": "Darius III",
+   "genre": "Personnes",
+   "info": "Dernier grand roi de Perse",
+   "mini": "Il règne sur l’Empire perse quand Alexandre l’attaque. Battu deux fois, il s’enfuit les deux fois. Il finit assassiné par ses propres hommes.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Darius_III"
+   ],
+   "texte": "Il règne sur l’Empire perse quand Alexandre l’attaque. Battu deux fois, il s’enfuit les deux fois. Il finit assassiné par ses propres hommes."
+  },
+  "gaugameles": {
+   "titre": "La bataille de Gaugamèles",
+   "genre": "Événements",
+   "info": "Irak actuel · 331 avant J.-C.",
+   "mini": "La grande victoire d’Alexandre sur Darius III, contre une armée bien plus nombreuse que la sienne. Elle met fin à la puissance des Perses. On l’appelle aussi bataille d’Arbèles, du nom d’une ville située à une centaine de kilomètres, où Darius s’est enfui.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Bataille_de_Gaugam%C3%A8les"
+   ],
+   "texte": "La grande victoire d’Alexandre sur Darius III, contre une armée bien plus nombreuse que la sienne. Elle met fin à la puissance des Perses. On l’appelle aussi bataille d’Arbèles, du nom d’une ville située à une centaine de kilomètres, où Darius s’est enfui."
+  },
+  "alexandrie": {
+   "titre": "Alexandrie",
+   "genre": "Lieux",
+   "info": "Égypte",
+   "mini": "Un grand port d’Égypte, fondé par Alexandre, qui lui a donné son nom. Après lui, la ville devient célèbre pour son phare, une des Sept Merveilles du monde, et pour son immense bibliothèque.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Alexandrie"
+   ],
+   "texte": "Un grand port d’Égypte, fondé par Alexandre, qui lui a donné son nom. Après lui, la ville devient célèbre pour son phare, une des Sept Merveilles du monde, et pour son immense bibliothèque."
+  },
+  "persepolis": {
+   "titre": "Persépolis",
+   "genre": "Lieux",
+   "info": "Iran",
+   "mini": "La cité royale des Perses, avec ses palais et ses portes gardées par d’immenses taureaux de pierre. Alexandre la prend, puis y met le feu. Ses ruines se visitent encore.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/Pers%C3%A9polis"
+   ],
+   "texte": "La cité royale des Perses, avec ses palais et ses portes gardées par d’immenses taureaux de pierre. Alexandre la prend, puis y met le feu. Ses ruines se visitent encore."
+  },
+  "noeudgordien": {
+   "titre": "Le nœud gordien",
+   "genre": "Croyances",
+   "info": "Légende antique",
+   "mini": "Un nœud impossible à défaire fermait l’attelage du char de Gordios, le père du roi Midas. On disait que celui qui le déferait serait maître de l’Asie. Alexandre l’aurait tranché d’un coup d’épée. Depuis, « trancher le nœud gordien » veut dire régler un problème d’un coup.",
+   "lire": [
+    "sur Wikipédia",
+    "https://fr.wikipedia.org/wiki/N%C5%93ud_gordien"
+   ],
+   "texte": "Un nœud impossible à défaire fermait l’attelage du char de Gordios, le père du roi Midas. On disait que celui qui le déferait serait maître de l’Asie. Alexandre l’aurait tranché d’un coup d’épée. Depuis, « trancher le nœud gordien » veut dire régler un problème d’un coup."
   }
  },
  "elements": {
@@ -8489,9 +8666,462 @@ const DATA={
    "groupe": "Film",
    "role": "Là où Steve Harris a trouvé le nom",
    "reference": "masquedeferfilm"
+  },
+  "siceta": {
+   "nom": "C’était demain",
+   "type": "film de Nicholas Meyer",
+   "groupe": "Film",
+   "role": "Le point de départ de la chanson",
+   "reference": "cetaitdemain"
+  },
+  "simort": {
+   "nom": "L’expérience de mort imminente",
+   "type": "récits de patients",
+   "groupe": "Science",
+   "role": "Ce que vit l’homme de la chanson",
+   "reference": "mortimminente"
+  },
+  "siange": {
+   "nom": "L’Ange de la mort",
+   "type": "ange qui vient chercher les mourants",
+   "groupe": "Croyance",
+   "role": "Celui que l’homme craint de voir venir",
+   "reference": "angedelamort"
+  },
+  "siterr": {
+   "nom": "La Terre promise",
+   "type": "pays promis dans la Bible",
+   "groupe": "Texte",
+   "role": "Là où le guide veut l’emmener",
+   "reference": "terrepromise"
+  },
+  "sicour": {
+   "nom": "La Solitude du coureur de fond",
+   "type": "film de Tony Richardson",
+   "groupe": "Film",
+   "role": "Le titre et l’histoire",
+   "reference": "coureurdefond"
+  },
+  "sitoug": {
+   "nom": "The Tough of the Track",
+   "type": "bande dessinée britannique",
+   "groupe": "Livre",
+   "role": "Les premiers mots de la chanson",
+   "reference": "toughtrack"
+  },
+  "siloup": {
+   "nom": "Le loup déguisé en brebis",
+   "type": "image de la Bible",
+   "groupe": "Texte",
+   "role": "Celui qui cache ses péchés",
+   "reference": "loupbrebis"
+  },
+  "sifran": {
+   "nom": "L’expédition Franklin",
+   "type": "expédition perdue dans l’Arctique",
+   "groupe": "Événement",
+   "role": "L’histoire vraie, probablement",
+   "reference": "franklin"
+  },
+  "sihein": {
+   "nom": "En terre étrangère",
+   "type": "roman de Robert A. Heinlein",
+   "groupe": "Livre",
+   "role": "Le titre",
+   "reference": "terreetrangere"
+  },
+  "sitemp": {
+   "nom": "La Tempête",
+   "type": "pièce de Shakespeare",
+   "groupe": "Livre",
+   "role": "L’expression « brave new world »",
+   "reference": "tempete"
+  },
+  "sideja": {
+   "nom": "Le déjà-vu",
+   "type": "phénomène de la mémoire",
+   "groupe": "Science",
+   "role": "Le titre et le sujet",
+   "reference": "dejavu"
+  },
+  "sialex": {
+   "nom": "Alexandre le Grand",
+   "type": "roi de Macédoine",
+   "groupe": "Personne",
+   "role": "Le héros de la chanson",
+   "reference": "alexandre"
+  },
+  "siphil": {
+   "nom": "Philippe II de Macédoine",
+   "type": "père d’Alexandre",
+   "groupe": "Personne",
+   "role": "La voix de l’introduction",
+   "reference": "philippe2"
+  },
+  "sidari": {
+   "nom": "Darius III",
+   "type": "roi de Perse",
+   "groupe": "Personne",
+   "role": "L’ennemi d’Alexandre",
+   "reference": "darius3"
+  },
+  "sigaug": {
+   "nom": "La bataille de Gaugamèles",
+   "type": "victoire d’Alexandre",
+   "groupe": "Événement",
+   "role": "La bataille d’Arbèles",
+   "reference": "gaugameles"
+  },
+  "sialxi": {
+   "nom": "Alexandrie",
+   "type": "ville d’Égypte",
+   "groupe": "Lieu",
+   "role": "La ville qu’il fonde",
+   "reference": "alexandrie"
+  },
+  "sipers": {
+   "nom": "Persépolis",
+   "type": "cité royale de Perse",
+   "groupe": "Lieu",
+   "role": "Une de ses conquêtes",
+   "reference": "persepolis"
+  },
+  "sinoeu": {
+   "nom": "Le nœud gordien",
+   "type": "légende antique",
+   "groupe": "Mythe",
+   "role": "Le nœud qu’il tranche",
+   "reference": "noeudgordien"
+  },
+  "sibaby": {
+   "nom": "Babylone",
+   "type": "ville de l’Antiquité",
+   "groupe": "Lieu",
+   "role": "La ville où il meurt",
+   "reference": "babylone"
   }
  },
  "chansons": [
+  {
+   "id": "caught-somewhere-in-time",
+   "no": 1,
+   "titre": "Caught Somewhere in Time",
+   "duree": "7:27",
+   "paroles": "Paroles : Steve Harris",
+   "bref": "Un voyage dans le temps, au prix de son âme",
+   "texte": "Une voix tente quelqu’un : qu’il se laisse aller et qu’il la suive, même si son âme est en jeu. L’autre semble hésiter, et on ne sait pas ce qu’il choisit. Steve Harris, le bassiste et fondateur du groupe, parle d’un voyage dans le temps qui tourne au cauchemar, à cause d’une machine mal utilisée ou déréglée.",
+   "video": "sRqGfIbdJyI",
+   "video_type": "piste",
+   "sources": [
+    "sily",
+    "siit"
+   ],
+   "liens": [
+    {
+     "element": "siceta",
+     "statut": "g",
+     "note": "Steve Harris a confirmé s’être inspiré de ce film, dans une interview sur disque vendue avec l’édition japonaise de l’album. Les paroles, elles, ne nomment ni Wells ni Jack l’Éventreur.",
+     "sources": [
+      "siya"
+     ]
+    },
+    {
+     "element": "siloup",
+     "statut": "t",
+     "ok": "Expression née dans la Bible",
+     "note": "La voix compare celui qu’elle tente à un loup déguisé en brebis, qui cache ses péchés. L’expression est devenue courante : rien ne dit que Steve Harris pensait à la Bible.",
+     "sources": [
+      "sily",
+      "silo"
+     ]
+    }
+   ],
+   "album": "somewhereintime"
+  },
+  {
+   "id": "wasted-years",
+   "no": 2,
+   "titre": "Wasted Years",
+   "duree": "5:09",
+   "paroles": "Paroles : Adrian Smith",
+   "bref": "Loin de chez soi",
+   "texte": "Un voyageur a vu beaucoup de pays. Il pense à sa maison et ne se reconnaît plus lui-même. Le refrain change de ton : le passé ne reviendra pas, et la meilleure époque est peut-être celle d’aujourd’hui. Le guitariste Adrian Smith l’a écrite après une tournée de près d’un an qui avait épuisé le groupe.",
+   "video": "Ij99dud8-0A",
+   "video_type": "clip",
+   "sources": [
+    "sily",
+    "siwy",
+    "sias",
+    "siit"
+   ],
+   "liens": [],
+   "album": "somewhereintime"
+  },
+  {
+   "id": "sea-of-madness",
+   "no": 3,
+   "titre": "Sea of Madness",
+   "duree": "5:44",
+   "paroles": "Paroles : Adrian Smith",
+   "bref": "Un monde devenu fou",
+   "texte": "Dans une rue où brûlent des feux, quelqu’un pleure, à bout. Le narrateur n’arrive pas à accepter ce qu’il voit et s’en va. Le refrain parle d’une mer de folie et de tristesse. Un passage dit pourtant de garder espoir, même quand on tombe. Steve Harris la range d’ailleurs parmi les chansons optimistes de l’album.",
+   "video": "4AI7YTHuNr0",
+   "video_type": "piste",
+   "sources": [
+    "sily",
+    "siit"
+   ],
+   "liens": [],
+   "album": "somewhereintime"
+  },
+  {
+   "id": "heaven-can-wait",
+   "no": 4,
+   "titre": "Heaven Can Wait",
+   "duree": "7:23",
+   "paroles": "Paroles : Steve Harris",
+   "bref": "Pas encore prêt à mourir",
+   "texte": "Un homme voit d’en haut son propre corps endormi. Il aperçoit un tunnel, une lumière et des gens, et une voix lui propose l’immortalité. Mais il ne se sent pas prêt : le ciel peut attendre. À la fin, il redescend vers la Terre sans savoir s’il est mort, s’il renaît ou s’il rêve.",
+   "video": "WKiwU6l6cUY",
+   "video_type": "piste",
+   "sources": [
+    "sily",
+    "simr",
+    "siit"
+   ],
+   "liens": [
+    {
+     "element": "simort",
+     "statut": "g",
+     "note": "Steve Harris dit s’être inspiré de récits de gens qui, pendant une opération, ont cru quitter leur corps et se voir sur le lit.",
+     "sources": [
+      "simr",
+      "sily"
+     ]
+    },
+    {
+     "element": "siange",
+     "statut": "n",
+     "note": "L’homme se demande si l’Ange de la mort est venu le chercher.",
+     "sources": [
+      "sily"
+     ]
+    },
+    {
+     "element": "siterr",
+     "statut": "n",
+     "note": "Une voix propose de le mener à la Terre promise. Dans la chanson, c’est une image du paradis.",
+     "sources": [
+      "sily"
+     ]
+    }
+   ],
+   "album": "somewhereintime"
+  },
+  {
+   "id": "the-loneliness-of-the-long-distance-runner",
+   "no": 5,
+   "titre": "The Loneliness of the Long Distance Runner",
+   "duree": "6:33",
+   "paroles": "Paroles : Steve Harris",
+   "bref": "Courir, mais pour qui ?",
+   "texte": "Un coureur avance, épuisé, seul avec ses pensées. Il se force à continuer et ne pense qu’à la victoire. Puis, près de l’arrivée, il se demande si la gloire en vaut la peine et il a envie de perdre exprès. La chanson ne dit pas ce qu’il décide : elle se termine pendant qu’il court encore.",
+   "video": "57XXUlUmNkg",
+   "video_type": "piste",
+   "sources": [
+    "sily",
+    "siit"
+   ],
+   "liens": [
+    {
+     "element": "sicour",
+     "statut": "g",
+     "note": "Steve Harris dit s’être inspiré d’un vieux film britannique du même titre. Il en retient une idée : il faut continuer d’avancer, même seul, sans se soucier de ce que disent les autres.",
+     "sources": [
+      "siit",
+      "siya"
+     ]
+    },
+    {
+     "element": "sitoug",
+     "statut": "t",
+     "ok": "Même expression, lien non confirmé",
+     "note": "La chanson s’ouvre sur ces mots, qui sont aussi le titre d’une bande dessinée anglaise sur un coureur. Le groupe n’en a pas parlé dans les sources consultées.",
+     "sources": [
+      "sily",
+      "siat"
+     ]
+    }
+   ],
+   "album": "somewhereintime"
+  },
+  {
+   "id": "stranger-in-a-strange-land",
+   "no": 6,
+   "titre": "Stranger in a Strange Land",
+   "duree": "5:46",
+   "paroles": "Paroles : Adrian Smith",
+   "bref": "Cent ans sous la glace",
+   "texte": "Un homme est parti de chez lui il y a longtemps et s’est perdu dans un pays de glace et de neige. Ses compagnons sont morts, il n’a plus d’espoir, et il parle de son esprit qui erre. Puis le récit change de voix : plus de cent ans après, d’autres hommes trouvent un corps conservé par le froid.",
+   "video": "UJsl-bB7lmk",
+   "video_type": "clip",
+   "sources": [
+    "sily",
+    "sisl",
+    "siit"
+   ],
+   "liens": [
+    {
+     "element": "sifran",
+     "statut": "m",
+     "ok": "Histoire vraie, expédition probable",
+     "note": "Steve Harris parle d’un marin retrouvé intact dans la glace de l’Arctique, une histoire lue dans la presse. Il ne nomme pas l’expédition, et certains de ses détails ne collent pas. Wikipédia pense à John Torrington, de l’expédition Franklin : Adrian Smith aurait parlé avec un explorateur lié à la découverte de son corps.",
+     "sources": [
+      "sisl",
+      "siit"
+     ]
+    },
+    {
+     "element": "sihein",
+     "statut": "s",
+     "ok": "Seulement le titre",
+     "note": "D’après Steve Harris, le titre vient de ce roman de science-fiction. L’histoire racontée, elle, n’a rien à voir avec le livre.",
+     "sources": [
+      "siit",
+      "sisl"
+     ]
+    },
+    {
+     "element": "sitemp",
+     "statut": "t",
+     "ok": "Expression née chez Shakespeare",
+     "note": "L’homme dit qu’il n’y a pas de « brave new world » pour lui, pas de monde merveilleux. L’expression vient de La Tempête. Rien ne dit qu’Adrian Smith pensait à la pièce : elle est devenue courante en anglais.",
+     "sources": [
+      "sily",
+      "sibn"
+     ]
+    }
+   ],
+   "album": "somewhereintime"
+  },
+  {
+   "id": "deja-vu",
+   "no": 7,
+   "titre": "Deja-Vu",
+   "duree": "4:53",
+   "paroles": "Paroles : Dave Murray et Steve Harris",
+   "bref": "J’ai déjà vécu ça",
+   "texte": "Quelqu’un demande à l’autre s’il connaît cette sensation : des visages familiers, une conversation qu’on croit avoir déjà eue, l’impression d’avoir déjà été là. Dans le refrain, il dit qu’il la ressent lui-même.",
+   "video": "pAheho6pu08",
+   "video_type": "piste",
+   "sources": [
+    "sily",
+    "siit",
+    "sisg"
+   ],
+   "liens": [
+    {
+     "element": "sideja",
+     "statut": "n",
+     "note": "C’est le titre, et toute la chanson décrit cette sensation. L’anglais utilise l’expression française telle quelle.",
+     "sources": [
+      "sily",
+      "sisg"
+     ]
+    }
+   ],
+   "album": "somewhereintime"
+  },
+  {
+   "id": "alexander-the-great",
+   "no": 8,
+   "titre": "Alexander the Great (356-323 B.C.)",
+   "duree": "8:37",
+   "paroles": "Paroles : Steve Harris",
+   "bref": "Toute une vie de conquêtes",
+   "texte": "Un narrateur raconte la vie d’Alexandre : sa naissance en Macédoine, ses victoires sur les Perses, la ville qu’il fonde en Égypte. Puis son armée, épuisée, refuse de le suivre en Inde, et il meurt de fièvre à Babylone. En réalité, ses soldats sont entrés en Inde avec lui, avant de refuser d’aller plus loin.",
+   "video": "TvWE30PJ1oE",
+   "video_type": "piste",
+   "sources": [
+    "sily",
+    "siit",
+    "simr",
+    "sial"
+   ],
+   "liens": [
+    {
+     "element": "sialex",
+     "statut": "g",
+     "note": "Steve Harris s’est passionné pour sa vie et a écrit la chanson en deux semaines. Il dit qu’elle repose sur des faits réels et que c’est sa composition la plus ambitieuse. Elle le dit roi à 19 ans ; c’était plutôt 20.",
+     "sources": [
+      "siit",
+      "sily",
+      "sial"
+     ]
+    },
+    {
+     "element": "siphil",
+     "statut": "n",
+     "note": "La chanson s’ouvre sur une phrase de Philippe : son fils doit se chercher un autre royaume, le sien est trop petit pour lui. L’écrivain antique Plutarque raconte qu’il l’a dite en voyant Alexandre, tout jeune, dompter le cheval Bucéphale.",
+     "sources": [
+      "sily",
+      "sibu"
+     ]
+    },
+    {
+     "element": "sidari",
+     "statut": "n",
+     "note": "La chanson le montre battu une première fois, en fuite, puis écrasé par Alexandre.",
+     "sources": [
+      "sily"
+     ]
+    },
+    {
+     "element": "sigaug",
+     "statut": "n",
+     "note": "La chanson l’appelle Arbela, le nom anglais d’Arbèles. C’est là qu’Alexandre bat Darius pour de bon.",
+     "sources": [
+      "sily",
+      "siga"
+     ]
+    },
+    {
+     "element": "sialxi",
+     "statut": "n",
+     "note": "Alexandre prend l’Égypte et y fonde cette ville.",
+     "sources": [
+      "sily"
+     ]
+    },
+    {
+     "element": "sipers",
+     "statut": "n",
+     "note": "Après Babylone et Suse, Alexandre prend Persépolis, la cité royale.",
+     "sources": [
+      "sily"
+     ]
+    },
+    {
+     "element": "sinoeu",
+     "statut": "n",
+     "note": "La chanson raconte qu’il tranche ce nœud, attaché au char d’un roi de Phrygie, une région de la Turquie actuelle. Elle place la scène après Persépolis, mais c’était environ trois ans plus tôt.",
+     "sources": [
+      "sily",
+      "sial"
+     ]
+    },
+    {
+     "element": "sibaby",
+     "statut": "n",
+     "note": "Il y entre en vainqueur, et c’est aussi là qu’il meurt de fièvre, dans le dernier vers.",
+     "sources": [
+      "sily",
+      "sial"
+     ]
+    }
+   ],
+   "album": "somewhereintime"
+  },
   {
    "id": "prowler",
    "no": 1,
@@ -27769,6 +28399,96 @@ const DATA={
    "court": "Wikipédia (en)",
    "titre": "The Man in the Iron Mask, Wikipédia (en anglais)",
    "url": "https://en.wikipedia.org/wiki/The_Man_in_the_Iron_Mask_(1939_film)",
+   "album": ""
+  },
+  "siwp": {
+   "court": "Wikipédia (en)",
+   "titre": "Somewhere in Time (l’album), Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Somewhere_in_Time_(Iron_Maiden_album)",
+   "album": ""
+  },
+  "sily": {
+   "court": "paroles",
+   "titre": "Paroles de l’album (Iron Maiden Bulgaria, en anglais)",
+   "url": "https://ironmaiden-bg.com/web/index.php/en/somewhere-in-time-lyrics",
+   "album": ""
+  },
+  "siit": {
+   "court": "Steve Harris, 1986",
+   "titre": "Interview de Steve Harris, novembre 1986 (Iron Maiden Bulgaria, en anglais)",
+   "url": "https://ironmaiden-bg.com/web/index.php/en/somewhere-in-time-others/735-interview-with-steve-harris-november-1986-en",
+   "album": ""
+  },
+  "simr": {
+   "court": "MusicRadar",
+   "titre": "Steve Harris et Bruce Dickinson parlent de l’album (MusicRadar, en anglais)",
+   "url": "https://www.musicradar.com/artists/its-a-story-about-a-bloke-whos-not-sure-whether-hes-died-and-been-reborn-or-whether-hes-just-been-dreaming-kind-of-like-a-bad-hangover-the-iron-maiden-anthem-inspired-by-near-death-experiences",
+   "album": ""
+  },
+  "siya": {
+   "court": "Louder",
+   "titre": "Les films qui ont inspiré Iron Maiden (Louder, repris par Yahoo, en anglais)",
+   "url": "https://www.yahoo.com/entertainment/reviewed-every-film-iron-maiden-160456508.html",
+   "album": ""
+  },
+  "sias": {
+   "court": "American Songwriter",
+   "titre": "L’histoire de « Wasted Years » (American Songwriter, en anglais)",
+   "url": "https://americansongwriter.com/the-personal-inspiration-behind-iron-maidens-wasted-years/",
+   "album": ""
+  },
+  "sisg": {
+   "court": "Iron Maiden Bulgaria",
+   "titre": "Les chansons de l’album, analyse d’un site de fans (en anglais)",
+   "url": "https://ironmaiden-bg.com/web/index.php/en/the-somewhere-in-time-songs",
+   "album": ""
+  },
+  "siwy": {
+   "court": "Wikipédia (en)",
+   "titre": "Wasted Years, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Wasted_Years",
+   "album": ""
+  },
+  "sisl": {
+   "court": "Wikipédia (en)",
+   "titre": "Stranger in a Strange Land (la chanson), Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Stranger_in_a_Strange_Land_(Iron_Maiden_song)",
+   "album": ""
+  },
+  "sibn": {
+   "court": "Wikipédia (en)",
+   "titre": "Brave New World (le roman), Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Brave_New_World",
+   "album": ""
+  },
+  "sibu": {
+   "court": "Wikipédia",
+   "titre": "Bucéphale, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Buc%C3%A9phale",
+   "album": ""
+  },
+  "sial": {
+   "court": "Wikipédia",
+   "titre": "Alexandre le Grand, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Alexandre_le_Grand",
+   "album": ""
+  },
+  "siat": {
+   "court": "Wikipédia (en)",
+   "titre": "Alf Tupper, Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Alf_Tupper",
+   "album": ""
+  },
+  "silo": {
+   "court": "Wikipédia (en)",
+   "titre": "Wolf in sheep’s clothing (l’expression), Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Wolf_in_sheep%27s_clothing",
+   "album": ""
+  },
+  "siga": {
+   "court": "Wikipédia",
+   "titre": "Bataille de Gaugamèles, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_de_Gaugam%C3%A8les",
    "album": ""
   }
  },

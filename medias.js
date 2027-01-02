@@ -2311,10 +2311,103 @@ const IMAGES={
   "par": "Graveur inconnu",
   "lic": "domaine public",
   "licurl": ""
+ },
+ "cetaitdemain": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/H._G._Wells%2C_c.1890.jpg/960px-H._G._Wells%2C_c.1890.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:H._G._Wells,_c.1890.jpg",
+  "leg": "Le vrai H. G. Wells, héros du film, vers 1890",
+  "par": "Frederick Hollyer",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "mortimminente": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Hieronymus_Bosch_013.jpg/960px-Hieronymus_Bosch_013.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hieronymus_Bosch_013.jpg",
+  "leg": "Le tunnel de lumière peint par Jérôme Bosch, vers 1500",
+  "par": "Jérôme Bosch",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "franklin": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Fran%C3%A7ois_Etienne_Musin_(1820-1888)_-_HMS_%27Erebus%27_in_the_Ice%2C_1846_-_BHC3325_-_Royal_Museums_Greenwich.jpg/960px-Fran%C3%A7ois_Etienne_Musin_(1820-1888)_-_HMS_%27Erebus%27_in_the_Ice%2C_1846_-_BHC3325_-_Royal_Museums_Greenwich.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:François_Etienne_Musin_(1820-1888)_-_HMS_'Erebus'_in_the_Ice,_1846_-_BHC3325_-_Royal_Museums_Greenwich.jpg",
+  "leg": "L’Erebus, un des deux navires, dans les glaces",
+  "par": "François Musin",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "terreetrangere": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Robert_A_Heinlein_5311_(filtered).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Robert_A_Heinlein_5311_(filtered).jpg",
+  "leg": "L’auteur, Robert A. Heinlein, en 1953",
+  "par": "Auteur inconnu",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "alexandre": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Alexander_the_Great_mosaic.jpg/960px-Alexander_the_Great_mosaic.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Alexander_the_Great_mosaic.jpg",
+  "leg": "Alexandre sur une mosaïque trouvée à Pompéi",
+  "par": "Auteur inconnu",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "philippe2": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Benjamin_Robert_Haydon_(1786-1846)_-_Alexander_the_Great_(356%E2%80%93323_BC)%2C_Taming_Bucephalus_-_485149_-_National_Trust.jpg/960px-Benjamin_Robert_Haydon_(1786-1846)_-_Alexander_the_Great_(356%E2%80%93323_BC)%2C_Taming_Bucephalus_-_485149_-_National_Trust.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Benjamin_Robert_Haydon_(1786-1846)_-_Alexander_the_Great_(356–323_BC),_Taming_Bucephalus_-_485149_-_National_Trust.jpg",
+  "leg": "Le jeune Alexandre sur Bucéphale, devant la cour de son père",
+  "par": "Benjamin Robert Haydon",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "darius3": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Battle_of_Issus_mosaic_(from_Pompeii).jpg/960px-Battle_of_Issus_mosaic_(from_Pompeii).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Issus_mosaic_(from_Pompeii).jpg",
+  "leg": "Darius sur son char, à droite, face à Alexandre",
+  "par": "Yair Haklai",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "gaugameles": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Jacques_Courtois_-_Alexander_the_Great%2C_victorious_over_Darius_at_the_battle_of_Gaugamela.jpg/960px-Jacques_Courtois_-_Alexander_the_Great%2C_victorious_over_Darius_at_the_battle_of_Gaugamela.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jacques_Courtois_-_Alexander_the_Great,_victorious_over_Darius_at_the_battle_of_Gaugamela.jpg",
+  "leg": "La bataille vue par un peintre du 17e siècle",
+  "par": "Jacques Courtois",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "alexandrie": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Lighthouse_-_Thiersch.png/960px-Lighthouse_-_Thiersch.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Lighthouse_-_Thiersch.png",
+  "leg": "Le phare d’Alexandrie, dessiné d’après les textes anciens",
+  "par": "Hermann Thiersch",
+  "lic": "domaine public",
+  "licurl": ""
+ },
+ "persepolis": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Persepolis_%E2%80%93_Gate_of_All_Nations_01.jpg/960px-Persepolis_%E2%80%93_Gate_of_All_Nations_01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Persepolis_–_Gate_of_All_Nations_01.jpg",
+  "leg": "La porte de Toutes les Nations, à Persépolis",
+  "par": "Skot",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "noeudgordien": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Alexander_cuts_the_Gordian_Knot.jpg/960px-Alexander_cuts_the_Gordian_Knot.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Alexander_cuts_the_Gordian_Knot.jpg",
+  "leg": "Alexandre tranche le nœud gordien",
+  "par": "Jean-Simon Berthélemy",
+  "lic": "domaine public",
+  "licurl": ""
  }
 };
 // Vidéo officielle de l’album et image de la référence principale
 const YT={
+ "somewhereintime": [
+  "Ij99dud8-0A",
+  "alexandre",
+  "Le clip officiel de « Wasted Years »."
+ ],
  "ironmaiden1980": [
   "0CHW09rHyiI",
   "fantomeopera",
