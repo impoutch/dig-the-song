@@ -2313,10 +2313,10 @@ const IMAGES={
   "licurl": ""
  },
  "cetaitdemain": {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/H._G._Wells%2C_c.1890.jpg/960px-H._G._Wells%2C_c.1890.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:H._G._Wells,_c.1890.jpg",
-  "leg": "Le vrai H. G. Wells, héros du film, vers 1890",
-  "par": "Frederick Hollyer",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/e/ee/H.G._Wells_by_Mayall_%26_Newman_Ltd.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:H.G._Wells_by_Mayall_&_Newman_Ltd.jpg",
+  "leg": "Le vrai H. G. Wells, devenu le héros du film",
+  "par": "Mayall & Newman",
   "lic": "domaine public",
   "licurl": ""
  },
